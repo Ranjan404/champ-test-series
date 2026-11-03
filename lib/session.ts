@@ -1,6 +1,7 @@
 import { getIronSession, type SessionOptions } from "iron-session";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
+import { loginHref } from "./access-rules";
 
 export interface SessionData {
   userId?: string;
@@ -37,9 +38,9 @@ export async function currentUser() {
   return s.userId && s.username ? { id: s.userId, username: s.username } : null;
 }
 
-/** For pages: the logged-in user, or a redirect to /login. */
-export async function requireUser() {
+/** For pages: the logged-in user, or a redirect to /login (coming back to `next` after login, when given). */
+export async function requireUser(next?: string) {
   const u = await currentUser();
-  if (!u) redirect("/login");
+  if (!u) redirect(next ? loginHref(next) : "/login");
   return u;
 }

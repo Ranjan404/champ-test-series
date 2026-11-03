@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { notFound, redirect } from "next/navigation";
-import { requireUser } from "@/lib/session";
-import { getProgress } from "@/lib/store";
-import { getPyqSet, parsePyqSetId, pyqSetCount, pyqTrack } from "@/lib/pyq";
+import { readTrack, setAccess, SECTIONS } from "@/lib/set-access";
+import { loginHref } from "@/lib/access-rules";
 import { isUnlocked } from "@/lib/progress";
 import { PracticeTest } from "@/components/practice-test-runner";
 
@@ -13,12 +12,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function PyqTestPage({ params }: Props) {
-  const user = await requireUser();
-  const setId = await parsePyqSetId((await params).setId);
-  const set = setId ? await getPyqSet(setId) : null;
+  const raw = (await params).setId;
+  const setId = await SECTIONS.pyq.parse(raw);
+  // Logged-out visitors may only open the free preview set; anything else goes to login and back here.
+  const access = await setAccess("pyq", setId ?? 0);
+  if (!access) redirect(loginHref(`/pyq/${raw}`));
+  const set = setId ? await SECTIONS.pyq.get(setId) : null;
   if (!set) notFound();
-  const track = pyqTrack(await getProgress(user.id));
-  if (!isUnlocked(track, set.setId, await pyqSetCount())) redirect("/pyq");
+  const { track, total } = await readTrack("pyq", access);
+  if (!isUnlocked(track, set.setId, total)) redirect("/pyq");
   if (track.sets[set.setId]?.status === "completed") redirect(`/pyq/${set.setId}/result`);
   // The timer starts (or resumes) from the browser, so a link prefetch never starts it.
   return <PracticeTest key={set.setId} setId={set.setId} routes={{ apiBase: "/api/pyq", pageBase: "/pyq", label: "PYQ" }} />;

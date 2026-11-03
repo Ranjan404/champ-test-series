@@ -1,15 +1,9 @@
-import { authed, fail, json } from "@/lib/api";
-import { getProgress } from "@/lib/store";
-import { getAllGkSets, getGkSet, parseGkSetId, gkSetCount, gkTrack } from "@/lib/gk";
+import { fail, json } from "@/lib/api";
+import { readTrack, SECTIONS, setRoute } from "@/lib/set-access";
 import { buildSetReport } from "@/lib/report";
 
-type Ctx = { params: Promise<{ id: string }> };
-
-export const GET = authed<Ctx>(async (_req, user, { params }) => {
-  const setId = await parseGkSetId((await params).id);
-  const set = setId ? await getGkSet(setId) : null;
-  if (!set) return fail("Set not found.", 404);
-  const track = gkTrack(await getProgress(user.id));
+export const GET = setRoute("gk", async (_req, { set, access }) => {
+  const { track, total } = await readTrack("gk", access);
   if (track.sets[set.setId]?.status !== "completed") return fail("Finish the set to see its result.", 409);
-  return json(buildSetReport(set, track, await getAllGkSets(), await gkSetCount()));
+  return json(buildSetReport(set, track, await SECTIONS.gk.all(), total));
 });

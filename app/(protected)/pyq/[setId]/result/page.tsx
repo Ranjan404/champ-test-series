@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { notFound, redirect } from "next/navigation";
-import { requireUser } from "@/lib/session";
-import { getProgress } from "@/lib/store";
-import { getAllPyqSets, getPyqSet, parsePyqSetId, pyqSetCount, pyqTrack } from "@/lib/pyq";
+import { readTrack, setAccess, SECTIONS } from "@/lib/set-access";
+import { loginHref } from "@/lib/access-rules";
+import { GuestBanner } from "@/components/guest-banner";
 import { buildSetReport } from "@/lib/report";
 import { SetResultView } from "@/components/set-result-view";
 
@@ -13,12 +13,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function PyqResultPage({ params }: Props) {
-  const user = await requireUser();
-  const setId = await parsePyqSetId((await params).setId);
-  const set = setId ? await getPyqSet(setId) : null;
+  const raw = (await params).setId;
+  const setId = await SECTIONS.pyq.parse(raw);
+  const access = await setAccess("pyq", setId ?? 0);
+  if (!access) redirect(loginHref(`/pyq/${raw}/result`));
+  const set = setId ? await SECTIONS.pyq.get(setId) : null;
   if (!set) notFound();
-  const track = pyqTrack(await getProgress(user.id));
+  const { track, total } = await readTrack("pyq", access);
   if (track.sets[set.setId]?.status !== "completed") redirect(track.unlockedUpTo >= set.setId ? `/pyq/${set.setId}` : "/pyq");
-  const total = await pyqSetCount();
-  return <SetResultView r={buildSetReport(set, track, await getAllPyqSets(), total)} pageBase="/pyq" apiBase="/api/pyq" label="PYQs" />;
+  const report = buildSetReport(set, track, await SECTIONS.pyq.all(), total);
+  return (
+    <>
+      {access.kind === "guest" && <GuestBanner variant="result" />}
+      <SetResultView r={report} pageBase="/pyq" apiBase="/api/pyq" label="PYQs" />
+    </>
+  );
 }

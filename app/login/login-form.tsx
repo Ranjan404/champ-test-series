@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { Eye, EyeOff, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { safeNextPath } from "@/lib/access-rules";
 
 const inputCls =
   "h-12 w-full rounded-md border border-input bg-background px-3.5 text-base outline-none transition focus:border-primary focus:ring-2 focus:ring-ring/30";
@@ -27,8 +28,8 @@ export function LoginForm({ next }: { next?: string }) {
         setLoading(false);
         return;
       }
-      // Only follow same-site relative paths.
-      const dest = next && next.startsWith("/") && !next.startsWith("//") ? next : "/dashboard";
+      // Only follow same-site paths (see safeNextPath for the tricks it rejects).
+      const dest = safeNextPath(next) ?? "/dashboard";
       window.location.assign(dest);
     } catch {
       setError("Network error. Try again.");

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CheckCircle2, Lock, PlayCircle, Timer } from "lucide-react";
+import { CheckCircle2, Gift, Lock, LogIn, PlayCircle, Timer } from "lucide-react";
 import type { SetSummary } from "@/lib/report";
 import { formatDuration, formatScore } from "@/lib/scoring";
 import { Badge } from "@/components/ui/badge";
@@ -8,21 +8,28 @@ import { Progress } from "@/components/ui/progress";
 import { ResetButton } from "@/components/reset-button";
 import { PRACTICE_DURATION_SECONDS } from "@/lib/types";
 import { cn } from "@/lib/utils";
+import { loginHref } from "@/lib/access-rules";
 
-function StatusBadge({ s }: { s: SetSummary }) {
+function StatusBadge({ s, guest }: { s: SetSummary; guest?: boolean }) {
+  if (guest) return <Badge variant="muted"><Lock className="size-3" /> Login required</Badge>;
   if (!s.unlocked) return <Badge variant="muted"><Lock className="size-3" /> Locked</Badge>;
   if (s.status === "completed") return <Badge variant="success"><CheckCircle2 className="size-3" /> Completed</Badge>;
   if (s.status === "in_progress") return <Badge variant="warning"><Timer className="size-3" /> In progress</Badge>;
   return <Badge><PlayCircle className="size-3" /> Unlocked</Badge>;
 }
 
-/** One set's tile on a set list page. Shared by practice, PYQ and Full Length sets; `pageBase`/`apiBase` pick the section. */
+/**
+ * One set's tile on a set list page. Shared by practice, PYQ, GK/GS and Full Length sets; `pageBase`/`apiBase` pick the section.
+ * For logged-out visitors (`guest`), only a `free` preview set can be started; every other set links to login and back.
+ */
 export function SetCard({
   s,
   pageBase = "/practice",
   apiBase = "/api/sets",
   minutes = PRACTICE_DURATION_SECONDS / 60,
   noun = "Set",
+  guest = false,
+  free = false,
 }: {
   s: SetSummary;
   pageBase?: string;
@@ -30,7 +37,12 @@ export function SetCard({
   minutes?: number;
   /** What the tile calls the set ("Set", "Test"). */
   noun?: string;
+  /** The visitor is not logged in. */
+  guest?: boolean;
+  /** This is the section's free preview set, which guests may take. */
+  free?: boolean;
 }) {
+  if (guest && !free) return <GuestCard s={s} pageBase={pageBase} minutes={minutes} noun={noun} />;
   const locked = !s.unlocked;
   return (
     <div
@@ -46,7 +58,14 @@ export function SetCard({
           <p className="text-xs font-bold uppercase tracking-widest text-muted-foreground">{noun}</p>
           <p className="font-mono text-3xl font-bold leading-none">{String(s.setId).padStart(2, "0")}</p>
         </div>
-        <StatusBadge s={s} />
+        <div className="flex flex-col items-end gap-1">
+          {free && guest && (
+            <Badge variant="success">
+              <Gift className="size-3" /> Free preview
+            </Badge>
+          )}
+          <StatusBadge s={s} />
+        </div>
       </div>
 
       <div className="mt-4 min-h-12 text-sm">
@@ -99,6 +118,37 @@ export function SetCard({
           <Button asChild className="w-full">
             <Link href={`${pageBase}/${s.setId}`}>Start {noun.toLowerCase()}</Link>
           </Button>
+        )}
+      </div>
+    </div>
+  );
+}
+
+/** A set a guest cannot start: shows what it holds and sends them to login, then back to the set. */
+function GuestCard({ s, pageBase, minutes, noun }: { s: SetSummary; pageBase: string; minutes: number; noun: string }) {
+  return (
+    <div className="flex flex-col rounded-lg border bg-card p-4 transition-shadow hover:shadow-md sm:p-5">
+      <div className="flex items-start justify-between gap-2">
+        <div>
+          <p className="text-xs font-bold uppercase tracking-widest text-muted-foreground">{noun}</p>
+          <p className="font-mono text-3xl font-bold leading-none">{String(s.setId).padStart(2, "0")}</p>
+        </div>
+        <StatusBadge s={s} guest />
+      </div>
+      <div className="mt-4 min-h-12 text-sm text-muted-foreground">
+        <p>
+          {s.total} questions · {minutes} minutes
+        </p>
+      </div>
+      <div className="mt-4 flex flex-wrap gap-2">
+        {s.available ? (
+          <Button asChild variant="outline" className="w-full">
+            <Link href={loginHref(`${pageBase}/${s.setId}`)}>
+              <LogIn /> Login to start
+            </Link>
+          </Button>
+        ) : (
+          <Button variant="outline" disabled className="w-full">Coming soon</Button>
         )}
       </div>
     </div>

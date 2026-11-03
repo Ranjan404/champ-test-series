@@ -1,12 +1,13 @@
 import { expect, test, type Page } from "@playwright/test";
 
 async function login(page: Page, username: string) {
-  await page.goto("/gk");
+  await page.goto("/login?next=/gk");
   await expect(page).toHaveURL(/\/login/);
   await page.fill("#username", username);
   await page.fill("#password", "e2e-password");
   await page.click("button[type=submit]");
-  await expect(page).toHaveURL(/\/gk/);
+  // The login URL itself contains "next=/gk", so wait for the real redirect.
+  await page.waitForURL((u) => u.pathname === "/gk");
 }
 
 const noHorizontalScroll = (page: Page) =>

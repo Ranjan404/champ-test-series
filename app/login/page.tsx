@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
-import { Phone } from "lucide-react";
+import Link from "next/link";
+import { Gift, Phone } from "lucide-react";
 import { Logo } from "@/components/logo";
 import { Button } from "@/components/ui/button";
 import { CONTACT_PHONE_DISPLAY, callHref, whatsappHref } from "@/lib/contact";
 import { LoginHype } from "@/components/login-hype";
 import { LoginForm } from "./login-form";
+import { FREE_PREVIEW, safeNextPath } from "@/lib/access-rules";
 
 export const metadata: Metadata = { title: "Log in" };
 
@@ -25,7 +27,8 @@ function WhatsAppIcon(props: React.SVGProps<SVGSVGElement>) {
 }
 
 export default async function LoginPage({ searchParams }: { searchParams: Promise<{ next?: string }> }) {
-  const { next } = await searchParams;
+  const { next: rawNext } = await searchParams;
+  const next = safeNextPath(rawNext) ?? undefined;
   return (
     <main className="relative flex min-h-dvh items-center justify-center overflow-hidden px-4 py-10">
       <div aria-hidden className="pointer-events-none absolute inset-0 [background:radial-gradient(60rem_30rem_at_50%_-10%,color-mix(in_oklch,var(--primary)_14%,transparent),transparent),radial-gradient(30rem_20rem_at_100%_100%,color-mix(in_oklch,var(--accent)_18%,transparent),transparent)]" />
@@ -38,8 +41,31 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
         <div className="rounded-lg border bg-card p-5 shadow-lg shadow-black/5 sm:p-7">
           <h1 className="text-xl font-bold">Welcome back, champ! 🫡</h1>
           <p className="mb-6 mt-1 text-sm text-muted-foreground">Streak mat todna. Log in karo, aaj ka set wait kar raha hai.</p>
+          {next && (
+            <p className="-mt-3 mb-5 rounded-md bg-primary/10 px-3 py-2 text-sm font-medium text-primary">Log in to start this test. We&apos;ll take you straight back to it.</p>
+          )}
           <LoginForm next={next} />
         </div>
+
+        <section className="mt-5 rounded-lg border bg-card p-5 sm:p-6" aria-labelledby="preview-heading">
+          <h2 id="preview-heading" className="inline-flex items-center gap-2 text-base font-bold">
+            <Gift className="size-4 text-success" /> Try before you join
+          </h2>
+          <p className="mt-1 text-sm text-muted-foreground">Take a full free test, no login needed. You get the real timer, score and explanations.</p>
+          <div className="mt-4 grid grid-cols-2 gap-2.5">
+            <Button asChild variant="outline">
+              <Link href={`/pyq/${FREE_PREVIEW.pyq}`}>Free PYQ test</Link>
+            </Button>
+            <Button asChild variant="outline">
+              <Link href={`/gk/${FREE_PREVIEW.gk}`}>Free GK/GS test</Link>
+            </Button>
+          </div>
+          <p className="mt-3 text-center text-sm">
+            <Link href="/pyq" className="font-semibold text-primary underline-offset-2 hover:underline">
+              Browse all sets
+            </Link>
+          </p>
+        </section>
 
         <section className="mt-5 rounded-lg border border-primary/30 bg-primary/5 p-5 sm:p-6" aria-labelledby="join-heading">
           <p className="inline-block -rotate-2 rounded-md bg-accent px-2 py-0.5 text-xs font-bold text-accent-foreground">New here? 👀</p>

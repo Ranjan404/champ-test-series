@@ -1,18 +1,20 @@
 import type { Metadata } from "next";
-import { requireUser } from "@/lib/session";
-import { getProgress } from "@/lib/store";
+import { currentUser } from "@/lib/session";
+import { emptyProgress, getProgress } from "@/lib/store";
 import { fullLengthSetCount, fullLengthTrack, getAllFullLengthSets } from "@/lib/full-length";
 import { buildSetList } from "@/lib/report";
 import { PageHeader } from "@/components/page-header";
 import { Badge } from "@/components/ui/badge";
 import { SetCard } from "@/components/set-card";
 import { FULL_LENGTH_DURATION_SECONDS } from "@/lib/types";
+import { GuestBanner } from "@/components/guest-banner";
 
 export const metadata: Metadata = { title: "Full Length Tests" };
 
 export default async function FullLengthPage() {
-  const user = await requireUser();
-  const [progress, sets, total] = await Promise.all([getProgress(user.id), getAllFullLengthSets(), fullLengthSetCount()]);
+  // Guests can browse the tests; starting one needs a login.
+  const user = await currentUser();
+  const [progress, sets, total] = await Promise.all([user ? getProgress(user.id) : emptyProgress(), getAllFullLengthSets(), fullLengthSetCount()]);
   const list = buildSetList(fullLengthTrack(progress), sets, total);
   const done = list.filter((s) => s.status === "completed").length;
   const unlocked = list.filter((s) => s.unlocked).length;
@@ -21,8 +23,12 @@ export default async function FullLengthPage() {
   return (
     <>
       <PageHeader eyebrow="Exam Simulation" title="Full Length Tests">
-        <Badge variant="success" className="px-3 py-1 text-sm">{done} completed</Badge>
-        <Badge className="px-3 py-1 text-sm">{unlocked} unlocked</Badge>
+        {user && (
+          <>
+            <Badge variant="success" className="px-3 py-1 text-sm">{done} completed</Badge>
+            <Badge className="px-3 py-1 text-sm">{unlocked} unlocked</Badge>
+          </>
+        )}
       </PageHeader>
       <p className="-mt-3 mb-4 max-w-2xl text-sm text-muted-foreground sm:-mt-5">
         Complete exam-style papers of 150 questions with a {FULL_LENGTH_DURATION_SECONDS / 60}-minute timer. Move freely with Save &amp; Next, Previous
@@ -42,12 +48,13 @@ export default async function FullLengthPage() {
           ))}
         </div>
       )}
+      {!user && <GuestBanner variant="browse" next="/full-length" />}
       {list.length === 0 ? (
         <p className="text-sm text-muted-foreground">No Full Length Tests are available yet.</p>
       ) : (
         <div className="grid grid-cols-1 gap-3 min-[420px]:grid-cols-2 sm:gap-4 lg:grid-cols-3 xl:grid-cols-4">
           {list.map((s) => (
-            <SetCard key={s.setId} s={s} pageBase="/full-length" apiBase="/api/full-length" minutes={FULL_LENGTH_DURATION_SECONDS / 60} noun="Test" />
+            <SetCard key={s.setId} s={s} pageBase="/full-length" apiBase="/api/full-length" minutes={FULL_LENGTH_DURATION_SECONDS / 60} noun="Test" guest={!user} />
           ))}
         </div>
       )}

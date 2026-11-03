@@ -10,6 +10,7 @@ import {
   GraduationCap,
   LayoutDashboard,
   ListChecks,
+  LogIn,
   LogOut,
   Menu,
   Timer,
@@ -18,6 +19,7 @@ import {
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Logo } from "./logo";
+import { loginHref } from "@/lib/access-rules";
 
 type NavLink = { href: string; label: string; icon: LucideIcon };
 type TestLink = NavLink & { description: string; tone: string };
@@ -178,7 +180,8 @@ function TestMenu({ isActive }: { isActive: (href: string) => boolean }) {
   );
 }
 
-export function Navbar({ username }: { username: string }) {
+/** `username` is null for a logged-out visitor browsing the public pages: no Dashboard, and Login instead of Logout. */
+export function Navbar({ username }: { username: string | null }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [testsOpen, setTestsOpen] = useState(true);
@@ -190,13 +193,13 @@ export function Navbar({ username }: { username: string }) {
   return (
     <header className="sticky top-0 z-40 border-b bg-background/85 backdrop-blur supports-[backdrop-filter]:bg-background/70">
       <div className="mx-auto flex h-16 max-w-6xl items-center gap-4 px-4 sm:px-6 lg:px-8">
-        <Link href="/dashboard" className="shrink-0" aria-label="Champ Test Series home">
+        <Link href={username ? "/dashboard" : "/pyq"} className="shrink-0" aria-label="Champ Test Series home">
           <Logo className="hidden text-base sm:inline-flex" />
           <Logo compact className="sm:hidden" />
         </Link>
 
         <nav className="ml-auto hidden items-center gap-1 lg:flex" aria-label="Main">
-          {[dashboard, null, gkgs].map((l) =>
+          {(username ? [dashboard, null, gkgs] : [null, gkgs]).map((l) =>
             l ? (
               <Link key={l.href} href={l.href} aria-current={active(l.href) ? "page" : undefined} className={cn(topLink, active(l.href) && topActive)}>
                 <l.icon className="size-4" />
@@ -209,12 +212,23 @@ export function Navbar({ username }: { username: string }) {
         </nav>
 
         <div className="ml-auto hidden items-center gap-3 lg:ml-2 lg:flex">
-          <span className="max-w-32 truncate text-sm text-muted-foreground" title={username}>
-            {username}
-          </span>
-          <button onClick={logout} className="inline-flex h-10 items-center gap-2 rounded-md border px-3 text-sm font-semibold hover:bg-muted">
-            <LogOut className="size-4" /> Logout
-          </button>
+          {username ? (
+            <>
+              <span className="max-w-32 truncate text-sm text-muted-foreground" title={username}>
+                {username}
+              </span>
+              <button onClick={logout} className="inline-flex h-10 items-center gap-2 rounded-md border px-3 text-sm font-semibold hover:bg-muted">
+                <LogOut className="size-4" /> Logout
+              </button>
+            </>
+          ) : (
+            <Link
+              href={loginHref(pathname)}
+              className="inline-flex h-10 items-center gap-2 rounded-md bg-primary px-3 text-sm font-semibold text-primary-foreground hover:bg-primary/90"
+            >
+              <LogIn className="size-4" /> Login
+            </Link>
+          )}
         </div>
 
         <button
@@ -230,15 +244,19 @@ export function Navbar({ username }: { username: string }) {
 
       {open && (
         <nav id="mobile-nav" className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t bg-background px-4 pb-4 pt-2 lg:hidden" aria-label="Main">
-          <p className="px-3 pb-2 pt-1 text-xs font-semibold uppercase tracking-wider text-muted-foreground">Signed in as {username}</p>
-          <Link
-            href={dashboard.href}
-            aria-current={active(dashboard.href) ? "page" : undefined}
-            className={cn("flex h-12 items-center gap-3 rounded-md px-3 font-semibold hover:bg-muted", active(dashboard.href) && "bg-primary/10 text-primary")}
-          >
-            <LayoutDashboard className="size-5" />
-            Dashboard
-          </Link>
+          <p className="px-3 pb-2 pt-1 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+            {username ? `Signed in as ${username}` : "Browsing as a guest"}
+          </p>
+          {username && (
+            <Link
+              href={dashboard.href}
+              aria-current={active(dashboard.href) ? "page" : undefined}
+              className={cn("flex h-12 items-center gap-3 rounded-md px-3 font-semibold hover:bg-muted", active(dashboard.href) && "bg-primary/10 text-primary")}
+            >
+              <LayoutDashboard className="size-5" />
+              Dashboard
+            </Link>
+          )}
 
           <button
             type="button"
@@ -267,9 +285,15 @@ export function Navbar({ username }: { username: string }) {
             <GraduationCap className="size-5" />
             GK/GS
           </Link>
-          <button onClick={logout} className="mt-1 flex h-12 w-full items-center gap-3 rounded-md px-3 font-semibold text-danger hover:bg-danger-soft">
-            <LogOut className="size-5" /> Logout
-          </button>
+          {username ? (
+            <button onClick={logout} className="mt-1 flex h-12 w-full items-center gap-3 rounded-md px-3 font-semibold text-danger hover:bg-danger-soft">
+              <LogOut className="size-5" /> Logout
+            </button>
+          ) : (
+            <Link href={loginHref(pathname)} className="mt-1 flex h-12 w-full items-center gap-3 rounded-md px-3 font-semibold text-primary hover:bg-primary/10">
+              <LogIn className="size-5" /> Login
+            </Link>
+          )}
         </nav>
       )}
     </header>
