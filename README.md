@@ -43,6 +43,7 @@ Questions always stay in `data/questions/`. Setting `DATA_DIR` forces the JSON f
 | `npm run validate` | Check every question set against `syllabus/TEST_RULES.md` |
 | `npm run validate:daily` | Check the Daily Question sets in `data/dailyquestions/` |
 | `npm run validate:pyq` | Check the PYQ sets in `data/pyq_questions/` |
+| `npm run validate:gk` | Check the GK/GS sets in `data/gk_questions/` |
 | `npm test` | Unit tests: scoring, unlock, reset, report |
 | `npm run test:e2e` | Build + Playwright run on phone and desktop sizes |
 | `npm run lint` | TypeScript type check |
@@ -56,6 +57,7 @@ data/
   dailyquestions/set-01..40.json  # Daily Question rotation (ids D01-Q01...)
   pyq_questions/set-01..31.json   # PYQ sets (ids P01-Q01...)
   full_length_questions/set-01..05.json  # Full Length Tests, 150 questions each (ids F01-Q001...)
+  gk_questions/set-01..NN.json   # GK/GS sets, Hindi, 25 questions each (ids G01-Q01...)
   progress/<userId>.json  # { unlockedUpTo, sets: { "<n>": current attempt }, history: [completed attempts] }
 ```
 
@@ -111,50 +113,36 @@ server keeps the time used in `timer.usedMs` on the attempt. Adding `set-06.json
 
 All test pages are grouped under the **Test** menu in the navbar.
 
-## GK/GS & Current Affairs
+## GK/GS Sets
 
-The **GK/GS** navbar link opens `/gk`, with three sections and a Hindi/English switch that carries across them
-(remembered in the browser's localStorage only). Content is fetched live from public sources by server-side route
-handlers and kept in a transient in-memory cache (lost on restart). **Nothing GK/GS-related is stored anywhere:**
-not in Supabase, not in `data/`, not in the progress file. Quiz answers and scores live in React state and are gone on
-reload.
+The **GK/GS** navbar link opens `/gk`: Hindi General Studies sets for BPSC TRE 4.0, 25 single-answer questions each, in
+`data/gk_questions/set-01..NN.json` (ids `G01-Q01`...). They work like PYQ sets: 25-minute timer, +1 / -1/3 / 0 marking,
+sequential unlocking, retake and the result report. Progress is kept separately in `progress.gk`. Adding a set file adds a set.
 
-| Page | Content | Source (what it actually provides) |
+Every set has the same exam-style mix (enforced by `npm run validate:gk`). There are no maths questions:
+
+| Topic | Per set | Source (`sourceRef`) |
 | --- | --- | --- |
-| `/gk/india` | Quiz | [Open Trivia Database](https://opentdb.com): MCQs with an answer key, English only, world/general trivia, **not** India-specific exam questions, no explanations. CC BY-SA 4.0. |
-| `/gk/india`, `/gk/bihar` | Study notes | Wikipedia (English and Hindi) via the MediaWiki API: the introduction of each article listed in `lib/gk/topics.ts`. CC BY-SA 4.0. Community-edited, not official. |
-| `/gk/current-affairs` | News to read (not quiz questions) | [PIB](https://www.pib.gov.in) press-release RSS: PIB Delhi for India, PIB Patna for Bihar, English and Hindi. Free reuse with acknowledgement ([policy](https://pib.gov.in/Content/102_2_Copyright-Policy.aspx)). |
+| इतिहास (प्राचीन 1, मध्यकालीन 1, आधुनिक 3) | 5 | `LUCENT_GK_2024#p<page>` |
+| भूगोल एवं पर्यावरण (विश्व 2, भारत 3) | 5 | `LUCENT_GK_2024#p<page>` |
+| भारतीय राजव्यवस्था | 3 | `LUCENT_GK_2024#p<page>` |
+| भारतीय अर्थव्यवस्था | 1 | `LUCENT_GK_2024#p<page>` |
+| सामान्य विज्ञान (भौतिकी 2, रसायन 2, जीव विज्ञान 2) | 6 | `LUCENT_GK_2024#p<page>` |
+| विविध (विज्ञान-प्रौद्योगिकी, विविध, खेल) | 2 | `LUCENT_GK_2024#p<page>` |
+| बिहार सामान्य ज्ञान | 3 | `EXPERT#Bihar` |
 
-API routes (all require login, like the rest of the API):
+Plus 5 Easy / 12 Medium / 8 Hard, no topic twice in a row, each answer letter correct 4-8 times, no "all/none of the
+above" option, Hindi text, no repeated question or concept across sets. `<page>` is the printed page of Lucent's
+Samanya Gyan 2024 (Hindi medium); in the scanned copy the offset to the PDF page differs by chapter (History PDF - 3,
+Geography/Polity/Economy/Physics PDF - 1, Chemistry onwards about PDF + 0). Questions are tagged `Generated`, not `PYQ`.
 
-- `GET /api/gk/questions?category=general|history|geography|science|politics&amount=5|10|15`
-- `GET /api/gk/notes?section=india|bihar&lang=en|hi`
-- `GET /api/current-affairs?region=india|bihar&lang=en|hi`
+To stop sets repeating facts, each Lucent chapter (History split into ancient / medieval / modern, Geography into world /
+India) is read in 50 consecutive slices and set *k* uses slice *k*. The Computer chapter is skipped (the CS sections cover
+it), and so are facts that were current only in 2024 (office holders, latest records, recent awards, yearly figures).
 
-Limitations, by design rather than filled with made-up content:
+Sets are built from draft files with `node scripts/build-gk-sets.mjs <draft.json ...>`, which orders the questions and
+places the answer letters, then checked with `npm run validate:gk`.
 
-- **No Bihar quiz.** No public source publishes Bihar GK/GS MCQs with a verified answer key, and none are generated.
-  The Bihar page shows study notes and links to the official portal for schemes and budget figures.
-- **No Hindi quiz.** OpenTDB is English only; Hindi users are told so and can choose to see the English questions.
-- **PIB feeds carry only a headline and link.** The date, ministry and summary are read from each public release page
-  (the summary is PIB's own ~100-character preview, shown with an ellipsis). If a page can't be read in time, the item
-  is shown as "date not available" rather than given a guessed date. Items older than 3 days carry an age badge.
-- **PIB Patna's Hindi feed is usually empty;** the page says so and offers the English releases, labelled as English.
-- **Hindi Wikipedia articles were reviewed on 2026-10-18.** Hindi articles whose introduction was opinionated or
-  factually wrong are excluded (`hi: null` with a reason in `lib/gk/topics.ts`) and the page says no reviewed Hindi
-  article is available. Hindi and English articles are written independently and can differ.
-- **Bihar government portals** (state.bihar.gov.in) offer no RSS feed or API, so they are linked, not fetched.
-
-Rate limits and caching: OpenTDB allows one request per IP every 5 seconds, so the server fetches a 50-question pool
-per category, keeps it for 30 minutes and spaces its own calls 5.5 s apart (one automatic retry after a 429). PIB feeds
-are cached for 20 minutes and each release page's date for a day; Wikipedia notes for 12 hours. When a source fails
-and an earlier copy is still in memory, that copy is shown with a "source not responding, fetched on ..." notice;
-otherwise the page shows the error with a retry button. A failing source only affects its own section.
-
-No API keys or registration are needed for any of these sources. Optional: `SOURCE_USER_AGENT` overrides the
-User-Agent sent to the sources (Wikimedia asks for contact details in it, e.g.
-`Mozilla/5.0 (compatible; ChampTestSeries/1.0; +https://your-site.example; you@example.com)`).
-
-This replaced the earlier AI-generated "BPSC TRE 4.0" GK/GS page (`/dashboard/bpsc-tre4`, which now redirects to
-`/gk`). `GEMINI_API_KEY`, `GEMINI_MODEL` and `GEMINI_FALLBACK_MODEL` are no longer used and can be deleted from your
-environment.
+The old GK/GS pages (OpenTDB quiz, Wikipedia notes and PIB current affairs, `/gk/india`, `/gk/bihar`,
+`/gk/current-affairs`) were removed. `SOURCE_USER_AGENT`, `GEMINI_API_KEY`, `GEMINI_MODEL` and `GEMINI_FALLBACK_MODEL`
+are no longer used and can be deleted from your environment. `/dashboard/bpsc-tre4` still redirects to `/gk`.

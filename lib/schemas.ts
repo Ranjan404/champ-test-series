@@ -101,6 +101,28 @@ export const pyqSubmitSchema = z.object({
   answers: pyqAnswers,
 });
 
+/** GK/GS sets use G<set>-Q<n> ids so they can never collide with the other sections' ids. */
+export const gkQuestionSchema = baseQuestionSchema.extend({ id: z.string().regex(/^G\d{2}-Q\d{2}$/) });
+
+export const gkSetSchema = z.object({
+  setId: z.number().int().min(1),
+  title: z.string(),
+  questions: z.array(gkQuestionSchema).length(25),
+});
+
+const gkQuestionId = z.string().regex(/^G\d{2}-Q\d{2}$/);
+const gkAnswers = z.record(gkQuestionId, z.array(z.enum(["A", "B", "C", "D", "E"])).max(4));
+
+export const gkSaveSchema = z.object({
+  answers: gkAnswers,
+  marked: z.array(gkQuestionId).max(25).default([]),
+  current: z.number().int().min(0).max(24).default(0),
+});
+
+export const gkSubmitSchema = z.object({
+  answers: gkAnswers,
+});
+
 /** Full Length Tests use F<set>-Q<nnn> ids (150 questions per set). */
 const fullLengthQuestionId = z.string().regex(/^F\d{2}-Q\d{3}$/);
 export const fullLengthQuestionSchema = baseQuestionSchema.extend({

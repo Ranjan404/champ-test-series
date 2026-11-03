@@ -130,6 +130,8 @@ export interface Progress extends PracticeTrack {
   pyq?: PracticeTrack;
   /** Full Length Tests (practice-set rules, but 150 questions and a pausable 150-minute timer). */
   fullLength?: PracticeTrack;
+  /** GK/GS sets (same rules as practice sets). Missing in progress saved before the feature existed. */
+  gk?: PracticeTrack;
 }
 
 /** Daily Question: one set per day (IST), 25 questions, 25 minutes, unlimited attempts. */
