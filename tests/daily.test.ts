@@ -5,6 +5,7 @@ import {
   dailySetFor,
   DAILY_START_DATE,
   finalizeIfExpired,
+  hasCurrentQuestions,
   istDateKey,
   nextResetAt,
   saveDaily,
@@ -12,6 +13,7 @@ import {
   submitDaily,
   SUBMIT_GRACE_MS,
 } from "@/lib/daily";
+import { dailySetCount, getDailySet } from "@/lib/daily-questions";
 import { ProgressError } from "@/lib/progress";
 import { emptyProgress } from "@/lib/store";
 import { DAILY_DURATION_SECONDS, type Question, type QuestionSet } from "@/lib/types";
@@ -45,12 +47,21 @@ describe("daily rotation", () => {
     expect(istDateKey(new Date("2026-10-13T18:31:00Z"))).toBe("2026-10-14");
   });
   it("starts at set 1 and cycles through every set", () => {
-    expect(dailySetFor(DAILY_START_DATE, 40)).toBe(1);
-    expect(dailySetFor("2026-10-14", 40)).toBe(2);
-    expect(dailySetFor("2026-11-21", 40)).toBe(40);
-    expect(dailySetFor("2026-11-22", 40)).toBe(1);
-    expect(dailySetFor("2026-10-12", 40)).toBe(40);
-    expect(dailySetFor("2026-10-13", 0)).toBeNull();
+    expect(dailySetFor(DAILY_START_DATE, 50)).toBe(1);
+    expect(dailySetFor("2026-12-26", 50)).toBe(2);
+    expect(dailySetFor("2027-02-12", 50)).toBe(50);
+    expect(dailySetFor("2027-02-13", 50)).toBe(1);
+    expect(dailySetFor("2026-12-24", 50)).toBe(50);
+    expect(dailySetFor("2026-12-25", 0)).toBeNull();
+  });
+  it("does not review attempts made on the replaced questions", () => {
+    expect(hasCurrentQuestions({ date: "2026-12-26", setId: 2 }, 50)).toBe(true);
+    expect(hasCurrentQuestions({ date: "2026-12-24", setId: 50 }, 50)).toBe(false);
+    expect(hasCurrentQuestions({ date: "2026-12-25", setId: 34 }, 50)).toBe(false);
+  });
+  it("has 50 installed sets of 25 questions", async () => {
+    expect(await dailySetCount()).toBe(50);
+    for (let n = 1; n <= 50; n++) expect((await getDailySet(n))?.questions, `set ${n}`).toHaveLength(25);
   });
   it("resets at midnight IST", () => {
     expect(new Date(nextResetAt(new Date(T0))).toISOString()).toBe("2026-10-13T18:30:00.000Z");

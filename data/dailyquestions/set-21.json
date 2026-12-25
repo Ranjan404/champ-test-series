@@ -5,82 +5,82 @@
     {
       "id": "D21-Q01",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Functions",
-      "concept": "Seven aggregate functions",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Recursion",
+      "concept": "Tower of Hanoi recurrence",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p22",
-      "question": "Which of the following is NOT among the seven aggregate functions listed in SQL (COUNT, SUM, AVG, MIN, MAX, FIRST, LAST)?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which recurrence gives the number of moves T(n) in the recursive solution of the Tower of Hanoi with n disks, where T(1) = 1?",
       "options": {
-        "A": "FIRST()",
-        "B": "LAST()",
-        "C": "MAX()",
-        "D": "ROUND()",
+        "A": "T(n) = 2T(n / 2) + 1",
+        "B": "T(n) = T(n - 1) + n",
+        "C": "T(n) = 2T(n - 1) + 1",
+        "D": "T(n) = T(n - 1) + 2",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "ROUND() is a scalar function that works on single values; the rest are aggregate functions.",
+      "explanation": "n - 1 disks are moved to the spare peg, the largest disk is moved once, and the n - 1 disks are moved again.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D21-Q02",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Adders",
-      "concept": "Full adder construction",
+      "topic": "Computer Networks",
+      "subtopic": "Error Detection and Correction",
+      "concept": "Minimum distance of a code",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p9",
-      "question": "A full adder can be built using:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A code has only four valid codewords: 00000, 01011, 10101 and 11110. The minimum Hamming distance of this code is",
       "options": {
-        "A": "Three half adders",
-        "B": "Two half adders and one AND gate",
-        "C": "One half adder and one XOR gate",
-        "D": "Two half adders and one OR gate",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Two half adders generate the sum, and their two carries are combined by an OR gate to give Cout.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D21-Q03",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Binary Heap",
-      "concept": "Max heap root",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p35",
-      "question": "In a max heap, the root node always contains:",
-      "options": {
-        "A": "The minimum element",
-        "B": "The most recently inserted element",
-        "C": "The maximum element",
-        "D": "The median element",
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "In a max heap every parent is greater than or equal to its children, so the root is the maximum.",
+      "explanation": "Comparing all pairs gives distances 3, 3, 4, 4, 3 and 3. The smallest is 3, so the code can correct a single-bit error.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D21-Q03",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Heaps",
+      "concept": "Heap compared with BST",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about a min heap.\n1. Its inorder traversal always gives the keys in sorted order.\n2. It is always a complete binary tree.\nWhich is/are correct?",
+      "options": {
+        "A": "1 only",
+        "B": "Both 1 and 2",
+        "C": "2 only",
+        "D": "Neither 1 nor 2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A heap orders only parent and child, not left and right siblings, so inorder output need not be sorted. The sorted inorder property belongs to a BST.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
@@ -88,24 +88,24 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "Computer Networks",
-      "subtopic": "MAC Address",
-      "concept": "OUI",
+      "subtopic": "ARP, DHCP, ICMP and NAT",
+      "concept": "Port address translation",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p12",
-      "question": "In a MAC address, the first three bytes (24 bits) identify the:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Many computers in a home share one public IP address at the same time. What does the NAT router use to send each reply to the right computer?",
       "options": {
-        "A": "Port number",
-        "B": "Organizationally Unique Identifier (manufacturer)",
-        "C": "Network interface controller specific serial",
-        "D": "Subnet ID",
+        "A": "MAC addresses",
+        "B": "Port numbers",
+        "C": "Subnet masks",
+        "D": "Domain names",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "The first 24 bits are the OUI assigned to the manufacturer; the last 24 bits are NIC-specific.",
+      "explanation": "The router keeps a table that maps each private IP address and port to a different port on the public address (PAT).",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
@@ -113,162 +113,162 @@
     {
       "id": "D21-Q05",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "Relational Model",
-      "concept": "Degree of a relation",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "JavaScript",
+      "concept": "loop with continue and break",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q38",
-      "question": "Which term refers to the number of attributes in a relation?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of this JavaScript code?\nlet s = 0;\nfor (let i = 1; i <= 10; i++) {\n  if (i % 2 == 0) continue;\n  if (i > 7) break;\n  s += i;\n}\nconsole.log(s);",
       "options": {
-        "A": "Depth",
-        "B": "Cardinality",
-        "C": "Row",
-        "D": "Degree",
+        "A": "9",
+        "B": "16",
+        "C": "25",
+        "D": "28",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "The degree of a relation is its number of attributes (columns), while cardinality is its number of tuples (rows).",
+      "explanation": "Even values are skipped and the loop stops at i = 9, so the sum is 1 + 3 + 5 + 7 = 16.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Careless Error",
+        "C": "Careless Error",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D21-Q06",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "while",
+      "topic": "Operating Systems",
+      "subtopic": "Virtual Memory",
+      "concept": "Spatial locality example",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Which keyword creates a loop that repeats as long as a condition remains true?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A loop reads the elements of a large array one after another. Accessing neighbouring addresses like this is an example of:",
       "options": {
-        "A": "while",
-        "B": "if",
-        "C": "for",
-        "D": "loop",
+        "A": "temporal locality",
+        "B": "dynamic binding",
+        "C": "sequential fragmentation",
+        "D": "spatial locality",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "A while loop keeps executing while its condition is True.",
+      "explanation": "Spatial locality means nearby addresses are likely to be used soon. Repeated use of the same loop counter would be temporal locality.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D21-Q07",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Web Development",
-      "concept": "Full-stack",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p42",
-      "question": "A full-stack developer is one who works on:",
-      "options": {
-        "A": "Both front-end and back-end development",
-        "B": "Only the user interface",
-        "C": "Only network hardware",
-        "D": "Only database administration",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Web development is divided into front-end, back-end and full-stack; full-stack covers both front-end and back-end.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D21-Q08",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "C++ Basics",
-      "concept": "C++ compilers",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p25",
-      "question": "Which of the following is NOT a C++ compiler or IDE?",
-      "options": {
-        "A": "PyCharm",
-        "B": "Dev C++",
-        "C": "GCC",
-        "D": "Turbo C++",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Turbo C++, Dev C++ and GCC (GNU Compiler Collection) are used for C++; PyCharm is a Python IDE.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D21-Q09",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "De Morgan's Theorem",
-      "concept": "Complement of a product",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q204",
-      "question": "By De Morgan's theorem, the complement of a product of several variables equals the OR of their complements. What is (ABC)' equal to?",
-      "options": {
-        "A": "(A + B + C)'",
-        "B": "A' + B' + C'",
-        "C": "A + B + C",
-        "D": "A'B'C'",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "De Morgan's theorem gives (ABC)' = A' + B' + C'. A'B'C' equals (A + B + C)', the complement of a sum.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D21-Q10",
-      "type": "single",
       "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AI Basics",
-      "concept": "Definition of AI",
+      "topic": "DBMS & SQL",
+      "subtopic": "Transactions & Schedules",
+      "concept": "highest isolation level",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q20",
-      "question": "What is artificial intelligence?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which SQL isolation level prevents dirty reads, non-repeatable reads and phantom reads?",
       "options": {
-        "A": "Playing a game",
-        "B": "Putting your intelligence into a computer",
-        "C": "Making a machine intelligent",
-        "D": "Programming with your own intelligence",
+        "A": "Repeatable read",
+        "B": "Read committed",
+        "C": "Serializable",
+        "D": "Read uncommitted",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Artificial intelligence is the field of making machines capable of intelligent behaviour such as learning, reasoning and problem solving.",
+      "explanation": "Serializable is the strictest level. In the SQL standard, repeatable read may still allow phantoms.",
       "distractorMistakeType": {
-        "A": "Question Misread",
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D21-Q08",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Deadlock",
+      "concept": "Spooling removes a deadlock condition",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Processes write their print output to a disk spool, and only the printer daemon uses the printer. Which deadlock condition is removed for the printer?",
+      "options": {
+        "A": "No preemption",
+        "B": "Hold and wait",
+        "C": "Circular wait",
+        "D": "Mutual exclusion",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Processes no longer need exclusive control of the printer itself, since many can write to the spool at the same time.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
         "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D21-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary Search Trees",
+      "concept": "Tree sort complexity statements",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Tree sort inserts n keys into an unbalanced BST and then performs an inorder traversal. Consider the statements.\n1. Its worst-case time is O(n^2).\n2. For distinct keys, the inorder output depends on the order in which the keys were inserted.\nWhich is/are correct?",
+      "options": {
+        "A": "Neither 1 nor 2",
+        "B": "Both 1 and 2",
+        "C": "2 only",
+        "D": "1 only",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Sorted input creates a skewed tree and makes insertion take O(n^2) in all. The shape depends on insertion order, but the inorder output is always the sorted sequence.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D21-Q10",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory and Storage",
+      "concept": "Blu-ray laser",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A Blu-ray disc stores more data than a DVD of the same size mainly because its laser",
+      "options": {
+        "A": "has a shorter wavelength",
+        "B": "has a longer wavelength",
+        "C": "uses a magnetic field",
+        "D": "spins the disc more slowly",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The shorter blue-violet wavelength focuses on smaller pits and closer tracks, so more data fits on the same area.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
         "D": "Conceptual"
       }
     },
@@ -276,216 +276,216 @@
       "id": "D21-Q11",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Data Structure Classification",
-      "concept": "Integer subtypes",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Conversion",
+      "concept": "octal to hex",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p32",
-      "question": "In Java, which of the following is NOT an integer primitive data type?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The octal number (347)8 is equal to which hexadecimal number?",
       "options": {
-        "A": "byte",
-        "B": "long",
-        "C": "double",
-        "D": "short",
+        "A": "E7",
+        "B": "D7",
+        "C": "F1",
+        "D": "73",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "byte, short, int and long are integer types; double is a floating-point type.",
+      "explanation": "347 octal is 011 100 111. Regrouped in fours from the right it is 1110 0111, that is E7.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D21-Q12",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Port Numbers",
-      "concept": "IRC port",
+      "topic": "Python Programming",
+      "subtopic": "Loops",
+      "concept": "for else clause",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "IRC (Internet Relay Chat) is assigned which well-known port number by IANA?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following Python code?\nfor i in range(2, 6, 2):\n    if i == 5:\n        break\n    print(i, end=' ')\nelse:\n    print('done')",
       "options": {
-        "A": "143",
-        "B": "443",
-        "C": "110",
-        "D": "194",
+        "A": "2 4",
+        "B": "2 4 done",
+        "C": "done",
+        "D": "2 4 6 done",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "IANA assigns well-known port 194 to IRC (in practice many IRC servers also use port 6667). Port 143 is IMAP, 443 is HTTPS and 110 is POP3.",
+      "explanation": "The else part of a loop runs when the loop ends without break. No break statement is executed here, so done is printed after the loop.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D21-Q13",
       "type": "single",
-      "difficulty": "Medium",
+      "difficulty": "Hard",
       "topic": "DBMS & SQL",
-      "subtopic": "ROUND Function",
-      "concept": "ROUND zero decimals",
+      "subtopic": "NULL Behaviour",
+      "concept": "not in with NULL",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p22",
-      "question": "What does SELECT ROUND(153.467, 0); return?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A(x) has the values 1, 2 and 3. B(y) has the values 1 and NULL. How many rows does this query return?\nSELECT x FROM A WHERE x NOT IN (SELECT y FROM B);",
       "options": {
-        "A": "153.5",
-        "B": "150",
-        "C": "153",
-        "D": "154",
+        "A": "3",
+        "B": "0",
+        "C": "1",
+        "D": "2",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Rounding to 0 decimals gives the nearest whole number; .467 is below .5, so the result is 153.",
+      "explanation": "For x = 2 or 3 the test x <> NULL is UNKNOWN, so NOT IN is never TRUE; for x = 1 it is FALSE. Hence no row is returned.",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "B": "Calculation",
-        "D": "Calculation"
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D21-Q14",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Cache Memory",
-      "concept": "Cache between CPU and main memory",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "PLA, PAL and ROM",
+      "concept": "rom lines",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q315",
-      "question": "What is the high-speed memory between the main memory and the CPU called?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A ROM of size 1K x 8 has how many address lines and data output lines?",
       "options": {
-        "A": "Storage memory",
-        "B": "Cache memory",
-        "C": "Register memory",
-        "D": "Virtual memory",
+        "A": "10 address, 8 data",
+        "B": "1024 address, 8 data",
+        "C": "10 address, 3 data",
+        "D": "8 address, 10 data",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Cache is a small, fast SRAM memory placed between the CPU and main memory to hold frequently used data and instructions.",
+      "explanation": "1K = 2^10 words need 10 address lines, and each word has 8 bits.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D21-Q15",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gates",
-      "concept": "NAND expression",
+      "topic": "DBMS & SQL",
+      "subtopic": "Keys & Constraints",
+      "concept": "foreign key wrong statement",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p5",
-      "question": "The NAND gate is a combination of which two gates?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which statement about a foreign key is INCORRECT?",
       "options": {
-        "A": "AND followed by NOT",
-        "B": "OR followed by NOT",
-        "C": "XOR followed by NOT",
-        "D": "NOT followed by OR",
+        "A": "Its values must be unique in the referencing table",
+        "B": "It can hold NULL if no NOT NULL rule is given",
+        "C": "Its name can differ from the referenced column",
+        "D": "It can refer to the primary key of its own table",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "NAND = NOT + AND: the AND output is inverted, giving Q = (AB)'.",
+      "explanation": "Many child rows may share one foreign key value, for example many employees in one department, so uniqueness is not required.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Memory/Fact",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D21-Q16",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "OSI Model",
-      "concept": "PDU of data link layer",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "SDLC Models",
+      "concept": "V-model matching levels",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p10",
-      "question": "Which PDU is handled by the Data Link layer of the OSI model?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the V-model, match the development phase with the test level planned from it:\n(P) Requirements analysis   (Q) High-level design   (R) Detailed module design\n(i) Unit testing   (ii) Integration testing   (iii) Acceptance testing",
       "options": {
-        "A": "Segment",
-        "B": "Packet",
-        "C": "Data",
-        "D": "Frame",
+        "A": "P-iii, Q-i, R-ii",
+        "B": "P-ii, Q-iii, R-i",
+        "C": "P-i, Q-ii, R-iii",
+        "D": "P-iii, Q-ii, R-i",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "The Data Link layer encapsulates packets into frames and uses MAC addresses for delivery.",
+      "explanation": "The requirements are checked by acceptance tests, the interfaces between modules by integration tests and each module's logic by unit tests.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "C": "Careless Error"
       }
     },
     {
       "id": "D21-Q17",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "continue",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Booth's Algorithm",
+      "concept": "Booth recoding",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Which keyword skips the rest of the current iteration and moves to the next iteration of a loop?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the Booth recoded form of the 5-bit multiplier 01110?",
       "options": {
-        "A": "yield",
-        "B": "continue",
-        "C": "pass",
-        "D": "break",
+        "A": "+1 0 -1 0 0",
+        "B": "+1 0 0 -1 0",
+        "C": "-1 0 0 +1 0",
+        "D": "0 +1 0 0 -1",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "continue jumps to the next iteration of the loop without executing the remaining statements of the current one.",
+      "explanation": "14 = 16 - 2, so the recoded digits are +1 at weight 16 and -1 at weight 2.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "C": "Confusion Between Concepts",
+        "D": "Calculation"
       }
     },
     {
       "id": "D21-Q18",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Normalization",
-      "concept": "2NF full functional dependency",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C pointers",
+      "concept": "pointer dereference precedence",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p23",
-      "question": "Second Normal Form (2NF) requires that every non-key attribute be:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C code?\nint a[] = {10, 20, 30, 40};\nint *p = a;\nprintf(\"%d %d\", *(p + 2), *p + 2);",
       "options": {
-        "A": "Multivalued dependent on the key",
-        "B": "Fully functionally dependent on the primary key",
-        "C": "Transitively dependent on the primary key",
-        "D": "Independent of the primary key",
+        "A": "12 30",
+        "B": "30 30",
+        "C": "20 12",
+        "D": "30 12",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "2NF removes partial dependency, so non-key attributes depend on the whole primary key.",
+      "explanation": "*(p + 2) is the third element, 30. In *p + 2 the dereference happens first, so it is 10 + 2 = 12.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "B": "Conceptual",
+        "C": "Calculation"
       }
     },
     {
@@ -493,25 +493,25 @@
       "type": "single",
       "difficulty": "Hard",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Arrays",
-      "concept": "2-D array size with index bounds",
+      "subtopic": "Algorithm Design Paradigms",
+      "concept": "Greedy failure in coin change",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q16",
-      "question": "How many elements can be held by an array A(-4:9, 6:11)?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Coins of value 1, 3 and 4 are available. To pay 6, always taking the largest possible coin first uses more coins than necessary. The number of coins used by this greedy method and the optimal number are respectively",
       "options": {
-        "A": "84",
-        "B": "110",
-        "C": "80",
-        "D": "90",
+        "A": "2 and 3",
+        "B": "4 and 2",
+        "C": "3 and 2",
+        "D": "3 and 1",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "Rows: 9 - (-4) + 1 = 14; columns: 11 - 6 + 1 = 6; total = 14 x 6 = 84.",
+      "explanation": "Greedy takes 4 + 1 + 1, which is 3 coins, but 3 + 3 needs only 2. Dynamic programming always finds the optimum here.",
       "distractorMistakeType": {
+        "A": "Careless Error",
         "B": "Calculation",
-        "C": "Calculation",
         "D": "Calculation"
       }
     },
@@ -519,52 +519,52 @@
       "id": "D21-Q20",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AI Basics",
-      "concept": "Year AI term coined",
+      "topic": "Theory of Computation",
+      "subtopic": "Decidability",
+      "concept": "closure under complement statements",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p30",
-      "question": "In which year did John McCarthy coin the term Artificial Intelligence?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements:\n1. Recursive languages are closed under complement.\n2. Recursively enumerable languages are closed under complement.\nWhich is/are correct?",
       "options": {
-        "A": "1956",
-        "B": "1950",
-        "C": "1946",
-        "D": "1965",
+        "A": "2 only",
+        "B": "1 only",
+        "C": "Neither 1 nor 2",
+        "D": "Both 1 and 2",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "John McCarthy coined the term Artificial Intelligence in 1956 (for the Dartmouth conference).",
+      "explanation": "A Turing machine that always halts can swap accept and reject. A recogniser that may loop forever cannot do this.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D21-Q21",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Theory of Computation",
-      "subtopic": "TOC Basics",
-      "concept": "Three branches of TOC",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java basics",
+      "concept": "automatic import of java.lang",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p45",
-      "question": "Theory of Computation is traditionally divided into which three branches?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which Java package is imported automatically into every program?",
       "options": {
-        "A": "Computability theory, Computational complexity theory and Automata theory",
-        "B": "Compiler theory, Graph theory and Automata theory",
-        "C": "Set theory, Number theory and Computability theory",
-        "D": "Information theory, Coding theory and Complexity theory",
+        "A": "java.lang",
+        "B": "java.awt",
+        "C": "java.io",
+        "D": "java.util",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "The three branches of TOC are computability theory, computational complexity theory and automata theory.",
+      "explanation": "java.lang holds basic classes such as String, System, Math and Object, so no import statement is needed for them.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
+        "B": "Memory/Fact",
         "C": "Memory/Fact",
         "D": "Memory/Fact"
       }
@@ -572,109 +572,109 @@
     {
       "id": "D21-Q22",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Java Program Execution",
-      "concept": "JVM full form",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "OSI and TCP/IP Models",
+      "concept": "Match OSI functions to layers",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p46",
-      "question": "What does JVM stand for?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the function with the OSI layer.\nP. Dialog control\nQ. Data compression\nR. Bit synchronisation\nS. Logical addressing\n1. Physical  2. Network  3. Session  4. Presentation",
       "options": {
-        "A": "Joint Virtual Memory",
-        "B": "Java Verified Module",
-        "C": "Java Virtual Machine",
-        "D": "Java Visual Manager",
+        "A": "P-3, Q-4, R-1, S-2",
+        "B": "P-4, Q-3, R-1, S-2",
+        "C": "P-3, Q-4, R-2, S-1",
+        "D": "P-3, Q-1, R-4, S-2",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "JVM stands for Java Virtual Machine, which executes Java bytecode.",
+      "explanation": "Session handles dialog control, Presentation handles compression, Physical handles bit synchronisation and Network handles logical addressing.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "B": "Confusion Between Concepts",
+        "C": "Careless Error",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D21-Q23",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory",
-      "concept": "Smallest unit of memory",
+      "topic": "Operating Systems",
+      "subtopic": "Processes",
+      "concept": "Zombie process",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q172",
-      "question": "Which of the following is the smallest entity of memory?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A child process has terminated, but its parent has not yet read its exit status. The child is now called:",
       "options": {
-        "A": "Set",
-        "B": "Instance",
-        "C": "Cell",
-        "D": "Block",
+        "A": "an orphan process",
+        "B": "a daemon process",
+        "C": "a zombie process",
+        "D": "a suspended process",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "A memory cell is the smallest storage unit of memory, holding one bit; cells are grouped into words and blocks.",
+      "explanation": "The entry of a zombie stays in the process table until the parent calls wait(). An orphan is a running child whose parent has already ended.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D21-Q24",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "OS Functions",
-      "concept": "Secondary storage management",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Adders and Subtractors",
+      "concept": "full adder carry equation",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p47",
-      "question": "Allocating free space and scheduling requests on a hard disk falls under which OS function?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which expression gives the carry output of a full adder with inputs A, B and Cin?",
       "options": {
-        "A": "Security",
-        "B": "Secondary storage management",
-        "C": "Process management",
-        "D": "Networking",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Secondary storage management handles disk space allocation, free-space management and disk scheduling.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D21-Q25",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "E-commerce Models",
-      "concept": "Count of models",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "How many types of e-commerce are listed when B2A/B2G and C2A/C2G are each counted as one type (B2B, B2C, C2C, C2B, B2A/B2G, C2A/C2G, G2G)?",
-      "options": {
-        "A": "6",
-        "B": "5",
-        "C": "8",
-        "D": "7",
+        "A": "AB . Cin(A ⊕ B)",
+        "B": "(A + B)(A + Cin)",
+        "C": "A ⊕ B ⊕ Cin",
+        "D": "AB + Cin(A ⊕ B)",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "The seven types are B2B, B2C, C2C, C2B, B2A/B2G, C2A/C2G and G2G.",
+      "explanation": "The first half adder gives AB and the second gives Cin(A ⊕ B), and these are ORed. A ⊕ B ⊕ Cin is the sum output.",
       "distractorMistakeType": {
-        "A": "Careless Error",
+        "A": "Conceptual",
         "B": "Calculation",
-        "C": "Calculation"
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D21-Q25",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Knowledge Representation and Expert Systems",
+      "concept": "Explanation facility",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which part of an expert system tells the user how a particular conclusion was reached?",
+      "options": {
+        "A": "Explanation facility",
+        "B": "Knowledge acquisition module",
+        "C": "User interface",
+        "D": "Working memory",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The explanation facility describes the reasoning steps behind a conclusion. Knowledge acquisition is used to add expert knowledge to the system.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     }
   ]

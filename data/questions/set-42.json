@@ -6,293 +6,293 @@
       "id": "S42-Q01",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "C++, Java & OOP",
-      "subtopic": "C++ Data Types",
-      "concept": "unsigned modifier accepts only positive values",
+      "topic": "Operating Systems",
+      "subtopic": "Processes",
+      "concept": "process stack section",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Which C++ type modifier makes a variable accept only positive values?",
+      "sourceRef": "TRE 3.0 level: Processes",
+      "question": "Which section of a process memory stores local variables and function parameters?",
       "options": {
-        "A": "short",
-        "B": "unsigned",
-        "C": "long",
-        "D": "signed",
+        "A": "Heap",
+        "B": "Stack",
+        "C": "Data",
+        "D": "Text",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "unsigned restricts a variable to non-negative values; signed allows both signs while short and long change the range size.",
+      "explanation": "Local variables and parameters are kept on the stack. The heap holds dynamically allocated memory.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S42-Q02",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "Database Schema",
-      "concept": "DDL used to create database schema",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Parity and Error Codes",
+      "concept": "CRC operation",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "Which category of SQL language is used to create a database schema?",
+      "sourceRef": "TRE 3.0 level: Parity and Error Codes",
+      "question": "The CRC bits of a message are obtained by using:",
       "options": {
-        "A": "DML",
-        "B": "DCL",
-        "C": "DDL",
-        "D": "TCL",
+        "A": "Bitwise OR",
+        "B": "Two's complement addition",
+        "C": "Decimal multiplication",
+        "D": "Modulo-2 division",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "A database schema is created using DDL (Data Definition Language).",
+      "explanation": "The message is divided by a generator using modulo-2 (XOR) division, and the remainder is the CRC.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Conceptual"
       }
     },
     {
       "id": "S42-Q03",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "ROM Types",
-      "concept": "Mask ROM is factory custom built",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Searching",
+      "concept": "linear average comparisons",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "Which type of ROM has to be custom built by the factory and cannot be reprogrammed afterwards?",
+      "sourceRef": "TRE 3.0 level: Searching",
+      "question": "What is the average number of comparisons in a successful linear search of 9 elements, each equally likely?",
       "options": {
-        "A": "PROM",
-        "B": "Mask ROM",
-        "C": "EPROM",
-        "D": "EEPROM",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Mask ROM is programmed at the factory during manufacture and cannot be reprogrammed if the stored data needs to change.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S42-Q04",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "DFA",
-      "concept": "DFA used in text editors",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "As per the syllabus, which finite automaton is noted for use in text editors?",
-      "options": {
-        "A": "DFA",
-        "B": "Pushdown automata",
-        "C": "NFA",
-        "D": "Linear bounded automata",
+        "A": "5",
+        "B": "9",
+        "C": "3",
+        "D": "4.5",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "DFA is listed as used in text editors, while NFA is listed as used in programming.",
+      "explanation": "The average is (n + 1)/2 = 10/2 = 5.",
       "distractorMistakeType": {
         "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "C": "Memory/Fact",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "S42-Q04",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "TCL Commands",
+      "concept": "SAVEPOINT command category",
+      "source": "Generated",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "The SAVEPOINT command belongs to which category of SQL language?",
+      "options": {
+        "A": "DCL",
+        "B": "DDL",
+        "C": "TCL",
+        "D": "DML",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "TCL (Transaction Control Language) includes COMMIT, ROLLBACK and SAVEPOINT. DCL has GRANT and REVOKE.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S42-Q05",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Arrays",
-      "concept": "Default value of uninitialized array element",
+      "difficulty": "Hard",
+      "topic": "Software Engineering",
+      "subtopic": "Software Testing Types",
+      "concept": "Boundary value testing input selection",
       "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "In C, for the declaration int arr[5] = {1, 2, 3}; what is the value of arr[3]?",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "A field accepts ages from 18 to 60. A tester chooses the inputs 17, 18, 60 and 61. Which testing technique is being applied?",
       "options": {
-        "A": "Compile-time error",
-        "B": "3",
-        "C": "Garbage value",
-        "D": "0",
+        "A": "Gorilla testing",
+        "B": "Accessibility testing",
+        "C": "Smoke testing",
+        "D": "Boundary value testing",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "When an array is partially initialized, the remaining elements are set to zero, so arr[3] is 0. The value 3 is at arr[2].",
+      "explanation": "Boundary value testing checks behaviour at and around the boundary values of a range, here just below, at, and just above 18 and 60.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Careless Error",
-        "C": "Conceptual"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S42-Q06",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "IP Addressing",
-      "concept": "DHCP assigns IP addresses",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Moore Machine",
+      "concept": "Lambda in Moore 6-tuple",
       "source": "Generated",
       "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which protocol automatically assigns IP addresses to hosts in a network?",
+      "question": "In the six-tuple definition of a Moore machine, what does lambda denote?",
       "options": {
-        "A": "ICMP",
-        "B": "DHCP",
-        "C": "ARP",
-        "D": "DNS",
+        "A": "State transition function",
+        "B": "Input alphabet",
+        "C": "Output transition function",
+        "D": "Output alphabet",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "DHCP (Dynamic Host Configuration Protocol) assigns IP addresses; DNS maps names to IP addresses.",
+      "explanation": "Lambda is the output transition function; O/A is the output alphabet and delta the state transition function.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "B": "Careless Error",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S42-Q07",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Database Schema",
-      "concept": "Physical schema stores files and indices",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C++ Basics",
+      "concept": "Tab escape sequence in C++",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "Which type of database schema specifies how data is stored on disk in the form of files and indices?",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Which escape sequence represents a horizontal tab in C++?",
       "options": {
-        "A": "Physical schema",
-        "B": "View schema",
-        "C": "Logical schema",
-        "D": "External schema",
+        "A": "\\a",
+        "B": "\\r",
+        "C": "\\t",
+        "D": "\\n",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "The physical schema describes how data is physically stored as files and indices on the storage system.",
+      "explanation": "\\t inserts a tab; \\n is a new line, \\r a carriage return and \\a an alert (bell).",
       "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S42-Q08",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Image Types",
-      "concept": "Resolution independence of vector images",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "IoT Protocols",
+      "concept": "CoAP introduced by IETF",
       "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "A logo must stay perfectly smooth when enlarged to billboard size. Which statement explains the right choice of image type?",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "The CoAP (Constrained Application Protocol) used in IoT was introduced by:",
       "options": {
-        "A": "Use a bitmap image, because more pixels are added automatically on enlargement",
-        "B": "Use a vector image, because it stores a fixed grid of tiny coloured squares",
-        "C": "Use a vector image, because it is built from mathematical paths and is resolution independent",
-        "D": "Use a bitmap image, because pixels are stored as curves that scale smoothly",
+        "A": "Qualcomm",
+        "B": "IETF",
+        "C": "IBM",
+        "D": "IEEE",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Vector images are made of points, lines and curves defined mathematically, so they scale without loss; bitmaps are grids of pixels that blur or pixelate when enlarged.",
+      "explanation": "CoAP is an application layer, client-server protocol introduced by the IETF (Internet Engineering Task Force). MQTT, not CoAP, was developed by IBM.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S42-Q09",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Evolution of Networking",
-      "concept": "Creator of ARPANET",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Attack Methods",
+      "concept": "Card skimming",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "ARPANET, the first network, was created in 1969 by:",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "Copying credit or debit card data during an otherwise legitimate transaction is called:",
       "options": {
-        "A": "The US Department of Defense",
-        "B": "ISO",
-        "C": "VSNL",
-        "D": "CERN",
+        "A": "Smishing",
+        "B": "Skimming",
+        "C": "Spoofing",
+        "D": "Sniffing",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "ARPANET was created by the US DoD in 1969; VSNL launched India's first public Internet service in 1995.",
+      "explanation": "Skimming copies card data during legitimate transactions. Smishing is phishing via SMS, and sniffing captures packets on a network.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
+        "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S42-Q10",
-      "type": "multiple",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "Deadlock",
-      "concept": "Identifying necessary conditions for deadlock among distractors",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Latches and Flip-Flops",
+      "concept": "flip-flop types",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "Which of the following are among the necessary conditions that must hold simultaneously for a deadlock to occur? Select all that apply.",
+      "sourceRef": "TRE 3.0 level: Latches and Flip-Flops",
+      "question": "Which of the following is NOT a type of flip-flop?",
       "options": {
-        "A": "Forced pre-emption of held resources",
-        "B": "Circular Wait",
-        "C": "Aging of waiting processes",
-        "D": "Mutual Exclusion",
+        "A": "D",
+        "B": "J-K",
+        "C": "S-R",
+        "D": "A-B",
         "E": "Not Attempted"
       },
       "correct": [
-        "B",
         "D"
       ],
-      "explanation": "The four necessary conditions are mutual exclusion, hold and wait, no pre-emption and circular wait. Forced pre-emption is the opposite of no pre-emption, and aging is a remedy for starvation.",
+      "explanation": "The common flip-flops are S-R, J-K, D and T. There is no A-B flip-flop.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Confusion Between Concepts"
+        "A": "Question Misread",
+        "B": "Question Misread",
+        "C": "Question Misread"
       }
     },
     {
       "id": "S42-Q11",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "HTML Document Structure",
-      "concept": "DOCTYPE declaration purpose",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Generations of Languages",
+      "concept": "Assembly language second generation",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "What is the purpose of <!DOCTYPE html> at the top of a page?",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "Which generation of programming languages uses mnemonics and requires an assembler?",
       "options": {
-        "A": "It links an external style sheet",
-        "B": "It acts as the root element of the page",
-        "C": "It adds a comment that browsers ignore",
-        "D": "It declares the document type and HTML version",
+        "A": "Third generation",
+        "B": "Fourth generation",
+        "C": "First generation",
+        "D": "Second generation",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "<!DOCTYPE html> is the document type declaration indicating the HTML version; the root element is <html>.",
+      "explanation": "2nd generation languages are assembly languages using mnemonics; 1st generation is machine/binary language.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -302,51 +302,51 @@
     {
       "id": "S42-Q12",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "SJF Scheduling",
-      "concept": "SJF tie broken by FCFS in a schedule",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "OSI Model",
+      "concept": "Presentation layer encryption",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "P1, P2, P3 and P4 arrive at time 0 in that order with CPU bursts of 4, 2, 4 and 1 ms. Under non-preemptive SJF (ties broken by FCFS), what is the waiting time of P3?",
+      "sourceRef": "TRE 3.0 level: OSI Model",
+      "question": "Encryption and data compression are functions of which OSI layer?",
       "options": {
-        "A": "3 ms",
-        "B": "6 ms",
-        "C": "10 ms",
-        "D": "7 ms",
+        "A": "Transport layer",
+        "B": "Presentation layer",
+        "C": "Session layer",
+        "D": "Network layer",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "SJF runs P4 (0-1), P2 (1-3), then the tie between P1 and P3 is broken by arrival order: P1 (3-7) and P3 (7-11). So P3 waits 7 ms.",
+      "explanation": "The Presentation layer handles translation, encryption and compression of data.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Calculation",
-        "C": "Careless Error"
+        "C": "Confusion Between Concepts",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S42-Q13",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Time Complexity",
-      "concept": "Complexity estimate with nested loop and single loop",
+      "topic": "Operating Systems",
+      "subtopic": "Deadlock",
+      "concept": "need matrix",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "An algorithm contains one nested loop (a loop inside a loop, each over n items) followed by a separate single loop over n items. As per the rule for estimating time complexity, its complexity is:",
+      "sourceRef": "TRE 3.0 level: Deadlock",
+      "question": "In Banker's algorithm, a process has Max = 7 and Allocation = 3 for a resource. What is its Need?",
       "options": {
-        "A": "n^3",
-        "B": "n^2",
-        "C": "1",
-        "D": "n",
+        "A": "10",
+        "B": "4",
+        "C": "7",
+        "D": "3",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "When an algorithm has both a nested loop and a single loop, the estimate is based on the nested loop, giving quadratic time n^2.",
+      "explanation": "Need = Max - Allocation = 7 - 3 = 4.",
       "distractorMistakeType": {
         "A": "Calculation",
         "C": "Conceptual",
@@ -356,325 +356,325 @@
     {
       "id": "S42-Q14",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Software Engineering",
-      "subtopic": "Requirements Engineering",
-      "concept": "Physical requirement classified as non-functional",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "skewed tree",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "A requirement states that the computer terminals must be installed in a dust-free room near the counter. How is this requirement classified?",
+      "sourceRef": "TRE 3.0 level: Trees",
+      "question": "A binary tree in which every node has only a left child or no child is called:",
       "options": {
-        "A": "Design constraint on module cohesion",
-        "B": "Functional requirement, because it is in the SRS",
-        "C": "Non-functional requirement, as a physical requirement",
-        "D": "Functional requirement, because it supports a task",
+        "A": "Left skewed tree",
+        "B": "Balanced binary tree",
+        "C": "Complete binary tree",
+        "D": "Full binary tree",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "Physical and system requirements are examples of non-functional requirements; functional requirements describe tasks the program must perform. Appearing in the SRS does not make a requirement functional.",
+      "explanation": "All nodes lie along the left side, so the tree looks like a linked list.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts",
         "D": "Conceptual"
       }
     },
     {
       "id": "S42-Q15",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "try...except...else",
-      "concept": "else clause runs only when try succeeds",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Microprocessor History",
+      "concept": "First microprocessor Intel 4004",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "What is the output of the following code?\ntry:\n    x = 10 / 2\nexcept ZeroDivisionError:\n    print('E', end='')\nelse:\n    print('L', end='')\nfinally:\n    print('F', end='')",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "Which was the first microprocessor, invented in 1971?",
       "options": {
-        "A": "F",
-        "B": "LF",
-        "C": "ELF",
-        "D": "EF",
+        "A": "Intel 4004",
+        "B": "Intel 8085",
+        "C": "Intel 80386",
+        "D": "Intel 8086",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "No exception occurs, so the except block is skipped, the else block runs, and then finally always runs, giving 'LF'.",
+      "explanation": "The Intel 4004 was the first microprocessor, invented in 1971. The 8085 (1977) is 8-bit, the 8086 is 16-bit and the 80386 is 32-bit.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Question Misread",
-        "D": "Conceptual"
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S42-Q16",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Artificial Intelligence",
-      "concept": "Knowledge base stores facts, assumptions and rules",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Systems",
+      "concept": "non-positional system",
       "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "In an AI system, what is a knowledge base?",
+      "sourceRef": "TRE 3.0 level: Number Systems",
+      "question": "Which of the following is a non-positional number system?",
       "options": {
-        "A": "A network of devices exchanging data over a LAN",
-        "B": "A set of sensors that collect data from the environment",
-        "C": "A store of facts, assumptions and rules used for decision making",
-        "D": "A headset that displays a computer-generated 3D world",
+        "A": "Octal",
+        "B": "Binary",
+        "C": "Roman",
+        "D": "Decimal",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "A knowledge base is a store of information consisting of facts, assumptions and rules that an AI system uses for decision making.",
+      "explanation": "In Roman numerals a symbol has the same value wherever it is placed, while the other systems use place weights.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     },
     {
       "id": "S42-Q17",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Malware and Intrusion Tools",
-      "concept": "Backdoor provides unauthorized access",
+      "topic": "DBMS & SQL",
+      "subtopic": "Database History",
+      "concept": "First DBMS and its creator",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "A hidden entry point that gives an intruder unauthorized access to a system is called a:",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "Which of the following pairings is correct?",
       "options": {
-        "A": "Cookie",
-        "B": "Firewall",
-        "C": "Backdoor",
-        "D": "Sandbox",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Backdoors provide unauthorized access to systems; a firewall does the opposite by blocking unauthorized access.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S42-Q18",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Evolution of Computer",
-      "concept": "Moore's Law prediction",
-      "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "What did Moore's Law predict about chips?",
-      "options": {
-        "A": "Transistor count would quadruple every five years",
-        "B": "Clock speed would double every two years while power use is halved",
-        "C": "Transistor count would double every year while costs stay constant",
-        "D": "Transistor count would double every two years while costs would be halved",
+        "A": "First graphical query language: SQL",
+        "B": "Father of relational database: Charles Bachman",
+        "C": "First DBMS: Query by Example (QBE), created by E. F. Codd",
+        "D": "First DBMS: Integrated Data Store, by Charles Bachman",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Moore's Law predicted that the number of transistors on a chip would double every two years while the cost would be halved.",
+      "explanation": "The first DBMS, Integrated Data Store (IDS), was created by Charles Bachman. QBE was the first graphical query language, and E. F. Codd is the father of the relational database.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S42-Q19",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Wired Transmission Media",
-      "concept": "Optical fiber cladding material",
-      "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "In an optical fiber cable, the thin transparent glass strand is covered with cladding made of:",
-      "options": {
-        "A": "Denser glass",
-        "B": "Braided copper mesh",
-        "C": "Insulating rubber",
-        "D": "Less dense glass",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "The core is covered with cladding of less dense glass and an outer jacket, which directs light by refraction.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts"
       }
     },
     {
-      "id": "S42-Q20",
+      "id": "S42-Q18",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Pointers",
-      "concept": "Swap through pointer parameters",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "ASCII",
+      "concept": "7-bit binary of lowercase c",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "What is the output of this C++ code?\n\nvoid sw(int *x, int *y) { int t = *x; *x = *y; *y = t; }\n// in main:\nint a = 3, b = 8;\nsw(&a, &b);\ncout << a - b;",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Uppercase 'A' is 65 in ASCII and each lowercase letter is 32 more than its uppercase form. What is the 7-bit binary ASCII code of lowercase 'c'?",
       "options": {
-        "A": "0",
-        "B": "11",
-        "C": "-5",
-        "D": "5",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Passing addresses lets sw modify the originals, so a becomes 8 and b becomes 3. Then a - b = 8 - 3 = 5.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Calculation",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "S42-Q21",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Layers and Protocols",
-      "concept": "Total protocols across five IoT layers",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "In the five-layer IoT stack, the physical layer has 9 protocols, the data link layer 2, the network layer 2, the transport layer 2 and the application layer 4. How many protocols are there in total?",
-      "options": {
-        "A": "17",
-        "B": "19",
-        "C": "15",
-        "D": "21",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "9 + 2 + 2 + 2 + 4 = 19 protocols.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "C": "Calculation",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "S42-Q22",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Operations by Language Class",
-      "concept": "Homomorphism listed for regular languages",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Homomorphism and inverse are listed among the operations for which language class?",
-      "options": {
-        "A": "Regular languages",
-        "B": "Context-sensitive languages",
-        "C": "Context-free languages",
-        "D": "Recursively enumerable languages",
+        "A": "1100011",
+        "B": "1000011",
+        "C": "1100111",
+        "D": "1100010",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Regular languages list Kleene closure, Kleene plus, complement, reverse, union, intersection, inverse, homomorphism and difference.",
+      "explanation": "'C' = 67, so 'c' = 67 + 32 = 99 = 1100011. 1000011 is uppercase 'C' and 1100010 is 'b'.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
+        "C": "Calculation",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S42-Q19",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Operator Precedence",
+      "concept": "Postfix of A ^ B ^ C with right associativity",
+      "source": "Generated",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "Given that exponentiation is evaluated from right to left, what is the postfix form of A ^ B ^ C ?",
+      "options": {
+        "A": "A ^ B C ^",
+        "B": "A B C ^ ^",
+        "C": "^ ^ A B C",
+        "D": "A B ^ C ^",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Right-to-left associativity means A ^ (B ^ C), whose postfix is A B C ^ ^. A B ^ C ^ would treat ^ as left associative.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S42-Q20",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Threads",
+      "concept": "many to one model",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Threads",
+      "question": "In which multithreading model are many user threads mapped to a single kernel thread?",
+      "options": {
+        "A": "One-to-many",
+        "B": "Many-to-one",
+        "C": "One-to-one",
+        "D": "Many-to-many",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "In the many-to-one model, all user threads share one kernel thread, so one blocking call blocks the whole process.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
         "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
-      "id": "S42-Q23",
+      "id": "S42-Q21",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "String Methods",
-      "concept": "find() with a start index",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queues",
+      "concept": "priority queue implementation",
       "source": "Generated",
-      "sourceRef": "02_PDF_06_TO_10.md",
-      "question": "What is the output of print('Hello World! Hello'.find('Hello', 1))?",
+      "sourceRef": "TRE 3.0 level: Queues",
+      "question": "Which data structure is most efficient for implementing a priority queue?",
       "options": {
-        "A": "12",
-        "B": "0",
-        "C": "13",
-        "D": "-1",
+        "A": "Heap",
+        "B": "Singly linked list",
+        "C": "Unsorted array",
+        "D": "Stack",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "Starting the search at index 1 skips the first 'Hello', and the next occurrence begins at index 13.",
+      "explanation": "A heap gives O(log n) insertion and deletion. Lists and unsorted arrays need O(n) for one of the operations.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Question Misread",
-        "D": "Conceptual"
+        "B": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S42-Q22",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Subnetting",
+      "concept": "Usable hosts for /28 mask",
+      "source": "Generated",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "How many hosts can be configured using the subnet mask 255.255.255.240?",
+      "options": {
+        "A": "14",
+        "B": "126",
+        "C": "30",
+        "D": "16",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "255.255.255.240 leaves 4 host bits, giving 2^4 = 16 addresses, minus 2 reserved addresses, so 14 usable hosts.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "S42-Q23",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Basics",
+      "concept": "non-homogeneous structure",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Basics",
+      "question": "Which of the following can store elements of different data types under one name?",
+      "options": {
+        "A": "Pointer",
+        "B": "Array",
+        "C": "String",
+        "D": "Structure",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A structure (record) is non-homogeneous. An array holds elements of a single type.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S42-Q24",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "ALU",
-      "concept": "Logic section compares and merges data",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "File Extensions",
+      "concept": "FLAC audio format full form",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "Which section of the CPU performs operations such as comparing, selecting, matching and merging of data?",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "In multimedia file formats, what is the full form of the audio format FLAC?",
       "options": {
-        "A": "Logic section of the ALU",
-        "B": "Control unit",
-        "C": "Memory unit (registers)",
-        "D": "Arithmetic section of the ALU",
+        "A": "File Layer Audio Codec",
+        "B": "Flash Lossless Audio Container",
+        "C": "Free Lossless Audio Codec",
+        "D": "Fast Linear Audio Compression",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "The logic section of the ALU performs comparing, selecting, matching and merging; the arithmetic section does addition, subtraction and so on.",
+      "explanation": "FLAC stands for Free Lossless Audio Codec. It is an audio format that compresses sound without losing original quality.",
       "distractorMistakeType": {
+        "A": "Memory/Fact",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S42-Q25",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Attack Methods",
-      "concept": "IP spoofing scenario",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Destructors",
+      "concept": "False destructor statement",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "An attacker sends packets with a forged source IP address so that they appear to come from a trusted host. Which attack is this?",
+      "sourceRef": "TRE 3.0 level: Destructors",
+      "question": "Which statement about destructors in C++ is NOT correct?",
       "options": {
-        "A": "Spoofing",
-        "B": "Skimming",
-        "C": "Sniffing",
-        "D": "Eavesdropping",
+        "A": "They are called automatically",
+        "B": "They take no arguments",
+        "C": "They can be overloaded",
+        "D": "They have no return type",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "Spoofing tries to fake or change an IP address or DNS identity; sniffing and eavesdropping capture traffic rather than forge it.",
+      "explanation": "A destructor takes no parameters, so it cannot be overloaded.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Question Misread",
+        "B": "Question Misread",
+        "D": "Conceptual"
       }
     }
   ]

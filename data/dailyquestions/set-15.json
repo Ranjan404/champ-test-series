@@ -5,54 +5,54 @@
     {
       "id": "D15-Q01",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Combinational Circuits",
-      "concept": "Encoder vs decoder",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Hashing",
+      "concept": "Load factor above one",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p8",
-      "question": "Which statement about encoders and decoders is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about collision handling.\n1. In separate chaining, the load factor of the table can be greater than 1.\n2. In open addressing, the load factor of the table can be greater than 1.\nWhich is/are correct?",
       "options": {
-        "A": "An encoder has n inputs and 2^n outputs",
-        "B": "An encoder has more input lines than output lines, while a decoder has more output lines than input lines",
-        "C": "Both have equal numbers of inputs and outputs",
-        "D": "A decoder has 2^n inputs and n outputs",
+        "A": "Both 1 and 2",
+        "B": "2 only",
+        "C": "Neither 1 nor 2",
+        "D": "1 only",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "An encoder maps 2^n inputs to n outputs, and a decoder maps n inputs to 2^n outputs, so they are reverse operations.",
+      "explanation": "Chains can hold any number of keys per slot. In open addressing every key occupies its own slot in the table, so the load factor cannot exceed 1.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D15-Q02",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Data Structure Classification",
-      "concept": "Non-linear data structures",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory and Storage",
+      "concept": "ROM write/erase match",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q53",
-      "question": "Which of the following data structures stores elements in a non-linear (hierarchical) relationship?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the memory with how it is written or erased:\nP. PROM   Q. EPROM   R. EEPROM   S. Flash\n1. Erased electrically, a block at a time\n2. Written once by blowing fuses\n3. Erased electrically, a byte at a time\n4. Erased by ultraviolet light",
       "options": {
-        "A": "Stack",
-        "B": "Array",
-        "C": "Tree",
-        "D": "Queue",
+        "A": "P-4, Q-2, R-3, S-1",
+        "B": "P-2, Q-4, R-3, S-1",
+        "C": "P-2, Q-4, R-1, S-3",
+        "D": "P-2, Q-3, R-4, S-1",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "A tree arranges elements hierarchically with parent-child relationships, so it is non-linear. Stacks, queues and arrays store elements in a linear sequence.",
+      "explanation": "PROM is one-time programmable, EPROM needs UV light, EEPROM is erased byte by byte and flash is erased in blocks.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
@@ -60,539 +60,539 @@
       "id": "D15-Q03",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Computing",
-      "concept": "Cloud model examples",
+      "topic": "DBMS & SQL",
+      "subtopic": "Indexing",
+      "concept": "B+ tree order calculation",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p19",
-      "question": "Which pairing of a service with its cloud model is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a B+ tree, the block size is 512 bytes, the search key is 9 bytes and a block pointer is 6 bytes. An internal node holds p pointers and p - 1 keys. The largest value of p is:",
       "options": {
-        "A": "Google App Engine: IaaS",
-        "B": "Rackspace: SaaS",
-        "C": "Salesforce: SaaS",
-        "D": "Gmail: PaaS",
+        "A": "33",
+        "B": "56",
+        "C": "34",
+        "D": "35",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Salesforce delivers ready applications (SaaS); Google App Engine is PaaS and Rackspace is IaaS.",
+      "explanation": "6p + 9(p - 1) ≤ 512 gives 15p ≤ 521, so p = 34. The value must be rounded down because the node has to fit in one block.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Conceptual",
+        "D": "Calculation"
       }
     },
     {
       "id": "D15-Q04",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "ROUND Function",
-      "concept": "ROUND to zero",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "8085 and 8086 Microprocessors",
+      "concept": "RST 6.5 vector address",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p22",
-      "question": "What is the result of ROUND(748.58, -4)?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The vector address of an 8085 restart interrupt is found by multiplying its number by 8. What is the vector address of RST 6.5?",
       "options": {
-        "A": "1000",
-        "B": "0",
-        "C": "700",
-        "D": "10000",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "-4 rounds to the nearest multiple of 10000; 748.58 is closer to 0 than to 10000, so the result is 0.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "C": "Conceptual",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "D15-Q05",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "OSI Model",
-      "concept": "Physical layer data unit",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q181",
-      "question": "The physical layer of the OSI model is concerned with the movement of ____ over the physical medium.",
-      "options": {
-        "A": "Bits",
-        "B": "Frames",
-        "C": "Packets",
-        "D": "Data",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The physical layer transmits raw bits over the medium. Frames belong to the data link layer and packets to the network layer.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D15-Q06",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Languages",
-      "concept": "TCL commands",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p21",
-      "question": "Which of the following is a TCL (Transaction Control Language) command?",
-      "options": {
-        "A": "GRANT",
-        "B": "ALTER",
-        "C": "INSERT",
-        "D": "SAVEPOINT",
+        "A": "0052H",
+        "B": "003CH",
+        "C": "002CH",
+        "D": "0034H",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "TCL commands are COMMIT, ROLLBACK and SAVEPOINT.",
+      "explanation": "6.5 x 8 = 52 in decimal, which is 34H. The addresses 003CH and 002CH belong to RST 7.5 and RST 5.5.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Calculation",
         "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts"
       }
     },
     {
-      "id": "D15-Q07",
+      "id": "D15-Q05",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Basics",
-      "concept": "ICT full form",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Boolean Algebra",
+      "concept": "dual consensus theorem",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q132",
-      "question": "What does ICT stand for?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "By the consensus theorem, (A + B)(A' + C)(B + C) simplifies to",
       "options": {
-        "A": "Inter Connect Technology",
-        "B": "Inter Communication Topology",
-        "C": "Internet Connection Topology",
-        "D": "Information and Communication Technology",
+        "A": "(A' + C)(B + C)",
+        "B": "(A + B)(B + C)",
+        "C": "A(B + C)",
+        "D": "(A + B)(A' + C)",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "ICT stands for Information and Communication Technology.",
+      "explanation": "The third factor B + C is the redundant consensus term of the other two, so it can be dropped.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D15-Q06",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arrays",
+      "concept": "Triangular matrix storage",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Only the elements on and below the main diagonal of a 10 x 10 lower triangular matrix are stored in a 1-D array. How many elements are stored?",
+      "options": {
+        "A": "45",
+        "B": "50",
+        "C": "100",
+        "D": "55",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A lower triangular matrix of order n has n(n + 1)/2 such elements, so 10 x 11 / 2 = 55. The value 45 leaves out the main diagonal.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Calculation",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D15-Q07",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Floating Point Representation",
+      "concept": "decoding single precision hex",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The IEEE 754 single precision pattern 40A00000 (hexadecimal) represents the decimal number",
+      "options": {
+        "A": "4.5",
+        "B": "5.0",
+        "C": "10.0",
+        "D": "2.5",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The sign is 0, the exponent field is 129 so the power is 2, and the fraction is .01. The value is 1.01 x 2^2 = 101 = 5.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D15-Q08",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversal",
-      "concept": "Inorder numeric tree",
+      "topic": "Theory of Computation",
+      "subtopic": "Grammars",
+      "concept": "cnf derivation length",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p34",
-      "question": "A tree has root 1 with children 2 and 3. Node 2 has children 4 and 5, and node 4 has a left child 8. Node 3 has children 6 and 7, and node 6 has children 9 and 10. What is the inorder traversal?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a grammar in Chomsky Normal Form, how many steps are needed to derive a string of length 5?",
       "options": {
-        "A": "8 4 2 5 1 9 6 10 3 7",
-        "B": "8 2 4 5 1 9 6 10 3 7",
-        "C": "8 4 5 2 9 10 6 7 3 1",
-        "D": "1 2 4 8 5 3 6 9 10 7",
+        "A": "9",
+        "B": "11",
+        "C": "10",
+        "D": "5",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Inorder (Left, Root, Right): left subtree gives 8 4 2 5, then root 1, then right subtree 9 6 10 3 7.",
+      "explanation": "4 steps of the form A → BC give 5 variables and 5 steps of the form A → a give the terminals: 2n - 1 = 9.",
       "distractorMistakeType": {
-        "B": "Careless Error",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D15-Q09",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "File Formats and Extensions",
-      "concept": "Identify non-video extension",
+      "topic": "Computer Networks",
+      "subtopic": "OSI and TCP/IP Models",
+      "concept": "Header overhead efficiency",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "Which of the following is NOT a video file extension?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 142-byte message is sent using TCP (20-byte header), IP (20-byte header) and Ethernet (18 bytes of header and trailer). What percentage of the transmitted frame is actual message data?",
       "options": {
-        "A": "Vorbis",
-        "B": "WMV",
-        "C": "MP4",
-        "D": "FLV",
+        "A": "89%",
+        "B": "58%",
+        "C": "78%",
+        "D": "71%",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Vorbis is an open audio format. MP4 (MPEG-4), WMV (Windows Media Video) and FLV (Flash Video) are video formats.",
+      "explanation": "Total frame = 142 + 20 + 20 + 18 = 200 bytes, so useful data = 142/200 = 71%.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Calculation"
       }
     },
     {
       "id": "D15-Q10",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "global",
+      "topic": "DBMS & SQL",
+      "subtopic": "Keys & Constraints",
+      "concept": "unique constraint in MySQL",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "In Python, which keyword lets a function modify a variable defined at module level?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements:\n1. A table can have more than one UNIQUE constraint.\n2. In MySQL, a UNIQUE column that is not declared NOT NULL can store NULL.\nWhich is/are correct?",
       "options": {
-        "A": "global",
-        "B": "static",
-        "C": "nonlocal",
-        "D": "extern",
+        "A": "Both 1 and 2",
+        "B": "Neither 1 nor 2",
+        "C": "2 only",
+        "D": "1 only",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Declaring a name global inside a function makes assignments refer to the module-level variable.",
+      "explanation": "Unlike a primary key, UNIQUE can be applied to several columns, and it does not by itself forbid NULL.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual",
         "D": "Conceptual"
       }
     },
     {
       "id": "D15-Q11",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gates",
-      "concept": "OR symbol",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Algorithm Design Paradigms",
+      "concept": "Matrix chain multiplication cost",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p5",
-      "question": "Which symbol is used to represent the OR operation in logic?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Matrices A (10 x 20), B (20 x 5) and C (5 x 30) are multiplied. What is the minimum number of scalar multiplications needed to compute ABC?",
       "options": {
-        "A": "∧",
-        "B": "∨",
-        "C": "~",
-        "D": ".",
+        "A": "2500",
+        "B": "1500",
+        "C": "6000",
+        "D": "9000",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "OR is written as + or ∨; AND is written as . or ∧, and ~ denotes NOT.",
+      "explanation": "(AB)C needs 10 x 20 x 5 + 10 x 5 x 30 = 1000 + 1500 = 2500, whereas A(BC) needs 3000 + 6000 = 9000.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "B": "Calculation",
+        "C": "Calculation",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D15-Q12",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Protocols",
-      "concept": "MQTT",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Processes",
+      "concept": "Conditional fork output count",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q174",
-      "question": "Which lightweight, low-bandwidth machine-to-machine protocol is widely used for IoT device communication?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many times is X printed if every fork() succeeds?\nint main() {\n  if (fork() == 0)\n    fork();\n  printf(\"X\\n\");\n  return 0;\n}",
       "options": {
-        "A": "MQTT",
-        "B": "Telnet",
-        "C": "TCP/IP",
-        "D": "HTTP",
+        "A": "3",
+        "B": "1",
+        "C": "4",
+        "D": "2",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "MQTT (Message Queuing Telemetry Transport) is a lightweight publish/subscribe M2M protocol designed for constrained devices and low-bandwidth networks.",
+      "explanation": "The parent skips the second fork(). Only the first child calls it, creating one more process, so three processes reach printf().",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Calculation"
       }
     },
     {
       "id": "D15-Q13",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Network Devices",
-      "concept": "Demodulation direction",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Blockchain and Immersive Technology",
+      "concept": "Hash linking of blocks",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p12",
-      "question": "At the receiving computer, the demodulator part of a modem converts:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): Changing the data in an old block of a blockchain is easily detected.\nReason (R): Each block stores the hash of the previous block.",
       "options": {
-        "A": "Analog signal to digital signal",
-        "B": "Digital signal to analog signal",
-        "C": "Analog signal to radio waves",
-        "D": "Digital signal to optical signal",
+        "A": "A is false but R is true",
+        "B": "Both are true and R explains A",
+        "C": "A is true but R is false",
+        "D": "Both are true but R does not explain A",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Demodulation converts the analog signal received from the telephone line back into digital data for the computer.",
+      "explanation": "A change in a block alters its hash, which no longer matches the value kept in the next block, so the chain shows the tampering.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
+        "A": "Conceptual",
         "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     },
     {
       "id": "D15-Q14",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Truth Tables",
-      "concept": "Truth table definition",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Transport Layer",
+      "concept": "Acknowledgement number in handshake",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q148",
-      "question": "The format used to present the logic output for the various combinations of inputs to a gate is called a(n):",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A client starts a TCP connection by sending a SYN segment with sequence number 100. What acknowledgement number does the server send in its SYN + ACK segment?",
       "options": {
-        "A": "Boolean variable",
-        "B": "Input logic function",
-        "C": "Truth table",
-        "D": "Boolean constant",
+        "A": "101",
+        "B": "102",
+        "C": "1",
+        "D": "100",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "A truth table lists every input combination with its corresponding output.",
+      "explanation": "A SYN uses up one sequence number, and TCP acknowledges the next byte expected, so the server sends 100 + 1 = 101.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Calculation",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D15-Q15",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Encryption",
-      "concept": "Decryption",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Codes",
+      "concept": "binary to gray",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p44",
-      "question": "The process of converting cipher text back into plain text using a key is called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The Gray code of the binary number 1011 is",
       "options": {
-        "A": "Encryption",
-        "B": "Encoding",
-        "C": "Compression",
-        "D": "Decryption",
+        "A": "1001",
+        "B": "1110",
+        "C": "0111",
+        "D": "1101",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "Decryption reverses encryption, using the decryption key to recover the original plain text.",
+      "explanation": "Keep the MSB and XOR each adjacent pair: 1, 1^0 = 1, 0^1 = 1, 1^1 = 0, giving 1110.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Memory/Fact"
+        "A": "Calculation",
+        "C": "Careless Error",
+        "D": "Calculation"
       }
     },
     {
       "id": "D15-Q16",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Theory of Computation",
-      "subtopic": "Chomsky Hierarchy",
-      "concept": "Number of grammar types",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "NULL Behaviour",
+      "concept": "equal or not equal with NULL",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p45",
-      "question": "According to the Chomsky hierarchy, grammars are divided into how many types?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A table has 5 rows, and its nullable column Marks holds 50, 60, NULL, 70, NULL. How many of these rows satisfy WHERE Marks = 50 OR Marks <> 50?",
       "options": {
-        "A": "5",
-        "B": "4",
-        "C": "6",
-        "D": "3",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "The Chomsky hierarchy has four types of grammar: Type 0, Type 1, Type 2 and Type 3.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D15-Q17",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "OS Types",
-      "concept": "ROS in robots",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p48",
-      "question": "In robotics software development, ROS stands for:",
-      "options": {
-        "A": "Remote Output Service",
-        "B": "Routing Operating Standard",
-        "C": "Robot Operating System",
-        "D": "Real Optical Scanner",
+        "A": "2",
+        "B": "5",
+        "C": "3",
+        "D": "1",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "ROS is the Robot Operating System, an open-source framework of libraries and tools used to build robot software.",
+      "explanation": "It looks as if every row must qualify, but any comparison with NULL is UNKNOWN. So the two NULL rows are left out.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D15-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Memory Management",
+      "concept": "Execution-time binding",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A process can be moved from one memory area to another during its execution only if address binding is done at:",
+      "options": {
+        "A": "link time",
+        "B": "load time",
+        "C": "execution time",
+        "D": "compile time",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "With execution-time binding, addresses are mapped by hardware at run time, so changing the base value is enough. Compile-time and load-time addresses are already fixed.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D15-Q18",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Functions",
-      "concept": "LEN function",
+      "difficulty": "Easy",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "HTML",
+      "concept": "link in new tab",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p22",
-      "question": "SELECT LEN('BIHAR'); returns:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which HTML attribute setting opens a linked page in a new browser tab?",
       "options": {
-        "A": "4",
-        "B": "5",
-        "C": "BIHAR",
-        "D": "6",
+        "A": "href=\"_blank\"",
+        "B": "target=\"_blank\"",
+        "C": "rel=\"new\"",
+        "D": "target=\"_self\"",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "LEN() returns the length of a text field; 'BIHAR' has 5 characters.",
+      "explanation": "The target attribute of the <a> tag decides where the page opens. _self, the default, opens it in the same tab.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "C": "Conceptual",
-        "D": "Calculation"
+        "A": "Confusion Between Concepts",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D15-Q19",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AI Basics",
-      "concept": "First AI demonstration",
+      "topic": "Software Engineering",
+      "subtopic": "Metrics and Estimation",
+      "concept": "Availability from MTTF and MTTR",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p31",
-      "question": "In which university was the first demonstration of an AI program run?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A system has a mean time to failure of 98 hours and a mean time to repair of 2 hours. Its availability is:",
       "options": {
-        "A": "Harvard University",
-        "B": "Stanford University",
-        "C": "Carnegie Mellon University",
-        "D": "Oxford University",
+        "A": "96%",
+        "B": "49%",
+        "C": "98%",
+        "D": "2%",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "The first AI program demonstration (Logic Theorist by Newell and Simon) was run at Carnegie Mellon University.",
+      "explanation": "Availability = MTTF / (MTTF + MTTR) = 98 / 100 = 98%.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Question Misread"
       }
     },
     {
       "id": "D15-Q20",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Java Program Execution",
-      "concept": "Platform independence via JVM",
+      "topic": "Python Programming",
+      "subtopic": "Strings",
+      "concept": "negative index slicing",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p46",
-      "question": "The same Java .class file can run on Windows, Mac and Linux because:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of print('EXAMINATION'[-5:-2]) in Python?",
       "options": {
-        "A": "Bytecode is converted to C code before execution",
-        "B": "Java source code is interpreted directly without compilation",
-        "C": "javac produces separate native code for each OS",
-        "D": "Each platform has its own JVM that interprets the common bytecode",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Bytecode is platform-neutral; a platform-specific JVM on each OS interprets (or JIT-compiles) it, giving 'write once, run anywhere'.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "D15-Q21",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "CSS",
-      "concept": "Internal embedded",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p43",
-      "question": "Internal CSS is also known as:",
-      "options": {
-        "A": "Inline CSS",
-        "B": "Imported CSS",
-        "C": "Linked CSS",
-        "D": "Embedded CSS",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Internal CSS, written inside a <style> tag in the page's <head>, is also called embedded CSS.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D15-Q22",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Hierarchy",
-      "concept": "Internal memory components",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q14",
-      "question": "The internal memory of a computer consists of:",
-      "options": {
-        "A": "Main memory and secondary memory",
-        "B": "Virtual memory and cache memory",
-        "C": "CPU registers, main memory and cache memory",
-        "D": "Cache memory and registers only",
+        "A": "ATIO",
+        "B": "NAT",
+        "C": "ATI",
+        "D": "TIO",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Internal memory is memory directly accessible by the CPU: registers, cache and main memory (RAM/ROM). Secondary storage is external, and virtual memory is a technique, not a physical internal memory.",
+      "explanation": "Index -5 is A, -4 is T and -3 is I. The stop index -2 (O) is not included.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Careless Error",
+        "B": "Careless Error",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D15-Q21",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Class members",
+      "concept": "static function and this",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following is NOT available inside a static member function of a C++ class?",
+      "options": {
+        "A": "Static data members",
+        "B": "Other static functions",
+        "C": "The this pointer",
+        "D": "Its own local variables",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A static member function is called for the class and not for an object, so it has no this pointer and cannot use non-static members directly.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Question Misread",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D15-Q22",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Memory Management",
+      "concept": "Identifying external fragmentation",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Free memory consists of separate holes of 30 KB, 40 KB and 20 KB. A 60 KB contiguous request cannot be met although 90 KB is free. This is:",
+      "options": {
+        "A": "external fragmentation",
+        "B": "internal fragmentation",
+        "C": "segmentation fault",
+        "D": "thrashing",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Enough total memory exists but it is scattered. Internal fragmentation is unused space inside an allocated block.",
+      "distractorMistakeType": {
         "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
         "D": "Conceptual"
       }
     },
@@ -600,80 +600,80 @@
       "id": "D15-Q23",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Arrays",
-      "concept": "Lower bound of array",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Overloading",
+      "concept": "default arguments output",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q320",
-      "question": "The smallest index of an array is called its:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C++ code?\nint calc(int a, int b = 2, int c = 3) { return a * b + c; }\nint main() { cout << calc(4) << \" \" << calc(4, 5); }",
       "options": {
-        "A": "Upper bound",
-        "B": "Extraction",
-        "C": "Range",
-        "D": "Lower bound",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "The lower bound is the smallest valid index (0 in C); the upper bound is the largest valid index.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D15-Q24",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Port Numbers",
-      "concept": "Port matching",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "Which protocol-to-port matching is INCORRECT?",
-      "options": {
-        "A": "HTTPS: 443",
-        "B": "IMAP: 110",
-        "C": "DNS: 53",
-        "D": "Telnet: 23",
+        "A": "11 17",
+        "B": "11 23",
+        "C": "20 23",
+        "D": "9 23",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "IMAP uses port 143; port 110 belongs to POP3.",
+      "explanation": "calc(4) uses b = 2 and c = 3, giving 4*2+3 = 11. calc(4, 5) replaces only b, giving 4*5+3 = 23.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D15-Q24",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Medium Access Control",
+      "concept": "Why slotted ALOHA is better",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Slotted ALOHA achieves twice the maximum throughput of pure ALOHA because",
+      "options": {
+        "A": "stations wait for permission from a controller",
+        "B": "stations sense the channel before they transmit",
+        "C": "stations detect a collision and stop immediately",
+        "D": "stations may begin sending only at slot boundaries",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Starting only at slot boundaries halves the vulnerable time. Sensing the channel is the idea of CSMA, not ALOHA.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D15-Q25",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Identifiers",
-      "concept": "Identifier meaning",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "B-Trees & B+ Trees",
+      "concept": "Reason for multiway trees on disk",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p40",
-      "question": "In Python, an identifier is:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "For a very large index kept on disk, a B-tree is preferred to a balanced binary search tree mainly because it",
       "options": {
-        "A": "A name used to identify a variable, function, class or object",
-        "B": "A reserved word with special meaning",
-        "C": "A symbol used for comments",
-        "D": "A built-in data type",
+        "A": "stores its keys without any ordering",
+        "B": "needs no comparisons within a node",
+        "C": "needs fewer disk block accesses per search",
+        "D": "can be searched in O(1) time",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "Identifiers are user-defined names for variables, functions, classes, objects and so on.",
+      "explanation": "Each node fills a disk block and has many children, so the tree is very shallow. The number of slow block reads, not key comparisons, dominates the cost.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
+        "A": "Conceptual",
+        "B": "Conceptual",
         "D": "Conceptual"
       }
     }

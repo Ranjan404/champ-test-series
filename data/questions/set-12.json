@@ -5,82 +5,82 @@
     {
       "id": "S12-Q01",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "HTML Defaults",
-      "concept": "Default HTML font size",
+      "subtopic": "Audio Formats",
+      "concept": "MP3 full form",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "What is the default font size in HTML?",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "The audio format MP3 stands for:",
       "options": {
-        "A": "12 pixels",
-        "B": "14 pixels",
-        "C": "16 pixels",
-        "D": "18 pixels",
+        "A": "Music Protocol 3",
+        "B": "MPEG Layer 3",
+        "C": "Multi-Pass Audio 3",
+        "D": "Media Player 3",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "The default font size in HTML is 16 pixels, and the default background colour is white.",
+      "explanation": "MP3 stands for MPEG Layer 3.",
       "distractorMistakeType": {
         "A": "Memory/Fact",
-        "B": "Memory/Fact",
+        "C": "Memory/Fact",
         "D": "Memory/Fact"
       }
     },
     {
       "id": "S12-Q02",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Terminology",
-      "concept": "Depth of a node definition",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Character Encoding",
+      "concept": "Unicode initiated year",
       "source": "Generated",
       "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "In a tree, the total number of edges from the root node to a given node is called the node's:",
+      "question": "In which year was the Unicode project initiated?",
       "options": {
-        "A": "Depth",
-        "B": "Height",
-        "C": "Degree",
-        "D": "Order",
+        "A": "1961",
+        "B": "1987",
+        "C": "1963",
+        "D": "1991",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Depth (level) of a node is the number of edges from the root to that node, so the root has depth 0. Height is the longest path from a node down to a leaf.",
+      "explanation": "Unicode was initiated in 1987; the Unicode Consortium was founded and the first version released in 1991. 1961/1963 relate to ASCII.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
+        "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S12-Q03",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Attack Methods",
-      "concept": "Skimming card data",
+      "topic": "Theory of Computation",
+      "subtopic": "Pumping Lemma",
+      "concept": "Language classes having pumping lemmas",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Copying credit or debit card data during a legitimate transaction is known as:",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "The two pumping lemmas are stated for which pair of language classes?",
       "options": {
-        "A": "Spoofing",
-        "B": "Sniffing",
-        "C": "Smishing",
-        "D": "Skimming",
+        "A": "Regular and recursively enumerable languages",
+        "B": "Regular and context-free languages",
+        "C": "Context-free and context-sensitive languages",
+        "D": "Context-sensitive and recursively enumerable languages",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "Skimming copies card data during legitimate transactions. Sniffing captures network packets and smishing is phishing through SMS.",
+      "explanation": "There are two pumping lemmas, one for regular languages and one for context-free languages.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Careless Error"
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
@@ -88,103 +88,184 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Latch and Register",
-      "concept": "Latch is asynchronous 1-bit storage",
+      "subtopic": "Addressing Modes",
+      "concept": "indirect memory references",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "How does a latch differ from a register?",
+      "sourceRef": "TRE 3.0 level: Addressing Modes",
+      "question": "How many memory references are needed to fetch an operand in indirect addressing mode?",
       "options": {
-        "A": "A latch uses a clock pulse and holds multiple bits",
-        "B": "A latch holds 1 bit and is asynchronous (no clock)",
-        "C": "A latch is a group of registers working together",
-        "D": "A latch is located only inside the cache memory",
+        "A": "2",
+        "B": "1",
+        "C": "0",
+        "D": "3",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "A latch holds 1 bit of data and is asynchronous with no clock pulse. A register is a combination of flip-flops with a clock pulse holding multiple bits.",
+      "explanation": "The first reference reads the address of the operand and the second reads the operand. Direct mode needs only one.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
         "C": "Conceptual",
-        "D": "Memory/Fact"
+        "D": "Conceptual"
       }
     },
     {
       "id": "S12-Q05",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "List Methods",
-      "concept": "list.pop(index) return value and effect",
+      "topic": "Computer Networks",
+      "subtopic": "IEEE Standards",
+      "concept": "IEEE 802.16 WiMAX",
       "source": "Generated",
-      "sourceRef": "02_PDF_06_TO_10.md",
-      "question": "What is the output of the following Python code?\nlst = [10, 20, 30, 40, 50]\nx = lst.pop(3)\nprint(x, len(lst))",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "Which IEEE standard is associated with WiMAX?",
       "options": {
-        "A": "30 4",
-        "B": "40 5",
-        "C": "40 4",
-        "D": "50 4",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "pop(3) returns and removes the element at index 3, which is 40. The list then has 4 elements.",
-      "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Conceptual",
-        "D": "Careless Error"
-      }
-    },
-    {
-      "id": "S12-Q06",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "CPU Scheduling",
-      "concept": "No context switching in FCFS",
-      "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "In which CPU scheduling algorithm does context switching not take place?",
-      "options": {
-        "A": "FCFS",
-        "B": "Round Robin",
-        "C": "Preemptive Priority",
-        "D": "SRTF",
+        "A": "IEEE 802.16",
+        "B": "IEEE 802.15.1",
+        "C": "IEEE 802.14",
+        "D": "IEEE 802.11",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "FCFS is non-preemptive and context switching does not take place in it. Round Robin is preemptive and switches on each time quantum.",
+      "explanation": "IEEE 802.16 is WiMAX (Worldwide Interoperability for Microwave Access). 802.11 is WLAN, 802.14 is cable modems and 802.15.1 is Bluetooth.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Conceptual",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
         "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S12-Q06",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Spam",
+      "concept": "Most common form of spam",
+      "source": "Generated",
+      "sourceRef": "05_PDF_21_TO_25.md",
+      "question": "Which is the most common form of spam?",
+      "options": {
+        "A": "SMS spam",
+        "B": "Email spam",
+        "C": "Blog comment spam",
+        "D": "Social media invitations",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Spam is any unwanted digital content, and email spam is its most common form.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S12-Q07",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "ER Model Symbols",
-      "concept": "Dashed oval represents derived attribute",
+      "topic": "Operating Systems",
+      "subtopic": "Threads",
+      "concept": "private to thread",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "In an ER diagram, a dashed oval represents which of the following?",
+      "sourceRef": "TRE 3.0 level: Threads",
+      "question": "Which of the following does each thread have separately from other threads of its process?",
       "options": {
-        "A": "Multivalued attribute",
-        "B": "Weak entity",
-        "C": "Relationship",
-        "D": "Derived attribute",
+        "A": "Stack",
+        "B": "Open files",
+        "C": "Code section",
+        "D": "Data section",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Each thread has its own stack, registers and program counter. Code, data and open files are shared.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S12-Q08",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Systems",
+      "concept": "invalid octal number",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Number Systems",
+      "question": "Which of the following is NOT a valid octal number?",
+      "options": {
+        "A": "701",
+        "B": "345",
+        "C": "127",
+        "D": "186",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "A dashed oval is a derived attribute. A double ellipse is a multivalued attribute, a diamond is a relationship and a double rectangle is a weak entity.",
+      "explanation": "The digit 8 does not exist in octal, so 186 is not valid.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "B": "Question Misread",
+        "C": "Question Misread"
+      }
+    },
+    {
+      "id": "S12-Q09",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Keys",
+      "concept": "Counting candidate keys",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Keys",
+      "question": "How many candidate keys does R(A, B, C) have if AB -> C and C -> B?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "AB determines C, and AC determines B because C -> B. So the candidate keys are AB and AC.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S12-Q10",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Input/Output Devices",
+      "concept": "OMR use",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Input/Output Devices",
+      "question": "Which device is used to check answer sheets of objective type examinations?",
+      "options": {
+        "A": "MICR",
+        "B": "OCR",
+        "C": "Barcode reader",
+        "D": "OMR",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "An Optical Mark Reader detects filled circles. OCR recognises printed or written characters.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -192,377 +273,242 @@
       }
     },
     {
-      "id": "S12-Q08",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "Finite Automata",
-      "concept": "Finite automata origin in 1943",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Finite automata are associated with two neurophysiologists who studied the workings of the brain in 1943. One of them was:",
-      "options": {
-        "A": "Joel Moses",
-        "B": "Warren McCulloch",
-        "C": "Noam Chomsky",
-        "D": "Alan Mathison Turing",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Finite automata are credited to Warren McCulloch and Walter Pitts (1943), neurophysiologists. Joel Moses (1960) is linked with pushdown automata.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S12-Q09",
+      "id": "S12-Q11",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "OOP History",
-      "concept": "First OOP language versus first pure OOP language",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary Search",
+      "concept": "First mid index for even-length list",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "According to OOP history, which pairing is correct?",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "Binary search is applied to a sorted list of 10 elements (indices 0 to 9). Using floor division, which index is examined first?",
       "options": {
-        "A": "First OOP language: Smalltalk; first pure OOP language: JavaScript",
-        "B": "First OOP language: C++; first pure OOP language: Simula",
-        "C": "First OOP language: Simula; first pure OOP language: Smalltalk",
-        "D": "First OOP language: Java; first pure OOP language: C#",
+        "A": "9",
+        "B": "5",
+        "C": "4",
+        "D": "4.5",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Simula (1967) was the first OOP language and Smalltalk (1970s) was the first pure, 100% object-oriented language. OOP was founded by Alan Kay.",
+      "explanation": "mid = (0 + 9) // 2 = 4; floor division discards the fractional part.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S12-Q10",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "IP Address Classes",
-      "concept": "Class D IPv4 used for multicast",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "IPv4 Class D addresses (first octet 224 to 239) are reserved for:",
-      "options": {
-        "A": "Multicast",
-        "B": "Experimental and research use",
-        "C": "Loopback and diagnostic functions",
-        "D": "Large networks in N.H.H.H format",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Class D (224 to 239) is used for multicast. Class E (240 to 254) is experimental, 127.x.x.x is reserved for loopback, and Class A uses the N.H.H.H format.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S12-Q11",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Modules",
-      "concept": "DIMM pin counts and 3.3 V power",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which memory module is available in 168, 184 and 240 pin versions, stores 32 MB to 1 GB and works at 3.3 volts?",
-      "options": {
-        "A": "SIMM",
-        "B": "RIMM",
-        "C": "SDRAM",
-        "D": "DIMM",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "DIMM (Dual In-Line Memory Module) has 168/184/240 pins, 32 MB to 1 GB and 3.3 V. SIMM has 30/72 pins and uses 5 V.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Calculation",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S12-Q12",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Devices",
-      "concept": "Transducer converts energy between forms",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Disk Scheduling",
+      "concept": "FCFS head movement",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "In IoT, which device converts energy from one form to another, such as a microphone or loudspeaker?",
+      "sourceRef": "TRE 3.0 level: Disk Scheduling",
+      "question": "The disk head is at 50 and requests arrive as 60, 20, 90. Total head movement under FCFS is:",
       "options": {
-        "A": "Actuator",
-        "B": "Transducer",
-        "C": "IoT Gateway",
-        "D": "Sensor",
+        "A": "110",
+        "B": "90",
+        "C": "70",
+        "D": "120",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "Transducers convert energy from one form to another, e.g. a microphone (input) and a loudspeaker (output). Actuators convert energy into motion.",
+      "explanation": "Movements are 10 + 40 + 70 = 120 cylinders.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Conceptual",
+        "C": "Calculation"
       }
     },
     {
       "id": "S12-Q13",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversal",
-      "concept": "Inorder traversal sequence",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "fan-out",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "A binary tree has root A with left child B and right child C. Node B has left child D and right child E. What is the inorder traversal?",
+      "sourceRef": "TRE 3.0 level: Logic Gates",
+      "question": "The number of similar gates that one gate output can drive is called its:",
       "options": {
-        "A": "A B D E C",
-        "B": "D E B C A",
-        "C": "D B E A C",
-        "D": "A B C D E",
+        "A": "Noise margin",
+        "B": "Fan-out",
+        "C": "Fan-in",
+        "D": "Propagation delay",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Inorder visits Left, Root, Right: D, B, E, then A, then C. A B D E C is preorder and D E B C A is postorder.",
+      "explanation": "Fan-out concerns the load on the output. Fan-in is the number of inputs of a gate.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S12-Q14",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing Types",
-      "concept": "Accessibility testing",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "IoT Sensors",
+      "concept": "Sensor resolution definition",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "Which type of software testing checks whether the software can be used by disabled people?",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "The smallest change in a measured quantity that a sensor can detect is called its:",
       "options": {
-        "A": "Back-end testing",
-        "B": "Interface testing",
-        "C": "Sanity testing",
-        "D": "Accessibility testing",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Accessibility testing checks if software is accessible for disabled people. Back-end testing is database testing, and interface testing validates the GUI.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S12-Q15",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "String Slicing",
-      "concept": "String slicing with a step value",
-      "source": "Generated",
-      "sourceRef": "02_PDF_06_TO_10.md",
-      "question": "What is the output of the following Python code?\ns = \"Hello World!\"\nprint(s[0:10:2])",
-      "options": {
-        "A": "HloWr",
-        "B": "HloWrd",
-        "C": "el ol",
-        "D": "Hlo o",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "s[0:10:2] takes indices 0, 2, 4, 6 and 8 (stopping before 10): H, l, o, W, r, giving 'HloWr'.",
-      "distractorMistakeType": {
-        "B": "Calculation",
-        "C": "Calculation",
-        "D": "Careless Error"
-      }
-    },
-    {
-      "id": "S12-Q16",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "Attribute Types",
-      "concept": "Stored attribute used to derive derived attribute",
-      "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Date of Birth remains fixed and is used to compute Age. In the ER model, Date of Birth is an example of which attribute type?",
-      "options": {
-        "A": "Derived attribute",
-        "B": "Composite attribute",
-        "C": "Stored attribute",
-        "D": "Multivalued attribute",
+        "A": "Precision",
+        "B": "Accuracy",
+        "C": "Resolution",
+        "D": "Scale",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "A stored attribute remains constant and helps derive derived attributes; Date of Birth is the standard example. Age, computed from it, is the derived attribute.",
+      "explanation": "Resolution is the smallest difference a sensor can detect. Accuracy is closeness to the true value and precision is repeatability.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S12-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graph",
+      "concept": "handshaking lemma",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Graph",
+      "question": "The sum of the degrees of all vertices in an undirected graph is equal to:",
+      "options": {
+        "A": "The number of vertices",
+        "B": "The number of edges",
+        "C": "Twice the number of vertices",
+        "D": "Twice the number of edges",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Each edge adds one to the degree of two vertices.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S12-Q16",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C vs C++",
+      "concept": "Memory release operator in C++",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "In C++, which operator is used to release memory that was allocated with new?",
+      "options": {
+        "A": "calloc()",
+        "B": "free()",
+        "C": "delete",
+        "D": "malloc()",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "C++ allocates memory with the new operator and releases it with delete. C uses malloc()/calloc() to allocate and free() to release.",
       "distractorMistakeType": {
         "A": "Question Misread",
         "B": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "D": "Question Misread"
       }
     },
     {
       "id": "S12-Q17",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "Process States",
-      "concept": "Running to ready on time quantum expiry",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Hashing",
+      "concept": "Remainder method collision",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "When the time allocation (time quantum) of a running process expires, the process moves to which state?",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "Using the remainder method h(element) = element % 10 on a hash table of size 10, which pair of elements causes a collision?",
       "options": {
-        "A": "Waiting",
-        "B": "Ready",
-        "C": "Terminated",
-        "D": "New",
+        "A": "45 and 54",
+        "B": "12 and 21",
+        "C": "30 and 31",
+        "D": "26 and 46",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "A running process whose time allocation expires returns to the ready state (ready queue). The waiting state is for processes waiting for I/O or an event.",
+      "explanation": "26 % 10 = 6 and 46 % 10 = 6, so both map to index 6 and collide. The other pairs give different remainders (2/1, 5/4, 0/1).",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Conceptual"
+        "A": "Careless Error",
+        "B": "Careless Error",
+        "C": "Calculation"
       }
     },
     {
       "id": "S12-Q18",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Transmission Modes",
-      "concept": "USB as half-duplex example",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Boolean Algebra",
+      "concept": "three term simplification",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "Which of the following is listed as an example of half-duplex communication?",
+      "sourceRef": "TRE 3.0 level: Boolean Algebra",
+      "question": "What is the simplest form of A.B + A'.B + A.B'?",
       "options": {
-        "A": "Keyboard to computer",
-        "B": "Video conferencing",
-        "C": "Television broadcasting",
-        "D": "USB",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Half duplex allows both directions but one at a time, e.g. walkie-talkie, browsing the Internet and USB. Keyboard input and TV broadcasting are simplex; video calls are full duplex.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S12-Q19",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "HTML Hyperlinks",
-      "concept": "vlink attribute for visited links",
-      "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "Which HTML attribute refers to the colour/state of a visited link?",
-      "options": {
-        "A": "vlink",
-        "B": "alink",
-        "C": "href",
-        "D": "link",
+        "A": "A + B",
+        "B": "A",
+        "C": "A.B",
+        "D": "A' + B'",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "The vlink attribute refers to a visited link. The active link is represented separately, and href gives the link target.",
+      "explanation": "The expression is 1 for every input except A = 0, B = 0, which is A + B.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Careless Error"
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
-      "id": "S12-Q20",
+      "id": "S12-Q19",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Units",
-      "concept": "Megabytes to bytes conversion",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "TCP/IP Model",
+      "concept": "OSI layers merged in TCP/IP",
       "source": "Generated",
       "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Using binary memory units, how many bytes are there in 4 MB?",
+      "question": "Which two OSI layers have no separate counterpart in the TCP/IP model, their functions being merged into the Application layer?",
       "options": {
-        "A": "2^20 bytes",
-        "B": "2^24 bytes",
-        "C": "2^22 bytes",
-        "D": "2^32 bytes",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "1 MB = 2^20 bytes, so 4 MB = 2^2 x 2^20 = 2^22 bytes (4,194,304 bytes).",
-      "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Calculation",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "S12-Q21",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Linear Bounded Automata",
-      "concept": "LBA tape limit and power",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Which statement about Linear Bounded Automata (LBA) is correct?",
-      "options": {
-        "A": "LBA has an infinite two-way tape and is more powerful than a Turing machine",
-        "B": "LBA has tape limited by input size and accepts context-sensitive languages",
-        "C": "LBA is a finite automaton with an extra stack memory",
-        "D": "LBA accepts only regular languages using a finite tape",
+        "A": "Data Link and Physical",
+        "B": "Session and Presentation",
+        "C": "Session and Transport",
+        "D": "Presentation and Network",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "An LBA has limited tape based on input size, with left and right end markers. It is linked with Type 1 (context-sensitive) grammar and is weaker than a TM but stronger than a PDA.",
+      "explanation": "TCP/IP lacks Session and Presentation layers; their functions are part of its Application layer.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -570,111 +516,165 @@
       }
     },
     {
-      "id": "S12-Q22",
+      "id": "S12-Q20",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Security Controls",
-      "concept": "PGP for email security",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Complexity",
+      "concept": "largest growth",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Pretty Good Privacy (PGP) is mainly used for which purpose?",
+      "sourceRef": "TRE 3.0 level: Complexity",
+      "question": "Which of the following time complexities is the worst for large input size?",
       "options": {
-        "A": "Wi-Fi security",
-        "B": "Blocking network intrusions",
-        "C": "Detecting malware signatures",
-        "D": "Email security",
+        "A": "O(n log n)",
+        "B": "O(n²)",
+        "C": "O(n³)",
+        "D": "O(2^n)",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "PGP is used for email security. WPA2 is used for Wi-Fi security and a firewall protects against unauthorized access.",
+      "explanation": "Exponential growth is faster than any polynomial growth.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Conceptual",
+        "C": "Careless Error"
+      }
+    },
+    {
+      "id": "S12-Q21",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL Queries",
+      "concept": "DISTINCT keyword",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: SQL Queries",
+      "question": "Which keyword is used in a SELECT query to eliminate duplicate rows?",
+      "options": {
+        "A": "EXCEPT",
+        "B": "DIFFERENT",
+        "C": "UNIQUE",
+        "D": "DISTINCT",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "SELECT DISTINCT returns only different rows. UNIQUE is a column constraint.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "B": "Memory/Fact",
         "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S12-Q22",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Synchronisation",
+      "concept": "signal operation",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Synchronisation",
+      "question": "What does the signal (V) operation do to the value of a semaphore?",
+      "options": {
+        "A": "Sets it to 0",
+        "B": "Doubles its value",
+        "C": "Increases it by 1",
+        "D": "Decreases it by 1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The signal (V) operation increments the semaphore. The wait (P) operation decrements it.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S12-Q23",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Generations of Languages",
-      "concept": "Prolog and LISP as 5th generation languages",
-      "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "In the generations of programming languages, Prolog and LISP belong to which generation?",
-      "options": {
-        "A": "5th generation",
-        "B": "4th generation",
-        "C": "3rd generation",
-        "D": "2nd generation",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "5th generation languages are AI/robot languages such as Mercury, OPS5, LISP and Prolog. 4th generation includes Perl, Python, SQL; 3rd includes C, C++, Java.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S12-Q24",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Protocols",
-      "concept": "Encrypted MQTT port",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Operators",
+      "concept": "Post-increment and pre-increment trace",
       "source": "Generated",
       "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "MQTT, developed by IBM, uses which default port for encrypted communication?",
+      "question": "What is the output of this C++ code?\n\nint a = 5;\nint b = a++;\nint c = ++a;\ncout << a << b << c;",
       "options": {
-        "A": "1883",
-        "B": "443",
-        "C": "8883",
-        "D": "5683",
+        "A": "767",
+        "B": "756",
+        "C": "757",
+        "D": "666",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "The default unencrypted MQTT port is 1883 and the encrypted MQTT port is 8883.",
+      "explanation": "b = a++ stores 5 then makes a 6. c = ++a makes a 7 first and stores 7. So a = 7, b = 5, c = 7.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S12-Q24",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Software Engineering",
+      "subtopic": "Software Testing Types",
+      "concept": "White box testing alias",
+      "source": "Generated",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "Glass Box or Transparent Box testing, where the code is visible to the tester, is another name for:",
+      "options": {
+        "A": "Beta testing",
+        "B": "Sanity testing",
+        "C": "White Box testing",
+        "D": "Black Box testing",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "White Box testing is also called Open, Glass or Transparent Box testing because the internal structure is known to the tester. In Black Box testing the code is not visible.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S12-Q25",
       "type": "single",
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Red-Black Tree",
-      "concept": "Red-Black tree colouring rules",
+      "subtopic": "Arrays",
+      "concept": "row major meaning",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Which of the following is a rule of a Red-Black tree?",
+      "sourceRef": "TRE 3.0 level: Arrays",
+      "question": "In row-major order, a two-dimensional array is stored in memory:",
       "options": {
-        "A": "The root is always red",
-        "B": "The root is always black",
-        "C": "A red node must have red children",
-        "D": "Two consecutive red nodes are allowed",
+        "A": "Row by row",
+        "B": "Diagonal by diagonal",
+        "C": "In random order",
+        "D": "Column by column",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "In a Red-Black tree the root is always black, nodes are red or black, and red nodes cannot have red children (no two consecutive red nodes on any path).",
+      "explanation": "All elements of the first row are stored first, then the second row, and so on.",
       "distractorMistakeType": {
-        "A": "Careless Error",
+        "B": "Memory/Fact",
         "C": "Conceptual",
-        "D": "Conceptual"
+        "D": "Confusion Between Concepts"
       }
     }
   ]

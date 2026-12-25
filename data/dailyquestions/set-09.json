@@ -5,54 +5,54 @@
     {
       "id": "D09-Q01",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Canonical Forms",
-      "concept": "POS full form",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graphs",
+      "concept": "Order of finalised vertices in Dijkstra",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p8",
-      "question": "In Boolean algebra, POS stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A directed graph has weighted edges A->B = 10, A->C = 3, C->B = 4, C->D = 8, C->E = 2, B->D = 2, E->D = 9. In which order does Dijkstra's algorithm from A finalise the vertices?",
       "options": {
-        "A": "Power of Sum",
-        "B": "Product of Signals",
-        "C": "Product of Sums",
-        "D": "Point of Sale",
+        "A": "A, C, B, E, D",
+        "B": "A, C, E, D, B",
+        "C": "A, C, E, B, D",
+        "D": "A, B, C, D, E",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "POS = Product of Sums: OR terms (sums) multiplied by AND, also called the product of maxterms.",
+      "explanation": "The final distances are C = 3, E = 5, B = 7 and D = 9, and vertices are finalised in increasing order of distance.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "A": "Careless Error",
+        "B": "Careless Error",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D09-Q02",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Linked Lists",
-      "concept": "Circular linked list property",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Normalization",
+      "concept": "dependency preservation 3NF BCNF",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q64",
-      "question": "Which statement is true about a circular linked list?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements:\n1. Every relation can be decomposed into 3NF with lossless join and dependency preservation.\n2. Every relation can be decomposed into BCNF with lossless join and dependency preservation.\nWhich is/are correct?",
       "options": {
-        "A": "There is no beginning and no end.",
-        "B": "Its elements are stored in contiguous memory locations.",
-        "C": "The last node's next pointer is NULL.",
-        "D": "Its components are arranged hierarchically.",
+        "A": "Both 1 and 2",
+        "B": "2 only",
+        "C": "1 only",
+        "D": "Neither 1 nor 2",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "In a circular linked list the last node points back to the first, forming a loop, so there is no natural beginning or end (no NULL terminator).",
+      "explanation": "A lossless BCNF decomposition always exists, but it may lose some dependencies, for example with SJ → T and T → J. 3NF can always keep both properties.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "A": "Conceptual",
+        "B": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
@@ -61,238 +61,238 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Computing",
-      "concept": "IaaS scenario",
+      "subtopic": "IoT Architecture, Protocols and Devices",
+      "concept": "CoAP transport",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p41",
-      "question": "A company rents virtual servers, storage and network capacity from a cloud provider and installs its own OS. This is:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements:\n1. CoAP normally runs over UDP.\n2. MQTT normally runs over UDP.\nWhich is/are correct?",
       "options": {
-        "A": "SaaS",
-        "B": "G2G",
-        "C": "PaaS",
-        "D": "IaaS",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Renting raw infrastructure such as servers, storage and networking is Infrastructure as a Service.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D09-Q04",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Port Numbers",
-      "concept": "SFTP/SSH port",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "SFTP (SSH File Transfer Protocol) uses which port number?",
-      "options": {
-        "A": "21",
-        "B": "23",
-        "C": "22",
-        "D": "25",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "SFTP runs over SSH (Secure Shell), which uses port 22.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D09-Q05",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "DBMS Basics",
-      "concept": "DBMS stores data in tables",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p18",
-      "question": "In a (relational) database management system, data is stored in the form of:",
-      "options": {
-        "A": "Tables",
-        "B": "Graphs only",
-        "C": "Flowcharts",
-        "D": "Bit streams only",
+        "A": "1 only",
+        "B": "Neither 1 nor 2",
+        "C": "2 only",
+        "D": "Both 1 and 2",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "A DBMS stores data in tables made of rows and columns.",
+      "explanation": "CoAP uses UDP to keep the overhead low for constrained devices, whereas standard MQTT runs over TCP.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
+        "B": "Conceptual",
         "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D09-Q04",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Medium Access Control",
+      "concept": "Collision avoidance in wireless",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): Wi-Fi uses collision avoidance instead of collision detection.\nReason (R): A wireless station cannot reliably hear a collision while it is transmitting, because its own signal is far stronger.",
+      "options": {
+        "A": "A is false, but R is true",
+        "B": "A and R are true, and R explains A",
+        "C": "A and R are true, but R does not explain A",
+        "D": "A is true, but R is false",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The weak incoming signal is swamped by the station's own transmission, so CSMA/CD is not practical and CSMA/CA is used.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D09-Q05",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Software Engineering",
+      "subtopic": "Metrics and Estimation",
+      "concept": "Adjusted function points",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A project has 200 unadjusted function points and the sum of its 14 adjustment factors is 45. Using FP = UFP x (0.65 + 0.01 x sum), the function point count is:",
+      "options": {
+        "A": "245",
+        "B": "290",
+        "C": "220",
+        "D": "130",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The adjustment factor is 0.65 + 0.45 = 1.10, so FP = 200 x 1.10 = 220. The value 130 uses only 0.65.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D09-Q06",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "File Systems",
-      "concept": "FAT12 year",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Linked Lists",
+      "concept": "Empty circular header list",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p48",
-      "question": "The earliest FAT variant, FAT12, dates to around:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a circular linked list with a header node, START points to the header. The list is empty when",
       "options": {
-        "A": "1996",
-        "B": "2001",
-        "C": "1980",
-        "D": "1990",
+        "A": "START = NULL",
+        "B": "START->link = NULL",
+        "C": "START->link = START",
+        "D": "START->link->link = START",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "FAT12 dates to about 1980 and was used by early MS-DOS on floppy disks.",
+      "explanation": "With no data nodes, the header node links back to itself. A NULL link in the header is the test for a grounded header list, not a circular one.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D09-Q07",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "OSI Model",
-      "concept": "Session layer function",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL Functions",
+      "concept": "length after rtrim",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q60",
-      "question": "Which OSI layer establishes, maintains and synchronizes the interaction between communicating devices?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A string has 2 spaces, then BPSC, then 2 spaces. What does LENGTH(RTRIM(string)) return in MySQL?",
       "options": {
-        "A": "Transport layer",
-        "B": "Network layer",
-        "C": "Session layer",
-        "D": "Physical layer",
+        "A": "6",
+        "B": "2",
+        "C": "8",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "The session layer (layer 5) sets up, manages, synchronizes (with checkpoints) and terminates sessions (dialogs) between applications.",
+      "explanation": "RTRIM removes only the trailing spaces, so the 2 leading spaces and 4 letters remain. TRIM would give 4.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "B": "Calculation",
+        "C": "Careless Error",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D09-Q08",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Computing",
-      "concept": "Cloud computing definition",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Deadlock",
+      "concept": "Rollback in deadlock recovery",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p19",
-      "question": "Cloud computing allows users to store and access data and applications:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "After a resource is taken away from a deadlocked process, the process is returned to an earlier safe state and restarted from there. This is called:",
       "options": {
-        "A": "Over the internet instead of on a local hard drive or server",
-        "B": "Only through a mainframe terminal",
-        "C": "Only on optical storage devices",
-        "D": "Only on a local area network",
+        "A": "spooling",
+        "B": "rollback",
+        "C": "aging",
+        "D": "compaction",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Cloud computing delivers storage and applications over the internet rather than from the computer's own hard drive or a local server.",
+      "explanation": "Resource preemption involves choosing a victim, rolling it back and making sure the same process is not chosen always (starvation).",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D09-Q09",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Queues",
-      "concept": "Deque definition",
+      "subtopic": "Heaps",
+      "concept": "Height of heap with 1000 elements",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q318",
-      "question": "A linear data structure in which insertion and deletion can be performed at both ends is a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The height of a binary heap with 1000 elements, counted in edges, is",
       "options": {
-        "A": "Deque",
-        "B": "Circular queue",
-        "C": "Stack",
-        "D": "Queue",
+        "A": "10",
+        "B": "31",
+        "C": "9",
+        "D": "500",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "A deque (double-ended queue) allows insertion and deletion at both front and rear. A queue inserts at the rear and deletes at the front.",
+      "explanation": "The height of a complete binary tree is floor(log2 n). Since 2^9 = 512 and 2^10 = 1024, the height is 9.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "A": "Conceptual",
+        "B": "Calculation",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D09-Q10",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Canonical Forms",
-      "concept": "SOP to minterm/maxterm list",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Multiplexing",
+      "concept": "FDM with guard bands",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q10",
-      "question": "Express F = A'B'C + AB'C' + ABC' as minterm and maxterm lists.",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Five channels, each of 100 kHz, are combined using FDM. If a guard band of 10 kHz is needed between adjacent channels, the minimum bandwidth of the link is",
       "options": {
-        "A": "Minterms = 0,2,4; Maxterms = 1,3,5,6,7",
-        "B": "Minterms = 1,4,6; Maxterms = 0,2,3,5,7",
-        "C": "Minterms = 0,1,6; Maxterms = 2,3,4,5,7",
-        "D": "Minterms = 1,5,7; Maxterms = 0,2,3,4,6",
+        "A": "540 kHz",
+        "B": "500 kHz",
+        "C": "510 kHz",
+        "D": "550 kHz",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "A'B'C = 001 = 1, AB'C' = 100 = 4 and ABC' = 110 = 6, so the minterms are 1, 4, 6 and the remaining indices 0, 2, 3, 5, 7 are the maxterms.",
+      "explanation": "Five channels need 4 guard bands between them: 5 x 100 + 4 x 10 = 540 kHz.",
       "distractorMistakeType": {
-        "A": "Conceptual",
+        "B": "Question Misread",
         "C": "Calculation",
-        "D": "Careless Error"
+        "D": "Calculation"
       }
     },
     {
       "id": "D09-Q11",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Types",
-      "concept": "Primary memory types",
+      "subtopic": "Flynn's Classification",
+      "concept": "Flynn match",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p2",
-      "question": "Primary (main/internal) memory consists of:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match Flynn's classes with their examples:\nP. SISD   Q. SIMD   R. MIMD\n1. Multi-core processor running different programs\n2. Conventional uniprocessor\n3. Array processor",
       "options": {
-        "A": "Hard disk and CD",
-        "B": "ROM and pen drive",
-        "C": "RAM and hard disk",
-        "D": "RAM and ROM",
+        "A": "P-2, Q-1, R-3",
+        "B": "P-3, Q-2, R-1",
+        "C": "P-1, Q-3, R-2",
+        "D": "P-2, Q-3, R-1",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Internal or primary memory is divided into RAM and ROM; hard disks, CDs and pen drives are secondary memory.",
+      "explanation": "A uniprocessor is SISD, an array processor applies one instruction to many data items (SIMD), and a multi-core system is MIMD.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -305,187 +305,187 @@
       "difficulty": "Medium",
       "topic": "Web, Multimedia & E-commerce",
       "subtopic": "CSS",
-      "concept": "CSS table properties",
+      "concept": "group vs descendant selector",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p43",
-      "question": "Which of the following can NOT be defined using CSS for a table?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In CSS, how do the selectors 'div, p' and 'div p' differ?",
       "options": {
-        "A": "The data values stored in the table cells",
-        "B": "Colour of table border",
-        "C": "Cell padding",
-        "D": "Thickness of table border",
+        "A": "The first needs a class; the second needs an id in the elements",
+        "B": "The first selects only div; the second selects only p elements",
+        "C": "The first selects p inside div; the second selects all div and all p",
+        "D": "The first selects all div and all p; the second selects p inside div",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "CSS controls presentation such as padding, spacing and border style, colour and thickness; the content itself comes from HTML.",
+      "explanation": "A comma groups selectors, while a space means descendant, so 'div p' styles only paragraphs that are within a div.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D09-Q13",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Keys",
-      "concept": "Foreign key",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p23",
-      "question": "Which key in one table refers to the primary key of another table?",
-      "options": {
-        "A": "Candidate key",
-        "B": "Foreign key",
-        "C": "Alternate key",
-        "D": "Super key",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "A foreign key references the primary key of another table and links the two tables.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D09-Q14",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Firewall",
-      "concept": "Firewall composition",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p13",
-      "question": "A firewall can be implemented as:",
-      "options": {
-        "A": "Hardware, software or a combination of both",
-        "B": "Only a network cable",
-        "C": "Only software",
-        "D": "Only hardware",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "A firewall can be a dedicated hardware device, a software program, or a combination of both.",
-      "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D09-Q15",
-      "type": "single",
-      "difficulty": "Medium",
       "topic": "Digital Logic & Number Systems",
-      "subtopic": "Combinational Circuits",
-      "concept": "Demultiplexer",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "nines complement subtraction step",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p9",
-      "question": "Which device takes a single input and routes it to one of 2^n outputs using n control signals?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "To find 532 - 278 by the 9's complement method, the sum obtained BEFORE the end-around carry is added is",
       "options": {
-        "A": "Encoder",
-        "B": "Multiplexer",
-        "C": "Demultiplexer",
-        "D": "Full adder",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "A demultiplexer (DEMUX) has one input and 2^n outputs selected by n control lines; it is the reverse of a MUX.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D09-Q16",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Microprocessors",
-      "concept": "Applications of 8-bit microprocessors",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q296",
-      "question": "Which of the following is NOT a typical application of a simple 8-bit microprocessor such as the 8085?",
-      "options": {
-        "A": "Microwave oven control",
-        "B": "Traffic light controller",
-        "C": "Washing machine control",
-        "D": "Training large deep-learning models",
+        "A": "1254",
+        "B": "254",
+        "C": "810",
+        "D": "1253",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Simple 8-bit processors are used for embedded control tasks like appliances and traffic lights. Training deep-learning models needs GPUs or high-performance processors.",
+      "explanation": "The 9's complement of 278 is 721, and 532 + 721 = 1253. Adding the carry 1 to 253 then gives the answer 254. The sum 1254 uses the 10's complement.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Question Misread",
+        "A": "Confusion Between Concepts",
+        "B": "Calculation",
         "C": "Question Misread"
+      }
+    },
+    {
+      "id": "D09-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Python Programming",
+      "subtopic": "Strings",
+      "concept": "slice beyond length",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If s = 'abc' in Python, what is the result of s[1:100]?",
+      "options": {
+        "A": "'' (empty string)",
+        "B": "IndexError",
+        "C": "'bc'",
+        "D": "'abc'",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Slicing never raises an error for limits beyond the string; it stops at the end. Only a single index such as s[100] raises IndexError.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D09-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Codes",
+      "concept": "limitation of single parity",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A single parity bit fails to detect an error when the number of bits in error is",
+      "options": {
+        "A": "even",
+        "B": "three",
+        "C": "one",
+        "D": "odd",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "An even number of changed bits leaves the parity unchanged, so the error is not noticed.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D09-Q16",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "OS Types and Functions",
+      "concept": "Interface with least resource use",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which type of user interface generally needs the least memory and graphics support?",
+      "options": {
+        "A": "Graphical user interface",
+        "B": "Command line interface",
+        "C": "Gesture-based interface",
+        "D": "Touch-based interface",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A command line interface works with text only, but the user must remember the commands. The other interfaces need graphics or sensor processing.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D09-Q17",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "DBMS Basics",
-      "concept": "First DBMS name",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Families",
+      "concept": "ecl speed",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p18",
-      "question": "The first DBMS was known as:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which logic family is the fastest because its transistors do not go into saturation?",
       "options": {
-        "A": "Information Management System (IMS)",
-        "B": "Oracle",
-        "C": "System R",
-        "D": "Integrated Data Store (IDS)",
+        "A": "RTL",
+        "B": "DTL",
+        "C": "TTL",
+        "D": "ECL",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Charles Bachman's first DBMS was called the Integrated Data Store (IDS).",
+      "explanation": "Emitter-coupled logic keeps its transistors out of saturation, which removes storage delay, but it uses more power.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
       }
     },
     {
       "id": "D09-Q18",
       "type": "single",
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "topic": "Computer Networks",
-      "subtopic": "OSI Model",
-      "concept": "PDU order bottom to top",
+      "subtopic": "Network Topologies",
+      "concept": "Physical star logical bus",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p10",
-      "question": "Arrange the OSI PDUs in order from the Physical layer upward to the Transport layer.",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An Ethernet LAN in which all computers are connected to one hub has",
       "options": {
-        "A": "Bits, Frames, Packets, Segments",
-        "B": "Segments, Packets, Frames, Bits",
-        "C": "Bits, Packets, Frames, Segments",
-        "D": "Frames, Bits, Segments, Packets",
+        "A": "a physical star and a logical ring topology",
+        "B": "a physical star and a logical bus topology",
+        "C": "a physical bus and a logical star topology",
+        "D": "a physical ring and a logical bus topology",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Physical layer carries bits, Data Link frames, Network packets and Transport segments.",
+      "explanation": "The wiring runs out from the hub like a star, but the hub repeats every signal to all ports, so the stations share the medium exactly as on a bus.",
       "distractorMistakeType": {
-        "B": "Question Misread",
+        "A": "Conceptual",
         "C": "Confusion Between Concepts",
-        "D": "Careless Error"
+        "D": "Confusion Between Concepts"
       }
     },
     {
@@ -493,188 +493,188 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "C, C++, Java & OOP",
-      "subtopic": "Loops",
-      "concept": "Do while executes once",
+      "subtopic": "Constructors and destructors",
+      "concept": "array of objects needs default ctor",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p26",
-      "question": "Even if the condition is false at the start, which loop executes its body at least once?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Class Point defines only one constructor, Point(int x). What happens with the declaration Point p[5]; ?",
       "options": {
-        "A": "while loop",
-        "B": "do-while loop",
-        "C": "nested for loop",
-        "D": "for loop",
+        "A": "Five objects are created with x equal to 0",
+        "B": "Compile-time error, as no default constructor exists",
+        "C": "Run-time error when the first element is used",
+        "D": "Five objects are created with garbage in x",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "The do-while loop tests the condition after the body, so the body runs at least once.",
+      "explanation": "Once any constructor is written, the compiler no longer supplies a default constructor, and the array declaration needs one for every element.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     },
     {
       "id": "D09-Q20",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "File Systems",
-      "concept": "FAT12 with MS-DOS 1.0",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory Interleaving",
+      "concept": "High order interleaving",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p48",
-      "question": "Which file system is associated with MS-DOS 1.0?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In high-order interleaving, consecutive memory addresses generally lie in",
       "options": {
-        "A": "NTFS",
-        "B": "exFAT",
-        "C": "FAT12",
-        "D": "FAT32",
+        "A": "alternate modules only",
+        "B": "randomly chosen modules",
+        "C": "successive modules",
+        "D": "the same module",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Early MS-DOS (version 1.0) used FAT12, the original File Allocation Table format for floppy disks.",
+      "explanation": "The upper bits select the module, so neighbouring addresses stay in one module. Low-order interleaving spreads them over successive modules.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D09-Q21",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "E-commerce Models",
-      "concept": "C2C examples",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Searching",
+      "concept": "Binary search with duplicate keys",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "Online platforms such as eBay, OLX and Quikr, where individuals sell goods to other individuals, follow which e-commerce model?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Binary search with mid = (low + high) // 2 returns the index as soon as the key matches. For the list [2, 4, 4, 4, 6] indexed from 0 and key 4, it returns",
       "options": {
-        "A": "B2C",
-        "B": "B2B",
-        "C": "G2G",
-        "D": "C2C",
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "0",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "eBay, OLX and Quikr let consumers sell directly to other consumers, which is the Consumer-to-Consumer (C2C) model.",
+      "explanation": "The first mid is (0 + 4) // 2 = 2, where the value is 4, so index 2 is returned. Simple binary search does not guarantee the first occurrence.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
+        "B": "Conceptual",
+        "C": "Careless Error",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D09-Q22",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "from",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "Functional Dependencies",
+      "concept": "trivial dependency",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Which keyword is used to import only a specific name from a module, as in '___ math import sqrt'?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of these is a trivial functional dependency?",
       "options": {
-        "A": "in",
-        "B": "from",
-        "C": "import",
-        "D": "as",
+        "A": "{RollNo, Name} → Name",
+        "B": "RollNo → Name",
+        "C": "{RollNo, Name} → City",
+        "D": "Name → RollNo",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "'from module import name' imports a specific item from a module.",
+      "explanation": "X → Y is trivial when Y is a subset of X, because it then holds in every relation.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D09-Q23",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Protocols",
-      "concept": "Secure MQTT port",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Class members",
+      "concept": "friend relationship properties",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q313",
-      "question": "What is the standard port number for secure MQTT (MQTT over TLS)?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Class A declares class B as its friend. Which statement is correct?",
       "options": {
-        "A": "8888",
-        "B": "8000",
-        "C": "1883",
-        "D": "8883",
+        "A": "A can access the private members of B",
+        "B": "B can access the private members of A",
+        "C": "B becomes a derived class of A",
+        "D": "Classes derived from B also become friends of A",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "MQTT uses port 1883 unencrypted and port 8883 when secured with TLS/SSL.",
+      "explanation": "Friendship is granted in one direction only. It is neither mutual nor inherited, and it does not create an inheritance relation.",
       "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts"
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D09-Q24",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Sorting Algorithms",
-      "concept": "Complexity table statement",
+      "topic": "Operating Systems",
+      "subtopic": "Process Synchronisation",
+      "concept": "Race condition possible values",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p36",
-      "question": "Which statement about sorting time complexities is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A shared variable x is 5. One process executes x = x + 1 and another executes x = x - 1 at the same time without synchronisation. Which final value is NOT possible?",
       "options": {
-        "A": "Merge sort's worst case is O(n^2)",
-        "B": "Insertion sort's best case is O(n), while selection sort's best case is O(n^2)",
-        "C": "Selection sort's best case is O(n)",
-        "D": "Quick sort's best case is O(n^2)",
+        "A": "6",
+        "B": "5",
+        "C": "4",
+        "D": "7",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "Insertion sort detects sorted input in O(n); selection sort always needs O(n^2) comparisons. Merge sort is O(n log n) always and quick sort's best case is O(n log n).",
+      "explanation": "If one update is lost the result is 6 or 4, and with proper order it is 5. A value of 7 would need two increments.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Question Misread",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D09-Q25",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing",
-      "concept": "Testing match",
+      "difficulty": "Hard",
+      "topic": "Theory of Computation",
+      "subtopic": "Finite Automata",
+      "concept": "dfa divisibility by four",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "Which pairing of testing type and its focus is INCORRECT?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Binary numbers are read with the most significant bit first. The minimum number of states in a DFA that accepts numbers divisible by 4 (the empty string counts as 0) is",
       "options": {
-        "A": "Back-end testing: Database",
-        "B": "Unit testing: Collection of modules",
-        "C": "Alpha testing: Developer's site",
-        "D": "Accessibility testing: Disabled persons",
+        "A": "3",
+        "B": "4",
+        "C": "2",
+        "D": "5",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Unit testing focuses on a single module; testing a collection of modules is integration testing.",
+      "explanation": "The remainders 1 and 3 behave alike on every further input, so they merge, leaving 3 states instead of 4.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
+        "B": "Conceptual",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     }
   ]

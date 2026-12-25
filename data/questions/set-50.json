@@ -6,77 +6,104 @@
       "id": "S50-Q01",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Function Overloading",
-      "concept": "Overload resolution for int and double arguments",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Friend Functions",
+      "concept": "Friend has no this pointer",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "What is the output of this C++ code?\n\nint f(int a) { return a * 2; }\ndouble f(double a) { return a / 2; }\n// in main:\ncout << f(5) + f(5.0);",
+      "sourceRef": "TRE 3.0 level: Friend Functions",
+      "question": "Which of the following does NOT receive a this pointer in C++?",
       "options": {
-        "A": "5",
-        "B": "20",
-        "C": "12",
-        "D": "12.5",
+        "A": "Virtual member function",
+        "B": "Friend function",
+        "C": "Destructor",
+        "D": "Constructor",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "f(5) matches the int version and returns 10; f(5.0) matches the double version and returns 2.5. The sum is 12.5.",
+      "explanation": "A friend function is not a member of the class, so it is not called on an object and has no this pointer.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "C": "Calculation"
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Question Misread"
       }
     },
     {
       "id": "S50-Q02",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Transport Layer",
-      "concept": "SSL and TLS placement in OSI list",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Minimum Spanning Tree",
+      "concept": "kruskal cycle check structure",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "In the OSI layer-wise protocol list of the syllabus, SSL and TLS are placed under which layer?",
+      "sourceRef": "TRE 3.0 level: Minimum Spanning Tree",
+      "question": "Which data structure is used in Kruskal's algorithm to detect cycles?",
       "options": {
-        "A": "Transport layer",
-        "B": "Session layer",
-        "C": "Application layer",
-        "D": "Presentation layer",
+        "A": "Circular queue",
+        "B": "Binary search tree",
+        "C": "Stack",
+        "D": "Disjoint set (union-find)",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "The syllabus lists TCP, UDP, SSL and TLS as Transport layer protocols, even though Presentation handles encryption.",
+      "explanation": "Union-find quickly tells whether two vertices are already in the same component.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Memory/Fact"
       }
     },
     {
       "id": "S50-Q03",
       "type": "single",
       "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Subnetting",
+      "concept": "Usable hosts in /26",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Subnetting",
+      "question": "How many usable host addresses are there in a /26 IPv4 network?",
+      "options": {
+        "A": "30",
+        "B": "126",
+        "C": "62",
+        "D": "64",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A /26 leaves 6 host bits, so 2^6 - 2 = 62 usable addresses.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S50-Q04",
+      "type": "single",
+      "difficulty": "Medium",
       "topic": "Operating Systems",
       "subtopic": "Deadlock",
-      "concept": "No pre-emption condition",
+      "concept": "Circular wait condition",
       "source": "Generated",
       "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "Which deadlock condition states that a resource cannot be forcefully taken from a process and can only be released voluntarily by it?",
+      "question": "P1 waits for a resource held by P2, P2 waits for a resource held by P3, and P3 waits for a resource held by P1. Which deadlock condition does this illustrate?",
       "options": {
-        "A": "No Pre-emption",
-        "B": "Mutual Exclusion",
-        "C": "Hold and Wait",
-        "D": "Circular Wait",
+        "A": "Circular Wait",
+        "B": "No Pre-emption",
+        "C": "Mutual Exclusion",
+        "D": "Hold and Wait",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "No Pre-emption means no process can forcibly take another process's resources; release happens only voluntarily.",
+      "explanation": "Each process waits for a resource held by the next one, forming a cycle back to the first; this is circular wait.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -84,7 +111,169 @@
       }
     },
     {
-      "id": "S50-Q04",
+      "id": "S50-Q05",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "CASE Tools",
+      "concept": "CASE repository stores project information",
+      "source": "Generated",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "In CASE tools, which component stores all project-related changes and information from development through maintenance?",
+      "options": {
+        "A": "CASE compiler",
+        "B": "CASE prototype",
+        "C": "CASE repository",
+        "D": "CASE debugger",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The CASE repository is the central store of all project-related information and changes, from development to maintenance.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S50-Q06",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Latches and Flip-Flops",
+      "concept": "T from JK",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Latches and Flip-Flops",
+      "question": "How can a J-K flip-flop be made to work as a T flip-flop?",
+      "options": {
+        "A": "By joining J and K together",
+        "B": "By connecting K to the complement of J",
+        "C": "By fixing both J and K at 0",
+        "D": "By removing the clock",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "With J = K = T it holds for 0 and toggles for 1. Making K the complement of J gives a D flip-flop.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S50-Q07",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Operator Precedence",
+      "concept": "Right-to-left associativity of exponentiation",
+      "source": "Generated",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "In the operator precedence rules used for expression conversion, which operator group is evaluated from right to left?",
+      "options": {
+        "A": "Exponentiation (^)",
+        "B": "Parentheses",
+        "C": "Addition and subtraction",
+        "D": "Multiplication and division",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Exponentiation (^) is evaluated right to left. Parentheses, multiplication/division and addition/subtraction are evaluated left to right.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S50-Q08",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Encoders, Decoders and Comparators",
+      "concept": "seven segment driver",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Encoders, Decoders and Comparators",
+      "question": "Which circuit converts a BCD digit into signals for a seven-segment display?",
+      "options": {
+        "A": "Multiplexer",
+        "B": "Counter",
+        "C": "Comparator",
+        "D": "Decoder",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A BCD to seven-segment decoder turns on the correct segments for each digit.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S50-Q09",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Streams",
+      "concept": "Extraction operator",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Streams",
+      "question": "In C++, the >> operator used with cin is called the:",
+      "options": {
+        "A": "Right-pointer operator",
+        "B": "Redirection operator",
+        "C": "Insertion operator",
+        "D": "Extraction operator",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The >> operator extracts data from the input stream. The << operator is the insertion operator.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S50-Q10",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Tree Traversal",
+      "concept": "root last traversal",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Tree Traversal",
+      "question": "In postorder traversal of a binary tree, the root is visited:",
+      "options": {
+        "A": "Last",
+        "B": "Between the subtrees",
+        "C": "Second",
+        "D": "First",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Postorder visits the left subtree, the right subtree and then the root.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S50-Q11",
       "type": "single",
       "difficulty": "Hard",
       "topic": "DBMS & SQL",
@@ -94,316 +283,127 @@
       "sourceRef": "13_PDF_73_TO_82.md",
       "question": "Which set consists only of DDL commands?",
       "options": {
-        "A": "ALTER, DROP, UPDATE, TRUNCATE",
-        "B": "CREATE, ALTER, DROP, TRUNCATE",
-        "C": "CREATE, ALTER, INSERT, DROP",
-        "D": "CREATE, GRANT, DROP, TRUNCATE",
+        "A": "CREATE, GRANT, DROP, TRUNCATE",
+        "B": "ALTER, DROP, UPDATE, TRUNCATE",
+        "C": "CREATE, ALTER, DROP, TRUNCATE",
+        "D": "CREATE, ALTER, INSERT, DROP",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
       "explanation": "DDL commands are CREATE, ALTER, DROP and TRUNCATE; INSERT and UPDATE are DML and GRANT is DCL.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S50-Q05",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Network Security Threats",
-      "concept": "Why DDoS is harder to counter than DoS",
-      "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "Why is a DDoS attack harder to counter than a simple DoS attack?",
-      "options": {
-        "A": "It intercepts private conversations in real time",
-        "B": "It encrypts the victim's data and demands a ransom",
-        "C": "Its requests come from many compromised systems spread over a wide area",
-        "D": "It needs physical access to the target server",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "In DDoS the illegitimate requests originate from many distributed compromised systems (often a botnet), so blocking a single source does not stop it.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S50-Q06",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "E-commerce Segments",
-      "concept": "Why digital products suit B2C",
-      "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "Why are digital products (such as e-books or software) considered best suited to B2C e-commerce?",
-      "options": {
-        "A": "They can be sold only through government tenders",
-        "B": "They avoid the need for any payment gateway",
-        "C": "They require a physical warehouse close to every buyer",
-        "D": "They can be delivered to the consumer at the time of purchase",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Digital products are best suited to B2C because they can be delivered instantly at the time of purchase.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "S50-Q07",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Pumping Lemma",
-      "concept": "Language classes having pumping lemmas",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "The two pumping lemmas are stated for which pair of language classes?",
-      "options": {
-        "A": "Context-sensitive and recursively enumerable languages",
-        "B": "Regular and context-free languages",
-        "C": "Regular and recursively enumerable languages",
-        "D": "Context-free and context-sensitive languages",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "There are two pumping lemmas, one for regular languages and one for context-free languages.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S50-Q08",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Search Engine Marketing",
-      "concept": "SERP full form",
-      "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "In digital marketing, SERP stands for:",
-      "options": {
-        "A": "Search Engine Ranking Protocol",
-        "B": "Site Engagement Rate Percentage",
-        "C": "Secure Electronic Retail Payment",
-        "D": "Search Engine Results Page",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "SERP is the Search Engine Results Page, where rankings improved by SEO appear.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S50-Q09",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Queue",
-      "concept": "Queue removal order for A, B, C, D",
-      "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "The elements A, B, C and D are inserted into a queue in that order and then deleted one at a time. In what order are they removed?",
-      "options": {
-        "A": "BADC",
-        "B": "ADCB",
-        "C": "ABCD",
-        "D": "DCBA",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "A queue is FIFO, so elements leave in the order they entered: ABCD. DCBA would be the stack (LIFO) order.",
-      "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Careless Error",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S50-Q10",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Process Models",
-      "concept": "V-model emphasises testing",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Which software process model is particularly known for its emphasis on testing, pairing each development stage with a corresponding test activity?",
-      "options": {
-        "A": "RAD model",
-        "B": "Spiral model",
-        "C": "V-model",
-        "D": "Build and Fix model",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "The V-model emphasises testing; it is the model highlighted in the syllabus for this characteristic.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S50-Q11",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Virtualization",
-      "concept": "Resource pooling called virtualization",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Sharing and pooling of resources in cloud computing, which forms its backbone, is called:",
-      "options": {
-        "A": "Prototyping",
-        "B": "Thin clienting",
-        "C": "Data mining",
-        "D": "Virtualization",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Virtualization creates virtual versions of servers, storage, networks and operating systems and is the backbone of cloud computing.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "C": "Conceptual"
       }
     },
     {
       "id": "S50-Q12",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "The assert Statement",
-      "concept": "assert with false expression stops execution",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Linux Commands",
+      "concept": "ps command",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "What happens when the following code runs?\ndef check(n):\n    assert n >= 0, 'Negative'\n    print('OK')\ncheck(-5)",
+      "sourceRef": "TRE 3.0 level: Linux Commands",
+      "question": "Which Linux command displays the currently running processes?",
       "options": {
-        "A": "It prints 'Negative' and then 'OK'",
-        "B": "AssertionError is raised with the message 'Negative' and 'OK' is not printed",
-        "C": "ValueError is raised because -5 is negative",
-        "D": "It prints 'OK' and then raises AssertionError",
+        "A": "df",
+        "B": "ps",
+        "C": "ls",
+        "D": "wc",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "When the asserted expression is False, AssertionError is raised with the given message, and the statements after it in the block are not executed.",
+      "explanation": "ps shows process status. ls lists files and df shows free disk space.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S50-Q13",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Kruskal's Algorithm",
-      "concept": "Kruskal starts with least weighted edge",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Key Exchange",
+      "concept": "Diffie-Hellman one-time session key",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "Which statement correctly describes how Kruskal's algorithm begins?",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "Which technique provides a one-time session key for two communicating parties?",
       "options": {
-        "A": "It starts with the least weighted edge in the whole graph",
-        "B": "It starts from the heaviest edge and removes edges",
-        "C": "It starts from an arbitrary vertex and grows from it",
-        "D": "It starts from the vertex with the highest degree",
+        "A": "Rivest-Shamir-Adleman",
+        "B": "Diffie-Hellman",
+        "C": "Data Encryption Standard",
+        "D": "Advanced Encryption Standard",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Kruskal chooses the minimum weight edge from all edges, starting with the least weighted edge. Starting from any vertex is Prim's approach.",
+      "explanation": "Diffie-Hellman exchanges keys securely and provides a one-time session key for two parties. RSA is a public-key algorithm, while DES and AES are encryption standards.",
       "distractorMistakeType": {
-        "B": "Conceptual",
+        "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S50-Q14",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Software Engineering",
-      "subtopic": "Software Maintenance",
-      "concept": "Maintenance gives long life to the system",
+      "topic": "Operating Systems",
+      "subtopic": "OS Basics",
+      "concept": "booting",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Which SDLC phase is credited with giving a long life to a newly developed system through enhancements, upgrades and bug fixes?",
+      "sourceRef": "TRE 3.0 level: OS Basics",
+      "question": "The process of loading the operating system into main memory at start-up is called:",
       "options": {
-        "A": "Design",
-        "B": "Maintenance",
-        "C": "Feasibility study",
-        "D": "Coding",
+        "A": "Buffering",
+        "B": "Swapping",
+        "C": "Spooling",
+        "D": "Booting",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "Maintenance (with evaluation) is where enhancements, upgrades and bug fixes are done, giving the system a long life.",
+      "explanation": "Booting loads the operating system from storage into RAM when the computer starts.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Conceptual",
-        "D": "Conceptual"
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact"
       }
     },
     {
       "id": "S50-Q15",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Machine Learning Types",
-      "concept": "Objective of supervised learning",
+      "difficulty": "Hard",
+      "topic": "Theory of Computation",
+      "subtopic": "Pumping Lemma",
+      "concept": "Pumping lemma proves languages are not regular or not context-free",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "What is the main objective of supervised machine learning?",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "What is the pumping lemma mainly used for in automata theory?",
       "options": {
-        "A": "To learn only through hit-and-trial feedback",
-        "B": "To map an input variable (x) to an output variable (y)",
-        "C": "To store facts and rules in a knowledge base",
-        "D": "To discover hidden groupings without any supervision",
+        "A": "Minimizing the number of states in a DFA",
+        "B": "Converting an NFA into an equivalent DFA",
+        "C": "Proving that certain languages are not regular or not context-free",
+        "D": "Deciding whether a Turing machine halts on an input",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "Supervised learning trains on known data to map input x to output y. Hidden groupings is unsupervised and hit-and-trial feedback is reinforcement learning.",
+      "explanation": "The pumping lemma exists for regular and context-free languages and is used to prove that certain languages are not regular or not context-free. DFA state minimization uses the Myhill-Nerode theorem, and the halting problem is undecidable.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Conceptual",
+        "B": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
@@ -411,107 +411,107 @@
       "id": "S50-Q16",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Attribute Types",
-      "concept": "Key attribute shown as underlined text",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Cloud Computing History",
+      "concept": "Licklider introduced cloud concepts in the 1960s",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "How is a key attribute, which represents the primary key, shown in an ER diagram?",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "Who introduced the concepts of cloud computing in the 1960s?",
       "options": {
-        "A": "As a diamond",
-        "B": "As a dashed oval",
-        "C": "As a double ellipse",
-        "D": "As underlined text in an oval",
+        "A": "Kevin Ashton",
+        "B": "Joseph Carl Robnett Licklider",
+        "C": "Tim Berners-Lee",
+        "D": "Alan Turing",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "A key attribute is shown with its name underlined; a dashed oval is a derived attribute and a double ellipse is multivalued.",
+      "explanation": "Joseph Carl Robnett (J.C.R.) Licklider introduced cloud concepts in the 1960s. Cloud computing means storing and accessing data and programs over the Internet.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S50-Q17",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Schedulers",
-      "concept": "Long-term scheduler loads processes for multiprogramming",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Problem Solving",
+      "concept": "Pseudocode not directly executable",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which scheduler brings processes from the hard disk into RAM to support multiprogramming?",
+      "sourceRef": "01_PDF_01_TO_05.md",
+      "question": "Which statement about pseudocode is correct?",
       "options": {
-        "A": "Long-term scheduler",
-        "B": "Medium-term scheduler",
-        "C": "Short-term scheduler",
-        "D": "Dispatcher",
+        "A": "It is a non-formal language for human reading and cannot be executed directly by a computer",
+        "B": "It represents steps using standard shapes connected by arrows",
+        "C": "It must follow the exact syntax of a programming language",
+        "D": "It is translated directly into machine code by the compiler",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "The long-term scheduler admits processes from disk into RAM. The medium-term scheduler swaps processes in and out, and the short-term scheduler selects a ready process for the CPU.",
+      "explanation": "Pseudocode is an informal description for humans and cannot be run directly. Shapes and arrows describe a flowchart.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S50-Q18",
       "type": "single",
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Binary Search Tree",
-      "concept": "BST placement of inserted keys",
+      "subtopic": "Queues",
+      "concept": "printer spooling not queue",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Keys 50, 30, 70, 20, 40 are inserted in that order into an empty binary search tree (left value less than parent, right value greater). What is the right child of 30?",
+      "sourceRef": "TRE 3.0 level: Queues",
+      "question": "Which of the following is NOT an application of a queue?",
       "options": {
-        "A": "40",
-        "B": "50",
-        "C": "20",
-        "D": "70",
+        "A": "Printer spooling",
+        "B": "CPU scheduling",
+        "C": "Recursion",
+        "D": "Keyboard buffer",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "50 is the root, 30 goes left, 70 right; 20 < 30 goes left of 30, and 40 (less than 50, greater than 30) becomes the right child of 30.",
+      "explanation": "Recursion uses a stack. The other three serve requests in arrival order.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Conceptual",
+        "B": "Memory/Fact",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S50-Q19",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "ASCII",
-      "concept": "Two types of ASCII",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "ERP",
+      "concept": "ERP integrates and automates core business processes",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "The two types of ASCII are:",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "Software used by a company to manage key parts of its business by integrating and automating core business processes is called:",
       "options": {
-        "A": "ASCII-4 and ASCII-16",
-        "B": "ASCII-4 and ASCII-8",
-        "C": "ASCII-7 and ASCII-8",
-        "D": "ASCII-8 and ASCII-16",
+        "A": "ERP",
+        "B": "EDI",
+        "C": "ECS",
+        "D": "MICR",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "ASCII-7 represents 128 characters and ASCII-8 represents 256 characters.",
+      "explanation": "ERP (Enterprise Resource Planning) software integrates and automates core business processes of a company.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact",
         "D": "Memory/Fact"
       }
     },
@@ -519,25 +519,25 @@
       "id": "S50-Q20",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Opening a File using with",
-      "concept": "with clause closes file automatically",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Analog and Digital Systems",
+      "concept": "ADC purpose",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "What is the main advantage of opening a file using with open('f.txt', 'r') as f:?",
+      "sourceRef": "TRE 3.0 level: Analog and Digital Systems",
+      "question": "Which circuit converts a continuous voltage into binary form?",
       "options": {
-        "A": "The file cannot be read inside the block",
-        "B": "The file is closed automatically when the block ends",
-        "C": "The file contents are pickled automatically",
-        "D": "The file is opened in binary mode automatically",
+        "A": "DAC",
+        "B": "ADC",
+        "C": "Rectifier",
+        "D": "Amplifier",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "With the with clause, the file is closed automatically when control leaves the block, so close() does not have to be called.",
+      "explanation": "ADC is an analog-to-digital converter. A DAC does the reverse.",
       "distractorMistakeType": {
-        "A": "Conceptual",
+        "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
@@ -545,136 +545,136 @@
     {
       "id": "S50-Q21",
       "type": "single",
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Cache Mapping",
-      "concept": "Direct mapping fixed cache location",
+      "subtopic": "Cache Memory",
+      "concept": "Cache miss",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "In which cache mapping technique is data picked from RAM placed at a fixed place in the cache?",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "When the data or word requested by the CPU is not found in cache memory, the event is called a:",
       "options": {
-        "A": "Set-associative mapping",
-        "B": "Associative mapping",
-        "C": "Direct mapping",
-        "D": "Demand paging",
+        "A": "Hit",
+        "B": "Swap",
+        "C": "Fault",
+        "D": "Miss",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Direct mapping places each block at a fixed cache position; associative mapping can place it anywhere.",
+      "explanation": "Finding data in cache is a hit; not finding it is a miss.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S50-Q22",
-      "type": "multiple",
-      "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "Computability",
-      "concept": "Basic operations a Turing machine can perform",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "IP Addressing",
+      "concept": "Class A identification",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "Which of the following are listed as basic operations that a Turing machine can perform? Select all that apply.",
+      "sourceRef": "TRE 3.0 level: IP Addressing",
+      "question": "The IP address 10.5.6.7 belongs to which class?",
       "options": {
-        "A": "Accept palindromes",
-        "B": "Delete symbols",
-        "C": "Solve the halting problem",
-        "D": "Copy strings",
+        "A": "Class D",
+        "B": "Class A",
+        "C": "Class B",
+        "D": "Class C",
         "E": "Not Attempted"
       },
       "correct": [
-        "A",
-        "B",
-        "D"
+        "B"
       ],
-      "explanation": "Turing machines can copy strings, delete symbols and accept palindromes, but the halting problem is unsolvable by any TM.",
+      "explanation": "The first octet 10 lies in the Class A range of 1 to 126.",
       "distractorMistakeType": {
-        "C": "Conceptual"
+        "A": "Careless Error",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S50-Q23",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "C++ Features",
-      "concept": "Automatic garbage collection not supported in C++",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stack Operations",
+      "concept": "Value returned by last pop in a push/pop sequence",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "Which of the following is NOT supported in C++?",
+      "sourceRef": "03_PDF_11_TO_15.md",
+      "question": "Starting with an empty stack, the operations PUSH(5), PUSH(9), POP(), PUSH(2), PUSH(7), POP(), POP() are performed. What value is returned by the last POP()?",
       "options": {
-        "A": "Smart pointers",
-        "B": "Virtual destructors",
-        "C": "Multiple inheritance",
-        "D": "Automatic garbage collection",
+        "A": "9",
+        "B": "7",
+        "C": "5",
+        "D": "2",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "C++ supports multiple inheritance, smart pointers and virtual destructors, but it has no automatic garbage collection; memory from new must be released with delete.",
+      "explanation": "After PUSH 5, 9 and POP (9), the stack is [5]. PUSH 2, 7 gives [5, 2, 7]; POP returns 7 and the final POP returns 2.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
+        "A": "Careless Error",
+        "B": "Question Misread",
+        "C": "Conceptual"
       }
     },
     {
       "id": "S50-Q24",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Antivirus Detection Methods",
-      "concept": "Real-time protection monitors active memory",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Adders and Subtractors",
+      "concept": "ripple adder drawback",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "Which antivirus method monitors the behaviour of an application while it is running in active memory?",
+      "sourceRef": "TRE 3.0 level: Adders and Subtractors",
+      "question": "What is the main drawback of a ripple carry adder?",
       "options": {
-        "A": "Signature-based detection",
-        "B": "Data mining techniques",
-        "C": "Real-time protection",
-        "D": "Sandbox detection",
+        "A": "Inability to add odd numbers",
+        "B": "Carry propagation delay",
+        "C": "Need for memory elements",
+        "D": "Large number of clock inputs",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Real-time protection monitors suspicious activity while an application is running in active memory; sandbox detection runs files in a virtual environment instead.",
+      "explanation": "Each stage waits for the carry of the previous stage, so the delay grows with the number of bits.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S50-Q25",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "IEEE Standards",
-      "concept": "Correct IEEE standard pairing",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Indexing",
+      "concept": "B+ tree leaf records",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which IEEE standard and technology pair is correctly matched?",
+      "sourceRef": "TRE 3.0 level: Indexing",
+      "question": "In a B+ tree index, pointers to the data records are stored in the:",
       "options": {
-        "A": "IEEE 802.15.1 - Bluetooth",
-        "B": "IEEE 802.11 - Ethernet",
-        "C": "IEEE 802.6 - PAN",
-        "D": "IEEE 802.3 - WLAN",
+        "A": "Internal nodes only",
+        "B": "Root and internal nodes",
+        "C": "Leaf nodes only",
+        "D": "Root node only",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "802.15.1 is Bluetooth; 802.11 is WLAN, 802.3 Ethernet, 802.6 MAN and 802.15 PAN.",
+      "explanation": "A B+ tree keeps data pointers only at the leaves. Internal nodes just guide the search.",
       "distractorMistakeType": {
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     }
   ]

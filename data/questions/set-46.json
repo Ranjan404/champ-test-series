@@ -5,132 +5,132 @@
     {
       "id": "S46-Q01",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Customer Behaviour",
-      "concept": "Items customers are least comfortable buying online",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL Aggregate Functions",
+      "concept": "COUNT with WHERE on attendance data",
       "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "Customers are generally LEAST comfortable buying which of the following items online?",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "An ATTENDANCE table has 12 rows. On 2018-09-01, roll numbers 3 and 5 are marked 'A' and the rest 'P'; on 2018-09-02, roll numbers 3 and 4 are marked 'A' and the rest 'P'. What does SELECT COUNT(*) FROM ATTENDANCE WHERE AttendanceStatus = 'A'; return?",
       "options": {
-        "A": "Personal computers",
-        "B": "Digital items such as music",
-        "C": "Books and software",
-        "D": "Automobiles and furniture",
+        "A": "12",
+        "B": "3",
+        "C": "4",
+        "D": "8",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "Customers are most comfortable buying books, software, PCs and digital items online, and less comfortable with large physical items like automobiles and furniture.",
+      "explanation": "COUNT(*) counts the rows that satisfy WHERE: two absences on each date gives 4. Counting distinct roll numbers would wrongly give 3.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Question Misread",
-        "C": "Question Misread"
+        "A": "Conceptual",
+        "B": "Calculation",
+        "D": "Question Misread"
       }
     },
     {
       "id": "S46-Q02",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Linked List Complexity",
-      "concept": "Insertion time complexity in linked list",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Network Types",
+      "concept": "WAN characteristics",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "As per the linked list time complexity table, what is the average and worst case time complexity of insertion in a linked list?",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "Which network type covers countries, uses routers and requires a firewall, with the Internet as its largest example?",
       "options": {
-        "A": "O(1) and O(n)",
-        "B": "O(n) and O(n)",
-        "C": "O(log n) and O(n)",
-        "D": "O(1) and O(1)",
+        "A": "MAN",
+        "B": "LAN",
+        "C": "CAN",
+        "D": "WAN",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Insertion and deletion in a linked list are O(1) in both average and worst cases, while search is O(n).",
+      "explanation": "WAN is a telecommunication network spanning countries; the Internet is the largest WAN.",
       "distractorMistakeType": {
-        "A": "Conceptual",
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Conceptual"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S46-Q03",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AI Programming Languages",
-      "concept": "First AI programming language LISP",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Entity Types",
+      "concept": "Strong entity has its own primary key",
       "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "Which was the first AI programming language?",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "Which statement correctly describes a strong entity in the ER model?",
       "options": {
-        "A": "Prolog",
-        "B": "LISP",
-        "C": "FORTRAN",
-        "D": "Python",
+        "A": "It depends on another entity for identification",
+        "B": "It is not dependent on another entity and has a primary key",
+        "C": "It is drawn as a double rectangle",
+        "D": "It is always derived from other attributes",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "LISP, created by John McCarthy, was the first AI programming language. Prolog came later; Python is preferred today.",
+      "explanation": "A strong entity has its own primary key and does not depend on another entity; the double rectangle denotes a weak entity.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S46-Q04",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Turing Machine Formal Definition",
-      "concept": "Meaning of B in the TM 7-tuple",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Evolution of Computer",
+      "concept": "IBM first personal computer year",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "In the formal 7-tuple definition of a Turing machine, what does B denote?",
+      "sourceRef": "01_PDF_01_TO_05.md",
+      "question": "In which year did IBM introduce the first personal computer for home users?",
       "options": {
-        "A": "Blank symbol",
-        "B": "Transition function",
-        "C": "Initial state",
-        "D": "Set of final states",
+        "A": "1977",
+        "B": "1981",
+        "C": "1971",
+        "D": "1984",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "In the 7-tuple, B is the blank symbol, q0 the initial state, F the set of final states and delta the transition function.",
+      "explanation": "IBM introduced the first PC for home users in 1981. Apple's Macintosh came in 1984 and the Intel 4004 microprocessor in 1971.",
       "distractorMistakeType": {
-        "B": "Careless Error",
-        "C": "Careless Error",
-        "D": "Careless Error"
+        "A": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S46-Q05",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Wired Transmission Media",
-      "concept": "Coaxial cable vs twisted pair",
+      "difficulty": "Easy",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Artificial Intelligence",
+      "concept": "Knowledge base stores facts, assumptions and rules",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "Compared with twisted pair cable, coaxial cable:",
+      "sourceRef": "01_PDF_01_TO_05.md",
+      "question": "In an AI system, what is a knowledge base?",
       "options": {
-        "A": "Has more bandwidth and is better shielded",
-        "B": "Carries data as light through a glass core",
-        "C": "Consists of two insulated copper wires twisted together",
-        "D": "Is cheaper and more common in telephone lines",
+        "A": "A store of facts, assumptions and rules used for decision making",
+        "B": "A set of sensors that collect data from the environment",
+        "C": "A headset that displays a computer-generated 3D world",
+        "D": "A network of devices exchanging data over a LAN",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Coaxial cable has more bandwidth than twisted pair and is better shielded; the other options describe twisted pair or fiber.",
+      "explanation": "A knowledge base is a store of information consisting of facts, assumptions and rules that an AI system uses for decision making.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -140,267 +140,105 @@
     {
       "id": "S46-Q06",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Cyber Laws",
-      "concept": "IT Act notification and amendment years",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Cache Memory",
+      "concept": "CPU to cache word transfer",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "India's Information Technology (IT) Act was notified in ____ and amended in ____.",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "What is the unit of data transfer between the CPU and cache memory?",
       "options": {
-        "A": "1998; 2004",
-        "B": "2008; 2000",
-        "C": "2000; 2013",
-        "D": "2000; 2008",
+        "A": "Block transfer",
+        "B": "Word transfer",
+        "C": "Set transfer",
+        "D": "Associative transfer",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "The IT Act was notified in 2000 and amended in 2008.",
+      "explanation": "Transfer between CPU and cache is word transfer; block transfer happens between cache and main memory.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Careless Error",
-        "C": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S46-Q07",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "C++ History",
-      "concept": "C++ invention year and first release year",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Paging Address Calculation",
+      "concept": "Number of frames for 24-bit physical address and 2K frame",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "C++ was invented in ____ and its first version was released in ____.",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "A system has a 33-bit logical address, a 24-bit physical address and a page size of 2 KB. How many frames are in physical memory?",
       "options": {
-        "A": "1983, 1979",
-        "B": "1979, 1995",
-        "C": "1972, 1979",
-        "D": "1979, 1983",
+        "A": "4194304",
+        "B": "16384",
+        "C": "8192",
+        "D": "4096",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "Bjarne Stroustrup began C++ in 1979 and the first version was released in 1983. 1972 relates to C and 1995 to Java.",
+      "explanation": "A 2 KB page needs an 11-bit offset. Frame bits = 24 - 11 = 13, so frames = 2^13 = 8192. 4194304 (2^22) is the number of pages.",
       "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "B": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "S46-Q08",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Error Correction",
-      "concept": "Hamming codes used for correction",
+      "difficulty": "Easy",
+      "topic": "Software Engineering",
+      "subtopic": "Software Maintenance",
+      "concept": "Maintenance gives long life to the system",
       "source": "Generated",
       "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Which technique is used for error correction rather than only error detection?",
+      "question": "Which SDLC phase is credited with giving a long life to a newly developed system through enhancements, upgrades and bug fixes?",
       "options": {
-        "A": "Checksum",
-        "B": "Cyclic redundancy check",
-        "C": "Hamming code",
-        "D": "Single parity check",
+        "A": "Coding",
+        "B": "Feasibility study",
+        "C": "Maintenance",
+        "D": "Design",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Hamming codes, invented by Richard Hamming, can correct errors; parity, checksum and CRC are detection techniques.",
+      "explanation": "Maintenance (with evaluation) is where enhancements, upgrades and bug fixes are done, giving the system a long life.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S46-Q09",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Security Concepts",
-      "concept": "Encryption achieves confidentiality",
-      "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "A company must ensure that data intercepted on its network cannot be understood by outsiders. Which mechanism directly provides this confidentiality?",
-      "options": {
-        "A": "Compression of the data",
-        "B": "Authorization of users",
-        "C": "Routing over a faster network",
-        "D": "Encryption of the data",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Confidentiality is achieved using encryption, not networking or compression; authorization only controls access rights, not readability of intercepted data.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "S46-Q10",
-      "type": "single",
       "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing Types",
-      "concept": "Beta testing performed by group of customers",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Testing in which a version of the software is given to a group of customers to use in their own real environment before market release is:",
-      "options": {
-        "A": "Unit testing",
-        "B": "Beta testing",
-        "C": "Integration testing",
-        "D": "Alpha testing",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Beta testing is carried out by a group of customers at the client end in a real environment before release; alpha testing happens at the developer's end.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S46-Q11",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Computer Organization",
-      "concept": "Four parts of computer organization",
-      "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Which of the following is NOT one of the four main parts of computer organization?",
-      "options": {
-        "A": "Compiler",
-        "B": "Input devices",
-        "C": "Memory",
-        "D": "CPU",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The four main parts are CPU, memory, input devices and output devices. A compiler is software.",
-      "distractorMistakeType": {
-        "B": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
-      }
-    },
-    {
-      "id": "S46-Q12",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "MySQL Data Types",
-      "concept": "VARCHAR length range 0 to 65535",
-      "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "In MySQL, what is the permitted range of the length n in the data type VARCHAR(n)?",
-      "options": {
-        "A": "0 to 32767",
-        "B": "0 to 65535",
-        "C": "0 to 255",
-        "D": "1 to 4000",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "VARCHAR(n) is a variable-length type with n from 0 to 65535; the 0 to 255 range belongs to CHAR(n).",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S46-Q13",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "CPU Scheduling",
-      "concept": "SRTF is the preemptive form of SJF",
-      "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "Which CPU scheduling algorithm is the preemptive version of Shortest Job First?",
-      "options": {
-        "A": "Non-preemptive Priority",
-        "B": "First-Come, First-Served",
-        "C": "Shortest Remaining Time First",
-        "D": "Round Robin",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "SRTF preempts the running job when a new job with a shorter remaining time arrives; SJF itself is non-preemptive.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S46-Q14",
-      "type": "single",
-      "difficulty": "Easy",
       "topic": "Computer Networks",
-      "subtopic": "Types of Networks",
-      "concept": "USB phone-to-laptop link as PAN",
+      "subtopic": "Topologies",
+      "concept": "Bus terminators",
       "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "Connecting a mobile phone to a laptop with a USB cable to transfer photos forms which type of network?",
+      "sourceRef": "TRE 3.0 level: Topologies",
+      "question": "Terminators are needed at both ends of the cable in which topology?",
       "options": {
-        "A": "LAN",
-        "B": "PAN",
-        "C": "MAN",
-        "D": "CAN",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "A PAN connects a few personal devices within about 10 m and may be wired (USB) or wireless.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S46-Q15",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Pickle Module",
-      "concept": "Unpickling is deserialization",
-      "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "The process of converting a byte stream back into a Python object is called:",
-      "options": {
-        "A": "Deserialization (unpickling)",
-        "B": "Encoding",
-        "C": "Pickling",
-        "D": "Serialization",
+        "A": "Bus",
+        "B": "Mesh",
+        "C": "Star",
+        "D": "Ring",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Pickling (serialization) turns an object into a byte stream, and unpickling (deserialization) turns the byte stream back into an object.",
+      "explanation": "Terminators absorb the signal at the ends of the bus cable so that it does not reflect back.",
       "distractorMistakeType": {
         "B": "Conceptual",
         "C": "Confusion Between Concepts",
@@ -408,53 +246,350 @@
       }
     },
     {
-      "id": "S46-Q16",
+      "id": "S46-Q10",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "HTML Page Structure",
-      "concept": "Elements not allowed in the head section",
-      "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "Which of the following does NOT belong in the head section of an HTML document?",
-      "options": {
-        "A": "Script declarations",
-        "B": "Meta tags",
-        "C": "A table",
-        "D": "The title tag",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "The head holds title, meta and script declarations; tables are visible content and belong in the body.",
-      "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Question Misread",
-        "D": "Question Misread"
-      }
-    },
-    {
-      "id": "S46-Q17",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL History",
-      "concept": "SQL Server owned by Microsoft",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "NFA",
+      "concept": "NFA construction and space compared to DFA",
       "source": "Generated",
       "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "SQL Server is owned and developed by which company?",
+      "question": "Compared with a DFA, an NFA is described as:",
       "options": {
-        "A": "Google",
-        "B": "Oracle Corporation",
-        "C": "IBM",
-        "D": "Microsoft Corporation",
+        "A": "Easier to construct but requiring more space",
+        "B": "Harder to construct and requiring more space",
+        "C": "Harder to construct but requiring less space",
+        "D": "Easier to construct and requiring less space",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "SQL Server is a Microsoft product; Oracle was the first to commercially distribute SQL.",
+      "explanation": "NFA requires less space and is easier to construct; DFA requires more space and is more difficult to construct.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Confusion Between Concepts",
+        "C": "Careless Error"
+      }
+    },
+    {
+      "id": "S46-Q11",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Primitive Data Structures",
+      "concept": "Pointer stores memory address",
+      "source": "Generated",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "Which primitive data structure holds the memory address of another variable?",
+      "options": {
+        "A": "Boolean",
+        "B": "Pointer",
+        "C": "Double",
+        "D": "Character",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A pointer contains the memory address of data and is used with arrays and strings for efficient access.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S46-Q12",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Registers and Counters",
+      "concept": "right shift effect",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Registers and Counters",
+      "question": "Shifting an unsigned binary number one place to the right:",
+      "options": {
+        "A": "Divides it by 2",
+        "B": "Multiplies it by 2",
+        "C": "Complements it",
+        "D": "Subtracts 2 from it",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Each bit moves to half its earlier weight, so the number is divided by 2 and the remainder is lost.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S46-Q13",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Minimum Spanning Tree",
+      "concept": "not mst algorithm",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Minimum Spanning Tree",
+      "question": "Which of the following does NOT find a minimum spanning tree?",
+      "options": {
+        "A": "Kruskal's algorithm",
+        "B": "Dijkstra's algorithm",
+        "C": "Prim's algorithm",
+        "D": "Boruvka's algorithm",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Dijkstra's algorithm finds shortest paths from a source vertex.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S46-Q14",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Polymorphism in Java",
+      "concept": "Overloading vs overriding binding",
+      "source": "Generated",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "Which statement correctly distinguishes method overloading from method overriding in Java?",
+      "options": {
+        "A": "Overloading spans parent and child; overriding stays in one class",
+        "B": "Both are resolved only at runtime through dynamic binding",
+        "C": "Overloading needs the same signature; overriding needs a new one",
+        "D": "Overloading is resolved at compile time; overriding at runtime",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Overloading uses the same name with different signatures within a class and static binding at compile time. Overriding uses the same signature between parent and child classes with dynamic binding at runtime.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S46-Q15",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Parity and Error Codes",
+      "concept": "hamming parity bits",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Parity and Error Codes",
+      "question": "How many parity bits are needed in a Hamming code for 4 data bits?",
+      "options": {
+        "A": "3",
+        "B": "2",
+        "C": "4",
+        "D": "1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The rule 2^p >= m + p + 1 with m = 4 gives p = 3, since 8 >= 8.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "S46-Q16",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Scheduling",
+      "concept": "response time",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Scheduling",
+      "question": "The time from submission of a request until the first response is produced is called:",
+      "options": {
+        "A": "Burst time",
+        "B": "Turnaround time",
+        "C": "Response time",
+        "D": "Waiting time",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Response time ends at the first response, whereas turnaround time ends at completion.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S46-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Programmable Logic Devices",
+      "concept": "ROM capacity",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Programmable Logic Devices",
+      "question": "A ROM with 10 address lines and 8 data lines stores how many bytes?",
+      "options": {
+        "A": "512",
+        "B": "1024",
+        "C": "80",
+        "D": "8192",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "2^10 = 1024 locations of 8 bits each. The value 8192 is the number of bits.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S46-Q18",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Postfix Evaluation",
+      "concept": "Evaluating 5 1 2 + 4 * + 3 -",
+      "source": "Generated",
+      "sourceRef": "03_PDF_11_TO_15.md",
+      "question": "Using a stack, what is the value of the postfix expression 5 1 2 + 4 * + 3 - ?",
+      "options": {
+        "A": "14",
+        "B": "18",
+        "C": "-14",
+        "D": "12",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "1 2 + = 3; 3 4 * = 12; 5 12 + = 17; 17 3 - = 14. Reversing the operand order for '-' would wrongly give -14.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Careless Error",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "S46-Q19",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "single input gate",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Logic Gates",
+      "question": "Which of the following gates has only one input?",
+      "options": {
+        "A": "AND",
+        "B": "NOR",
+        "C": "NOT",
+        "D": "XOR",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The NOT gate or inverter takes one input and complements it.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S46-Q20",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Infix to Prefix Conversion",
+      "concept": "Prefix of (A - B) * (C + D)",
+      "source": "Generated",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "What is the prefix form of (A - B) * (C + D) ?",
+      "options": {
+        "A": "* A - B + C D",
+        "B": "- A B + C D *",
+        "C": "* - A B + C D",
+        "D": "A B - C D + *",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Each bracket converts to - A B and + C D, and the * is placed before both: * - A B + C D. A B - C D + * is the postfix form.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S46-Q21",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Semaphores",
+      "concept": "Binary semaphore as mutex lock initialized to 1",
+      "source": "Generated",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "A binary semaphore (mutex lock) is initialized to which value to allow only one process into its critical section?",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "-1",
+        "D": "2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A binary semaphore takes values 0 and 1 and is initialized to 1, so the first wait succeeds and later ones block until a signal.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S46-Q22",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Pointers",
+      "concept": "Dangling pointer",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Pointers",
+      "question": "A pointer that still points to memory that has been freed is called a:",
+      "options": {
+        "A": "Smart pointer",
+        "B": "Void pointer",
+        "C": "Null pointer",
+        "D": "Dangling pointer",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "After delete or free, the pointer keeps the old address, so it becomes dangling.",
       "distractorMistakeType": {
         "A": "Memory/Fact",
         "B": "Confusion Between Concepts",
@@ -462,219 +597,84 @@
       }
     },
     {
-      "id": "S46-Q18",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "Closure Properties",
-      "concept": "Intersection of two regular languages",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "L1 and L2 are both regular languages. Using the closure properties of regular languages, L1 intersection L2 is:",
-      "options": {
-        "A": "Always a regular language",
-        "B": "Possibly outside every Chomsky class",
-        "C": "Only recursively enumerable",
-        "D": "Always context-free but never regular",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Intersection is listed among the operations under which regular languages are closed, so the result stays regular.",
-      "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Conceptual",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S46-Q19",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Big Data",
-      "concept": "Reason value discovery matters in big data",
-      "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "Why is discovering 'Value' considered especially important when dealing with Big Data?",
-      "options": {
-        "A": "Because big data is always fully structured",
-        "B": "Because processing big data requires investment of resources",
-        "C": "Because traditional DBMS tools easily process it",
-        "D": "Because big data is generated at a slow, steady rate",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Big data may contain hidden patterns of business value, and value discovery matters because processing it requires investing resources. The other statements contradict the nature of big data.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Conceptual",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S46-Q20",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "OOPS Concepts",
-      "concept": "Platform independence is not an OOP concept",
-      "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "Which of the following does NOT come under the concepts of OOP?",
-      "options": {
-        "A": "Data binding",
-        "B": "Message passing",
-        "C": "Platform independence",
-        "D": "Data hiding",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Data hiding, message passing and data binding are OOP concepts. Platform independence is a property of a language's execution model (such as Java's JVM), not an OOP concept.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S46-Q21",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Adders",
-      "concept": "Gate count in full adder from half adders",
-      "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "A full adder is built from 2 half adders and 1 OR gate, where each half adder uses one XOR gate and one AND gate. How many XOR and AND gates does the full adder contain in total?",
-      "options": {
-        "A": "1 XOR and 2 AND",
-        "B": "2 XOR and 1 AND",
-        "C": "2 XOR and 2 AND",
-        "D": "3 XOR and 2 AND",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Each of the two half adders contributes one XOR and one AND, giving 2 XOR and 2 AND gates, plus the single OR gate for the carry.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Calculation",
-        "D": "Careless Error"
-      }
-    },
-    {
-      "id": "S46-Q22",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "Process State Transitions",
-      "concept": "Valid state sequence for a process that performs I/O",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "A new process is created, runs, issues one I/O request, resumes after the I/O and then finishes. Which sequence of states is valid?",
-      "options": {
-        "A": "New, Running, Wait, Ready, Running, Terminated",
-        "B": "New, Ready, Running, Wait, Ready, Running, Terminated",
-        "C": "New, Ready, Running, Wait, Running, Terminated",
-        "D": "New, Ready, Running, Ready, Wait, Running, Terminated",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "A process is admitted to Ready, dispatched to Running, moves to Wait on I/O, returns to Ready on completion (never directly to Running), is dispatched again and then exits.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Conceptual",
-        "D": "Careless Error"
-      }
-    },
-    {
       "id": "S46-Q23",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "String Slicing",
-      "concept": "Reversed string then sliced",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "HTML Document Basics",
+      "concept": "HTML documents saved as ASCII text",
       "source": "Generated",
-      "sourceRef": "02_PDF_06_TO_10.md",
-      "question": "Given str1 = 'Hello World!', what does str1[::-1][:5] return?",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "If a web page is written in a word processor, in which form should the HTML document be saved?",
       "options": {
-        "A": "'!dlro'",
-        "B": "'dlroW'",
-        "C": "'Hello'",
-        "D": "'olleH'",
+        "A": "Compressed ZIP archive",
+        "B": "Binary executable",
+        "C": "Rich Text Format",
+        "D": "ASCII text",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "str1[::-1] gives '!dlroW olleH', and taking its first five characters gives '!dlro'.",
+      "explanation": "HTML documents are saved as plain ASCII text so the browser can read the markup.",
       "distractorMistakeType": {
-        "B": "Careless Error",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S46-Q24",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Bubble Sort",
-      "concept": "Bubble sort passes for 10 elements",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Steganography",
+      "concept": "Hiding data inside an image",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "According to the bubble sort rule, how many passes are made to sort a list of 10 elements?",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "The technique of hiding information inside an image is called:",
       "options": {
-        "A": "9",
-        "B": "5",
-        "C": "11",
-        "D": "10",
+        "A": "Cryptanalysis",
+        "B": "Steganography",
+        "C": "Encryption",
+        "D": "Authentication",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Bubble sort makes n-1 passes for n elements, so 10 elements need 9 passes.",
+      "explanation": "Steganography hides information inside an image; the data is embedded rather than transformed into an obscure format as in encryption.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Calculation",
-        "D": "Careless Error"
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S46-Q25",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "CPU Scheduling",
-      "concept": "Preemptive scheduling suits real-time OS",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Linked List Types",
+      "concept": "Null pointers in a doubly linked list",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "Which type of scheduling scheme is considered most suitable for a real-time operating system?",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "How many null pointers does a doubly linked list contain?",
       "options": {
-        "A": "Batch-oriented scheduling",
-        "B": "First-come, first-served scheduling",
-        "C": "Preemptive scheduling",
-        "D": "Non-preemptive scheduling",
+        "A": "1",
+        "B": "0",
+        "C": "3",
+        "D": "2",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "A real-time OS must respond immediately to urgent tasks, so a running process must be interruptible; hence a preemptive scheme is most suitable.",
+      "explanation": "A doubly linked list has two null pointers. A singly linked list has one, and a circular linked list has zero.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "C": "Calculation"
       }
     }
   ]

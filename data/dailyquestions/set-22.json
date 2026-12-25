@@ -5,132 +5,24 @@
     {
       "id": "D22-Q01",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Functions",
-      "concept": "Scalar vs aggregate statement",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p22",
-      "question": "Which statement is correct?",
-      "options": {
-        "A": "Scalar functions such as FORMAT() return a value for each input value",
-        "B": "LAST() is a scalar function that formats text",
-        "C": "FORMAT() is an aggregate function",
-        "D": "LCASE() returns the largest value in a column",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Scalar functions (UCASE, LCASE, MID, LEN, ROUND, NOW, FORMAT) operate on a single value; FORMAT controls how a field is displayed.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D22-Q02",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Expression Notation",
-      "concept": "Postfix evaluation",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p32",
-      "question": "What is the value of the postfix expression 2 3 4 * + ?",
-      "options": {
-        "A": "14",
-        "B": "20",
-        "C": "9",
-        "D": "24",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Scan left to right: push 2, 3, 4; * gives 3*4 = 12; + gives 2+12 = 14.",
-      "distractorMistakeType": {
-        "B": "Calculation",
-        "C": "Calculation",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "D22-Q03",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Minterm and Maxterm",
-      "concept": "POS to maxterm list",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p8",
-      "question": "Express F = (A+B+C)(A+B+C')(A+B'+C')(A'+B+C) as a product of maxterms.",
-      "options": {
-        "A": "ΠM(1, 2, 3, 4)",
-        "B": "ΠM(0, 1, 3, 4)",
-        "C": "ΠM(7, 6, 4, 3)",
-        "D": "ΠM(0, 1, 2, 4)",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "With unprimed = 0 and primed = 1: 000 = 0, 001 = 1, 011 = 3, 100 = 4, so F = ΠM(0,1,3,4).",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "C": "Confusion Between Concepts",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "D22-Q04",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Network Topology",
-      "concept": "Topology definition",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p13",
-      "question": "Network topology refers to the:",
-      "options": {
-        "A": "Protocol used for email",
-        "B": "Speed of data transmission",
-        "C": "Physical or logical layout of a network",
-        "D": "Type of operating system used",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Topology is the physical or logical layout describing how computers are connected and how data flows between them.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D22-Q05",
-      "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Normalization",
-      "concept": "Purpose of normalization",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Constructors and destructors",
+      "concept": "explicit constructor",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q122",
-      "question": "By normalizing relations, one minimizes:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The keyword explicit is written before a single-argument constructor in C++ in order to:",
       "options": {
-        "A": "Redundancy",
-        "B": "Database",
-        "C": "Data",
-        "D": "Fields",
+        "A": "stop its use in implicit type conversion",
+        "B": "force it to run before all other constructors",
+        "C": "allow it to be called without an object",
+        "D": "make it callable only by derived classes",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Normalization decomposes relations to reduce data redundancy and the update anomalies it causes.",
+      "explanation": "Without explicit, a statement such as Dist d = 5; silently converts 5 into a Dist object. explicit blocks such implicit conversions.",
       "distractorMistakeType": {
         "B": "Conceptual",
         "C": "Conceptual",
@@ -138,53 +30,350 @@
       }
     },
     {
+      "id": "D22-Q02",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "AI Search and Heuristics",
+      "concept": "A* node selection",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The frontier of an A* search has these nodes:\nP: g = 4, h = 5\nQ: g = 6, h = 2\nR: g = 3, h = 7\nS: g = 9, h = 1\nWhich node is expanded next?",
+      "options": {
+        "A": "P",
+        "B": "Q",
+        "C": "R",
+        "D": "S",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A* picks the lowest f = g + h: P = 9, Q = 8, R = 10, S = 10. S would be chosen by greedy search (lowest h) and R by uniform cost search (lowest g).",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D22-Q03",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "IPv4 Datagram",
+      "concept": "Fragment offset value",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A datagram is fragmented so that each fragment carries 1480 bytes of data. What value is stored in the fragment offset field of the second fragment?",
+      "options": {
+        "A": "1481",
+        "B": "185",
+        "C": "1480",
+        "D": "370",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The offset is counted in units of 8 bytes: 1480 / 8 = 185. The value 370 is for the third fragment.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "C": "Conceptual",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D22-Q04",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Views",
+      "concept": "non-updatable view",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which view on EMP(EmpID, Name, Dept, Sal) can NOT normally be used to update the base table?",
+      "options": {
+        "A": "A view with EmpID and Sal for rows where Sal > 500",
+        "B": "A view with EmpID and Name of all the employees",
+        "C": "A view with Dept and AVG(Sal) using GROUP BY Dept",
+        "D": "A view with all columns for rows where Dept = 'IT'",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A row of a grouped view comes from many base rows, so a change in AVG(Sal) cannot be passed to particular rows. Simple single-table views are updatable.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D22-Q05",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graphs",
+      "concept": "Edges in a disconnected graph",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the maximum number of edges in a simple undirected graph with 10 vertices that is NOT connected?",
+      "options": {
+        "A": "36",
+        "B": "9",
+        "C": "45",
+        "D": "44",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The most edges are obtained by leaving one vertex isolated and making the other 9 a complete graph, which gives 9 x 8 / 2 = 36.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Question Misread",
+        "D": "Conceptual"
+      }
+    },
+    {
       "id": "D22-Q06",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Hard",
       "topic": "C, C++, Java & OOP",
-      "subtopic": "C++ Basics",
-      "concept": "GCC full form",
+      "subtopic": "Java strings",
+      "concept": "string concatenation order",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p25",
-      "question": "GCC stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is printed by the Java statement System.out.println(2 + 3 + \"5\" + 2 + 3); ?",
       "options": {
-        "A": "GNU Code Converter",
-        "B": "Global Compiler Core",
-        "C": "General C Compiler",
-        "D": "GNU Compiler Collection",
+        "A": "15",
+        "B": "2355",
+        "C": "555",
+        "D": "5523",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "GCC is the GNU Compiler Collection, which compiles C, C++ and other languages.",
+      "explanation": "Evaluation goes from left to right: 2 + 3 = 5 is integer addition, but after the string \"5\" is met every + joins text, giving \"5523\".",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Calculation",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D22-Q07",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Stack",
-      "concept": "LIFO",
+      "topic": "Computer Networks",
+      "subtopic": "Flow Control and Sliding Window",
+      "concept": "Receiver window sizes",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q207",
-      "question": "What is the primary principle of operation of a stack data structure?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about ARQ protocols.\n1. In Go-Back-N, the receiver window size is 1.\n2. In Selective Repeat, the receiver discards every out-of-order frame.\nWhich is/are correct?",
       "options": {
-        "A": "Random access by index",
-        "B": "Priority-based removal",
-        "C": "LIFO (Last In, First Out)",
-        "D": "FIFO (First In, First Out)",
+        "A": "Neither 1 nor 2",
+        "B": "2 only",
+        "C": "Both 1 and 2",
+        "D": "1 only",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A Go-Back-N receiver accepts only the next expected frame. A Selective Repeat receiver buffers out-of-order frames that fall inside its window.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D22-Q08",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Hashing and Digital Signatures",
+      "concept": "Salting passwords",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Why is a random salt added to each password before its hash is stored?",
+      "options": {
+        "A": "So that equal passwords get different hash values",
+        "B": "So that users can choose very short passwords",
+        "C": "So that the password can be recovered from its hash",
+        "D": "So that the hash value becomes shorter to store",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "With a unique salt, two users with the same password have different hashes, which makes precomputed (rainbow) tables useless. The hash still cannot be reversed.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D22-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory and Storage",
+      "concept": "SRAM cell",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A typical SRAM cell stores one bit using",
+      "options": {
+        "A": "a floating gate transistor",
+        "B": "a latch built from about six transistors",
+        "C": "a magnetised spot on a surface",
+        "D": "one transistor and one capacitor",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "SRAM uses a cross-coupled latch, usually with six transistors. One transistor with one capacitor is a DRAM cell.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D22-Q10",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Registers and Counters",
+      "concept": "ring counter flip flops",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many flip-flops are needed for a ring counter with 8 states?",
+      "options": {
+        "A": "4",
+        "B": "16",
+        "C": "3",
+        "D": "8",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A ring counter circulates a single 1, so it has as many states as flip-flops. A Johnson counter would need 4 and a binary counter 3.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D22-Q11",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "File Systems",
+      "concept": "Acyclic graph directory",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which directory structure allows the same file to appear in two different directories, while still having no cycles?",
+      "options": {
+        "A": "Tree-structured directory",
+        "B": "Two-level directory",
+        "C": "Acyclic-graph directory",
+        "D": "Single-level directory",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "A stack inserts and removes elements at the same end (top), so the last element pushed is the first popped.",
+      "explanation": "In a strict tree each file has only one parent directory. The acyclic-graph structure adds sharing through links.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D22-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Conversion",
+      "concept": "hex fraction to decimal",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The hexadecimal number (3C.8)16 is equal to which decimal number?",
+      "options": {
+        "A": "60.8",
+        "B": "60.5",
+        "C": "60.125",
+        "D": "48.5",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "3C is 3 x 16 + 12 = 60 and .8 is 8/16 = 0.5. The fractional hex digit must be divided by 16, not copied.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Calculation",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D22-Q13",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "OSI and TCP/IP Models",
+      "concept": "Internet layer protocol of TCP/IP",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following protocols belongs to the Internet layer of the TCP/IP model?",
+      "options": {
+        "A": "FTP",
+        "B": "UDP",
+        "C": "IGMP",
+        "D": "SNMP",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "IGMP manages multicast group membership at the Internet layer along with IP and ICMP. SNMP is a similar-looking name but is an application layer protocol.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D22-Q14",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Python Programming",
+      "subtopic": "Functions",
+      "concept": "returning multiple values",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A Python function ends with the statement return a, b, c. What is the type of the object it returns?",
+      "options": {
+        "A": "dict",
+        "B": "set",
+        "C": "tuple",
+        "D": "list",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Values separated by commas are packed into one tuple. The caller may unpack it, as in x, y, z = f().",
       "distractorMistakeType": {
         "A": "Conceptual",
         "B": "Confusion Between Concepts",
@@ -192,326 +381,137 @@
       }
     },
     {
-      "id": "D22-Q08",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Networking Types",
-      "concept": "Extranet",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p15",
-      "question": "Two companies share part of their private networks with each other for business collaboration. This is an example of a(n):",
-      "options": {
-        "A": "Internet",
-        "B": "PAN",
-        "C": "Intranet",
-        "D": "Extranet",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "An extranet extends an intranet to authorized outside parties such as partner companies.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D22-Q09",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Basics",
-      "concept": "SEQUEL full form",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q52",
-      "question": "SEQUEL, the original name of SQL, stands for:",
-      "options": {
-        "A": "Systematic English Query Language",
-        "B": "Structured English Query Language",
-        "C": "Sequential English Query Language",
-        "D": "Structured English Quantum Language",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "SQL was developed at IBM as SEQUEL, Structured English Query Language, and later renamed SQL.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D22-Q10",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Binary to Hexadecimal",
-      "concept": "1010111100 to hex",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p4",
-      "question": "Convert (1010111100)2 into hexadecimal.",
-      "options": {
-        "A": "AF0",
-        "B": "2BE",
-        "C": "2BC",
-        "D": "ABC",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Group into 4 bits from the right: 10 1011 1100 = 2 B C, so the answer is (2BC)16.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Calculation",
-        "D": "Careless Error"
-      }
-    },
-    {
-      "id": "D22-Q11",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Protocols",
-      "concept": "ZigBee supported topologies",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q11",
-      "question": "Which network topology is NOT supported by ZigBee networks (including ZigBee Smart Energy)?",
-      "options": {
-        "A": "Ring",
-        "B": "Mesh",
-        "C": "Cluster tree",
-        "D": "Star",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "ZigBee (IEEE 802.15.4 based) supports star, cluster-tree and mesh topologies; ring topology is not one of its supported topologies.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D22-Q12",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Basics",
-      "concept": "Execution flow",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p38",
-      "question": "Which sequence correctly shows how a Python program is executed?",
-      "options": {
-        "A": "Source code -> Machine code -> Linker",
-        "B": "Source code -> Byte code -> Python Virtual Machine",
-        "C": "Source code -> Assembly code -> Loader",
-        "D": "Byte code -> Source code -> Python Virtual Machine",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "The Python interpreter compiles source code into byte code, which is then executed by the Python Virtual Machine (PVM).",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D22-Q13",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Image Effects",
-      "concept": "Warping vs morphing",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p28",
-      "question": "Which statement about warping and morphing is correct?",
-      "options": {
-        "A": "Warping distorts a single image, while morphing is an animation that transforms one image into another",
-        "B": "Warping is an audio effect and morphing is a video codec",
-        "C": "Morphing distorts a single image, while warping blends two images",
-        "D": "Warping and morphing are techniques that convert vector images into raster images",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Warping works on one static image (stretching/distorting it); morphing is a transition animation from one image to a different image.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D22-Q14",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory",
-      "concept": "SDRAM module type",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q13",
-      "question": "On most modern PCs, SDRAM comes on a stick known as a:",
-      "options": {
-        "A": "DIPP",
-        "B": "RIMM",
-        "C": "DIMM",
-        "D": "SIMM",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Modern SDRAM (including DDR) is packaged on DIMMs (Dual Inline Memory Modules), which have separate contacts on each side; SIMMs were used for older memory.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
       "id": "D22-Q15",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Combinational Circuits",
-      "concept": "Encoder inputs outputs",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Processes",
+      "concept": "Long-term scheduler role",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p8",
-      "question": "An encoder with 2^n input lines has how many output lines?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The degree of multiprogramming is mainly controlled by the:",
       "options": {
-        "A": "1",
-        "B": "n",
-        "C": "2n",
-        "D": "2^n",
+        "A": "long-term scheduler",
+        "B": "dispatcher",
+        "C": "short-term scheduler",
+        "D": "disk scheduler",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "An encoder converts 2^n inputs into an n-bit code, so it has n outputs.",
+      "explanation": "The long-term (job) scheduler decides how many jobs are admitted to memory. The short-term scheduler only picks among those already ready.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     },
     {
       "id": "D22-Q16",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Generative AI",
-      "concept": "Purpose of ChatGPT",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "B-Trees & B+ Trees",
+      "concept": "Level of leaves in B-tree",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q261",
-      "question": "ChatGPT is primarily designed to:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which property is always true for a B-tree?",
       "options": {
-        "A": "Manage the computer's hardware resources",
-        "B": "Compile source code into machine code",
-        "C": "Store data in relational tables",
-        "D": "Answer questions and converse in a human-like way",
+        "A": "Every node is completely filled with keys",
+        "B": "Every node has exactly two children",
+        "C": "Keys within a node are unsorted",
+        "D": "All leaf nodes are at the same level",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "ChatGPT is a conversational large language model whose main purpose is generating human-like text responses to user prompts.",
+      "explanation": "A B-tree grows by splitting nodes upwards, so all its leaves stay at the same level. Nodes are required to be only about half full.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "C": "Conceptual"
       }
     },
     {
       "id": "D22-Q17",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "OS Functions",
-      "concept": "Job accounting",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "nand nand structure",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p47",
-      "question": "Keeping track of the time and resources used by various jobs and users is which OS function?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A two-level AND-OR circuit can be directly replaced, without changing its function, by a two-level",
       "options": {
-        "A": "Process synchronisation",
-        "B": "Job accounting",
-        "C": "Paging",
-        "D": "Spooling",
+        "A": "OR-AND circuit",
+        "B": "NAND-AND circuit",
+        "C": "NAND-NAND circuit",
+        "D": "NOR-NOR circuit",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "Job accounting is the OS function that records the time and resources used by jobs and users.",
+      "explanation": "AB + CD = ((AB)'(CD)')', so all gates may be NAND. NOR-NOR replaces an OR-AND circuit.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "B": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D22-Q18",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Expression Notation",
-      "concept": "Prefix notation",
+      "subtopic": "Heaps",
+      "concept": "Searching the minimum in a max heap",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p32",
-      "question": "The expression +AB is written in which notation?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How much time is needed in the worst case to find the smallest key in a max heap of n elements?",
       "options": {
-        "A": "Postfix",
-        "B": "Infix",
-        "C": "Reverse Polish",
-        "D": "Prefix",
+        "A": "O(n log n)",
+        "B": "O(n)",
+        "C": "O(1)",
+        "D": "O(log n)",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "In prefix (Polish) notation the operator comes before the operands: operator operand operand.",
+      "explanation": "The minimum is in some leaf, and there are about n/2 leaves with no order among them, so all of them must be checked.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Calculation",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D22-Q19",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "C++ Basics",
-      "concept": "C++ semi object oriented",
+      "topic": "Software Engineering",
+      "subtopic": "Software Design",
+      "concept": "Temporal cohesion",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p25",
-      "question": "C++ is often described as a semi object-oriented language because:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A module opens files, sets counters to zero and clears the screen, only because all of these are done at start-up. Its cohesion is:",
       "options": {
-        "A": "It supports both procedural and object-oriented programming",
-        "B": "It does not support classes",
-        "C": "It supports only functional programming",
-        "D": "It cannot use procedural functions",
+        "A": "sequential",
+        "B": "logical",
+        "C": "temporal",
+        "D": "functional",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "C++ combines procedural and object-oriented styles, so it is called semi (partially) object-oriented.",
+      "explanation": "The tasks are related only by the time at which they are executed. Functional cohesion needs all parts to serve one single task.",
       "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
@@ -519,54 +519,54 @@
       "id": "D22-Q20",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "Chomsky Hierarchy",
-      "concept": "Type 0 languages",
+      "topic": "DBMS & SQL",
+      "subtopic": "WHERE, LIKE & Operators",
+      "concept": "and or precedence",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p45",
-      "question": "Languages generated by unrestricted (Type 0) grammars are called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "EMP has these rows (Name, Dept, Sal):\nAnil, HR, 30000\nBina, IT, 40000\nChetan, IT, 60000\nDivya, HR, 70000\nEsha, Sales, 80000\nHow many rows does this query return?\nSELECT * FROM EMP WHERE Dept = 'HR' OR Dept = 'IT' AND Sal > 50000;",
       "options": {
-        "A": "Context-free languages",
-        "B": "Deterministic context-free languages",
-        "C": "Regular languages",
-        "D": "Recursively enumerable languages",
+        "A": "2",
+        "B": "5",
+        "C": "4",
+        "D": "3",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Unrestricted grammars generate exactly the recursively enumerable languages, which are accepted by Turing machines.",
+      "explanation": "AND is evaluated before OR, so the salary test applies only to IT: Anil, Divya and Chetan. With brackets around the OR the answer would be 2.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "C": "Careless Error"
       }
     },
     {
       "id": "D22-Q21",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Computer History",
-      "concept": "First programmer",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "JavaScript",
+      "concept": "onsubmit validation",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p1",
-      "question": "Who is considered the world's first computer programmer?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which HTML event attribute is most suitable to run a JavaScript check on all fields just before a form is sent to the server?",
       "options": {
-        "A": "Grace Hopper",
-        "B": "Charles Babbage",
-        "C": "Lady Ada Lovelace",
-        "D": "Dennis Ritchie",
+        "A": "onfocus",
+        "B": "onload",
+        "C": "onmouseover",
+        "D": "onsubmit",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Lady Ada Lovelace wrote an algorithm for Babbage's Analytical Engine and is regarded as the first programmer.",
+      "explanation": "onsubmit fires when the form is being submitted, and returning false from the handler stops the submission.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
@@ -574,107 +574,107 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "DBMS & SQL",
-      "subtopic": "DBMS Basics",
-      "concept": "Data types storable",
+      "subtopic": "Distributed & NoSQL",
+      "concept": "replication statements",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p18",
-      "question": "Which statement about data that can be stored in a database is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider these statements about replication in a distributed database:\n1. It improves availability when one site fails.\n2. It makes the updating of data simpler.\nWhich is/are correct?",
       "options": {
-        "A": "Audio and video data can never be stored",
-        "B": "Only text data can be stored",
-        "C": "Only numeric data can be stored",
-        "D": "Images, text files and audio or video data can all be stored",
+        "A": "Both 1 and 2",
+        "B": "1 only",
+        "C": "Neither 1 nor 2",
+        "D": "2 only",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "Databases can store image-oriented data, text and files, and multimedia such as audio and video.",
+      "explanation": "If one site is down another copy can be used, but every update must be applied to all copies, which makes updates costlier.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D22-Q23",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "pass",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Software and Translators",
+      "concept": "Customised software",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Which keyword is a null statement that executes nothing and is used as a placeholder?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A school gets a fee and attendance program specially developed to suit its own rules. Such software is best described as",
       "options": {
-        "A": "pass",
-        "B": "None",
-        "C": "break",
-        "D": "continue",
+        "A": "customised application software",
+        "B": "general purpose application software",
+        "C": "system utility software",
+        "D": "embedded system software",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "pass does nothing; it is used where a statement is syntactically required but no action is needed.",
+      "explanation": "Software made to meet the specific needs of one organisation is customised software. General purpose software, such as a word processor, serves many kinds of users.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D22-Q24",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "MAC Address",
-      "concept": "MAC hex digits",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queues, Deques & Priority Queues",
+      "concept": "Unsorted array priority queue costs",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p12",
-      "question": "A MAC address such as 02:60:8C:39:1F:2A contains how many hexadecimal digits?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A priority queue is implemented using an unsorted array of n elements. The time needed for insertion and for deletion of the highest priority element are respectively",
       "options": {
-        "A": "8",
-        "B": "12",
-        "C": "6",
-        "D": "16",
+        "A": "O(1) and O(n)",
+        "B": "O(1) and O(1)",
+        "C": "O(log n) and O(log n)",
+        "D": "O(n) and O(1)",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "48 bits / 4 bits per hex digit = 12 hexadecimal digits, shown as 6 pairs.",
+      "explanation": "A new element is simply added at the end, but the highest priority element must be found by scanning. O(n) and O(1) apply to a sorted array.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "C": "Question Misread",
-        "D": "Calculation"
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D22-Q25",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "CSS",
-      "concept": "Inline style attribute",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "CPU Scheduling",
+      "concept": "HRRN next process choice",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p43",
-      "question": "Inline CSS is applied using:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The ready queue has these processes (waiting time, burst time) in ms: A (12, 6), B (6, 2), C (15, 10), D (4, 4). Which one is run next under Highest Response Ratio Next?",
       "options": {
-        "A": "A separate .css file",
-        "B": "A <script> tag",
-        "C": "The style attribute inside an HTML tag",
-        "D": "A <style> tag in the <head>",
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Inline CSS is written directly on an element through its style attribute.",
+      "explanation": "Ratios are A = 18/6 = 3, B = 8/2 = 4, C = 25/10 = 2.5 and D = 8/4 = 2. B is highest, although C has waited longest.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "D": "Memory/Fact"
+        "A": "Calculation",
+        "C": "Careless Error",
+        "D": "Confusion Between Concepts"
       }
     }
   ]

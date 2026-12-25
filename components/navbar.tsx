@@ -13,6 +13,7 @@ import {
   LogIn,
   LogOut,
   Menu,
+  Target,
   Timer,
   X,
   type LucideIcon,
@@ -56,6 +57,13 @@ const tests: TestLink[] = [
     icon: Timer,
     description: "150 questions · 150 min",
     tone: "bg-danger-soft text-danger",
+  },
+  {
+    href: "/tre4",
+    label: "TRE4 Full Length Test",
+    icon: Target,
+    description: "7 predicted papers · 150 min",
+    tone: "bg-primary/10 text-primary",
   },
 ];
 

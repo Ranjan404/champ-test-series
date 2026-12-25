@@ -5,81 +5,81 @@
     {
       "id": "D05-Q01",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "topic": "DBMS & SQL",
-      "subtopic": "Normalization",
-      "concept": "Decomposition",
+      "subtopic": "Functional Dependencies",
+      "concept": "dependency from table data",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q202",
-      "question": "A common approach to normalization is to ____ a larger table into smaller tables and link them using relationships.",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A relation R(A, B, C) has the tuples:\n(1, 5, 7)\n(1, 5, 8)\n(2, 6, 7)\n(3, 5, 9)\nWhich functional dependency is satisfied by this data?",
       "options": {
-        "A": "Divide",
-        "B": "Multiply",
-        "C": "Add",
-        "D": "Subtract",
+        "A": "A → C",
+        "B": "B → A",
+        "C": "C → A",
+        "D": "A → B",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Normalization decomposes (divides) large tables into smaller related tables to remove redundancy.",
+      "explanation": "A = 1 always appears with B = 5, so A → B holds. B = 5 appears with A = 1 and 3, A = 1 with C = 7 and 8, and C = 7 with A = 1 and 2.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Conceptual",
-        "D": "Conceptual"
+        "A": "Careless Error",
+        "B": "Careless Error",
+        "C": "Careless Error"
       }
     },
     {
       "id": "D05-Q02",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Transport Layer",
-      "concept": "Transport protocols",
+      "topic": "Operating Systems",
+      "subtopic": "OS Types and Functions",
+      "concept": "Order of booting steps",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p11",
-      "question": "Which pair of protocols belongs to the Transport layer?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Arrange the booting steps in the correct order:\n(1) Kernel is loaded into RAM\n(2) POST checks the hardware\n(3) Bootstrap loader runs from the boot device\n(4) Login screen is shown",
       "options": {
-        "A": "PPP and SLIP",
-        "B": "ARP and RARP",
-        "C": "HTTP and FTP",
-        "D": "TCP and UDP",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "TCP (connection oriented) and UDP (connectionless) are the main Transport layer protocols.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D05-Q03",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Computing",
-      "concept": "SaaS use",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p41",
-      "question": "Using ready-made applications or online games through a browser without installing them is an example of:",
-      "options": {
-        "A": "IaaS",
-        "B": "Private cloud",
-        "C": "SaaS",
-        "D": "PaaS",
+        "A": "1, 2, 3, 4",
+        "B": "3, 2, 1, 4",
+        "C": "2, 3, 1, 4",
+        "D": "2, 1, 3, 4",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "SaaS delivers complete applications such as apps and games directly to end users over the internet.",
+      "explanation": "The firmware first runs POST, then the boot loader is started, which loads the kernel; only after the kernel has started the system services can a user log in.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D05-Q03",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "Relational Algebra",
+      "concept": "rename operator",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In relational algebra, the Greek letter rho (ρ) stands for which operation?",
+      "options": {
+        "A": "Selection",
+        "B": "Projection",
+        "C": "Rename",
+        "D": "Division",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Rho renames a relation or its attributes. Sigma is selection and pi is projection.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
         "D": "Memory/Fact"
       }
     },
@@ -87,266 +87,239 @@
       "id": "D05-Q04",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "SOP and POS",
-      "concept": "Canonical form contains all variables",
+      "topic": "Operating Systems",
+      "subtopic": "Unix/Linux",
+      "concept": "Removing directories",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q325",
-      "question": "In which form of a Boolean expression must every product term (in SOP) or sum term (in POS) contain all the variables of the function?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What happens when rmdir data is run on a directory data that contains files?",
       "options": {
-        "A": "Algebraically simplified form",
-        "B": "Minimized form",
-        "C": "Hybrid form",
-        "D": "Canonical form",
+        "A": "The command fails with an error message",
+        "B": "The directory becomes a hidden directory",
+        "C": "Only the files in the directory are deleted",
+        "D": "The directory and its files are deleted",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "In canonical form each term is a full minterm or maxterm containing every variable, in true or complemented form. Minimized forms drop variables where possible.",
+      "explanation": "rmdir removes only empty directories. A directory with contents can be removed by rm -r.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D05-Q05",
       "type": "single",
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Searching",
-      "concept": "Binary search best case",
+      "subtopic": "Complexity & Recurrences",
+      "concept": "Master theorem leaf-dominated case",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p35",
-      "question": "Which statement is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An algorithm divides a problem of size n into 4 subproblems of size n/2 and spends O(n) time on dividing and combining. Its running time is",
       "options": {
-        "A": "Binary search and linear search each have a best case of O(1)",
-        "B": "Binary search has a worst case of O(n)",
-        "C": "Linear search requires sorted data",
-        "D": "The best case of binary search is O(log n)",
+        "A": "O(n^2)",
+        "B": "O(n)",
+        "C": "O(4^n)",
+        "D": "O(n log n)",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "If the key is found at the first comparison (middle element for binary, first element for linear), both take O(1). Binary search needs sorted data; linear does not.",
+      "explanation": "T(n) = 4T(n/2) + n. Since n^(log2 4) = n^2 grows faster than n, the solution is O(n^2). With only 2 subproblems it would be O(n log n).",
       "distractorMistakeType": {
-        "B": "Calculation",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D05-Q06",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "CPU Registers",
-      "concept": "Accumulator role",
+      "subtopic": "8085 and 8086 Microprocessors",
+      "concept": "8086 prefetch queue",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q3",
-      "question": "Which CPU register is used to store data and intermediate results produced by the ALU?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The instruction queue of the 8086, which lets it fetch the next instructions while executing the current one, has a size of",
       "options": {
-        "A": "Memory address register",
-        "B": "Accumulator",
-        "C": "Instruction register",
-        "D": "Program counter",
+        "A": "16 bytes",
+        "B": "6 bytes",
+        "C": "4 bytes",
+        "D": "8 bytes",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "The accumulator holds one operand and receives the result of ALU operations, so it stores intermediate results.",
+      "explanation": "The Bus Interface Unit prefetches up to 6 bytes into the queue. The 8088 has a 4-byte queue.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "D05-Q07",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "OS Commands",
-      "concept": "taskkill ends processes",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java interfaces",
+      "concept": "interface field modifiers",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q250",
-      "question": "Which Windows command is used to end running processes?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A variable declared inside a Java interface is implicitly:",
       "options": {
-        "A": "arp",
-        "B": "networkLook",
-        "C": "lookup",
-        "D": "taskkill",
+        "A": "protected and abstract",
+        "B": "public, abstract and volatile",
+        "C": "private, static and final",
+        "D": "public, static and final",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "taskkill terminates one or more processes by PID or image name. arp shows the ARP cache; the others are not process commands.",
+      "explanation": "Interface fields are always constants shared by all implementing classes. The words public and abstract together apply to its methods without a body.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D05-Q08",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "ROUND Function",
-      "concept": "ROUND -1 tens",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p22",
-      "question": "What does SELECT ROUND(65.726, -1); return?",
-      "options": {
-        "A": "70",
-        "B": "66",
-        "C": "65.7",
-        "D": "60",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "-1 rounds to the nearest multiple of 10, so 65.726 becomes 70.",
-      "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Conceptual",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "D05-Q09",
-      "type": "single",
       "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "E-commerce Models",
-      "concept": "B2C scenario",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Software and Translators",
+      "concept": "Cross compiler",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "A student buys a mobile phone for personal use from Flipkart. This transaction belongs to which e-commerce model?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A compiler runs on a desktop PC but generates machine code for a mobile phone's processor. It is called a",
       "options": {
-        "A": "B2C",
-        "B": "B2G",
-        "C": "B2B",
-        "D": "C2C",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "A business (Flipkart) selling directly to an end consumer is Business-to-Consumer (B2C).",
-      "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D05-Q10",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT",
-      "concept": "IoT full form",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p17",
-      "question": "IoT stands for:",
-      "options": {
-        "A": "Interface of Things",
-        "B": "Internet of Tools",
-        "C": "Internet of Things",
-        "D": "Integration of Technology",
+        "A": "single-pass compiler",
+        "B": "decompiler",
+        "C": "cross compiler",
+        "D": "just-in-time compiler",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "IoT means Internet of Things: physical devices connected to the Internet that collect and exchange data.",
+      "explanation": "A cross compiler produces code for a machine different from the one on which it runs. This is common in embedded development.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D05-Q11",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Network Layer",
-      "concept": "Routing function",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p11",
-      "question": "Routing and forwarding of packets is the main function of which OSI layer?",
-      "options": {
-        "A": "Network layer",
-        "B": "Data Link layer",
-        "C": "Transport layer",
-        "D": "Session layer",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The Network layer decides the path (routing) and forwards packets from source to destination across networks.",
-      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
-      "id": "D05-Q12",
+      "id": "D05-Q09",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "topic": "Digital Logic & Number Systems",
-      "subtopic": "Boolean Algebra",
-      "concept": "Switching algebra",
+      "subtopic": "Flip-Flops",
+      "concept": "jk excitation set transition",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q245",
-      "question": "Boolean algebra is also called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "To change the output of a JK flip-flop from 0 to 1 at the next clock, the inputs must be (X is don't care)",
       "options": {
-        "A": "Linear algebra",
-        "B": "Switching algebra",
-        "C": "Abstract number algebra",
-        "D": "Arithmetic algebra",
+        "A": "J = 0, K = X",
+        "B": "J = 1, K = X",
+        "C": "J = X, K = 1",
+        "D": "J = X, K = 0",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Boolean algebra is called switching algebra because it models two-state switching circuits (on/off, 1/0).",
+      "explanation": "Both J K = 1 0 (set) and 1 1 (toggle) take the output from 0 to 1, so K does not matter.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
-      "id": "D05-Q13",
+      "id": "D05-Q10",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Knowledge Representation and Expert Systems",
+      "concept": "Predicate logic translation",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which formula correctly represents the sentence 'All birds can fly'?",
+      "options": {
+        "A": "∃x (Bird(x) → Fly(x))",
+        "B": "∀x (Bird(x) → Fly(x))",
+        "C": "∀x (Bird(x) ∧ Fly(x))",
+        "D": "∃x (Bird(x) ∧ Fly(x))",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The universal quantifier is used with implication. Using ∧ with ∀ would claim that everything is a bird and can fly.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D05-Q11",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversal",
-      "concept": "Three-node tree postorder",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "CSS",
+      "concept": "box model width",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p34",
-      "question": "For a tree with root A, left child B and right child C, what is the postorder traversal?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "With the default box-sizing (content-box), an element has width 200px, padding 10px on each side and border 5px on each side. Its width up to the outer edges of the border is:",
       "options": {
-        "A": "B C A",
-        "B": "A B C",
-        "C": "B A C",
-        "D": "C B A",
+        "A": "200px",
+        "B": "215px",
+        "C": "220px",
+        "D": "230px",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "200 + 2 x 10 + 2 x 5 = 230px, since padding and border are added on the left and on the right.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Calculation",
+        "C": "Careless Error"
+      }
+    },
+    {
+      "id": "D05-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "ARP, DHCP, ICMP and NAT",
+      "concept": "ARP request and reply",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "On an Ethernet LAN, an ARP request and its ARP reply are normally sent as",
+      "options": {
+        "A": "broadcast and unicast",
+        "B": "multicast and unicast",
+        "C": "broadcast and broadcast",
+        "D": "unicast and broadcast",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Postorder is Left, Right, Root, giving B C A.",
+      "explanation": "The sender does not know the target's MAC address, so the request is broadcast. The target knows who asked and replies directly by unicast.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -354,190 +327,217 @@
       }
     },
     {
-      "id": "D05-Q14",
+      "id": "D05-Q13",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "CPU Scheduling",
-      "concept": "SJF selection",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "Comparisons in selection sort",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p50",
-      "question": "Which scheduling algorithm selects the process with the smallest CPU burst time next?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many comparisons are made by selection sort on 8 elements, whatever their initial order?",
       "options": {
-        "A": "Priority scheduling",
-        "B": "Round Robin",
-        "C": "FCFS",
-        "D": "Shortest Job First",
+        "A": "64",
+        "B": "56",
+        "C": "28",
+        "D": "7",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "Shortest Job First (SJF) picks the process with the shortest burst, minimising average waiting time.",
+      "explanation": "The passes make 7 + 6 + ... + 1 = 8 x 7 / 2 = 28 comparisons. The value 7 is the maximum number of exchanges.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Calculation",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D05-Q14",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Canonical Forms (SOP and POS)",
+      "concept": "maxterm from number",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "For variables A, B, C with A as the most significant bit, the maxterm M6 is",
+      "options": {
+        "A": "A' + B' + C'",
+        "B": "A' + B' + C",
+        "C": "ABC'",
+        "D": "A + B + C'",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "6 is 110. In a maxterm a 1 is written as the complemented variable, giving A' + B' + C. ABC' is the minterm m6.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D05-Q15",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "ER Model",
-      "concept": "Aggregation",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q194",
-      "question": "In the ER model, the abstraction in which a relationship set together with its participating entity sets is treated as a single higher-level entity is called:",
-      "options": {
-        "A": "Generalization",
-        "B": "Specialization",
-        "C": "Aggregation",
-        "D": "Normalization",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Aggregation treats a relationship and its entities as one abstract entity so that it can participate in another relationship.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D05-Q16",
-      "type": "single",
       "difficulty": "Easy",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Encryption",
-      "concept": "Plain text",
+      "topic": "Software Engineering",
+      "subtopic": "Project Management",
+      "concept": "Risk exposure",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p44",
-      "question": "Unencrypted, readable data is called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A risk has a probability of 0.3 and would cause a loss of Rs 2,00,000. The risk exposure is:",
       "options": {
-        "A": "Key text",
-        "B": "Hash code",
-        "C": "Cipher text",
-        "D": "Plain text",
+        "A": "Rs 6,000",
+        "B": "Rs 2,00,000",
+        "C": "Rs 1,40,000",
+        "D": "Rs 60,000",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Readable data before encryption is plain text; after encryption it becomes cipher text.",
+      "explanation": "Risk exposure = probability x loss = 0.3 x 2,00,000 = Rs 60,000.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D05-Q16",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary Search Trees",
+      "concept": "Number of BSTs with five keys",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The number of structurally different binary search trees that can be built with 5 distinct keys is",
+      "options": {
+        "A": "42",
+        "B": "14",
+        "C": "120",
+        "D": "32",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The count is the Catalan number C(5) = (1/6) x 10C5 = 252/6 = 42.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D05-Q17",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Comments",
-      "concept": "Docstring",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Disk Scheduling",
+      "concept": "SCAN towards cylinder zero",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p40",
-      "question": "Docstring comments in Python are written using:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A disk has cylinders 0 to 99. The head is at 60, moving towards 0, and requests are 30, 75, 90, 20. Under SCAN (the head goes up to the end of the disk), the total movement is:",
       "options": {
-        "A": "/* and */",
-        "B": "Double slashes (//)",
-        "C": "Triple quotes (\"\"\" \"\"\")",
-        "D": "Single # symbol",
+        "A": "159 cylinders",
+        "B": "150 cylinders",
+        "C": "110 cylinders",
+        "D": "100 cylinders",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Docstrings are string literals enclosed in triple quotes, typically placed just after a function, class or module definition.",
+      "explanation": "The head goes from 60 down to 0 (60) and then up to 90 (90), total 150. Reversing at 20 without touching 0 is LOOK, which gives 110.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Calculation",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D05-Q18",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Connectors",
-      "concept": "Connector NOT fibre",
+      "difficulty": "Medium",
+      "topic": "Python Programming",
+      "subtopic": "Python SQL connectivity",
+      "concept": "fetchone return at end",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p16",
-      "question": "Which of the following is NOT a fibre optic connector?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In Python-MySQL connectivity, what does cursor.fetchone() return when no more rows are left in the result set?",
       "options": {
-        "A": "SC",
-        "B": "LC",
-        "C": "RJ-45",
-        "D": "ST",
+        "A": "None",
+        "B": "EOFError",
+        "C": "An empty list",
+        "D": "0",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "SC (Subscriber Connector), ST (Straight Tip) and LC (Lucent Connector) are fibre connectors; RJ-45 is used with twisted pair Ethernet cable.",
+      "explanation": "fetchone() gives the next record as a tuple, or None when the rows are finished. fetchall() is the one that gives an empty list.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D05-Q19",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "SDLC Models",
-      "concept": "V-model",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "IPv4 Addressing",
+      "concept": "Longest prefix match",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "The V-shaped model is also known as the:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A router has these entries: 10.0.0.0/8 to interface E0, 10.1.0.0/16 to E1, 10.1.2.0/24 to E2, and a default route to E3. Through which interface is a packet for 10.1.3.5 sent?",
       "options": {
-        "A": "Visual design model",
-        "B": "Version control model",
-        "C": "Verification and Validation model",
-        "D": "Variable iteration model",
+        "A": "E3",
+        "B": "E0",
+        "C": "E1",
+        "D": "E2",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "The V-model pairs each development phase with a corresponding testing phase, so it is called the Verification and Validation model.",
+      "explanation": "10.1.3.5 matches /8 and /16 but not 10.1.2.0/24. The router uses the longest matching prefix, /16, so E1 is chosen.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Calculation"
       }
     },
     {
       "id": "D05-Q20",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Keywords",
-      "concept": "Keywords as identifiers",
+      "topic": "DBMS & SQL",
+      "subtopic": "Recovery",
+      "concept": "deferred update",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p27",
-      "question": "Why can't a keyword such as int be used as a variable name in C++?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the deferred update recovery technique, the database is changed only after a transaction commits. So after a crash, recovery needs:",
       "options": {
-        "A": "Keywords can be used if written in capital letters only in C",
-        "B": "Keywords are reserved words whose meaning is predefined by the compiler",
-        "C": "Keywords are only used in comments",
-        "D": "Keywords are too short to be identifiers",
+        "A": "Redo but no undo",
+        "B": "Undo and also redo",
+        "C": "Undo but no redo",
+        "D": "Neither undo nor redo",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Keywords are reserved words with meanings already defined by the compiler, so they cannot be identifiers.",
+      "explanation": "Uncommitted transactions never touched the database, so nothing is undone. Committed changes may not have reached the disk, so they are redone.",
       "distractorMistakeType": {
-        "A": "Conceptual",
+        "B": "Conceptual",
         "C": "Confusion Between Concepts",
         "D": "Conceptual"
       }
@@ -546,133 +546,133 @@
       "id": "D05-Q21",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Digital Payment Terms",
-      "concept": "Organisation vs system",
+      "topic": "Theory of Computation",
+      "subtopic": "Regular Expressions and Languages",
+      "concept": "empty set star",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "Which of the following is an organisation rather than a payment method or system?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "For the empty set ∅ in regular expressions, ∅* is equal to",
       "options": {
-        "A": "IMPS",
-        "B": "NPCI",
-        "C": "NEFT",
-        "D": "RTGS",
+        "A": "undefined",
+        "B": "(a + b)*",
+        "C": "∅",
+        "D": "ε",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "NPCI (National Payments Corporation of India) is the organisation that operates payment systems; NEFT, RTGS and IMPS are transfer systems.",
+      "explanation": "Zero repetitions are always allowed, so ∅* contains exactly the empty string ε.",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D05-Q22",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Minterms and Maxterms",
-      "concept": "Maxterm for A=1, B=1",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Algorithm Design Paradigms",
+      "concept": "Total bits in Huffman coding",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q266",
-      "question": "What is the maxterm corresponding to the input combination A = 1, B = 1?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A message has characters A, B, C, D and E with frequencies 5, 10, 15, 30 and 40. How many bits are needed to encode it using Huffman coding?",
       "options": {
-        "A": "A + B'",
-        "B": "A + B",
-        "C": "A' + B",
-        "D": "A' + B'",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "A maxterm is 0 only for its own combination: a variable equal to 1 appears complemented. For A = 1, B = 1 the maxterm is A' + B'.",
-      "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Confusion Between Concepts",
-        "C": "Careless Error"
-      }
-    },
-    {
-      "id": "D05-Q23",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "CPU",
-      "concept": "Machine cycle steps",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q184",
-      "question": "In the machine (instruction) cycle of fetch, decode, execute and store, which is the last step, in which the result of the instruction is written back to memory or a register?",
-      "options": {
-        "A": "Fetch",
-        "B": "Store",
-        "C": "Execute",
-        "D": "Decode",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "The machine cycle runs fetch, decode, execute and then store; the store step writes the output of the executed instruction to memory or a register.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D05-Q24",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Protocols",
-      "concept": "AMQP message queues",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q12",
-      "question": "Which protocol uses queues of data, enabling connected systems to communicate asynchronously and better handle issues like traffic spikes?",
-      "options": {
-        "A": "AMQP",
-        "B": "DDS",
-        "C": "MQTT",
-        "D": "HTTP",
+        "A": "205",
+        "B": "200",
+        "C": "230",
+        "D": "300",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "AMQP (Advanced Message Queuing Protocol) is built around message queues and brokers that store and forward messages, decoupling producers and consumers asynchronously.",
+      "explanation": "The merges have weights 15, 30, 60 and 100, and their sum 205 is the total number of bits. A fixed-length code of 3 bits would need 300.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "B": "Calculation",
+        "C": "Calculation",
         "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D05-Q23",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Floating Point Representation",
+      "concept": "hidden bit AR",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): The leading 1 of a normalised number is not stored in the IEEE 754 single precision format.\nReason (R): The exponent is stored in biased form.",
+      "options": {
+        "A": "A and R are true, and R explains A",
+        "B": "A is false, R is true",
+        "C": "A is true, R is false",
+        "D": "A and R are true, but R does not explain A",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Both statements are true, but the 1 is left out because it is always 1 in a normalised binary number, not because of the bias.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D05-Q24",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Ethernet",
+      "concept": "100BASE-T notation",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the Ethernet name 100BASE-T, the number 100 and the letter T stand for",
+      "options": {
+        "A": "length of 100 m and twisted pair",
+        "B": "speed of 100 Mbps and thick coax",
+        "C": "speed of 100 Mbps and twisted pair",
+        "D": "length of 100 m and token passing",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The number gives the data rate in Mbps, BASE means baseband signalling, and T means twisted pair cable.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D05-Q25",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Hashing",
-      "concept": "Hash function purpose",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C control flow",
+      "concept": "counting set bits loop",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q43",
-      "question": "What is the use of a hash function in a hash table?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C code?\nint n = 29, c = 0;\nwhile (n) { n = n & (n - 1); c++; }\nprintf(\"%d\", c);",
       "options": {
-        "A": "To erase data",
-        "B": "To calculate and return the index of the corresponding data",
-        "C": "To store data",
-        "D": "To change data",
+        "A": "5",
+        "B": "4",
+        "C": "29",
+        "D": "3",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "A hash function converts a key into an index (bucket address) in the table where the corresponding data is stored or looked up.",
+      "explanation": "n & (n - 1) removes the lowest 1 bit each time, so the loop runs once for each 1 bit. 29 is 11101 in binary, which has four 1s.",
       "distractorMistakeType": {
-        "A": "Conceptual",
+        "A": "Calculation",
         "C": "Conceptual",
         "D": "Conceptual"
       }

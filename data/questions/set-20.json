@@ -6,675 +6,675 @@
       "id": "S20-Q01",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "DBMS History",
-      "concept": "First DBMS Integrated Data Store",
+      "topic": "Computer Networks",
+      "subtopic": "TCP/IP Model",
+      "concept": "IP at Internet layer",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Who created the first DBMS, known as the Integrated Data Store (IDS)?",
+      "sourceRef": "TRE 3.0 level: TCP/IP Model",
+      "question": "The IP protocol works at which layer of the TCP/IP model?",
       "options": {
-        "A": "E. F. Codd",
-        "B": "Charles Bachman",
-        "C": "Raymond Boyce",
-        "D": "Donald Chamberlin",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Charles Bachman created the first DBMS, the Integrated Data Store (IDS). E. F. Codd is known as the father of the relational database.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S20-Q02",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Operators",
-      "concept": "Bitwise XOR operator output",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "What is printed by this C++ code?\nint a = 5, b = 3;\ncout << (a ^ b);",
-      "options": {
-        "A": "125",
-        "B": "8",
-        "C": "6",
-        "D": "2",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "In C++, ^ is the bitwise XOR operator, not a power operator. 5 (101) XOR 3 (011) = 110, which is 6.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "S20-Q03",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Encoding Schemes",
-      "concept": "ISCII bit length",
-      "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "ISCII, developed in India in the mid-1980s for Indian languages, uses how many bits per character?",
-      "options": {
-        "A": "7",
-        "B": "16",
-        "C": "32",
-        "D": "8",
+        "A": "Application layer",
+        "B": "Transport layer",
+        "C": "Network Access layer",
+        "D": "Internet layer",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "ISCII is an 8-bit code, so it can represent 2^8 = 256 characters. It keeps all 128 ASCII codes and uses the rest for Indian scripts.",
+      "explanation": "IP handles addressing and routing at the Internet layer. TCP and UDP work at the Transport layer.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts"
       }
     },
     {
-      "id": "S20-Q04",
+      "id": "S20-Q02",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Chomsky Hierarchy",
-      "concept": "Language class accepted by LBA",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Three-Level Schema Architecture",
+      "concept": "Internal level responsibilities",
       "source": "Generated",
       "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "According to the Chomsky hierarchy, Linear Bounded Automata accept which class of languages?",
+      "question": "In the three-level schema architecture, at which level are data compression and encryption techniques discussed?",
       "options": {
-        "A": "Regular",
-        "B": "Context-free",
-        "C": "Context-sensitive",
-        "D": "Recursively enumerable",
+        "A": "Conceptual (logical) level",
+        "B": "Application (client) level",
+        "C": "Internal (physical) level",
+        "D": "External (view) level",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Linear Bounded Automata accept Type 1 (context-sensitive) languages. Finite automata accept regular, PDA accept context-free and Turing machines accept recursively enumerable languages.",
+      "explanation": "The internal or physical level describes how data is actually stored and discusses compression and encryption. It is the lowest level of the architecture.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S20-Q03",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Software Engineering",
+      "subtopic": "Software Testing Types",
+      "concept": "Order of testing levels",
+      "source": "Generated",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "Arrange these testing levels in the order they are normally performed: (1) system testing, (2) unit testing, (3) acceptance testing, (4) integration testing.",
+      "options": {
+        "A": "2, 4, 1, 3",
+        "B": "2, 1, 4, 3",
+        "C": "4, 2, 1, 3",
+        "D": "2, 4, 3, 1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Individual units are tested first, then their interactions (integration), then the whole system, and finally the user confirms acceptance.",
+      "distractorMistakeType": {
+        "B": "Careless Error",
+        "C": "Conceptual",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S20-Q04",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "IEEE Standards",
+      "concept": "IEEE 802.4 Token Bus",
+      "source": "Generated",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "Which networking standard is defined by IEEE 802.4?",
+      "options": {
+        "A": "Cable Modems",
+        "B": "Token Bus",
+        "C": "Logical Link Control",
+        "D": "Token Ring",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "IEEE 802.4 is Token Bus. Token Ring is 802.5, Logical Link Control is 802.2 and Cable Modems is 802.14.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S20-Q05",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "OSI Model",
-      "concept": "Transport layer PDU",
-      "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "In the OSI model, what is the data unit (PDU) at the Transport layer called?",
-      "options": {
-        "A": "Segment",
-        "B": "Packet",
-        "C": "Frame",
-        "D": "Bits",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The Transport layer uses segments and port addresses. The Network layer uses packets, the Data Link layer uses frames and the Physical layer uses bits.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S20-Q06",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "Objects and Identity",
-      "concept": "id() of objects with equal small int values",
-      "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "Based on Python's object identity behaviour, what is the output of this code?\nnum1 = 20\nnum2 = 30 - 10\nprint(id(num1) == id(num2))",
-      "options": {
-        "A": "True",
-        "B": "False",
-        "C": "20",
-        "D": "Error",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "In Python every value is an object, and id() returns its identity. Both names refer to the same object 20, so the ids match and True is printed, as in the source example.",
-      "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Question Misread",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S20-Q07",
-      "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Image Formats",
-      "concept": "GIF can embed a web bug",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "SOP, POS and K-Map",
+      "concept": "tabulation method",
       "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "Which image format can embed a small program called a web bug?",
+      "sourceRef": "TRE 3.0 level: SOP, POS and K-Map",
+      "question": "Which method is a tabular alternative to the K-map for simplification?",
       "options": {
-        "A": "JPEG",
-        "B": "PNG",
-        "C": "TIFF",
-        "D": "GIF",
+        "A": "Hamming",
+        "B": "Booth",
+        "C": "Huffman",
+        "D": "Quine-McCluskey",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "GIF can embed a small program called a web bug. GIF is also the format used for animation.",
+      "explanation": "The Quine-McCluskey method uses tables and suits functions with many variables. Booth's method is for multiplication.",
       "distractorMistakeType": {
         "A": "Memory/Fact",
         "B": "Memory/Fact",
         "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S20-Q06",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Translators",
+      "concept": "linker function",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Translators",
+      "question": "Which program combines several object files and library code into one executable file?",
+      "options": {
+        "A": "Loader",
+        "B": "Linker",
+        "C": "Compiler",
+        "D": "Debugger",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The linker joins object modules and resolves external references. The loader places the executable in memory.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S20-Q07",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "BCD, Gray and Excess-3 Codes",
+      "concept": "gray other name",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: BCD, Gray and Excess-3 Codes",
+      "question": "Gray code is also known as:",
+      "options": {
+        "A": "Reflected binary code",
+        "B": "Packed binary code",
+        "C": "Weighted binary code",
+        "D": "Natural binary code",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The code is built by reflecting the shorter code list, so it is called reflected binary code. It has no fixed weights.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S20-Q08",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Stack",
-      "concept": "Stack removal order (LIFO)",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Virtual Memory",
+      "concept": "Virtual memory implementation",
       "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "The elements A, B, C and D are pushed onto a stack in that order and then deleted one at a time. In what order are they removed?",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "Which statement about virtual memory is correct?",
       "options": {
-        "A": "DCBA",
-        "B": "ABCD",
-        "C": "BADC",
-        "D": "DABC",
+        "A": "It is a physically larger RAM chip added to the motherboard",
+        "B": "It is a temporary area in RAM for data moving between devices",
+        "C": "It is a high-speed SRAM area between CPU and RAM",
+        "D": "It uses secondary memory space with swap-in and swap-out, implemented via demand paging",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "A stack follows LIFO (Last In First Out), so the last element pushed (D) is removed first, giving DCBA. A queue would give ABCD.",
+      "explanation": "Virtual memory gives the illusion of larger RAM by using secondary storage and swapping, via demand paging. SRAM between CPU and RAM is cache; the RAM transfer area is buffer memory.",
       "distractorMistakeType": {
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "C": "Careless Error",
-        "D": "Conceptual"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S20-Q09",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Software Engineering",
-      "subtopic": "CASE Tools",
-      "concept": "CASE full form",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "null links count",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "In software engineering, CASE stands for:",
+      "sourceRef": "TRE 3.0 level: Trees",
+      "question": "A binary tree with n nodes in linked representation has how many NULL links?",
       "options": {
-        "A": "Computer Assisted System Execution",
-        "B": "Computer Aided Software Engineering",
-        "C": "Code Analysis and Software Evaluation",
-        "D": "Computer Automated System Engineering",
+        "A": "n + 1",
+        "B": "2n",
+        "C": "n - 1",
+        "D": "n",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "CASE stands for Computer Aided Software Engineering. A CASE repository stores all project-related information from development to maintenance.",
+      "explanation": "There are 2n links in total and n - 1 are used, so n + 1 are NULL.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Careless Error"
+        "B": "Memory/Fact",
+        "C": "Calculation",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S20-Q10",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Memory Management",
-      "concept": "Compaction solves external fragmentation",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Virtual Functions",
+      "concept": "Virtual function binding",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Which memory management technique collects all free memory into one large chunk to solve external fragmentation?",
+      "sourceRef": "TRE 3.0 level: Virtual Functions",
+      "question": "Virtual functions in C++ are used to achieve:",
       "options": {
-        "A": "Paging",
-        "B": "Segmentation",
-        "C": "Compaction",
-        "D": "Thrashing",
+        "A": "Compile-time polymorphism",
+        "B": "Multiple inheritance",
+        "C": "Run-time polymorphism",
+        "D": "Data hiding",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Compaction gathers all free memory into one large block for other processes, which solves external fragmentation. Segmentation itself suffers from external fragmentation.",
+      "explanation": "A virtual function called through a base pointer is chosen at run time from the actual object type.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S20-Q11",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Short-Range IoT Networks",
-      "concept": "Inventor of Bluetooth",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queue Types",
+      "concept": "Input-restricted dequeue",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Bluetooth, a low-power short-range network used in IoT, was invented by:",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "Which statement correctly describes an input-restricted dequeue?",
       "options": {
-        "A": "Kevin Ashton",
-        "B": "Vint Cerf",
-        "C": "Tim Berners-Lee",
-        "D": "Jaap Haartsen",
+        "A": "Deletion at only one end, insertion at both ends",
+        "B": "Elements are removed strictly by their priority",
+        "C": "Insertion and deletion are both allowed at only one end",
+        "D": "Insertion at only one end, deletion at both ends",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Bluetooth (IEEE 802.15.1) was invented by Jaap Haartsen. Kevin Ashton introduced IoT in 1999 and Vint Cerf is called the father of the Internet.",
+      "explanation": "In an input-restricted dequeue, insertion is allowed at only one end while deletion is allowed from both ends. The reverse describes an output-restricted dequeue.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Memory/Fact"
+        "C": "Conceptual"
       }
     },
     {
       "id": "S20-Q12",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Security Controls",
-      "concept": "PGP used for email security",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Web Development History",
+      "concept": "WWW creator and year",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Pretty Good Privacy (PGP) is mainly used for securing:",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "The World Wide Web was created by Sir Tim Berners-Lee in which year?",
       "options": {
-        "A": "Wi-Fi networks",
-        "B": "Email",
-        "C": "ATM transactions",
-        "D": "Boot sectors",
+        "A": "2014",
+        "B": "1993",
+        "C": "1969",
+        "D": "1989",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "PGP is used for email security. WPA2 secures Wi-Fi, and AES is used in most ATMs.",
+      "explanation": "WWW was created in 1989; 1993 is the year of HTML 1.0 and 2014 is HTML5.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact"
       }
     },
     {
       "id": "S20-Q13",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Arrays",
-      "concept": "Element count of a 3D array",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Scheduling",
+      "concept": "turnaround time calculation",
       "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "How many elements can be stored in the array declared as int arr[4][5][8]?",
+      "sourceRef": "TRE 3.0 level: Scheduling",
+      "question": "A process arrives at time 2 ms and completes at time 10 ms. What is its turnaround time?",
       "options": {
-        "A": "17",
-        "B": "160",
-        "C": "40",
-        "D": "32",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "The number of elements in a multidimensional array is the product of its dimensions: 4 x 5 x 8 = 160.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "C": "Careless Error",
-        "D": "Careless Error"
-      }
-    },
-    {
-      "id": "S20-Q14",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "ASCII",
-      "concept": "7-bit ASCII binary of a character",
-      "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "The ASCII value of 'T' is 84. What is its 7-bit binary code?",
-      "options": {
-        "A": "1010100",
-        "B": "1001010",
-        "C": "1010010",
-        "D": "1100100",
+        "A": "8 ms",
+        "B": "5 ms",
+        "C": "12 ms",
+        "D": "10 ms",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "84 = 64 + 16 + 4, which is 1010100 in 7-bit binary. This matches the ASCII table used to encode the word DATA.",
+      "explanation": "Turnaround time = completion time - arrival time = 10 - 2 = 8 ms.",
       "distractorMistakeType": {
         "B": "Calculation",
         "C": "Calculation",
-        "D": "Calculation"
+        "D": "Question Misread"
+      }
+    },
+    {
+      "id": "S20-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Tree Traversal",
+      "concept": "BFS uses queue / level order",
+      "source": "Generated",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "Which tree traversal approach uses a Queue data structure and is also called Level Order Traversal?",
+      "options": {
+        "A": "Depth First Search",
+        "B": "Breadth First Search",
+        "C": "Preorder traversal",
+        "D": "Inorder traversal",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "BFS uses a queue (FIFO) and is also called Level Order Traversal. DFS uses a stack and includes preorder, inorder and postorder.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S20-Q15",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Data Types",
-      "concept": "complex data type in Python",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Cloud Front-end",
+      "concept": "Thick client example",
       "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "What is the data type of the value 3 + 4j in Python?",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "Which of the following is an example of a thick (fat) client application?",
       "options": {
-        "A": "float",
-        "B": "int",
-        "C": "complex",
-        "D": "tuple",
+        "A": "Gmail",
+        "B": "A web search engine",
+        "C": "MS Word",
+        "D": "Office 365",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Values like 3 + 4j and 2 - 2j belong to the complex type in Python. int holds integers and float holds real numbers.",
+      "explanation": "Thick clients keep most logic on the device, e.g. MS Word, Outlook, Excel. Gmail, Office 365 and search engines are thin client examples.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S20-Q16",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Query Languages",
-      "concept": "QBE first graphical query language",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Systems",
+      "concept": "octal successor",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Which was the first graphical query language?",
+      "sourceRef": "TRE 3.0 level: Number Systems",
+      "question": "In the octal system, which number comes immediately after 77?",
       "options": {
-        "A": "SQL",
-        "B": "QBE",
-        "C": "DDL",
-        "D": "PL/SQL",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "QBE (Query by Example) was the first graphical query language. It is a user interface that makes SQL procedures simpler.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S20-Q17",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "E-commerce History",
-      "concept": "First significant e-commerce company",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which company, from 1969, is regarded as the first significant e-commerce company?",
-      "options": {
-        "A": "Amazon",
-        "B": "eBay",
-        "C": "Alibaba",
-        "D": "CompuServe",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "CompuServe (1969) was the first significant e-commerce company. Amazon and eBay were founded in 1996 and Alibaba in 1999.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S20-Q18",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "Interrupts",
-      "concept": "Number of software interrupts in 8085",
-      "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "How many software interrupts does the 8085 microprocessor have?",
-      "options": {
-        "A": "5",
-        "B": "8",
-        "C": "4",
-        "D": "16",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "The 8085 has 8 software interrupts, RST 0 to RST 7. It has 5 hardware interrupts: TRAP, RST 7.5, RST 6.5, RST 5.5 and INTR.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "S20-Q19",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "Finite Automata",
-      "concept": "McCulloch and Pitts and finite automata",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Neurophysiologists Warren McCulloch and Walter Pitts (1943) are associated with which machine model?",
-      "options": {
-        "A": "Turing machine",
-        "B": "Pushdown automata",
-        "C": "Finite automata",
-        "D": "Linear bounded automata",
+        "A": "80",
+        "B": "70",
+        "C": "100",
+        "D": "78",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "McCulloch and Pitts (1943) are linked with finite automata (Type 3, regular grammar). Pushdown automata are linked with Joel Moses (1960), and Turing machines with Alan Turing (1936).",
+      "explanation": "Both digits are at the maximum value 7, so adding 1 carries over to give 100.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Careless Error",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S20-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Closure Properties",
+      "concept": "Meaning of closure property",
+      "source": "Generated",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "In automata theory, a class of languages is said to be closed under an operation when:",
+      "options": {
+        "A": "Applying it always produces a finite language",
+        "B": "Applying it to languages of the class gives a language of the same class",
+        "C": "Applying it always produces the empty language",
+        "D": "Applying it moves the result to a higher Chomsky type",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Closure means taking languages from a class and performing the operation yields a language that belongs to the same class.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S20-Q18",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "References",
+      "concept": "Reference variable alias",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: References",
+      "question": "In C++, a reference variable is:",
+      "options": {
+        "A": "A variable of type void",
+        "B": "A pointer to a function",
+        "C": "Another name for an existing variable",
+        "D": "A copy of an existing variable",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A reference such as int &r = x; is an alias, so changing r changes x.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S20-Q19",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "OS Basics",
+      "concept": "spooling device",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: OS Basics",
+      "question": "Spooling is most commonly used with which device?",
+      "options": {
+        "A": "Keyboard",
+        "B": "Printer",
+        "C": "Monitor",
+        "D": "Mouse",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Print jobs are held on disk in a queue (spool) because the printer is much slower than the CPU.",
       "distractorMistakeType": {
         "A": "Memory/Fact",
-        "B": "Memory/Fact",
+        "C": "Conceptual",
         "D": "Memory/Fact"
       }
     },
     {
       "id": "S20-Q20",
       "type": "single",
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Malware",
-      "concept": "Polymorphic virus behaviour",
+      "subtopic": "Asymmetric Cryptography",
+      "concept": "Receiver key in asymmetric encryption",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Which type of virus keeps changing its type and signature?",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "In asymmetric-key encryption for confidentiality, which key does the receiver use to decrypt the message?",
       "options": {
-        "A": "Resident virus",
-        "B": "Macro virus",
-        "C": "Boot sector virus",
-        "D": "Polymorphic virus",
+        "A": "The receiver's own private key",
+        "B": "A shared symmetric secret key",
+        "C": "The sender's public key",
+        "D": "The sender's own private key",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "A polymorphic virus keeps changing its type and signature. A resident virus stays in RAM, and a macro virus spreads through application software.",
+      "explanation": "In asymmetric-key ciphers the sender encrypts with the public key and the receiver decrypts with the private key, which the receiver keeps secret.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S20-Q21",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "C++, Java & OOP",
-      "subtopic": "C++ Keywords",
-      "concept": "C++ keywords shared with C",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Searching",
+      "concept": "search unsorted",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "C++ has 95 keywords in total. How many of them are also present in C?",
+      "sourceRef": "TRE 3.0 level: Searching",
+      "question": "Which searching technique can be used on an unsorted array?",
       "options": {
-        "A": "32",
-        "B": "63",
-        "C": "33",
-        "D": "45",
+        "A": "Fibonacci search",
+        "B": "Linear search",
+        "C": "Binary search",
+        "D": "Interpolation search",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Of the 95 C++ keywords, 32 are present in C and 63 are not. The number 45 is the count of C++ operators.",
+      "explanation": "Linear search checks elements one by one. The other methods need sorted data.",
       "distractorMistakeType": {
-        "B": "Question Misread",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "A": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S20-Q22",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Networking History",
-      "concept": "First public internet service in India",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "Normalisation",
+      "concept": "2NF partial dependency",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "The first publicly available Internet service in India was launched by VSNL on which date?",
+      "sourceRef": "TRE 3.0 level: Normalisation",
+      "question": "Which type of dependency is removed to convert a relation from 1NF to 2NF?",
       "options": {
-        "A": "15 August 1995",
-        "B": "26 January 1995",
-        "C": "15 August 1991",
-        "D": "1 April 1998",
+        "A": "Multivalued dependency",
+        "B": "Join dependency",
+        "C": "Partial dependency",
+        "D": "Transitive dependency",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "State-owned Videsh Sanchar Nigam Limited (VSNL) launched India's first public Internet service on 15 August 1995.",
+      "explanation": "2NF removes partial dependency on a part of the key. Transitive dependency is removed in 3NF.",
       "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S20-Q23",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Basics",
-      "concept": "First IoT device",
+      "topic": "Operating Systems",
+      "subtopic": "Process States",
+      "concept": "Running to ready on time quantum expiry",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Which device is regarded as the first IoT device?",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "When the time allocation (time quantum) of a running process expires, the process moves to which state?",
       "options": {
-        "A": "Smart TV",
-        "B": "Toaster",
-        "C": "Thermostat",
-        "D": "Refrigerator",
+        "A": "Waiting",
+        "B": "Terminated",
+        "C": "New",
+        "D": "Ready",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "The toaster is regarded as the first IoT device. The term IoT was introduced in 1999.",
+      "explanation": "A running process whose time allocation expires returns to the ready state (ready queue). The waiting state is for processes waiting for I/O or an event.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
       "id": "S20-Q24",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Software Engineering",
-      "subtopic": "Software Maintenance",
-      "concept": "Adaptive maintenance definition",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Tree Terminology",
+      "concept": "Depth of a node definition",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Updating existing software so that it works in a new environment is called:",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "In a tree, the total number of edges from the root node to a given node is called the node's:",
       "options": {
-        "A": "Perfective maintenance",
-        "B": "Reverse engineering",
-        "C": "Adaptive maintenance",
-        "D": "Re-engineering",
+        "A": "Height",
+        "B": "Degree",
+        "C": "Order",
+        "D": "Depth",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Adaptive maintenance updates software to fit new environments. Perfective maintenance adds new features, and reverse engineering is about understanding and documenting existing software.",
+      "explanation": "Depth (level) of a node is the number of edges from the root to that node, so the root has depth 0. Height is the longest path from a node down to a leaf.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Memory/Fact"
       }
     },
     {
       "id": "S20-Q25",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Primitive Data Types",
-      "concept": "Range of byte data type",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Character Encoding",
+      "concept": "Extended ASCII character count",
       "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "What is the range of values of the byte data type?",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "Extended ASCII (EASCII) is an 8-bit code. How many characters can it represent?",
       "options": {
-        "A": "-128 to 127",
-        "B": "0 to 255",
-        "C": "-32,768 to 32,767",
-        "D": "-127 to 128",
+        "A": "256",
+        "B": "65,536",
+        "C": "128",
+        "D": "512",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "A byte ranges from a minimum of -128 to a maximum of 127. The range -32,768 to 32,767 belongs to short.",
+      "explanation": "Extended ASCII uses 8 bits, so it can represent 2^8 = 256 characters. Standard ASCII is a 7-bit code with 128 characters.",
       "distractorMistakeType": {
-        "B": "Conceptual",
+        "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
-        "D": "Careless Error"
+        "D": "Calculation"
       }
     }
   ]

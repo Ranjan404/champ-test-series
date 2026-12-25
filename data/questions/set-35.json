@@ -6,23 +6,158 @@
       "id": "S35-Q01",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Semaphores",
-      "concept": "Classical problems solved by semaphores",
+      "topic": "Python Programming",
+      "subtopic": "String Indexing",
+      "concept": "Out-of-range string index raises IndexError",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Which of the following is NOT a classical synchronization problem solved using semaphores?",
+      "sourceRef": "02_PDF_06_TO_10.md",
+      "question": "What happens when this Python code runs?\ns = 'Hello'\nprint(s[10])",
       "options": {
-        "A": "The Dining Philosophers Problem",
-        "B": "The Halting Problem",
-        "C": "The Bounded-Buffer Problem",
-        "D": "The Readers-Writers Problem",
+        "A": "It raises IndexError",
+        "B": "It raises TypeError",
+        "C": "It prints an empty string",
+        "D": "It prints the last character 'o'",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Accessing a string index outside the valid range raises IndexError. A non-integer index would raise TypeError instead.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S35-Q02",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Parity and Error Codes",
+      "concept": "even parity word",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Parity and Error Codes",
+      "question": "The data 1011001 gets an even parity bit at its left end. What is sent?",
+      "options": {
+        "A": "01011011",
+        "B": "11011001",
+        "C": "01011001",
+        "D": "11011000",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The data already has four 1s, which is even, so the parity bit is 0. A parity bit of 1 would give odd parity.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Confusion Between Concepts",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S35-Q03",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Theory of Computation",
+      "subtopic": "Myhill-Nerode Theorem",
+      "concept": "Purpose of the Myhill-Nerode theorem",
+      "source": "Generated",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "The Myhill-Nerode theorem (1958) is used for:",
+      "options": {
+        "A": "Converting an NFA directly into a Turing machine",
+        "B": "Proving that a language is not context-free",
+        "C": "Defining the 8-tuple of a linear bounded automaton",
+        "D": "Testing regularity and minimizing DFA states",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The Myhill-Nerode theorem gives necessary and sufficient conditions for a language to be regular and can minimize states in a DFA. The pumping lemma is used to show a language is not context-free.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S35-Q04",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "siblings",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Trees",
+      "question": "Nodes of a tree that have the same parent are called:",
+      "options": {
+        "A": "Leaves",
+        "B": "Siblings",
+        "C": "Descendants",
+        "D": "Ancestors",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Semaphores are used for the bounded-buffer, readers-writers and dining philosophers problems. The halting problem is an undecidability result in theory of computation.",
+      "explanation": "Children of the same parent are siblings.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S35-Q05",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "CPU Organisation",
+      "concept": "CPU components",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: CPU Organisation",
+      "question": "Which of the following is NOT a part of the CPU?",
+      "options": {
+        "A": "Control unit",
+        "B": "ALU",
+        "C": "Registers",
+        "D": "Hard disk",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A hard disk is a secondary storage device. The CPU consists of the ALU, control unit and registers.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Question Misread",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S35-Q06",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Programmable Logic Devices",
+      "concept": "not a PLD",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Programmable Logic Devices",
+      "question": "Which of the following is NOT a programmable logic device?",
+      "options": {
+        "A": "PAL",
+        "B": "ALU",
+        "C": "FPGA",
+        "D": "PLA",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The ALU is the part of a CPU that performs arithmetic and logic operations.",
       "distractorMistakeType": {
         "A": "Question Misread",
         "C": "Question Misread",
@@ -30,34 +165,169 @@
       }
     },
     {
-      "id": "S35-Q02",
+      "id": "S35-Q07",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "ACID Properties",
-      "concept": "Isolation between concurrent transactions",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "CPU Scheduling",
+      "concept": "Round robin as preemptive FCFS",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Two transactions run at the same time on the same account. One of them reads a balance that the other has changed but not yet committed, and makes a wrong decision. Which ACID property has been violated?",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "Round robin scheduling is described as essentially the preemptive version of which algorithm?",
       "options": {
-        "A": "Consistency",
-        "B": "Atomicity",
-        "C": "Isolation",
-        "D": "Durability",
+        "A": "Multilevel queue",
+        "B": "FCFS",
+        "C": "Shortest Job First",
+        "D": "Priority scheduling",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Round robin is essentially the preemptive version of FIFO/FCFS: processes are served in arrival order but each gets only a fixed time quantum before being preempted.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S35-Q08",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queues",
+      "concept": "linked queue pointers",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Queues",
+      "question": "In a linked queue with front and rear pointers, what is the time complexity of enqueue and dequeue?",
+      "options": {
+        "A": "O(1)",
+        "B": "O(n)",
+        "C": "O(n log n)",
+        "D": "O(log n)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Insertion uses the rear pointer and deletion the front pointer, so no traversal is needed.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S35-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "HTML Document Structure",
+      "concept": "DOCTYPE declaration purpose",
+      "source": "Generated",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "What is the purpose of <!DOCTYPE html> at the top of a page?",
+      "options": {
+        "A": "It declares the document type and HTML version",
+        "B": "It acts as the root element of the page",
+        "C": "It links an external style sheet",
+        "D": "It adds a comment that browsers ignore",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "<!DOCTYPE html> is the document type declaration indicating the HTML version; the root element is <html>.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S35-Q10",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Multiplexers and Demultiplexers",
+      "concept": "multiplexer applications",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Multiplexers and Demultiplexers",
+      "question": "Which of the following is NOT an application of a multiplexer?",
+      "options": {
+        "A": "Parallel to serial data conversion",
+        "B": "Selection of one data source",
+        "C": "Permanent storage of data bits",
+        "D": "Implementation of Boolean functions",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Isolation requires that concurrent transactions do not affect each other; seeing another transaction's uncommitted change breaks it.",
+      "explanation": "A multiplexer has no memory, so it cannot store bits.",
       "distractorMistakeType": {
         "A": "Question Misread",
+        "B": "Question Misread",
+        "D": "Question Misread"
+      }
+    },
+    {
+      "id": "S35-Q11",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Ports and Protocols",
+      "concept": "DHCP server port number",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "A DHCP client sends a request to the DHCP server. Which port number does the server use?",
+      "options": {
+        "A": "67",
+        "B": "53",
+        "C": "68",
+        "D": "110",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "DHCP server uses port 67 (client sends to server) and DHCP client uses port 68 (server sends to client). Port 53 is DNS and 110 is POP3.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S35-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Big Data",
+      "concept": "Variety characteristic of big data scenario",
+      "source": "Generated",
+      "sourceRef": "01_PDF_01_TO_05.md",
+      "question": "A company collects database tables, XML logs, tweets, photographs and audio chats for analysis. Which characteristic of Big Data does this mix of structured, semi-structured and unstructured data illustrate?",
+      "options": {
+        "A": "Variety",
+        "B": "Veracity",
+        "C": "Volume",
+        "D": "Velocity",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Variety means data can be structured, semi-structured or unstructured. Velocity is rate, Volume is size and Veracity is trustworthiness.",
+      "distractorMistakeType": {
         "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
-      "id": "S35-Q03",
+      "id": "S35-Q13",
       "type": "single",
       "difficulty": "Medium",
       "topic": "Computer Networks",
@@ -67,8 +337,8 @@
       "sourceRef": "05_PDF_21_TO_25.md",
       "question": "Which mobile generation introduced digital voice with SMS and MMS and improved security because signals could be encrypted?",
       "options": {
-        "A": "4G",
-        "B": "1G",
+        "A": "1G",
+        "B": "4G",
         "C": "3G",
         "D": "2G",
         "E": "Not Attempted"
@@ -84,485 +354,53 @@
       }
     },
     {
-      "id": "S35-Q04",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Binary Search",
-      "concept": "Sequence of mid indices for an unsuccessful binary search",
-      "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "Program 6-2 (binary search) runs on [2, 3, 5, 7, 10, 11, 12, 17, 19, 23, 29, 31, 37, 41, 43] with key 20. Which sequence of mid index values is computed before it returns -1?",
-      "options": {
-        "A": "7, 11, 9, 8",
-        "B": "7, 3, 1, 0",
-        "C": "7, 11, 9",
-        "D": "7, 11, 10, 9",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "mid 7 (17 < 20, first = 8); mid 11 (31 > 20, last = 10); mid 9 (23 > 20, last = 8); mid 8 (19 < 20, first = 9). Now first > last, so -1 is returned.",
-      "distractorMistakeType": {
-        "B": "Question Misread",
-        "C": "Careless Error",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "S35-Q05",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Modes of Malware Distribution",
-      "concept": "Removable storage as malware carrier",
-      "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "An office PC that has no Internet connection gets infected right after an employee plugs in a pen drive used at a cyber cafe. Which mode of malware distribution is this?",
-      "options": {
-        "A": "Spam email attachments",
-        "B": "Propagation through the network",
-        "C": "Removable storage devices",
-        "D": "Downloading files from the Internet",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Removable storage devices such as pen drives, SSD cards and mobile phones may carry infected data; the PC had no Internet, ruling out email and downloads.",
-      "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Conceptual",
-        "D": "Question Misread"
-      }
-    },
-    {
-      "id": "S35-Q06",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Java Data Types",
-      "concept": "Smallest Java type to store 40000",
-      "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Which is the smallest Java integer data type that can store the value 40000?",
-      "options": {
-        "A": "byte",
-        "B": "short",
-        "C": "int",
-        "D": "long",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "byte holds -128 to 127 and short holds -32,768 to 32,767, so 40000 does not fit. int (up to 2,147,483,647) is the smallest that fits; long also fits but is larger.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Calculation",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S35-Q07",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Digital Circuits",
-      "concept": "Combinational circuit has no flip-flops",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Which statement about a combinational logic circuit is correct?",
-      "options": {
-        "A": "It can store one bit with two complementary outputs",
-        "B": "Its output depends on previously stored states",
-        "C": "It always contains at least one flip-flop",
-        "D": "It does not contain any flip-flops or memory elements",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "A combinational circuit has no memory element; storage of a bit with complementary outputs describes a flip-flop, a sequential circuit.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S35-Q08",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "E-commerce Types",
-      "concept": "B2G example via tenders",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "A construction firm submits an online bid in response to a government tender for building a highway. Which e-commerce type is this?",
-      "options": {
-        "A": "B2G",
-        "B": "G2B",
-        "C": "B2B",
-        "D": "C2G",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "A business selling to or bidding for government work is Business-to-Government (B2G); G2B would be the government providing services to businesses.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S35-Q09",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Deep Learning",
-      "concept": "Layers of a deep learning network",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "A deep learning network has at least how many layers, and in which layer is the model's prediction made?",
-      "options": {
-        "A": "Two layers; prediction is made in the hidden layer",
-        "B": "Three or more layers; prediction is made in the output layer",
-        "C": "Three or more layers; prediction is made in the input layer",
-        "D": "One layer; prediction is made in the output layer",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Deep learning uses neural networks with three or more layers: data enters at the input layer, hidden layers process it, and the output layer makes the prediction.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S35-Q10",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "CPU Scheduling",
-      "concept": "SJF gives minimum average waiting time",
-      "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "Which CPU scheduling algorithm usually achieves the minimum average waiting time for a given set of processes?",
-      "options": {
-        "A": "Priority scheduling",
-        "B": "Round Robin",
-        "C": "Shortest Job First",
-        "D": "First-Come, First-Served",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "By running the shortest jobs first, SJF reduces the waiting time of most processes, so it is considered the optimal algorithm for minimum average waiting time.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S35-Q11",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "SDLC Phases",
-      "concept": "Regression testing in maintenance phase",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "After a bug fix during the maintenance phase, a team re-runs the earlier test cases to make sure nothing that previously worked has broken. This is called:",
-      "options": {
-        "A": "Regression testing",
-        "B": "Alpha testing",
-        "C": "Unit testing",
-        "D": "Smoke testing",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "In maintenance, the current product is tested against previous test cases; this is regression testing.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S35-Q12",
-      "type": "multiple",
-      "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Integrated Development Environment",
-      "concept": "Components of an IDE",
-      "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Which of the following are listed as components of an Integrated Development Environment (IDE)? Select all that apply.",
-      "options": {
-        "A": "Build automation tools",
-        "B": "Debugger",
-        "C": "Packet analyser",
-        "D": "Source code editor",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A",
-        "B",
-        "D"
-      ],
-      "explanation": "An IDE consists of a source code editor, build automation tools, a debugger and a compiler/interpreter. A packet analyser is a networking tool, not an IDE component.",
-      "distractorMistakeType": {
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "S35-Q13",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "HTML Document Basics",
-      "concept": "HTML documents saved as ASCII text",
-      "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "If a web page is written in a word processor, in which form should the HTML document be saved?",
-      "options": {
-        "A": "Binary executable",
-        "B": "ASCII text",
-        "C": "Rich Text Format",
-        "D": "Compressed ZIP archive",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "HTML documents are saved as plain ASCII text so the browser can read the markup.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
       "id": "S35-Q14",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Theory of Computation",
-      "subtopic": "Turing Machine Components",
-      "concept": "Turing machine input tape extent",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "not stable sort",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "As per the syllabus, the input tape of a Turing machine is:",
+      "sourceRef": "TRE 3.0 level: Sorting",
+      "question": "Which of the following is NOT a stable sorting algorithm in its usual form?",
       "options": {
-        "A": "Finite and fixed to the input length",
-        "B": "Infinite in length in both directions",
-        "C": "Infinite only towards the left side",
-        "D": "Limited by left and right end markers",
+        "A": "Merge sort",
+        "B": "Bubble sort",
+        "C": "Insertion sort",
+        "D": "Heap sort",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "The TM input tape is infinite in both directions; end markers bounding the tape belong to the linear bounded automaton.",
+      "explanation": "Heap sort can change the relative order of equal keys.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Careless Error",
-        "D": "Confusion Between Concepts"
+        "B": "Memory/Fact",
+        "C": "Conceptual"
       }
     },
     {
       "id": "S35-Q15",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Dictionaries",
-      "concept": "Dictionary stores key-value pairs",
-      "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "Which Python data structure stores data in key-value pairs?",
-      "options": {
-        "A": "List",
-        "B": "Tuple",
-        "C": "Dictionary",
-        "D": "Set",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "A dictionary stores data as key-value pairs. Lists and tuples are indexed sequences, and a set is an unordered collection of unique values.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S35-Q16",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Theory of Computation",
-      "subtopic": "Branches of TOC",
-      "concept": "Number of types of TOC",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Into how many types (branches) is Theory of Computation divided?",
-      "options": {
-        "A": "Three",
-        "B": "Two",
-        "C": "Four",
-        "D": "Five",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The three types are computability theory, computational complexity theory and automata theory; four is the count of primary machines, not branches.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S35-Q17",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Floyd-Warshall Algorithm",
-      "concept": "Founders and use of Floyd-Warshall",
-      "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "The Floyd-Warshall algorithm, used in network routing protocols, is named after:",
-      "options": {
-        "A": "Edsger Dijkstra and Robert Floyd",
-        "B": "Richard Bellman and Lester Ford",
-        "C": "Joseph Kruskal and Robert Prim",
-        "D": "Robert Floyd and Stephen Warshall",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Its founders are Robert Floyd and Stephen Warshall; Bellman and Ford gave the Bellman-Ford algorithm.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S35-Q18",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Wireless Technologies",
-      "concept": "Bluetooth frequency band",
-      "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "Bluetooth operates in which unlicensed frequency band?",
-      "options": {
-        "A": "60 GHz",
-        "B": "900 MHz",
-        "C": "2.4 GHz",
-        "D": "5 GHz",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Bluetooth uses the 2.4 GHz unlicensed band, with a range of about 10 m.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S35-Q19",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Canonical Forms",
-      "concept": "Canonical SOP from truth table rows",
+      "topic": "Software Engineering",
+      "subtopic": "Process Models",
+      "concept": "Waterfall was the first process model",
       "source": "Generated",
       "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "A 3-input function F(A, B, C) has output 1 only for inputs 001 and 110. What is its canonical SOP expression?",
+      "question": "Which software process model was the first process model?",
       "options": {
-        "A": "AB'C' + A'BC",
-        "B": "(A + B + C')(A' + B' + C)",
-        "C": "A'B'C · ABC'",
-        "D": "A'B'C + ABC'",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "SOP sums the minterms of rows with output 1: 001 gives A'B'C and 110 gives ABC'. The sum-term product is a POS form.",
-      "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "S35-Q20",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "OSI Model",
-      "concept": "Layer and device from frame and MAC",
-      "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "A device handles data in the form of frames and forwards it using MAC addresses. Which OSI layer and device does this describe?",
-      "options": {
-        "A": "Transport layer, gateway",
-        "B": "Data Link layer, switch or bridge",
-        "C": "Network layer, router",
-        "D": "Physical layer, hub or repeater",
+        "A": "Spiral model",
+        "B": "Waterfall model",
+        "C": "Prototyping model",
+        "D": "Agile model",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Frames and MAC/physical addresses belong to the Data Link layer, where switches and bridges operate.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S35-Q21",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AI Programming Languages",
-      "concept": "Full form of Prolog",
-      "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Prolog, a language used in AI, stands for:",
-      "options": {
-        "A": "Procedural Logic",
-        "B": "Programming in Logic",
-        "C": "Program Language",
-        "D": "Professional Logic",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Prolog stands for Programming in Logic; Lisp stands for list processing.",
+      "explanation": "The Waterfall model was the first software process model. It is not suitable for accommodating changes or complex projects.",
       "distractorMistakeType": {
         "A": "Memory/Fact",
         "C": "Memory/Fact",
@@ -570,109 +408,271 @@
       }
     },
     {
-      "id": "S35-Q22",
+      "id": "S35-Q16",
       "type": "single",
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Cache Memory",
-      "concept": "CPU to cache word transfer",
+      "subtopic": "Memory Types",
+      "concept": "RAM also called RWM",
       "source": "Generated",
       "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "What is the unit of data transfer between the CPU and cache memory?",
+      "question": "RAM is also known as:",
       "options": {
-        "A": "Set transfer",
-        "B": "Block transfer",
-        "C": "Associative transfer",
-        "D": "Word transfer",
+        "A": "MBR (Memory Buffer Register)",
+        "B": "ROM (Read Only Memory)",
+        "C": "MAR (Memory Address Register)",
+        "D": "RWM (Read Write Memory)",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Transfer between CPU and cache is word transfer; block transfer happens between cache and main memory.",
+      "explanation": "Since RAM supports both reading and writing, it is also called Read Write Memory (RWM).",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S35-Q17",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL Basics",
+      "concept": "Querying as retrieval of data using commands",
+      "source": "Generated",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "In the context of a DBMS, what is the process of retrieving data from a database using commands called?",
+      "options": {
+        "A": "Normalising",
+        "B": "Compiling",
+        "C": "Querying",
+        "D": "Indexing",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Querying is the process of retrieving data from the database using commands, such as SQL SELECT statements.",
       "distractorMistakeType": {
         "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S35-Q18",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "SOP, POS and K-Map",
+      "concept": "K-map cells",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: SOP, POS and K-Map",
+      "question": "How many cells are there in a four-variable K-map?",
+      "options": {
+        "A": "32",
+        "B": "16",
+        "C": "8",
+        "D": "4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A K-map has 2^n cells, so 4 variables need 16 cells.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S35-Q19",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Database Schema",
+      "concept": "Physical schema stores files and indices",
+      "source": "Generated",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "Which type of database schema specifies how data is stored on disk in the form of files and indices?",
+      "options": {
+        "A": "Logical schema",
+        "B": "View schema",
+        "C": "Physical schema",
+        "D": "External schema",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The physical schema describes how data is physically stored as files and indices on the storage system.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Conceptual"
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S35-Q20",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Floyd-Warshall Algorithm",
+      "concept": "Floyd-Warshall time complexity",
+      "source": "Generated",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "What is the time complexity of the Floyd-Warshall shortest path algorithm, where V is the number of vertices and E the number of edges?",
+      "options": {
+        "A": "O(V²)",
+        "B": "O(E log V)",
+        "C": "O(V³)",
+        "D": "O(V × E)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Floyd-Warshall uses dynamic programming and runs in O(V³). O(V × E) is Bellman-Ford and O(E log V) is Dijkstra.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S35-Q21",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C++ Operators",
+      "concept": "Scope resolution operator symbol",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "Which symbol is the scope resolution operator in C++?",
+      "options": {
+        "A": "->",
+        "B": "?:",
+        "C": "::",
+        "D": ".",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": ":: is the scope resolution operator. -> and . are member access (reference) operators and ?: is the ternary operator.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S35-Q22",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Tree Traversal",
+      "concept": "postorder of small tree",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Tree Traversal",
+      "question": "Root P has children Q and R, and R has children S and T. What is the postorder traversal?",
+      "options": {
+        "A": "S T R Q P",
+        "B": "Q S T R P",
+        "C": "Q P S R T",
+        "D": "P Q R S T",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Postorder visits Q, then the subtree of R as S T R, and finally P.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Careless Error",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S35-Q23",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Built-in Exceptions",
-      "concept": "ValueError for right type but inappropriate value",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Contiguous Memory Allocation",
+      "concept": "First fit allocation sequence and failure",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "Which exception is raised by int('abc')?",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "Free holes are 100 KB, 500 KB, 200 KB, 300 KB and 600 KB in that order. Processes of 212 KB, 417 KB, 112 KB and 426 KB arrive in that order. Using First Fit, which process cannot be allocated?",
       "options": {
-        "A": "ValueError",
-        "B": "TypeError",
-        "C": "NameError",
-        "D": "SyntaxError",
+        "A": "426 KB",
+        "B": "417 KB",
+        "C": "112 KB",
+        "D": "212 KB",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "int() receives an argument of the right type (a string) but an inappropriate value that cannot be converted, so ValueError is raised.",
+      "explanation": "212 goes to 500 (288 left), 417 goes to 600 (183 left), 112 goes to the 288 hole (176 left). The remaining holes 100, 176, 200, 300 and 183 are all too small for 426 KB.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Careless Error"
       }
     },
     {
       "id": "S35-Q24",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Database Schema",
-      "concept": "View schema describes user interaction",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Inheritance",
+      "concept": "Constructor call order",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "Which type of database schema describes how users interact with the database system?",
+      "sourceRef": "TRE 3.0 level: Inheritance",
+      "question": "When a derived class object is created in C++, which constructor executes first?",
       "options": {
-        "A": "View schema",
-        "B": "Logical schema",
-        "C": "Storage schema",
-        "D": "Physical schema",
+        "A": "Both execute at the same time",
+        "B": "Copy constructor",
+        "C": "Base class constructor",
+        "D": "Derived class constructor",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "The view schema describes user interaction with the database system and is part of the three-schema architecture.",
+      "explanation": "The base part must be ready first, so the base constructor runs before the derived one.",
       "distractorMistakeType": {
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     },
     {
       "id": "S35-Q25",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Encryption Standards",
-      "concept": "Heart of DES",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Scheduling",
+      "concept": "short term scheduler",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "The heart of the DES algorithm is:",
+      "sourceRef": "TRE 3.0 level: Scheduling",
+      "question": "Which scheduler is also known as the CPU scheduler?",
       "options": {
-        "A": "its public and private key pair",
-        "B": "the TLS handshake procedure",
-        "C": "the Diffie-Hellman key exchange",
-        "D": "the DES function together with its round structure",
+        "A": "Disk scheduler",
+        "B": "Medium-term scheduler",
+        "C": "Long-term scheduler",
+        "D": "Short-term scheduler",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "The heart of DES is the DES function and the round structure; DES is symmetric, so it does not use a public/private key pair.",
+      "explanation": "The short-term scheduler picks a process from the ready queue for the CPU. The long-term scheduler is the job scheduler.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts"
       }

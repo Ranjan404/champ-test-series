@@ -6,215 +6,215 @@
       "id": "S32-Q01",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Audio Formats",
-      "concept": "MP3 full form",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Linked Lists",
+      "concept": "empty list condition",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "The audio format MP3 stands for:",
+      "sourceRef": "TRE 3.0 level: Linked Lists",
+      "question": "Which condition shows that a singly linked list is empty?",
       "options": {
-        "A": "MPEG Layer 3",
-        "B": "Media Player 3",
-        "C": "Music Protocol 3",
-        "D": "Multi-Pass Audio 3",
+        "A": "head->next == NULL",
+        "B": "head == NULL",
+        "C": "head->next == head",
+        "D": "head != NULL",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "MP3 stands for MPEG Layer 3.",
+      "explanation": "A NULL head means there are no nodes. head->next == NULL means the list has exactly one node.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
         "D": "Memory/Fact"
       }
     },
     {
       "id": "S32-Q02",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Closure Properties",
-      "concept": "Meaning of closure property",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "In automata theory, a class of languages is said to be closed under an operation when:",
-      "options": {
-        "A": "Applying it moves the result to a higher Chomsky type",
-        "B": "Applying it to languages of the class gives a language of the same class",
-        "C": "Applying it always produces the empty language",
-        "D": "Applying it always produces a finite language",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Closure means taking languages from a class and performing the operation yields a language that belongs to the same class.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Conceptual",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S32-Q03",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Pseudocode",
-      "concept": "Tracing a WHILE loop that halves n",
-      "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "Trace this pseudocode: INPUT n (n = 20); count = 0; WHILE n > 0: n = n DIV 2 (integer division), INCREMENT count; PRINT count. What is printed?",
-      "options": {
-        "A": "10",
-        "B": "5",
-        "C": "4",
-        "D": "6",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "n goes 20, 10, 5, 2, 1, 0, so the loop body runs 5 times and count = 5.",
-      "distractorMistakeType": {
-        "A": "Question Misread",
-        "C": "Careless Error",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "S32-Q04",
-      "type": "single",
       "difficulty": "Easy",
-      "topic": "Software Engineering",
-      "subtopic": "Process Models",
-      "concept": "Agile model supports iterative development",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Latches and Flip-Flops",
+      "concept": "latch versus flip-flop triggering",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Which process model supports iterative development and is commonly used by teams that deliver work in short iterations?",
+      "sourceRef": "TRE 3.0 level: Latches and Flip-Flops",
+      "question": "A latch is level triggered, whereas a flip-flop is:",
       "options": {
-        "A": "Waterfall model",
-        "B": "Build and Fix model",
-        "C": "Linear sequential model",
-        "D": "Agile model",
+        "A": "Voltage controlled",
+        "B": "Level triggered",
+        "C": "Never triggered",
+        "D": "Edge triggered",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "The agile model supports iterative development; waterfall and the linear sequential model are non-iterative, and Build and Fix has no planned iterations.",
+      "explanation": "A flip-flop changes state only at a clock edge, while a latch responds during the whole active level.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S32-Q03",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Recursion",
+      "concept": "hanoi four disks",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Recursion",
+      "question": "What is the minimum number of moves needed to solve the Tower of Hanoi with 4 disks?",
+      "options": {
+        "A": "16",
+        "B": "7",
+        "C": "8",
+        "D": "15",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The minimum number of moves is 2^n - 1 = 2^4 - 1 = 15.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
         "B": "Conceptual",
-        "C": "Confusion Between Concepts"
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "S32-Q04",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL Constraints",
+      "concept": "DEFAULT constraint supplies value when none given",
+      "source": "Generated",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "Which SQL constraint supplies a value for a column automatically when no value is given for it during insertion?",
+      "options": {
+        "A": "DEFAULT",
+        "B": "UNIQUE",
+        "C": "NOT NULL",
+        "D": "CHECK",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "DEFAULT provides a default value if no value is supplied; NOT NULL only rejects NULLs and UNIQUE only enforces distinct values.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S32-Q05",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Scalar Functions",
-      "concept": "UCASE converts to upper case",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Input/Output Devices",
+      "concept": "MICR use",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "What is the result of applying the SQL scalar function UCASE() to the text 'dbms'?",
+      "sourceRef": "TRE 3.0 level: Input/Output Devices",
+      "question": "MICR technology is mainly used for processing:",
       "options": {
-        "A": "4",
-        "B": "SMBD",
-        "C": "D",
-        "D": "DBMS",
+        "A": "Passport photos",
+        "B": "Product labels",
+        "C": "Bank cheques",
+        "D": "Answer sheets",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "UCASE() converts a field to upper case; LEN() would return the length 4 and MID() would extract characters such as D.",
+      "explanation": "MICR reads characters printed in magnetic ink on cheques. OMR is used for answer sheets.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Careless Error",
-        "C": "Confusion Between Concepts"
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S32-Q06",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "ROM Types",
-      "concept": "Bootstrap loader stored in ROM",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "stability meaning",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "ROM is needed to store an initial program that starts the computer. This program is called the:",
+      "sourceRef": "TRE 3.0 level: Sorting",
+      "question": "A sorting algorithm is called stable if it:",
       "options": {
-        "A": "Compiler",
-        "B": "Device driver",
-        "C": "Bootstrap loader",
-        "D": "Kernel",
+        "A": "Works only on sorted data",
+        "B": "Takes the same time for all inputs",
+        "C": "Never uses any extra memory",
+        "D": "Preserves the order of equal elements",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "ROM stores the bootstrap loader, which loads the operating system into memory at startup.",
+      "explanation": "Stability means records with equal keys keep their original relative order.",
       "distractorMistakeType": {
-        "A": "Conceptual",
+        "A": "Memory/Fact",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Conceptual"
       }
     },
     {
       "id": "S32-Q07",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Immersive Experiences",
-      "concept": "Flight simulator headset as Virtual Reality",
+      "topic": "Computer Networks",
+      "subtopic": "Switching Techniques",
+      "concept": "Circuit switching dedicated path",
       "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "A trainee pilot wears a headset that places them inside a fully computer-generated three-dimensional cockpit and lets them explore it. Which technology is being used?",
+      "sourceRef": "05_PDF_21_TO_25.md",
+      "question": "Which statement correctly describes circuit switching?",
       "options": {
-        "A": "Augmented Reality",
-        "B": "Natural Language Processing",
-        "C": "Web of Things",
-        "D": "Virtual Reality",
+        "A": "Data is broken into packets that may take different routes",
+        "B": "A dedicated path is identified before communication starts and all data follows it",
+        "C": "Each packet is routed independently using its header",
+        "D": "The channel is occupied only while a packet is being transmitted",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "VR is a three-dimensional, computer-generated situation that simulates the real world and uses VR headsets. AR only overlays information on the existing physical surroundings.",
+      "explanation": "In circuit switching (e.g. a telephone call) a dedicated path is set up first; the other statements describe packet switching.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Conceptual"
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S32-Q08",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Digital Ethics",
-      "concept": "Plagiarism definition",
+      "topic": "Operating Systems",
+      "subtopic": "Virtual Memory",
+      "concept": "Virtual memory implemented via demand paging",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Stealing the ideas or creations of others and presenting them as one's own is known as:",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "Virtual memory is commonly implemented using which technique?",
       "options": {
-        "A": "Plagiarism",
-        "B": "Phishing",
-        "C": "Sniffing",
-        "D": "Spoofing",
+        "A": "Compaction",
+        "B": "Best fit allocation",
+        "C": "Demand paging",
+        "D": "Static partitioning",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "Plagiarism is stealing the ideas or creations of others.",
+      "explanation": "Virtual memory is implemented via demand paging, with pages swapped in and out of secondary memory as needed.",
       "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
@@ -222,79 +222,79 @@
       "id": "S32-Q09",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Process Models",
-      "concept": "Waterfall unsuitable when requirements keep changing",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Systems",
+      "concept": "decimal 100 to octal",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "A client warns that the requirements of a project will change frequently while development is in progress. Which model is the poorest fit for this situation?",
+      "sourceRef": "TRE 3.0 level: Number Systems",
+      "question": "What is the octal equivalent of the decimal number 100?",
       "options": {
-        "A": "Incremental model",
-        "B": "Prototyping model",
-        "C": "Waterfall model",
-        "D": "Agile model",
+        "A": "124",
+        "B": "142",
+        "C": "144",
+        "D": "64",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "The waterfall model is not suitable for accommodating changes because each phase is completed before the next begins; agile, prototyping and incremental models handle evolving requirements better.",
+      "explanation": "100 = 1 x 64 + 4 x 8 + 4, so it is 144 in octal. Its hexadecimal form is 64.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
+        "A": "Calculation",
+        "B": "Calculation",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S32-Q10",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "List Methods",
-      "concept": "sort() sorts in place and returns None",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Image Types",
+      "concept": "Vector graphics software",
       "source": "Generated",
-      "sourceRef": "02_PDF_06_TO_10.md",
-      "question": "What is the output of the following code?\nx = [3, 1, 2]\ny = x.sort()\nprint(y)",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "Which software is primarily used to create vector images?",
       "options": {
-        "A": "[3, 2, 1]",
-        "B": "[3, 1, 2]",
-        "C": "None",
-        "D": "[1, 2, 3]",
+        "A": "Microsoft Paint",
+        "B": "Adobe Photoshop",
+        "C": "Adobe Premiere",
+        "D": "CorelDraw",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "sort() sorts the list in place and returns None. sorted() is the function that returns a new sorted list.",
+      "explanation": "Adobe Illustrator and CorelDraw are vector tools; Photoshop is pixel-based.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S32-Q11",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "PPP",
-      "concept": "PPP dedicated direct connection",
+      "topic": "Theory of Computation",
+      "subtopic": "Automata Basics",
+      "concept": "Alphabet is a finite set of symbols",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "Which protocol establishes a dedicated, direct connection between two devices (such as a home computer to an ISP through a modem) and requires duplex-capable devices?",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "In automata theory, a finite set of symbols is called a(n):",
       "options": {
-        "A": "FTP",
-        "B": "PPP",
-        "C": "SMTP",
-        "D": "HTTP",
+        "A": "Alphabet",
+        "B": "Grammar",
+        "C": "Language",
+        "D": "Word",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "PPP defines how two directly linked devices authenticate and exchange data, and requires duplex mode.",
+      "explanation": "A symbol is a character and an alphabet is a finite set of symbols. A word is built from alphabets and a language is a set of words.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
         "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
@@ -303,188 +303,188 @@
       "id": "S32-Q12",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "FCFS Scheduling",
-      "concept": "FCFS average waiting time calculation",
+      "topic": "DBMS & SQL",
+      "subtopic": "ALTER TABLE",
+      "concept": "MODIFY requires data type with constraint",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "Processes P1, P2 and P3 arrive at time 0 in that order with CPU bursts of 24 ms, 3 ms and 3 ms. What is the average waiting time under FCFS?",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "SName in STUDENT is VARCHAR(20) and currently allows NULL. Which statement correctly adds the NOT NULL constraint to it in MySQL?",
       "options": {
-        "A": "27 ms",
-        "B": "17 ms",
-        "C": "3 ms",
-        "D": "10 ms",
+        "A": "ALTER TABLE STUDENT MODIFY SName VARCHAR(20) NOT NULL;",
+        "B": "ALTER TABLE STUDENT ADD NOT NULL(SName);",
+        "C": "UPDATE STUDENT SET SName NOT NULL;",
+        "D": "ALTER TABLE STUDENT MODIFY SName NOT NULL;",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Under FCFS the waiting times are P1 = 0, P2 = 24 and P3 = 27, so the average is 51 / 3 = 17 ms. 3 ms would be the SJF result.",
+      "explanation": "When using MODIFY to change a constraint, the data type must be specified together with the constraint, so VARCHAR(20) NOT NULL is required.",
       "distractorMistakeType": {
-        "A": "Careless Error",
+        "B": "Conceptual",
         "C": "Confusion Between Concepts",
-        "D": "Calculation"
+        "D": "Careless Error"
       }
     },
     {
       "id": "S32-Q13",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Linear Search",
-      "concept": "Return value of linearSearch function",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java Keywords",
+      "concept": "final keyword defines constants and prevents method overriding",
       "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "The function linearSearch(list, key) returns index + 1 when list[index] == key, and None otherwise. What does it return for list = [8, -4, 7, 17, 0, 2, 19] and key = 0?",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "Which Java keyword is used to define a constant variable and also to prevent a method from being overridden in a subclass?",
       "options": {
-        "A": "0",
-        "B": "4",
-        "C": "None",
-        "D": "5",
+        "A": "final",
+        "B": "interface",
+        "C": "super",
+        "D": "static",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "0 is at index 4, and the function returns index + 1 = 5 (its position).",
+      "explanation": "final defines a constant variable and prevents method overriding in subclasses. super calls the parent class constructor or superclass methods.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Careless Error",
-        "C": "Confusion Between Concepts"
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S32-Q14",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Paging",
-      "concept": "Paging removes external but may cause internal fragmentation",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Karnaugh Map",
+      "concept": "K-map simplification of Σm(2,3,6,7)",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Which statement about paging and fragmentation is correct?",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "Using a 3-variable K-map, what is the simplified form of F(A, B, C) = Σm(2, 3, 6, 7)?",
       "options": {
-        "A": "Paging requires pages to be stored contiguously in memory",
-        "B": "Paging removes external fragmentation but may cause internal fragmentation",
-        "C": "Paging causes both internal and external fragmentation",
-        "D": "Paging removes internal fragmentation but causes external fragmentation",
+        "A": "B + C",
+        "B": "A'·B",
+        "C": "A·B",
+        "D": "B",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "Because pages can be placed in any free frame, there is no external fragmentation; the last page of a process may not fill its frame, causing internal fragmentation.",
+      "explanation": "Minterms 010, 011, 110, 111 all have B = 1 while A and C vary, so the quad simplifies to F = B.",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "B": "Careless Error",
+        "C": "Calculation"
       }
     },
     {
       "id": "S32-Q15",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Opening and Closing a File",
-      "concept": "file.mode attribute returns access mode",
+      "topic": "Software Engineering",
+      "subtopic": "Testing",
+      "concept": "stubs in top-down testing",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "What is the output of the following code?\nf = open('myfile.txt', 'a+')\nprint(f.mode)",
+      "sourceRef": "TRE 3.0 level: Testing",
+      "question": "Dummy modules called stubs are used in which type of integration testing?",
       "options": {
-        "A": "r",
-        "B": "True",
-        "C": "a+",
-        "D": "append",
+        "A": "Regression",
+        "B": "Top-down",
+        "C": "Bottom-up",
+        "D": "Big bang",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "The mode attribute returns the access mode used to open the file. The closed attribute would return a Boolean.",
+      "explanation": "Stubs replace lower-level modules that are not yet ready. Bottom-up testing uses drivers.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
         "D": "Conceptual"
       }
     },
     {
       "id": "S32-Q16",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "HTML Formatting",
-      "concept": "Font face change syntax",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Pipelining",
+      "concept": "control hazard",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "Which HTML code correctly changes the font face of text to Calibri?",
+      "sourceRef": "TRE 3.0 level: Pipelining",
+      "question": "A branch instruction causes which type of hazard in a pipeline?",
       "options": {
-        "A": "<font type=\"Calibri\">",
-        "B": "<font name=\"Calibri\">",
-        "C": "<text font=\"Calibri\">",
-        "D": "<font face=\"Calibri\">",
+        "A": "Memory hazard",
+        "B": "Structural hazard",
+        "C": "Control hazard",
+        "D": "Data hazard",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "The face attribute of the font tag sets the typeface: <font face=\"Calibri\">.",
+      "explanation": "The next instruction is not known until the branch is decided, which is a control hazard.",
       "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Careless Error",
-        "C": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S32-Q17",
       "type": "single",
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "topic": "Computer Networks",
-      "subtopic": "Data Link Layer",
-      "concept": "Lower sublayer of data link layer",
+      "subtopic": "TCP/IP Model",
+      "concept": "Transport layer protocols",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "The Data Link layer is divided into two sublayers. Which one is the lower sublayer?",
+      "sourceRef": "TRE 3.0 level: TCP/IP Model",
+      "question": "Which of the following is a Transport layer protocol?",
       "options": {
-        "A": "MAC sublayer",
-        "B": "Physical signalling sublayer",
-        "C": "Network convergence sublayer",
-        "D": "Logical Link Control (LLC) sublayer",
+        "A": "HTTP",
+        "B": "IP",
+        "C": "UDP",
+        "D": "ARP",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "The lower sublayer of the Data Link layer is MAC; LLC is the upper sublayer.",
+      "explanation": "UDP and TCP are Transport layer protocols. IP is at the Network layer and HTTP at the Application layer.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S32-Q18",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Front-end",
-      "concept": "Thick client example",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Basics",
+      "concept": "algorithm finiteness",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which of the following is an example of a thick (fat) client application?",
+      "sourceRef": "TRE 3.0 level: Basics",
+      "question": "The property that an algorithm must terminate after a limited number of steps is called:",
       "options": {
-        "A": "MS Word",
-        "B": "A web search engine",
-        "C": "Office 365",
-        "D": "Gmail",
+        "A": "Generality",
+        "B": "Finiteness",
+        "C": "Definiteness",
+        "D": "Effectiveness",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Thick clients keep most logic on the device, e.g. MS Word, Outlook, Excel. Gmail, Office 365 and search engines are thin client examples.",
+      "explanation": "Finiteness means it always ends. Definiteness means each step is clear and unambiguous.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "A": "Memory/Fact",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
@@ -492,131 +492,23 @@
       "id": "S32-Q19",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Selection Sort",
-      "concept": "Selection sort list after second pass",
+      "topic": "Operating Systems",
+      "subtopic": "Schedulers",
+      "concept": "Medium-term scheduler and suspend state",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "Selection sort (ascending) is applied to [8, 7, 13, 1, -9, 4]. What is the list after the second pass?",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "When the waiting queue is full and RAM is limited, a process is swapped out to secondary memory and enters the Suspend state. Which scheduler handles this swap?",
       "options": {
-        "A": "[-9, 7, 13, 1, 8, 4]",
-        "B": "[-9, 1, 4, 7, 8, 13]",
-        "C": "[-9, 1, 13, 7, 8, 4]",
-        "D": "[-9, 1, 7, 13, 8, 4]",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Pass 1 swaps 8 and -9 giving [-9, 7, 13, 1, 8, 4]. Pass 2 finds the minimum 1 in the unsorted part and swaps it with 7, giving [-9, 1, 13, 7, 8, 4].",
-      "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S32-Q20",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Evolution of Computer",
-      "concept": "Von Neumann stored program concept",
-      "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "Who introduced the concept of a stored program computer, capable of storing both data and program in memory?",
-      "options": {
-        "A": "Alan Turing",
-        "B": "Blaise Pascal",
-        "C": "John von Neumann",
-        "D": "Charles Babbage",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "John von Neumann introduced the stored program concept, on which EDVAC and ENIAC were based. Babbage designed the Analytical Engine and Pascal the Pascaline.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S32-Q21",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Theory of Computation",
-      "subtopic": "Turing Machine Architecture",
-      "concept": "Blank symbol represents empty cells",
-      "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "In a Turing machine, what is the blank symbol used for?",
-      "options": {
-        "A": "Representing empty tape cells",
-        "B": "Indicating the halting state",
-        "C": "Separating input words",
-        "D": "Marking the initial state",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The blank symbol represents empty cells on the tape.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S32-Q22",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Java Data Types",
-      "concept": "Sum of truncated casts in Java",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "What is the value of x after this Java statement?\n\nint x = (int) 9.99 + (int) 2.5;",
-      "options": {
-        "A": "10",
-        "B": "11",
-        "C": "13",
-        "D": "12",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Each cast truncates its own value: (int) 9.99 is 9 and (int) 2.5 is 2, so x = 11. Truncation discards the fraction; it does not round to 10 + 3 = 13.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "C": "Conceptual",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "S32-Q23",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "DBMS Architecture",
-      "concept": "Single-tier architecture needs no network",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "In which DBMS architecture is the database directly available to the user on the local system, with no network connection required?",
-      "options": {
-        "A": "Three-tier architecture",
-        "B": "Client-server architecture",
-        "C": "Two-tier architecture",
-        "D": "Single-tier architecture",
+        "A": "Long-term scheduler",
+        "B": "Short-term scheduler",
+        "C": "Short-term CPU dispatcher",
+        "D": "Medium-term scheduler",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Single-tier architecture is a local database system used for local development and needs no network connection.",
+      "explanation": "The medium-term scheduler performs swap-in and swap-out between RAM and secondary memory, which is how processes enter the Suspend state.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -624,55 +516,163 @@
       }
     },
     {
-      "id": "S32-Q24",
+      "id": "S32-Q20",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "C++ Tools",
-      "concept": "GCC full form",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Boolean Algebra",
+      "concept": "wrong identity",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Among compilers used for C++, GCC stands for:",
+      "sourceRef": "TRE 3.0 level: Boolean Algebra",
+      "question": "Which of the following Boolean identities is NOT correct?",
       "options": {
-        "A": "Global Compiler Chain",
-        "B": "General C Compiler",
-        "C": "GNU Compiler Collection",
-        "D": "GNU C Code",
+        "A": "A.0 = 0",
+        "B": "A + 0 = A",
+        "C": "A + 1 = A",
+        "D": "A.1 = A",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "GCC is the GNU Compiler Collection, listed with Turbo C++, Dev C++, Borland C++ and Microsoft Visual C++.",
+      "explanation": "A + 1 equals 1, not A.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Question Misread",
+        "B": "Question Misread",
+        "D": "Question Misread"
       }
     },
     {
-      "id": "S32-Q25",
+      "id": "S32-Q21",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Computer Virus Behaviour",
-      "concept": "Virus remains dormant until infected file is executed",
+      "difficulty": "Easy",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Immersive Experiences",
+      "concept": "Augmented Reality",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "A user downloads an infected executable file but does not open it for a week. During that week, the virus in the file:",
+      "sourceRef": "01_PDF_01_TO_05.md",
+      "question": "Which technology superimposes computer-generated information over the existing physical surroundings instead of creating a completely new environment?",
       "options": {
-        "A": "may stay dormant until the infected file is opened or executed",
-        "B": "spreads by itself across the network like a worm",
-        "C": "is removed automatically when the system restarts",
-        "D": "encrypts the user's files and demands a ransom",
+        "A": "Augmented Reality",
+        "B": "Virtual Reality",
+        "C": "Natural Language Processing",
+        "D": "Web of Things",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "A virus may remain dormant until the infected file is opened or executed; self-propagation over a network is worm behaviour and demanding ransom is ransomware behaviour.",
+      "explanation": "Augmented Reality overlays digital information on the real world. Unlike Virtual Reality, it does not create a new simulated environment.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S32-Q22",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Phishing Variants",
+      "concept": "Smishing definition",
+      "source": "Generated",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "A fraud that targets victims through SMS or MMS text messages is known as:",
+      "options": {
+        "A": "Spoofing",
+        "B": "Smishing",
+        "C": "Sniffing",
+        "D": "Vishing",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Smishing is SMS phishing using SMS or MMS text messages. Vishing uses voice calls, and phishing uses emails and links.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S32-Q23",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "OS Types",
+      "concept": "distributed OS",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: OS Types",
+      "question": "Which operating system makes many networked computers appear as one single system to users?",
+      "options": {
+        "A": "Distributed operating system",
+        "B": "Embedded operating system",
+        "C": "Batch operating system",
+        "D": "Real-time operating system",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A distributed OS hides the separate machines and presents them as one system.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S32-Q24",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Storage Specifiers",
+      "concept": "Static storage specifier",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "Which C++ storage specifier is initialized only once, exists till the end of the program and has a default value of 0?",
+      "options": {
+        "A": "mutable",
+        "B": "register",
+        "C": "automatic",
+        "D": "static",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A static variable is initialized only once and lives until the program ends, with default value 0. Automatic is the default for local variables.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S32-Q25",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arrays",
+      "concept": "array contiguous memory",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Arrays",
+      "question": "The elements of an array are stored in which type of memory locations?",
+      "options": {
+        "A": "Scattered",
+        "B": "Contiguous",
+        "C": "Random",
+        "D": "Linked",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Array elements occupy adjacent locations, which makes index-based access possible.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
         "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }

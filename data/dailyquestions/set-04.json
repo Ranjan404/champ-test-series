@@ -6,376 +6,376 @@
       "id": "D04-Q01",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Internet Connections",
-      "concept": "DSL full form",
+      "topic": "DBMS & SQL",
+      "subtopic": "Joins",
+      "concept": "self join use",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p13",
-      "question": "DSL, a broadband connection technology, stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "EMP(EmpID, Name, MgrID) stores each employee's manager as an EmpID of the same table. To list every employee with the manager's name, the most suitable method is a:",
       "options": {
-        "A": "Data Service Link",
-        "B": "Digital Subscriber Line",
-        "C": "Digital Signal Loop",
-        "D": "Direct Subscriber Link",
+        "A": "GROUP BY on the MgrID column",
+        "B": "Union of EMP with itself",
+        "C": "Self join using two aliases of EMP",
+        "D": "Cross join of EMP with no condition",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "DSL means Digital Subscriber Line; it provides broadband over telephone wires and is much faster than dial-up.",
+      "explanation": "The table is joined with itself, one alias acting as employee and the other as manager, with the condition E.MgrID = M.EmpID.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D04-Q02",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Hexadecimal to Decimal",
-      "concept": "5AD to decimal",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p4",
-      "question": "What is (5AD)16 in decimal?",
-      "options": {
-        "A": "1197",
-        "B": "1461",
-        "C": "1453",
-        "D": "1450",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "5 x 256 + 10 x 16 + 13 = 1280 + 160 + 13 = 1453.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Calculation",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "D04-Q03",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversal",
-      "concept": "Preorder BST sequence",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p34",
-      "question": "A tree has root 40 with children 30 and 50. Node 30 has children 25 and 35, and 25 has children 15 and 28. Node 50 has children 45 and 60, and 60 has children 55 and 70. What is the preorder traversal?",
-      "options": {
-        "A": "15 25 28 30 35 40 45 50 55 60 70",
-        "B": "15 28 25 35 30 45 55 70 60 50 40",
-        "C": "40 30 25 15 28 35 50 45 60 55 70",
-        "D": "40 30 50 25 35 45 60 15 28 55 70",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Preorder visits Root, Left, Right recursively. The inorder of this BST would be sorted, the postorder ends with 40, and the last option is level order.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D04-Q04",
-      "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AI Languages",
-      "concept": "Languages used for AI",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks & Expressions",
+      "concept": "Missing operand in postfix",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q270",
-      "question": "Which of the following languages is NOT commonly used for AI development?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If 4 2 x * + 3 - is a postfix expression whose value is 11, then x is",
       "options": {
-        "A": "Perl",
-        "B": "Python",
-        "C": "LISP",
-        "D": "PROLOG",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "PROLOG and LISP are classic AI languages and Python dominates modern AI. Perl is mainly a text-processing and scripting language.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D04-Q05",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Physical Layer",
-      "concept": "ISDN full form",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p10",
-      "question": "ISDN, a technology associated with the Physical layer, stands for:",
-      "options": {
-        "A": "Integrated System Data Node",
-        "B": "Internal Switched Data Network",
-        "C": "International Standard Digital Network",
-        "D": "Integrated Services Digital Network",
+        "A": "7",
+        "B": "6",
+        "C": "4",
+        "D": "5",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "ISDN means Integrated Services Digital Network, a set of standards for digital transmission over telephone lines.",
+      "explanation": "The expression means 4 + 2x - 3 = 11, so 2x = 10 and x = 5.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
+        "A": "Calculation",
+        "B": "Careless Error",
+        "C": "Calculation"
       }
     },
     {
-      "id": "D04-Q06",
+      "id": "D04-Q03",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Congestion Control",
+      "concept": "Leaky and token bucket",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about traffic shaping.\n1. A leaky bucket sends out data at a constant rate even when input is bursty.\n2. A token bucket does not allow any burst of data at the output.\nWhich is/are correct?",
+      "options": {
+        "A": "Both 1 and 2",
+        "B": "2 only",
+        "C": "Neither 1 nor 2",
+        "D": "1 only",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A leaky bucket smooths traffic to a fixed rate. A token bucket saves tokens during idle periods, so it does permit limited bursts.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D04-Q04",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "Normalization",
-      "concept": "BCNF full form",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queues, Deques & Priority Queues",
+      "concept": "Queue output using Python list",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p23",
-      "question": "BCNF stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of this Python code?\nq = [1, 2, 3, 4]\nfor i in range(3):\n    q.append(q.pop(0))\nprint(q)",
       "options": {
-        "A": "Binary Coded Normal Form",
-        "B": "Basic Codd Normal Form",
-        "C": "Boyce-Codd Normal Form",
-        "D": "Boyce-Chen Normal Form",
+        "A": "[1, 2, 3, 4]",
+        "B": "[2, 3, 4, 1]",
+        "C": "[4, 1, 2, 3]",
+        "D": "[4, 3, 2, 1]",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "BCNF is Boyce-Codd Normal Form, named after Raymond Boyce and Edgar F. Codd.",
+      "explanation": "Each step moves the front element to the rear. After three such rotations 4 is at the front, followed by 1, 2 and 3.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D04-Q05",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Python Programming",
+      "subtopic": "Dictionaries",
+      "concept": "duplicate keys in dictionary",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following Python code?\nd = {1: 'a', 2: 'b', 1: 'c'}\nprint(len(d), d[1])",
+      "options": {
+        "A": "3 a",
+        "B": "2 c",
+        "C": "3 c",
+        "D": "2 a",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Keys are unique, so the later value for key 1 replaces the earlier one. The dictionary has two keys, and d[1] is 'c'.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D04-Q06",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Aggregates & GROUP BY",
+      "concept": "aggregates on empty table",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Table T has a numeric column X but no rows. What does SELECT COUNT(*), SUM(X) FROM T; return?",
+      "options": {
+        "A": "0 and 0",
+        "B": "NULL and NULL",
+        "C": "No row at all",
+        "D": "0 and NULL",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "COUNT of an empty set is 0, but SUM has no values to add and returns NULL. A query with only aggregates still returns one row.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D04-Q07",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Network Topology",
-      "concept": "Bus multipoint",
+      "topic": "Operating Systems",
+      "subtopic": "Virtual Memory",
+      "concept": "Second chance algorithm step",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "Which topology uses a single backbone cable with a multipoint connection and terminators at both ends?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the second chance (clock) algorithm, the page being examined has its reference bit equal to 1. What is done?",
       "options": {
-        "A": "Ring",
-        "B": "Star",
-        "C": "Mesh",
-        "D": "Bus",
+        "A": "The bit is cleared and the next page is examined",
+        "B": "The page is replaced immediately",
+        "C": "The bit is left as it is and the search stops",
+        "D": "The page is written to disk and removed",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "Bus topology connects all nodes to one shared backbone cable (multipoint), with terminators at the ends; fault tolerance is difficult.",
+      "explanation": "The page has been used recently, so it gets a second chance. It is replaced only if its bit is found 0 when the pointer comes back.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D04-Q08",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Codd's Rules",
-      "concept": "Codd rules count",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Machine Learning",
+      "concept": "K-means centroid update",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p24",
-      "question": "Codd's 12 rules are numbered from Rule 0 to Rule 12. How many rules are there in total?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In K-means clustering, a cluster contains the points (2, 4), (4, 6) and (6, 2). What is its new centroid?",
       "options": {
-        "A": "11",
-        "B": "12",
-        "C": "13",
-        "D": "14",
+        "A": "(6, 6)",
+        "B": "(3, 4)",
+        "C": "(4, 4)",
+        "D": "(4, 6)",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Numbering from 0 to 12 gives 13 rules; Rule 0 is the Foundation Rule.",
+      "explanation": "The centroid is the mean of the coordinates: x = 12 / 3 = 4 and y = 12 / 3 = 4.",
       "distractorMistakeType": {
         "A": "Calculation",
-        "B": "Question Misread",
-        "D": "Calculation"
+        "B": "Calculation",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D04-Q09",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Cache Memory",
-      "concept": "Cache hit",
+      "subtopic": "Instruction Formats and Addressing Modes",
+      "concept": "Stack machine program length",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q274",
-      "question": "When the data requested by the CPU is found in the cache memory, it is called a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many zero-address (stack) machine instructions, including PUSH and POP, are needed to evaluate X = (A + B) * C?",
       "options": {
-        "A": "Hit",
-        "B": "Found",
-        "C": "Error",
-        "D": "Miss",
+        "A": "6",
+        "B": "3",
+        "C": "5",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "A cache hit happens when the requested data is in the cache; a miss happens when it must be fetched from a lower level.",
+      "explanation": "PUSH A, PUSH B, ADD, PUSH C, MUL, POP X makes 6 instructions.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Question Misread"
+        "B": "Calculation",
+        "C": "Careless Error",
+        "D": "Calculation"
       }
     },
     {
       "id": "D04-Q10",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Architecture",
-      "concept": "Open IoT architecture elements",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Adders and Subtractors",
+      "concept": "adder statements",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q126",
-      "question": "How many elements are there in the open IoT architecture?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements:\n1. A half adder can add the carry from the previous stage.\n2. A ripple carry adder produces all its carries at the same time.\nWhich is/are correct?",
       "options": {
-        "A": "Four elements",
-        "B": "Six elements",
-        "C": "Seven elements",
-        "D": "Five elements",
+        "A": "Both 1 and 2",
+        "B": "1 only",
+        "C": "Neither 1 nor 2",
+        "D": "2 only",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "The open IoT reference architecture is described as having seven elements (layers) from devices up to applications.",
+      "explanation": "A half adder has only two inputs, so it has no place for a carry. In a ripple carry adder each stage waits for the carry of the stage before it.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D04-Q11",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gates",
-      "concept": "OR truth table",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Constructors and destructors",
+      "concept": "destructor properties statements",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p5",
-      "question": "For a 2-input OR gate, the output is 0 for which input combination?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about destructors in C++:\n1. A class can have several overloaded destructors.\n2. A destructor takes no parameters and has no return type.\nWhich is/are correct?",
       "options": {
-        "A": "A=1, B=1",
-        "B": "A=0, B=0",
-        "C": "A=1, B=0",
-        "D": "A=0, B=1",
+        "A": "1 only",
+        "B": "Both 1 and 2",
+        "C": "2 only",
+        "D": "Neither 1 nor 2",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "OR (Q = A + B) is 1 if any input is 1, so it is 0 only when both inputs are 0.",
+      "explanation": "As a destructor cannot take parameters, it cannot be overloaded, so a class has only one. Constructors, in contrast, can be overloaded.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D04-Q12",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "HTML",
-      "concept": "h1 size",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Registers and Counters",
+      "concept": "johnson counter trace",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p42",
-      "question": "With the default 16px base font, what is the default font size of an <h1> heading?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 4-bit Johnson counter starts at 0000 and shifts right, with the complement of the last bit fed to the first. Its state after 5 clock pulses is",
       "options": {
-        "A": "32px",
-        "B": "48px",
-        "C": "16px",
-        "D": "24px",
+        "A": "1111",
+        "B": "0111",
+        "C": "1110",
+        "D": "0011",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "<h1> is 2em by default, i.e. 32px with a 16px base.",
+      "explanation": "The states are 1000, 1100, 1110, 1111 and then 0111, because the complement of the last bit 1 is 0.",
       "distractorMistakeType": {
-        "B": "Calculation",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D04-Q13",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Algorithm Design Paradigms",
-      "concept": "Dijkstra is greedy",
+      "topic": "Computer Networks",
+      "subtopic": "Network Devices",
+      "concept": "How a switch learns",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q317",
-      "question": "Dijkstra's algorithm is a prime example of which approach?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A switch builds its MAC address table by examining which field of the incoming frames?",
       "options": {
-        "A": "Dynamic programming",
-        "B": "Backtracking",
-        "C": "Greedy algorithm",
-        "D": "Branch and bound",
+        "A": "Destination MAC address",
+        "B": "Frame check sequence",
+        "C": "Source IP address",
+        "D": "Source MAC address",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Dijkstra's algorithm always picks the unvisited vertex with the smallest tentative distance, a locally optimal (greedy) choice.",
+      "explanation": "The source MAC address tells the switch which station is reachable through the port on which the frame arrived. The destination address is used only for the forwarding decision.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D04-Q14",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "Threads",
-      "concept": "Thread lightweight process",
+      "topic": "DBMS & SQL",
+      "subtopic": "ER Model",
+      "concept": "total participation line",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p49",
-      "question": "A thread is also called a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In an ER diagram, total participation of an entity set in a relationship is shown by a:",
       "options": {
-        "A": "Kernel module",
-        "B": "Lightweight process",
-        "C": "Heavyweight process",
-        "D": "Daemon file",
+        "A": "Double line",
+        "B": "Dashed line",
+        "C": "Double diamond",
+        "D": "Double ellipse",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "A thread is called a lightweight process because threads of a process share its code, data and resources.",
+      "explanation": "A double line joins the entity set to the relationship. A double ellipse is for a multivalued attribute and a double diamond for an identifying relationship.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
         "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
@@ -384,185 +384,131 @@
       "id": "D04-Q15",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Comments",
-      "concept": "Multi-line comment",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "Identifying sort from passes",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p40",
-      "question": "How is a multiple-line comment typically written in Python using comment symbols?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The list 64, 25, 12, 22, 11 becomes 11, 25, 12, 22, 64 after the first pass and 11, 12, 25, 22, 64 after the second. Which sorting method is being used?",
       "options": {
-        "A": "By using <!-- and -->",
-        "B": "By placing # at the start of each line",
-        "C": "By starting the block with //",
-        "D": "By enclosing lines in /* and */",
+        "A": "Merge sort",
+        "B": "Bubble sort",
+        "C": "Insertion sort",
+        "D": "Selection sort",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "Python has no block-comment token like /* */; multiple lines are commented by prefixing each with #.",
+      "explanation": "In each pass the smallest remaining element is exchanged with the element at the first unsorted position: 11 with 64, then 12 with 25.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D04-Q16",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Threads",
-      "concept": "MS Word multithreading",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "IPv4 Datagram",
+      "concept": "Purpose of TTL",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p49",
-      "question": "In MS Word, spell checking, auto-saving and text styling happen at the same time within one running application. This is an example of:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The Time To Live (TTL) field in an IPv4 header prevents a packet from",
       "options": {
-        "A": "Multithreading",
-        "B": "Spooling",
-        "C": "Batch processing",
-        "D": "Multiprogramming of separate processes",
+        "A": "being read by an unauthorised user",
+        "B": "circulating forever in a routing loop",
+        "C": "being divided into small fragments",
+        "D": "arriving out of order at the receiver",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "One process (the running Word application) has multiple threads (spell check, saving, styling) executing concurrently: multithreading.",
+      "explanation": "Each router reduces TTL by 1 and discards the packet when it reaches 0, so looping packets are removed.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
+        "A": "Conceptual",
         "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     },
     {
       "id": "D04-Q17",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Codd's Rules",
-      "concept": "Codd rule 7 high level",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Class members",
+      "concept": "const member function",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p24",
-      "question": "Which Codd's rule requires high-level insert, update and delete operations on sets of rows?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A member function is declared as int getMarks() const;. The keyword const here means that the function:",
       "options": {
-        "A": "Rule 7",
-        "B": "Rule 5",
-        "C": "Rule 10",
-        "D": "Rule 2",
+        "A": "returns a value that can never be stored",
+        "B": "can be called only once for each object",
+        "C": "does not modify the data members of the object",
+        "D": "can be called only for const objects",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "Rule 7 is the Relational Level Operation (high-level insert, update and delete) rule.",
+      "explanation": "A const member function promises not to change the (non-mutable) data members. It can be called on both const and ordinary objects.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D04-Q18",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Data Structure Classification",
-      "concept": "Primitive data structure",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p32",
-      "question": "Which of the following is a primitive data structure?",
-      "options": {
-        "A": "Stack",
-        "B": "Integer",
-        "C": "Array",
-        "D": "Tree",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Primitive data structures are basic types such as integer, character, float and boolean; arrays, stacks and trees are non-primitive.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D04-Q19",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Network Types",
-      "concept": "MAN full form",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "MAN stands for:",
-      "options": {
-        "A": "Municipal Access Network",
-        "B": "Main Area Network",
-        "C": "Multiple Access Network",
-        "D": "Metropolitan Area Network",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "MAN is a Metropolitan Area Network covering a city; the others are LAN, WAN and PAN.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D04-Q20",
-      "type": "single",
       "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Computer History",
-      "concept": "Match pioneers",
+      "topic": "Operating Systems",
+      "subtopic": "Process Synchronisation",
+      "concept": "Blocked processes on a semaphore",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p1",
-      "question": "Which pairing of pioneer and contribution is INCORRECT?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A counting semaphore (with a waiting queue, so its value may be negative) starts at 3. After 12 wait and 5 signal operations, how many processes are blocked on it?",
       "options": {
-        "A": "Alan Turing : Basic architecture of the computer",
-        "B": "Eckert and Mauchly : ENIAC",
-        "C": "Ada Lovelace : First programmer",
-        "D": "Charles Babbage : Father of the Computer",
+        "A": "4",
+        "B": "0",
+        "C": "9",
+        "D": "7",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "The basic (stored-program) architecture of the computer is credited to John Von Neumann, not Alan Turing; Turing is called the Father of the Modern Computer.",
+      "explanation": "The value is 3 - 12 + 5 = -4. In this implementation the magnitude of a negative value is the number of blocked processes, so 4 are waiting.",
       "distractorMistakeType": {
-        "B": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
+        "B": "Conceptual",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
-      "id": "D04-Q21",
+      "id": "D04-Q19",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing",
-      "concept": "White box testing",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Attacks and Malware",
+      "concept": "CIA triad mapping",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "White box testing is also known as:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the incident with the security goal that is violated.\nP. Marks in a result database are secretly changed\nQ. A website is made unreachable by a flood of traffic\nR. Private mails are read by an outsider\n1. Confidentiality  2. Integrity  3. Availability",
       "options": {
-        "A": "Beta testing",
-        "B": "Behavioural testing",
-        "C": "Closed box testing",
-        "D": "Glass box (clear box) testing",
+        "A": "P-1, Q-3, R-2",
+        "B": "P-2, Q-1, R-3",
+        "C": "P-3, Q-2, R-1",
+        "D": "P-2, Q-3, R-1",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "In white box (glass/clear box) testing, the code is visible to the tester, who tests internal paths and logic.",
+      "explanation": "Unauthorised change breaks integrity, denial of service breaks availability and unauthorised reading breaks confidentiality.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -570,111 +516,165 @@
       }
     },
     {
-      "id": "D04-Q22",
+      "id": "D04-Q20",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Protocols",
-      "concept": "MQTT purpose",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "TLB and Access Time",
+      "concept": "TLB miss and page fault",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q93",
-      "question": "What is MQTT primarily used for?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements:\n1. A TLB miss always means that a page fault has occurred.\n2. After a TLB miss, the page table entry may show that the page is in memory.\nWhich is/are correct?",
       "options": {
-        "A": "High-definition video streaming",
-        "B": "User-to-user chat",
-        "C": "System file transfer",
-        "D": "Machine-to-machine communication",
+        "A": "Neither 1 nor 2",
+        "B": "Both 1 and 2",
+        "C": "1 only",
+        "D": "2 only",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "MQTT is a lightweight publish/subscribe messaging protocol designed for machine-to-machine (M2M) and IoT communication.",
+      "explanation": "A TLB miss only means the translation is not cached. A page fault occurs only if the page table shows the page is not in main memory.",
       "distractorMistakeType": {
-        "A": "Conceptual",
+        "A": "Confusion Between Concepts",
         "B": "Conceptual",
         "C": "Confusion Between Concepts"
       }
     },
     {
+      "id": "D04-Q21",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Codes",
+      "concept": "hamming parity positions",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a 7-bit Hamming code with positions numbered from 1, the parity bits are placed at positions",
+      "options": {
+        "A": "1, 2 and 4",
+        "B": "5, 6 and 7",
+        "C": "2, 4 and 6",
+        "D": "1, 3 and 5",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Parity bits occupy the positions that are powers of 2. Data bits use positions 3, 5, 6 and 7.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Careless Error",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D04-Q22",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Audio & Video",
+      "concept": "cd audio size",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Stereo sound is recorded for 1 minute at 44,100 samples per second with 16 bits per sample. Its uncompressed size is about (1 MB = 10^6 bytes):",
+      "options": {
+        "A": "10.6 MB",
+        "B": "84.7 MB",
+        "C": "2.6 MB",
+        "D": "5.3 MB",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "44,100 x 2 bytes x 2 channels x 60 s = 10,584,000 bytes, about 10.6 MB. Leaving out the second channel gives 5.3 MB.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Careless Error"
+      }
+    },
+    {
       "id": "D04-Q23",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Access Specifiers",
-      "concept": "Protected members",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "Labelled binary tree count",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p26",
-      "question": "Which access specifier allows members to be accessed by derived classes but not by outside code?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many different binary trees can be formed using 3 nodes labelled A, B and C?",
       "options": {
-        "A": "public",
-        "B": "protected",
-        "C": "private",
-        "D": "friend",
+        "A": "6",
+        "B": "30",
+        "C": "5",
+        "D": "15",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Protected members are accessible inside the class and its derived classes.",
+      "explanation": "There are 5 shapes for 3 nodes, and the 3 labels can be placed on each shape in 3! = 6 ways, giving 30. The value 5 applies only to unlabelled nodes.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Question Misread",
+        "D": "Calculation"
       }
     },
     {
       "id": "D04-Q24",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Character Encoding",
-      "concept": "ASCII full form",
+      "topic": "Software Engineering",
+      "subtopic": "Software Design",
+      "concept": "Control coupling",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p27",
-      "question": "ASCII stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Module A sends a flag to module B, and the flag decides which part of B's logic will run. This is:",
       "options": {
-        "A": "American Simple Code for Information Interchange",
-        "B": "American Standard Code for Internal Information",
-        "C": "Advanced Standard Code for Information Interchange",
-        "D": "American Standard Code for Information Interchange",
+        "A": "content coupling",
+        "B": "control coupling",
+        "C": "stamp coupling",
+        "D": "data coupling",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "ASCII is the American Standard Code for Information Interchange.",
+      "explanation": "One module directs the internal flow of another through the flag, so it is control coupling. In data coupling, only plain data items are passed.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D04-Q25",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Multimedia Protocols",
-      "concept": "RTP application",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Registers, Buses and Instruction Cycle",
+      "concept": "Relative address calculation",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p28",
-      "question": "A school conducts live online classes over Zoom. Which protocol is chiefly responsible for transporting the real-time audio and video?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A two-word instruction is stored at addresses 300 and 301 of a word-addressable memory. Its address field contains 150 and it uses PC-relative addressing. What is the effective address?",
       "options": {
-        "A": "RTP",
-        "B": "FTP",
-        "C": "POP3",
-        "D": "Telnet",
+        "A": "150",
+        "B": "452",
+        "C": "451",
+        "D": "450",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Video conferencing and live streaming apps like Zoom and Skype use RTP (Real-Time Transport Protocol) to deliver real-time media.",
+      "explanation": "After the two-word instruction is fetched PC = 302, so the effective address is 302 + 150 = 452.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Confusion Between Concepts",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     }
   ]

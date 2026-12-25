@@ -6,80 +6,80 @@
       "id": "D06-Q01",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Protocols",
-      "concept": "DDS",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary Search Trees",
+      "concept": "Impossible BST search sequence",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q210",
-      "question": "Which protocol is mainly used where real-time data exchange is required, for example in autonomous vehicles, power generation and robotics?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A binary search tree has keys between 1 and 100. While searching for 60, which sequence of keys CANNOT be examined?",
       "options": {
-        "A": "AMQP",
-        "B": "DDS",
-        "C": "MQTT",
-        "D": "HTTP",
+        "A": "20, 90, 30, 80, 60",
+        "B": "90, 20, 70, 40, 60",
+        "C": "50, 100, 55, 75, 60",
+        "D": "10, 80, 30, 85, 60",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "DDS (Data Distribution Service) is a brokerless, real-time publish/subscribe middleware standard used in mission-critical systems like autonomous vehicles and robotics.",
+      "explanation": "At 80 the search moves left, so every later key must be less than 80. The key 85 cannot appear after that.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D06-Q02",
       "type": "single",
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "topic": "Digital Logic & Number Systems",
-      "subtopic": "Decimal to Binary",
-      "concept": "50 to binary",
+      "subtopic": "Number Conversion",
+      "concept": "octal positional weight",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p3",
-      "question": "Convert (50)10 into binary.",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the octal number (237.05)8, the weight of the position holding the digit 3 is",
       "options": {
-        "A": "101010",
-        "B": "110100",
-        "C": "110010",
-        "D": "100110",
+        "A": "1/8",
+        "B": "8",
+        "C": "64",
+        "D": "1",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "50 = 32 + 16 + 2, giving 110010. Repeated division by 2 gives remainders 0,1,0,0,1,1 read bottom-up.",
+      "explanation": "The digit 3 is at position 1 of the integer part, so its weight is 8^1 = 8.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Calculation",
-        "D": "Calculation"
+        "A": "Conceptual",
+        "C": "Careless Error",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D06-Q03",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "topic": "DBMS & SQL",
-      "subtopic": "Normalization",
-      "concept": "1NF atomic values",
+      "subtopic": "SQL Functions",
+      "concept": "concat left right",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p23",
-      "question": "A table is in First Normal Form (1NF) when:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of this MySQL query?\nSELECT CONCAT(LEFT('DATABASE', 4), RIGHT('SYSTEM', 3));",
       "options": {
-        "A": "It has no transitive dependency",
-        "B": "Every determinant is a candidate key",
-        "C": "Every attribute holds only atomic (indivisible) values",
-        "D": "It has no multivalued dependency",
+        "A": "DATASYS",
+        "B": "DATASTEM",
+        "C": "DATATEM",
+        "D": "BASETEM",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "1NF requires atomic values in every column.",
+      "explanation": "LEFT takes DATA and RIGHT takes the last three letters TEM, giving DATATEM.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "A": "Careless Error",
+        "B": "Careless Error",
         "D": "Confusion Between Concepts"
       }
     },
@@ -87,53 +87,53 @@
       "id": "D06-Q04",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Linked List",
-      "concept": "Linked list vs array",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C pointers",
+      "concept": "pointer increment versus value increment",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q213",
-      "question": "Which of the following statements comparing a linked list with an array is NOT correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C code?\nint a[] = {3, 6, 9};\nint *p = a;\nint x = *p++;\nint y = (*p)++;\nprintf(\"%d %d %d\", x, y, a[1]);",
       "options": {
-        "A": "Linked lists allow constant-time random access to any element by index.",
-        "B": "Arrays have better cache locality, which improves their performance.",
-        "C": "Inserting and deleting elements is easier in a linked list.",
-        "D": "An array's size is fixed, whereas a linked list can grow or shrink.",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Linked lists must be traversed from the head to reach the i-th node, so random access is O(n), not constant time. The other three statements are true.",
-      "distractorMistakeType": {
-        "B": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
-      }
-    },
-    {
-      "id": "D06-Q05",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Transmission Media",
-      "concept": "Coaxial use",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p16",
-      "question": "Which cable is commonly used for cable TV connections?",
-      "options": {
-        "A": "RJ-11 telephone cable",
-        "B": "Fibre optic patch cord",
-        "C": "Coaxial cable",
-        "D": "Unshielded twisted pair",
+        "A": "3 6 6",
+        "B": "6 6 7",
+        "C": "3 6 7",
+        "D": "3 4 6",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Coaxial cable is widely used for television (cable TV) connections.",
+      "explanation": "*p++ gives 3 and moves p to a[1]. (*p)++ gives the old value 6 and then increases a[1] itself to 7.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D06-Q05",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arrays",
+      "concept": "Shifts on array deletion",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An array holds 10 elements at indices 0 to 9. If the element at index 3 is deleted and the gap is closed, how many elements must be shifted?",
+      "options": {
+        "A": "6",
+        "B": "9",
+        "C": "7",
+        "D": "3",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The elements at indices 4 to 9 move one place left, which is 6 shifts. Inserting a new value at index 3 would have needed 7 shifts.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Careless Error",
         "D": "Confusion Between Concepts"
       }
     },
@@ -141,455 +141,455 @@
       "id": "D06-Q06",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT",
-      "concept": "IIoT full form",
+      "topic": "Computer Networks",
+      "subtopic": "IPv4 Addressing",
+      "concept": "Prefix for 50 hosts",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p17",
-      "question": "IIoT stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which is the longest prefix (smallest subnet) that can still support 50 host computers?",
       "options": {
-        "A": "Internal Internet of Things",
-        "B": "Industrial Internet of Things",
-        "C": "Integrated Internet of Things",
-        "D": "Intelligent Internet of Things",
+        "A": "/27",
+        "B": "/26",
+        "C": "/28",
+        "D": "/25",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "IIoT is the Industrial Internet of Things, used in manufacturing and industrial automation.",
+      "explanation": "/26 leaves 6 host bits: 2^6 - 2 = 62 usable addresses. /27 gives only 30, and /25 works but wastes more addresses.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Question Misread"
       }
     },
     {
       "id": "D06-Q07",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "File Systems",
-      "concept": "NTFS Windows",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Attacks and Malware",
+      "concept": "Dictionary attack",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p48",
-      "question": "NTFS is the default file system of which family of operating systems?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An attacker tries a prepared list of common words and passwords to break into an account. This is called a",
       "options": {
-        "A": "Windows NT/2000/XP/Vista/7/8/10/11",
-        "B": "Linux",
-        "C": "Android",
-        "D": "Mac OS",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "NTFS (New Technology File System) is used by Windows NT and its successors such as 2000, XP, Vista, 7, 8, 10 and 11.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D06-Q08",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Adders",
-      "concept": "Half adder sum expression",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p9",
-      "question": "The sum output of a half adder is given by:",
-      "options": {
-        "A": "AB + A'B'",
-        "B": "A + B",
-        "C": "A'B + AB'",
-        "D": "AB",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Sum = A'B + AB' = A XOR B, and Carry = AB.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D06-Q09",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Stacks",
-      "concept": "Recursion uses stack",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q81",
-      "question": "Which data structure is used for implementing recursion?",
-      "options": {
-        "A": "Stack",
-        "B": "Tree",
-        "C": "Array",
-        "D": "Queue",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Each recursive call pushes an activation record onto the call stack, and records are popped in LIFO order as calls return.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D06-Q10",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Raster and Vector Graphics",
-      "concept": "Raster made of pixels",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "Raster graphics are made up of:",
-      "options": {
-        "A": "Mathematical equations of curves",
-        "B": "Bezier paths only",
-        "C": "Text characters",
-        "D": "Pixels",
+        "A": "spoofing attack",
+        "B": "phishing attack",
+        "C": "replay attack",
+        "D": "dictionary attack",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Raster images render a picture as a grid of countless tiny squares called pixels.",
+      "explanation": "A dictionary attack tries likely passwords from a list. A brute force attack tries every possible combination.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Conceptual"
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D06-Q08",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Relational Algebra",
+      "concept": "union size limits",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "R has 8 tuples and S has 5 tuples, and they are union-compatible. The minimum and maximum number of tuples in R ∪ S are:",
+      "options": {
+        "A": "5 and 8",
+        "B": "8 and 40",
+        "C": "8 and 13",
+        "D": "5 and 13",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "If all tuples of S are already in R, the union has 8 tuples; if none is common, it has 8 + 5 = 13.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D06-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Inheritance",
+      "concept": "hybrid inheritance identification",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Classes Teaching and NonTeaching are derived from Staff, and class Coordinator is derived from both Teaching and NonTeaching. The whole structure is an example of:",
+      "options": {
+        "A": "hierarchical inheritance",
+        "B": "single inheritance",
+        "C": "multilevel inheritance",
+        "D": "hybrid inheritance",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "It combines hierarchical inheritance (Staff to two classes) with multiple inheritance (two classes to Coordinator). A combination of two or more types is hybrid.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D06-Q10",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "two input gates for wide and",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many two-input AND gates are needed to make one 8-input AND gate?",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "3",
+        "D": "4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Each two-input gate reduces the number of signals by one, so going from 8 to 1 needs 7 gates. The value 3 is the number of levels.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Conceptual",
+        "D": "Calculation"
       }
     },
     {
       "id": "D06-Q11",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Transactions",
-      "concept": "Durability",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "HTTP & Web Servers",
+      "concept": "client-side validation AR",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p20",
-      "question": "Which ACID property guarantees that changes remain permanent after a transaction is committed, even if the system fails?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): Form data checked by JavaScript in the browser must be checked again on the server.\nReason (R): A user can switch off or bypass the client-side script.",
       "options": {
-        "A": "Durability",
-        "B": "Atomicity",
-        "C": "Isolation",
-        "D": "Consistency",
+        "A": "A is false, but R is true",
+        "B": "A is true, but R is false",
+        "C": "A and R are true, and R explains A",
+        "D": "A and R are true, but R does not explain A",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "Durability ensures committed changes are permanent.",
+      "explanation": "Client-side checks give quick feedback but can be skipped, for example by disabling JavaScript, so the server cannot trust the data.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D06-Q12",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Transmission Modes",
-      "concept": "Mode definitions",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Instruction Formats and Addressing Modes",
+      "concept": "Three address trade-off",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p15",
-      "question": "Which statement is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements comparing three-address with one-address instructions:\n1. Three-address instructions generally give programs with fewer instructions.\n2. Three-address instructions need fewer bits per instruction.\nWhich is/are correct?",
       "options": {
-        "A": "Half duplex allows simultaneous two-way communication",
-        "B": "Full duplex allows communication in only one direction",
-        "C": "Simplex allows two-way communication simultaneously",
-        "D": "Half duplex allows two-way communication but only one direction at a time",
+        "A": "Neither 1 nor 2",
+        "B": "Both 1 and 2",
+        "C": "2 only",
+        "D": "1 only",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Simplex is one-way, half duplex is two-way but alternating, and full duplex is two-way simultaneously.",
+      "explanation": "Three explicit addresses shorten the program, but each instruction becomes longer because it must hold three address fields.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "A": "Conceptual",
+        "B": "Conceptual",
         "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D06-Q13",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Hierarchy",
-      "concept": "Register is the fastest memory",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Medium Access Control",
+      "concept": "Minimum frame size for CSMA/CD",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q328",
-      "question": "Which of the following is the fastest memory in a computer?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A CSMA/CD network runs at 100 Mbps over a 1 km cable in which signals travel at 2 x 10^8 m/s. The minimum frame size is",
       "options": {
-        "A": "Register",
-        "B": "Hard disk",
-        "C": "Cache",
-        "D": "RAM",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "CPU registers sit at the top of the memory hierarchy and are faster than cache, which in turn is faster than RAM.",
-      "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D06-Q14",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Secure Protocols",
-      "concept": "HTTPS uses SSL/TLS",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q275",
-      "question": "Which protocol uses SSL/TLS encryption to protect the confidentiality and integrity of transmitted data?",
-      "options": {
-        "A": "HTTP",
-        "B": "HTTPS",
-        "C": "DHCP",
-        "D": "TCP/IP",
+        "A": "512 bits",
+        "B": "1000 bits",
+        "C": "500 bits",
+        "D": "2000 bits",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "HTTPS is HTTP carried over an SSL/TLS encrypted connection; plain HTTP sends data unencrypted.",
+      "explanation": "Propagation time = 1000 / (2 x 10^8) = 5 microseconds. The frame must last for the round trip of 10 microseconds: 100 Mbps x 10 microseconds = 1000 bits.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Memory/Fact",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D06-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "Two-way merge sort second pass",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Bottom-up two-way merge sort is applied to 8, 3, 6, 1, 7, 5, 2, 4. The list after the second pass is",
+      "options": {
+        "A": "1, 2, 3, 4, 5, 6, 7, 8",
+        "B": "3, 8, 1, 6, 5, 7, 2, 4",
+        "C": "1, 3, 6, 8, 2, 4, 5, 7",
+        "D": "1, 3, 6, 8, 5, 7, 2, 4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The first pass sorts pairs: 3, 8, 1, 6, 5, 7, 2, 4. The second pass merges neighbouring pairs into sorted groups of four.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Question Misread",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D06-Q15",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Network Topology",
-      "concept": "Mesh most reliable",
+      "topic": "Operating Systems",
+      "subtopic": "File Systems",
+      "concept": "First free file descriptor",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "Which topology provides dedicated point-to-point links between devices, making it highly reliable but requiring more wiring?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A UNIX program has only its three standard files open. It now opens a file with open(). Which file descriptor is normally returned?",
       "options": {
-        "A": "Ring",
-        "B": "Star",
-        "C": "Bus",
-        "D": "Mesh",
+        "A": "3",
+        "B": "0",
+        "C": "4",
+        "D": "1",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "Mesh topology has point-to-point, bi-directional links between nodes, giving high reliability at the cost of extensive wiring.",
+      "explanation": "Descriptors 0, 1 and 2 are standard input, output and error. open() returns the lowest unused number, which is 3.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Calculation",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D06-Q16",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Queue",
-      "concept": "Initial front and rear",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Multiplexers and Demultiplexers",
+      "concept": "smallest mux for function",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q106",
-      "question": "In a typical array implementation, when the queue is initially empty, front and rear are both set to:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A function of 4 variables is to be made with one multiplexer. Each variable and its complement are available, but no other gate. The smallest multiplexer that works for every such function is",
       "options": {
-        "A": "0",
-        "B": "2",
-        "C": "-1",
-        "D": "1",
+        "A": "2-to-1",
+        "B": "16-to-1",
+        "C": "4-to-1",
+        "D": "8-to-1",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "An empty queue is commonly indicated by front = rear = -1, since no valid index is occupied.",
+      "explanation": "Three variables drive the select lines and each data input is 0, 1, or the fourth variable or its complement. So 2^(4-1) = 8 inputs are enough.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Careless Error",
-        "D": "Careless Error"
+        "A": "Calculation",
+        "B": "Conceptual",
+        "C": "Calculation"
       }
     },
     {
       "id": "D06-Q17",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "File Systems",
-      "concept": "Apple file systems",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "AI Search and Heuristics",
+      "concept": "Alpha beta pruning effect",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p48",
-      "question": "Which file systems are associated with Apple's Mac OS?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about alpha-beta pruning:\n1. It may give a different root value from plain minimax.\n2. It can reduce the number of nodes that are examined.\nWhich is/are correct?",
       "options": {
-        "A": "NTFS and FAT16",
-        "B": "EXT3 and EXT4",
-        "C": "FAT12 and exFAT",
-        "D": "HFS, HFS+ and APFS",
+        "A": "Both 1 and 2",
+        "B": "2 only",
+        "C": "Neither 1 nor 2",
+        "D": "1 only",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "Mac OS uses HFS (Hierarchical File System), HFS+ and the newer APFS (Apple File System).",
+      "explanation": "Pruning skips only the branches that cannot affect the final decision, so the root value remains the same as in minimax.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D06-Q18",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Software Types",
-      "concept": "Not system software",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "AVL Trees",
+      "concept": "Rotation for left-left insertion",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p47",
-      "question": "Which of the following is NOT system software?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In an AVL tree, a node becomes unbalanced after an insertion into the left subtree of its left child. Which operation restores the balance?",
       "options": {
-        "A": "Web browser",
-        "B": "Firmware",
-        "C": "Language translator",
-        "D": "Device driver",
+        "A": "A single left rotation",
+        "B": "A left-right double rotation",
+        "C": "A single right rotation",
+        "D": "A right-left double rotation",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "A web browser is application software; device drivers, firmware and language translators are system software.",
+      "explanation": "This is the LL case. Rotating the unbalanced node to the right brings its left child up. Double rotations are used only for the LR and RL cases.",
       "distractorMistakeType": {
-        "B": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D06-Q19",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Codes",
-      "concept": "ASCII value of 'a'",
+      "topic": "Operating Systems",
+      "subtopic": "Unix/Linux",
+      "concept": "Append redirection",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q293",
-      "question": "What is the decimal ASCII value of the character 'a'?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The command date >> log.txt will:",
       "options": {
-        "A": "65",
-        "B": "97",
-        "C": "95",
-        "D": "96",
+        "A": "replace the contents of log.txt with the date",
+        "B": "add the date at the end of log.txt",
+        "C": "delete log.txt after showing the date",
+        "D": "read the date from log.txt",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Lowercase letters start at 97 in ASCII ('a' = 97); uppercase 'A' is 65.",
+      "explanation": "The operator >> appends to the file, creating it if necessary. A single > would overwrite the old contents.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Calculation"
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D06-Q20",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing",
-      "concept": "Acceptance testing",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "Normalization",
+      "concept": "order of strictness",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "Which testing determines whether the client accepts the delivered system as meeting requirements?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which sequence lists the normal forms from the least strict to the most strict?",
       "options": {
-        "A": "Smoke testing",
-        "B": "Acceptance testing",
-        "C": "Gorilla testing",
-        "D": "Unit testing",
+        "A": "1NF, 2NF, 3NF, BCNF, 4NF",
+        "B": "1NF, BCNF, 2NF, 3NF, 4NF",
+        "C": "1NF, 2NF, BCNF, 3NF, 4NF",
+        "D": "4NF, BCNF, 3NF, 2NF, 1NF",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Acceptance testing is performed to obtain client acceptance that the software satisfies business requirements.",
+      "explanation": "Each later form adds a condition to the earlier one. BCNF is a stronger 3NF, and 4NF further removes multivalued dependencies.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Question Misread"
       }
     },
     {
       "id": "D06-Q21",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Digital Payment Terms",
-      "concept": "IMPS",
+      "topic": "Python Programming",
+      "subtopic": "Lists",
+      "concept": "list slice assignment",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "IMPS, which allows instant 24x7 interbank transfers, stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following Python code?\nL = [1, 2, 3, 4]\nL[1:3] = [9]\nprint(L)",
       "options": {
-        "A": "Instant Money Payment System",
-        "B": "Immediate Money Processing System",
-        "C": "Interbank Mobile Payment Service",
-        "D": "Immediate Payment Service",
+        "A": "[9, 1, 4]",
+        "B": "[1, 9, 4]",
+        "C": "[1, 9, 3, 4]",
+        "D": "[1, [9], 4]",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "IMPS is Immediate Payment Service, offering instant interbank fund transfer.",
+      "explanation": "The slice L[1:3] covers the elements 2 and 3, and both are replaced by the single element 9.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Memory/Fact"
+        "A": "Careless Error",
+        "C": "Calculation",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D06-Q22",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Components",
-      "concept": "Sensor",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Processes",
+      "concept": "Effect of successful exec",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q125",
-      "question": "In IoT, a device that converts a physical attribute into an electrical signal is called a(n):",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A process successfully calls execl() to run another program. What happens to the statements written after execl() in the original program?",
       "options": {
-        "A": "Sensor",
-        "B": "Motor",
-        "C": "Actuator",
-        "D": "Compiler",
+        "A": "They are never executed",
+        "B": "They run in a new child process",
+        "C": "They run at the same time as the new program",
+        "D": "They run after the new program ends",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "A sensor converts physical quantities such as temperature or light into electrical signals; an actuator does the reverse.",
+      "explanation": "exec replaces the memory image of the calling process with the new program, so there is nothing to return to. Later lines run only if exec fails.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -600,81 +600,81 @@
       "id": "D06-Q23",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Java Arrays",
-      "concept": "Array index range",
+      "topic": "Computer Networks",
+      "subtopic": "ARP, DHCP, ICMP and NAT",
+      "concept": "DORA sequence",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q164",
-      "question": "For the Java declaration int marks[] = new int[5]; what are the first and last elements?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the correct order of messages when a client gets a new address from a DHCP server?",
       "options": {
-        "A": "First is marks[5] and last is marks[1]",
-        "B": "First is marks[4] and last is marks[0]",
-        "C": "First is marks[0] and last is marks[4]",
-        "D": "First is marks[1] and last is marks[5]",
+        "A": "Discover, Offer, Request, Acknowledge",
+        "B": "Offer, Discover, Request, Acknowledge",
+        "C": "Request, Offer, Discover, Acknowledge",
+        "D": "Discover, Request, Offer, Acknowledge",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "Java arrays are zero-indexed, so an array of 5 elements has indices 0 to 4.",
+      "explanation": "The client broadcasts Discover, servers Offer an address, the client Requests one of them, and the server Acknowledges it.",
       "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Careless Error",
-        "D": "Conceptual"
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D06-Q24",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "None",
+      "difficulty": "Hard",
+      "topic": "Software Engineering",
+      "subtopic": "Metrics and Estimation",
+      "concept": "Basic COCOMO organic effort",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Which keyword represents a null value (absence of a value) in Python?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Basic COCOMO for organic projects gives Effort = 2.4 x (KLOC)^1.05 person-months. For a 10 KLOC project (10^1.05 = 11.22), the effort is about:",
       "options": {
-        "A": "Null",
-        "B": "None",
-        "C": "void",
-        "D": "nil",
+        "A": "13.6 person-months",
+        "B": "26.9 person-months",
+        "C": "24.0 person-months",
+        "D": "252 person-months",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Python's null value is None.",
+      "explanation": "Effort = 2.4 x 11.22 = 26.9 person-months. The value 24 ignores the exponent 1.05.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Calculation",
         "C": "Conceptual",
-        "D": "Memory/Fact"
+        "D": "Calculation"
       }
     },
     {
       "id": "D06-Q25",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Database Architecture",
-      "concept": "Two tier architecture",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Input and Output Devices",
+      "concept": "Input and output device",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p20",
-      "question": "In a two-tier database architecture, the client application communicates:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following devices serves as BOTH an input and an output device?",
       "options": {
-        "A": "Only with a local database on the same machine",
-        "B": "Through an intermediate application server",
-        "C": "Through a web crawler",
-        "D": "Directly with the database server over a network",
+        "A": "Trackball",
+        "B": "Joystick",
+        "C": "Plotter",
+        "D": "Touch screen",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Two-tier is a client-server model where the client talks directly to the database system on the server.",
+      "explanation": "A touch screen displays information and also accepts touches as input. A joystick and trackball only input, and a plotter only outputs.",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     }
   ]

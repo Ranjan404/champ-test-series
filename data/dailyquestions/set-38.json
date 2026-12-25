@@ -5,190 +5,190 @@
     {
       "id": "D38-Q01",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Minterms",
-      "concept": "Minterm for given inputs",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "RISC and CISC",
+      "concept": "Load-store architecture",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q69",
-      "question": "Which minterm corresponds to A = 1, B = 1?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A RISC machine is called a load-store architecture because",
       "options": {
-        "A": "AB'",
-        "B": "A'B'",
-        "C": "AB",
-        "D": "A'B",
+        "A": "every instruction loads and stores an operand in memory",
+        "B": "its registers are saved in memory after each instruction",
+        "C": "programs are loaded from and stored in ROM only",
+        "D": "only load and store instructions access memory",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "In a minterm a variable equal to 1 appears uncomplemented and a variable equal to 0 appears complemented, so A = 1, B = 1 gives AB.",
+      "explanation": "Arithmetic instructions work only on registers, and memory is accessed solely through separate load and store instructions.",
       "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Careless Error",
-        "D": "Careless Error"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D38-Q02",
       "type": "single",
-      "difficulty": "Medium",
+      "difficulty": "Hard",
       "topic": "Computer Networks",
-      "subtopic": "MAC Address",
-      "concept": "MAC is physical",
+      "subtopic": "OSI and TCP/IP Models",
+      "concept": "Layer visits through two routers",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p12",
-      "question": "Which statement about a MAC address is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A packet travels from host P to host Q through two routers. Counting P, Q and both routers, how many times is it processed at the network layer and at the data link layer?",
       "options": {
-        "A": "It changes every time the computer connects to a new network",
-        "B": "It is a logical address assigned by DHCP",
-        "C": "It is a physical address burned into the network interface card",
-        "D": "It is used by the Transport layer to identify processes",
+        "A": "4 times and 4 times",
+        "B": "2 times and 6 times",
+        "C": "4 times and 6 times",
+        "D": "6 times and 4 times",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "A MAC address is a hardware (physical) address attached to the NIC, used at the Data Link layer.",
+      "explanation": "Each of the 4 machines handles it once at the network layer. The hosts use the data link layer once each and every router twice (in and out): 1 + 2 + 2 + 1 = 6.",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D38-Q03",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "File Formats and Extensions",
-      "concept": "MP3 meaning",
+      "topic": "Operating Systems",
+      "subtopic": "CPU Scheduling",
+      "concept": "Non-preemptive priority waiting",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "The audio extension MP3 refers to:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "P1, P2, P3 arrive at time 0 with bursts 6, 2, 4 ms and priorities 3, 1, 2 (smaller number means higher priority). The average waiting time under priority scheduling is:",
       "options": {
-        "A": "Moving Picture 3 Channels",
-        "B": "Media Player version 3",
-        "C": "Multi-Purpose Audio 3",
-        "D": "MPEG Audio Layer 3",
+        "A": "6.67 ms",
+        "B": "4.67 ms",
+        "C": "3 ms",
+        "D": "2.67 ms",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "MP3 is short for MPEG (Moving Picture Experts Group) Audio Layer 3, a lossy audio compression format.",
+      "explanation": "Order is P2, P3, P1. Waits are 0, 2 and 6, average 8/3 = 2.67. The value 6.67 is the average turnaround time.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Calculation"
       }
     },
     {
       "id": "D38-Q04",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversal",
-      "concept": "Postorder 7 nodes",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Software Testing",
+      "concept": "Equivalence classes for range",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p34",
-      "question": "A tree has root A with children B (left) and C (right). B has children D and E; C has children F and G. What is its postorder traversal?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An input field accepts integers from 1 to 500. Using equivalence partitioning on the range, the minimum number of classes is:",
       "options": {
-        "A": "A C G F B E D",
-        "B": "A B D E C F G",
-        "C": "D E B F G C A",
-        "D": "D B E A F C G",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Postorder visits Left, Right, Root: D E B, then F G C, and finally A.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D38-Q05",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Instruction Cycle",
-      "concept": "Instruction cycle order",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p2",
-      "question": "What is the correct order of phases in a CPU instruction cycle?",
-      "options": {
-        "A": "Fetch, Execute, Decode",
-        "B": "Fetch, Decode, Execute",
-        "C": "Decode, Fetch, Execute",
-        "D": "Execute, Fetch, Decode",
+        "A": "500",
+        "B": "3",
+        "C": "4",
+        "D": "2",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "An instruction must first be fetched, then decoded (the second phase), and finally executed.",
+      "explanation": "There is one valid class (1 to 500) and two invalid ones (below 1 and above 500). Boundary value analysis, not this method, picks 4 values around the limits.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D38-Q05",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Overloading",
+      "concept": "valid default argument prototype",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which function prototype with default arguments is valid in C++?",
+      "options": {
+        "A": "int sum(int a = 1, int b, int c = 3);",
+        "B": "int sum(int a = 1, int b = 2, int c);",
+        "C": "int sum(int a, int b = 2, int c = 3);",
+        "D": "int sum(int a = 1, int b, int c);",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Default values must be given from right to left: once a parameter has a default, every parameter after it must also have one.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D38-Q06",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Joins",
-      "concept": "Number of ANSI joins",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arrays",
+      "concept": "Array pointer arithmetic output",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p24",
-      "question": "How many types of JOIN does ANSI standard SQL define?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of this C code?\nint a[] = {10, 20, 30, 40, 50};\nint *p = a + 1;\nprintf(\"%d %d\", *(p + 2), *p + 2);",
       "options": {
-        "A": "3",
-        "B": "2",
-        "C": "5",
-        "D": "4",
+        "A": "30 22",
+        "B": "40 22",
+        "C": "30 12",
+        "D": "40 40",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "ANSI SQL defines inner, left outer, right outer, full outer and cross joins.",
+      "explanation": "p points to a[1]. So *(p + 2) is a[3] = 40, while *p + 2 adds 2 to the value 20, giving 22.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Careless Error",
+        "C": "Careless Error",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D38-Q07",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Canonical Forms",
-      "concept": "Minterm to maxterm conversion",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java interfaces",
+      "concept": "interface extends interfaces",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q44",
-      "question": "A Boolean function is given as F(x, y, z) = Σ(1, 3, 6, 7). What is its equivalent canonical form?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about Java:\n1. An interface can extend more than one interface.\n2. A class can extend more than one class.\nWhich is/are correct?",
       "options": {
-        "A": "F = Σ(0, 2, 4, 5), sum of minterms",
-        "B": "F = Π(0, 2, 3, 5), product of maxterms",
-        "C": "F = Π(0, 2, 4, 5), product of minterms",
-        "D": "F = Π(0, 2, 4, 5), product of maxterms",
+        "A": "Neither 1 nor 2",
+        "B": "1 only",
+        "C": "Both 1 and 2",
+        "D": "2 only",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "With 3 variables the indices are 0-7. The indices missing from the minterm list (0, 2, 4, 5) are the maxterms, so F = Π(0, 2, 4, 5) as a product of maxterms.",
+      "explanation": "Java forbids multiple inheritance of classes, but an interface may extend several interfaces, as in interface C extends A, B.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Careless Error",
-        "C": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
@@ -196,319 +196,319 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "DBMS & SQL",
-      "subtopic": "ROUND Function",
-      "concept": "Negative length meaning",
+      "subtopic": "DDL, DML & Constraints",
+      "concept": "insert into select",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p22",
-      "question": "In ROUND(n, -3), the length -3 means the number is rounded to the nearest multiple of:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which statement copies the rows of all passed students from STUDENT to an existing table PASSED having the same structure?",
       "options": {
-        "A": "1000",
-        "B": "0.001",
-        "C": "3",
-        "D": "100",
+        "A": "INSERT INTO PASSED SELECT * FROM STUDENT WHERE Result = 'P';",
+        "B": "UPDATE PASSED SET * FROM STUDENT WHERE Result = 'P';",
+        "C": "ALTER TABLE PASSED ADD SELECT * FROM STUDENT;",
+        "D": "INSERT INTO PASSED VALUES STUDENT WHERE Result = 'P';",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "-1, -2 and -3 mean rounding to multiples of 10, 100 and 1000 respectively.",
+      "explanation": "INSERT INTO ... SELECT adds the rows returned by a query to an existing table. The other forms are not valid SQL.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Question Misread",
-        "D": "Calculation"
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D38-Q09",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Hashing",
-      "concept": "Hash key",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "HTML",
+      "concept": "relative path",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q214",
-      "question": "In hashing, the identifier that uniquely identifies a data item (entity) is called the:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The file site/pages/about.html must show the image site/images/logo.png. Which relative path is correct in its <img> tag?",
       "options": {
-        "A": "Key",
-        "B": "Function",
-        "C": "Value",
-        "D": "Hash",
+        "A": "images/logo.png",
+        "B": "../images/logo.png",
+        "C": "../../images/logo.png",
+        "D": "./images/logo.png",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "The key uniquely identifies a record; the hash function maps the key to a table index.",
+      "explanation": "'..' moves up from pages to site, and then images/logo.png is found there. './images' would look inside the pages folder.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Careless Error",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D38-Q10",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "File Systems",
-      "concept": "FAT full form",
+      "topic": "Computer Networks",
+      "subtopic": "Network Topologies",
+      "concept": "Purpose of bus terminators",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p48",
-      "question": "What is the full form of FAT in file systems?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Why are terminators fitted at both ends of the backbone cable in a bus topology?",
       "options": {
-        "A": "File Allocation Table",
-        "B": "Fixed Allocation Track",
-        "C": "File Access Table",
-        "D": "Format Allocation Type",
+        "A": "To convert digital signals into analog form",
+        "B": "To assign addresses to the connected nodes",
+        "C": "To absorb signals and stop them reflecting back",
+        "D": "To amplify signals that have become weak",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "FAT stands for File Allocation Table, the file system used by MS-DOS and early Windows.",
+      "explanation": "Without terminators, a signal reaching the cable end reflects back and interferes with other transmissions. Amplifying or regenerating signals is the job of a repeater.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D38-Q11",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Web Development",
-      "concept": "SEO",
+      "difficulty": "Medium",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Hashing and Digital Signatures",
+      "concept": "Hash output length",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p42",
-      "question": "In front-end development, SEO stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 10 MB file and a 1 KB file are both passed through SHA-256. The sizes of the two hash values are",
       "options": {
-        "A": "Search Entry Organisation",
-        "B": "Search Engine Optimization",
-        "C": "Secure Engine Optimization",
-        "D": "Site Engine Operation",
+        "A": "proportional to the file sizes",
+        "B": "256 bits each",
+        "C": "128 bits and 256 bits",
+        "D": "256 bytes each",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "SEO is Search Engine Optimization, improving a site's ranking in search results.",
+      "explanation": "A hash function gives a fixed-length output whatever the input size. For SHA-256 it is 256 bits, that is 32 bytes.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Conceptual",
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D38-Q12",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT",
-      "concept": "Type NOT IoT",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "IPv4 Addressing",
+      "concept": "Self-assigned 169.254 address",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p17",
-      "question": "Which of the following is NOT one of the five commonly cited types of IoT (Consumer, Commercial, Industrial, Infrastructure and Military)?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A computer set to obtain its IP address automatically shows 169.254.10.7. What does this usually indicate?",
       "options": {
-        "A": "Educational IoT",
-        "B": "Military Things (IoMT)",
-        "C": "Consumer IoT",
-        "D": "Infrastructure IoT",
+        "A": "It is using the loopback interface",
+        "B": "It has a public address from the ISP",
+        "C": "No DHCP server could be reached",
+        "D": "The DNS server gave a wrong reply",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "The five types are Consumer, Commercial, Military Things (IoMT), Industrial (IIoT) and Infrastructure IoT.",
+      "explanation": "Addresses in 169.254.0.0/16 are link-local addresses that a host assigns to itself when DHCP fails.",
       "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D38-Q13",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Processor Architecture",
-      "concept": "CISC applications",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q244",
-      "question": "According to standard textbook classification, which architecture is used in low-end applications such as security systems and home automation?",
-      "options": {
-        "A": "RISC",
-        "B": "CISC",
-        "C": "VLIW",
-        "D": "EPIC",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Textbooks classify CISC as used in low-end applications like security systems and home automation, while RISC is used in high-end applications such as video and image processing and telecommunications.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D38-Q14",
-      "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Transmission Media",
-      "concept": "Infrared remote",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "hex byte as signed value",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p16",
-      "question": "A TV remote control typically communicates using which type of unguided media?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A byte holds E6 in hexadecimal. As an 8-bit 2's complement integer, its value is",
       "options": {
-        "A": "Microwaves",
-        "B": "Fibre optics",
-        "C": "Radio waves over long range",
-        "D": "Infrared waves",
+        "A": "-102",
+        "B": "+230",
+        "C": "-25",
+        "D": "-26",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "TV remotes use infrared waves, which work over short line-of-sight distances.",
+      "explanation": "E6 = 230 and 230 - 256 = -26. The value -25 is the 1's complement reading, and 230 is the unsigned reading.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "B": "Question Misread",
         "C": "Confusion Between Concepts"
       }
     },
     {
-      "id": "D38-Q15",
+      "id": "D38-Q14",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Web Development",
-      "concept": "React Angular",
+      "difficulty": "Hard",
+      "topic": "Python Programming",
+      "subtopic": "Scope",
+      "concept": "unbound local variable",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p42",
-      "question": "React and Angular are mainly used in:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What happens when this Python code runs?\nx = 5\ndef f():\n    print(x)\n    x = 1\nf()",
       "options": {
-        "A": "Operating system development",
-        "B": "Back-end database design",
-        "C": "Front-end development",
-        "D": "Network configuration",
+        "A": "It prints 5",
+        "B": "It prints 1",
+        "C": "UnboundLocalError is raised",
+        "D": "It prints None",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "React and Angular are JavaScript libraries/frameworks for building user interfaces.",
+      "explanation": "The assignment x = 1 makes x local in the whole function, so print(x) uses it before it has a value. The global x is not looked up.",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "B": "Careless Error",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D38-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Codes",
+      "concept": "unused bcd combinations",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many of the sixteen 4-bit combinations are invalid in 8421 BCD?",
+      "options": {
+        "A": "6",
+        "B": "5",
+        "C": "4",
+        "D": "10",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Only 0000 to 1001 are used, so 16 - 10 = 6 combinations are invalid.",
+      "distractorMistakeType": {
+        "B": "Careless Error",
+        "C": "Calculation",
+        "D": "Question Misread"
       }
     },
     {
       "id": "D38-Q16",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Transmission Media",
-      "concept": "Fastest cable",
+      "topic": "DBMS & SQL",
+      "subtopic": "Aggregates & GROUP BY",
+      "concept": "min on names",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p16",
-      "question": "Which transmission medium is the fastest and is used for undersea communication cables?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A Name column has the values Mohan, Bharti, Zoya and Kavita. What does SELECT MIN(Name) return?",
       "options": {
-        "A": "Telephone wire",
-        "B": "Twisted pair cable",
-        "C": "Coaxial cable",
-        "D": "Fibre optic cable",
+        "A": "An error, as Name is text",
+        "B": "Mohan",
+        "C": "Zoya",
+        "D": "Bharti",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Fibre optic cable carries data as light, offering the highest speed and bandwidth; it is used for undersea and broadband links.",
+      "explanation": "MIN works on text also and returns the value that comes first in alphabetical order.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "A": "Conceptual",
+        "B": "Question Misread",
         "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D38-Q17",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Trees",
-      "concept": "Tree is hierarchical",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p33",
-      "question": "A tree organizes data in which fashion?",
-      "options": {
-        "A": "Hierarchical (non-linear)",
-        "B": "Sequential (linear)",
-        "C": "Circular",
-        "D": "Tabular",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "A tree organizes data hierarchically (non-linear) without any closed loop; every element is a node.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D38-Q18",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "NoSQL",
-      "concept": "Graph NoSQL Neo4j",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p21",
-      "question": "Which of the following is NOT an RDBMS?",
-      "options": {
-        "A": "Firebird",
-        "B": "Neo4j",
-        "C": "Db2 Express-C",
-        "D": "CUBRID",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Neo4j is a NoSQL graph database; Firebird, CUBRID and Db2 Express-C are relational systems.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D38-Q19",
-      "type": "single",
       "difficulty": "Medium",
       "topic": "Operating Systems",
-      "subtopic": "Deadlock",
-      "concept": "Hold and wait meaning",
+      "subtopic": "OS Types and Functions",
+      "concept": "Distributed versus network OS",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p50",
-      "question": "The 'hold and wait' condition means:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Users log in to a group of connected computers but see them as one single computer, without knowing where a program runs. Which operating system gives this view?",
       "options": {
-        "A": "Processes wait in a circular chain",
-        "B": "Resources cannot be forcibly taken from a process",
-        "C": "A resource can be held by only one process at a time",
-        "D": "A process holds at least one resource while waiting to acquire additional resources",
+        "A": "Network operating system",
+        "B": "Real-time operating system",
+        "C": "Multiprogrammed batch system",
+        "D": "Distributed operating system",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Hold and wait: a process holding resources requests more and waits without releasing what it holds.",
+      "explanation": "A distributed OS hides the separate machines. With a network OS, users know about the different machines and log in to or access them explicitly.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D38-Q18",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Functional Dependencies",
+      "concept": "non-basic Armstrong rule",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which inference rule for functional dependencies is NOT one of the three basic Armstrong's axioms but is derived from them?",
+      "options": {
+        "A": "Transitivity",
+        "B": "Augmentation",
+        "C": "Union",
+        "D": "Reflexivity",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The union rule (X → Y and X → Z give X → YZ) is derived using augmentation and transitivity.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D38-Q19",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Software and Translators",
+      "concept": "Linker role",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which system program combines separately compiled object modules and library routines into one executable file?",
+      "options": {
+        "A": "Debugger",
+        "B": "Interpreter",
+        "C": "Loader",
+        "D": "Linker",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The linker resolves references among object files. The loader then brings the executable into main memory.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -518,163 +518,163 @@
     {
       "id": "D38-Q20",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Java Comments",
-      "concept": "Multi-line comment delimiters",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queues, Deques & Priority Queues",
+      "concept": "Circular queue trace",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p46",
-      "question": "Which pair correctly marks the start and end of a Java multi-line comment?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An empty circular queue has 5 cells, indexed 0 to 4, and the first element goes to index 0. A, B, C and D are inserted, two elements are deleted, then E and F are inserted. The indices of the first and last elements are now",
       "options": {
-        "A": "<!-- and -->",
-        "B": "/* and */",
-        "C": "// and //",
-        "D": "{# and #}",
+        "A": "0 and 3",
+        "B": "2 and 0",
+        "C": "2 and 5",
+        "D": "3 and 0",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Multi-line comments in Java start with /* and end with */.",
+      "explanation": "A to D occupy 0 to 3. Deleting A and B moves front to 2. E goes to index 4 and F wraps to index 0.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Question Misread",
+        "C": "Careless Error",
+        "D": "Calculation"
       }
     },
     {
       "id": "D38-Q21",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AI Basics",
-      "concept": "Advanced form of AI",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Karnaugh Map",
+      "concept": "cyclic map essential primes",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p30",
-      "question": "Which subset of machine learning, based on multi-layer neural networks, is often described as the advanced form of AI?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The K-map of F(A, B, C) = Σm(0, 1, 2, 5, 6, 7) has six prime implicants, all of them pairs. How many are essential?",
       "options": {
-        "A": "Deep Learning",
-        "B": "Fuzzy Logic",
-        "C": "Data Mining",
-        "D": "Expert System",
+        "A": "0",
+        "B": "6",
+        "C": "2",
+        "D": "3",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Deep learning is described as the advanced form of AI; it uses multi-layer neural networks.",
+      "explanation": "Each 1 is covered by two different pairs, so no pair is the only cover of any cell. A minimal cover uses 3 pairs, but none is essential.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Conceptual",
+        "D": "Calculation"
       }
     },
     {
       "id": "D38-Q22",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Canonical Forms",
-      "concept": "Canonical form basis",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "Worst input for first-element pivot",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p7",
-      "question": "Canonical forms of Boolean expressions are mainly based on:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Quick sort always takes the first element as the pivot. For which input of n distinct elements does it take O(n^2) time?",
       "options": {
-        "A": "Truth tables and flowcharts",
-        "B": "Octal and hexadecimal",
-        "C": "BCD and Gray code",
-        "D": "SOP and POS",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Canonical forms are Sum of Products (SOP, sum of minterms) and Product of Sums (POS, product of maxterms).",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D38-Q23",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "Keyword count",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "According to the keyword list of Python 3 (3.7 onwards), how many keywords does Python have?",
-      "options": {
-        "A": "36",
-        "B": "33",
-        "C": "35",
-        "D": "32",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Python 3.7+ has 35 keywords, including async and await, which were the newest additions.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D38-Q24",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Types",
-      "concept": "ROM types NOT",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p2",
-      "question": "Which of the following is NOT a type of ROM?",
-      "options": {
-        "A": "DRAM",
-        "B": "EPROM",
-        "C": "PROM",
-        "D": "EEPROM",
+        "A": "Elements already in ascending order",
+        "B": "Pivot splits every list in the ratio 1 : 3",
+        "C": "Pivot is the median in every partition",
+        "D": "Elements in random order",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "DRAM (Dynamic RAM) is a type of RAM; MROM, PROM, EPROM and EEPROM are types of ROM.",
+      "explanation": "The pivot is then the smallest element every time, so one partition is empty and the other has n - 1 elements. Any fixed-ratio split still gives O(n log n).",
       "distractorMistakeType": {
-        "B": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D38-Q23",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "System Calls and Modes",
+      "concept": "System call categories match",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the UNIX system call with its category:\n(P) fork()   (Q) read()   (R) pipe()   (S) getpid()\n(i) Information maintenance   (ii) Communication   (iii) Process control   (iv) File management",
+      "options": {
+        "A": "P-i, Q-iv, R-ii, S-iii",
+        "B": "P-iii, Q-iv, R-ii, S-i",
+        "C": "P-iii, Q-ii, R-iv, S-i",
+        "D": "P-iv, Q-iii, R-ii, S-i",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "fork() creates a process, read() works on files, pipe() sets up communication and getpid() returns information about the process.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D38-Q24",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Recursion",
+      "concept": "Indirect recursion",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Function A calls function B, and function B in turn calls function A. This is called",
+      "options": {
+        "A": "indirect recursion",
+        "B": "infinite recursion",
+        "C": "nested recursion",
+        "D": "tail recursion",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "In indirect (mutual) recursion a function calls itself through another function. It need not be infinite if a base condition exists.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D38-Q25",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing",
-      "concept": "Sanity testing",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Neural Networks",
+      "concept": "Perceptron output",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "After a minor bug fix, QA quickly checks only the related menus, functions and commands. This is:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A perceptron has inputs (1, 0, 1), weights (0.4, 0.9, 0.3) and bias -0.8. It outputs 1 if the net input is 0 or more, otherwise 0. What are its net input and output?",
       "options": {
-        "A": "Alpha testing",
-        "B": "Sanity testing",
-        "C": "Accessibility testing",
-        "D": "Integration testing",
+        "A": "-0.1 and 0",
+        "B": "0.8 and 1",
+        "C": "0.1 and 1",
+        "D": "0.7 and 1",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Sanity testing is a narrow, focused check by QA of specific functionality (menus, functions, commands) after a change.",
+      "explanation": "Net input = 0.4 + 0 + 0.3 - 0.8 = -0.1, which is below 0, so the output is 0. The value 0.7 ignores the bias.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Careless Error"
       }
     }
   ]

@@ -6,293 +6,239 @@
       "id": "D27-Q01",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Boolean Laws",
-      "concept": "Complement law",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arrays",
+      "concept": "Worst case array insertion",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p6",
-      "question": "According to the complement law, A.A' equals:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Inserting a new element into an unsorted array of n elements, keeping the order of the others, needs the most data movement when the element is inserted at the",
       "options": {
-        "A": "A",
-        "B": "0",
-        "C": "1",
-        "D": "A'",
+        "A": "second last position",
+        "B": "beginning of the array",
+        "C": "middle of the array",
+        "D": "end of the array",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Complement law: A + A' = 1 and A.A' = 0, because a variable and its complement can never both be 1.",
+      "explanation": "Inserting at the beginning shifts all n existing elements one place, while inserting at the end shifts none.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "A": "Conceptual",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D27-Q02",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "ER Model",
-      "concept": "Composite attribute",
+      "difficulty": "Easy",
+      "topic": "Python Programming",
+      "subtopic": "Modules",
+      "concept": "from import name usage",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q200",
-      "question": "Which of the following is a composite attribute?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A Python program has only the import statement from math import sqrt. Which line then works correctly?",
       "options": {
-        "A": "Date of birth",
-        "B": "Age",
-        "C": "Number of dependents",
-        "D": "Gender",
+        "A": "print(math(25))",
+        "B": "print(sqrt(25))",
+        "C": "print(math.sqrt(25))",
+        "D": "print(sqrt.math(25))",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Date of birth can be divided into day, month and year, so it is composite. Age is derived and gender is simple.",
+      "explanation": "from math import sqrt brings in only the name sqrt. The name math itself is not defined, so math.sqrt(25) raises NameError.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
         "D": "Conceptual"
       }
     },
     {
       "id": "D27-Q03",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Computer History",
-      "concept": "Father of the modern computer",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "B-Trees & B+ Trees",
+      "concept": "Minimum keys in non-root node",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p1",
-      "question": "Who is regarded as the 'Father of the Modern Computer'?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a B-tree of order 7 (at most 7 children per node), what is the minimum number of keys in a node other than the root?",
       "options": {
-        "A": "Alan Turing",
-        "B": "Blaise Pascal",
-        "C": "J.P. Eckert",
-        "D": "Herman Hollerith",
+        "A": "4",
+        "B": "2",
+        "C": "1",
+        "D": "3",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Alan Turing, through the concept of the Turing machine, laid the theoretical foundation of modern computing and is called the Father of the Modern Computer.",
+      "explanation": "Such a node must have at least ceil(7/2) = 4 children, and hence at least 3 keys. Only the root may have as few as 1 key.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "B": "Calculation",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D27-Q04",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Application Layer",
-      "concept": "Application layer protocol",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java exceptions",
+      "concept": "throw versus throws",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p11",
-      "question": "Which of the following is an Application layer protocol?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In Java, a method declares in its header that it may pass an exception to its caller by using the keyword:",
       "options": {
-        "A": "TCP",
-        "B": "SMTP",
-        "C": "PPP",
-        "D": "ARP",
+        "A": "throw",
+        "B": "throws",
+        "C": "try",
+        "D": "finally",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "SMTP (Simple Mail Transfer Protocol) works at the Application layer along with HTTP, FTP, POP and DNS.",
+      "explanation": "throws appears in the method header, as in void read() throws IOException. throw is a statement that actually raises an exception.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     },
     {
       "id": "D27-Q05",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Sequential Circuits",
-      "concept": "Register made of flip-flops",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "Nodes from leaves and one-child nodes",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q314",
-      "question": "A register is built from a group of:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A binary tree has 20 leaf nodes and 10 nodes having exactly one child. What is the total number of nodes?",
       "options": {
-        "A": "Flip-flops",
-        "B": "Multiplexers",
-        "C": "Decoders",
-        "D": "Encoders",
+        "A": "49",
+        "B": "30",
+        "C": "39",
+        "D": "50",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Each flip-flop stores one bit, so an n-bit register is a group of n flip-flops sharing a common clock.",
+      "explanation": "In any binary tree the nodes with two children are one fewer than the leaves, that is 19. The total is 20 + 10 + 19 = 49.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Question Misread",
+        "C": "Conceptual",
+        "D": "Calculation"
       }
     },
     {
       "id": "D27-Q06",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Trees",
-      "concept": "Full binary tree",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Memory Management",
+      "concept": "Segment address causing trap",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q87",
-      "question": "A binary tree in which every node has either zero or two children is called a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A segment table has (base, limit): segment 0 (1400, 1000), segment 1 (6300, 400), segment 2 (4300, 400). Which logical address (segment, offset) causes an addressing error?",
       "options": {
-        "A": "Degenerate binary tree",
-        "B": "Perfect binary tree",
-        "C": "Complete binary tree",
-        "D": "Full binary tree",
+        "A": "(0, 999)",
+        "B": "(2, 53)",
+        "C": "(1, 450)",
+        "D": "(1, 399)",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "A full (strict) binary tree is one where each node has 0 or 2 children; a perfect tree additionally has all leaves at the same level.",
+      "explanation": "The offset must be less than the limit. Segment 1 has limit 400, so offset 450 is illegal, although base + offset is a real memory address.",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "B": "Careless Error",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D27-Q07",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Microprocessors",
-      "concept": "8086 address bus",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Inheritance",
+      "concept": "not inherited members",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q63",
-      "question": "What is the address bus size of the 8086 microprocessor?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following does a derived class in C++ NOT get from its base class through inheritance?",
       "options": {
-        "A": "8 bits",
-        "B": "4 bits",
-        "C": "20 bits",
-        "D": "16 bits",
+        "A": "The friend functions",
+        "B": "The static members",
+        "C": "The protected data members",
+        "D": "The public functions",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "The 8086 has a 16-bit data bus but a 20-bit address bus, allowing it to address 2^20 = 1 MB of memory.",
+      "explanation": "Friendship is not inherited: a friend of the base is not a friend of the derived class. Static, protected and public members are all inherited.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Question Misread"
       }
     },
     {
       "id": "D27-Q08",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Data Science",
-      "concept": "Data mining definition",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory and Storage",
+      "concept": "Sequential access media",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q291",
-      "question": "Applying machine learning methods to large databases is called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which storage medium allows only sequential access to the stored data?",
       "options": {
-        "A": "Data mining",
-        "B": "Artificial intelligence",
-        "C": "Big data computing",
-        "D": "Internet of Things",
+        "A": "CD-ROM",
+        "B": "Magnetic tape",
+        "C": "Pen drive",
+        "D": "Hard disk",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Data mining discovers patterns and knowledge in large databases, often using machine learning techniques.",
+      "explanation": "Tape must be wound past earlier data to reach a record. The other media can go directly to the required location.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D27-Q09",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "Comments",
-      "concept": "Comment types",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p40",
-      "question": "Which of the following is NOT one of the three types of comments in Python?",
-      "options": {
-        "A": "Docstring comments",
-        "B": "Single-line comments",
-        "C": "Multiple-line comments",
-        "D": "Inline-block comments with /* */",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Python comments are classified as single-line (#), multiple-line (# on each line) and docstring (triple quotes); /* */ belongs to C-style languages.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D27-Q10",
-      "type": "single",
       "difficulty": "Medium",
       "topic": "Digital Logic & Number Systems",
-      "subtopic": "Codes",
-      "concept": "Unicode encoding forms",
+      "subtopic": "Boolean Algebra",
+      "concept": "match laws",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q90",
-      "question": "Besides UTF-16, which of the following is a standard encoding form of Unicode?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the Boolean laws with their forms:\nP. Idempotent law      1. A + AB = A\nQ. Absorption law      2. A + A = A\nR. Identity law        3. A + A' = 1\nS. Complement law      4. A.1 = A",
       "options": {
-        "A": "UTF-64",
-        "B": "UTF-256",
-        "C": "UTF-32",
-        "D": "UTF-128",
+        "A": "P-4, Q-1, R-2, S-3",
+        "B": "P-2, Q-1, R-3, S-4",
+        "C": "P-2, Q-1, R-4, S-3",
+        "D": "P-1, Q-2, R-4, S-3",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Unicode defines three encoding forms: UTF-8, UTF-16 and UTF-32; UTF-64 and larger do not exist.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D27-Q11",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "Relational Model",
-      "concept": "Row is tuple",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p20",
-      "question": "In relational database terminology, a row of a table is called a:",
-      "options": {
-        "A": "Schema",
-        "B": "Attribute",
-        "C": "Tuple",
-        "D": "Domain",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "In RDBMS, rows are called tuples and columns are called attributes (fields).",
+      "explanation": "A + A = A is idempotent, A + AB = A is absorption, A.1 = A is identity and A + A' = 1 is the complement law.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -300,26 +246,26 @@
       }
     },
     {
-      "id": "D27-Q12",
+      "id": "D27-Q10",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Data Structure Classification",
-      "concept": "Classification statement",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Signals and Encoding",
+      "concept": "Self-clocking code",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p32",
-      "question": "Which statement about the classification of data structures is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which line coding scheme guarantees a signal transition in the middle of every bit, helping the receiver to stay synchronised?",
       "options": {
-        "A": "Float and boolean are non-primitive data structures",
-        "B": "Graphs are linear data structures",
-        "C": "Arrays are primitive data structures",
-        "D": "Linked lists and stacks are linear non-primitive data structures",
+        "A": "Bipolar AMI",
+        "B": "NRZ-I",
+        "C": "NRZ-L",
+        "D": "Manchester",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Non-primitive structures are divided into linear (arrays, linked lists, stacks, queues) and non-linear (trees, graphs). Float and boolean are primitive.",
+      "explanation": "Manchester has a transition in the middle of every bit, so the clock can be recovered from the signal. NRZ and AMI can stay at one level for a long run of 0s.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -327,53 +273,161 @@
       }
     },
     {
-      "id": "D27-Q13",
+      "id": "D27-Q11",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Network Topology",
-      "concept": "Mesh link count",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "System Calls and Modes",
+      "concept": "Purpose of OS timer",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "How many dedicated links are needed to connect 6 devices in a fully connected mesh topology?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An operating system sets a hardware timer before giving the CPU to a user program mainly to:",
       "options": {
-        "A": "36",
-        "B": "15",
-        "C": "6",
-        "D": "30",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Links = n(n-1)/2 = 6 x 5 / 2 = 15.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "C": "Calculation",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "D27-Q14",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Multimedia Protocols",
-      "concept": "RTP vs RTSP",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p28",
-      "question": "Which statement correctly distinguishes RTP and RTSP?",
-      "options": {
-        "A": "RTP and RTSP are used only for sending e-mail with attachments",
-        "B": "RTSP carries media data, while RTP only controls the session",
-        "C": "RTP is used for file downloads and RTSP for web page browsing",
-        "D": "RTP carries real-time media data, while RTSP controls the media session (play, pause, seek)",
+        "A": "keep the date and time correct",
+        "B": "delay the start of the next program",
+        "C": "measure the speed of the CPU clock",
+        "D": "regain control if the program runs too long",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "RTP transports the actual real-time audio/video (video conferencing, live streaming), whereas RTSP acts like a remote control for streaming sessions.",
+      "explanation": "The timer interrupt returns control to the operating system, so a program stuck in an infinite loop cannot hold the CPU.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D27-Q12",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "IPv4 Addressing",
+      "concept": "Subnets from /24 to /28",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The network 192.168.1.0/24 is divided into subnets of size /28. How many subnets are formed?",
+      "options": {
+        "A": "16",
+        "B": "8",
+        "C": "4",
+        "D": "14",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Four extra bits (28 - 24) are borrowed, giving 2^4 = 16 subnets. Each has 14 usable hosts.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D27-Q13",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "JavaScript",
+      "concept": "block scope of let",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of this JavaScript code?\nvar a = 1; let b = 1;\n{ var a = 5; let b = 5; }\nconsole.log(a, b);",
+      "options": {
+        "A": "1 1",
+        "B": "1 5",
+        "C": "5 1",
+        "D": "5 5",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "var is not block scoped, so the same a is changed to 5. let is block scoped, so the inner b is a separate variable.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D27-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Application Layer",
+      "concept": "DNS resolution order",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "No answer is cached for www.example.org. In what order does a local DNS server contact other servers in iterative resolution?",
+      "options": {
+        "A": "Root, authoritative, top-level domain",
+        "B": "Authoritative, top-level domain, root",
+        "C": "Root, top-level domain, authoritative",
+        "D": "Top-level domain, root, authoritative",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The root server refers it to the .org TLD server, which refers it to the authoritative server for example.org, which gives the IP address.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Question Misread",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D27-Q15",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Indexing",
+      "concept": "hash index weakness",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "For which condition is a hash index on Marks NOT useful, though a B+ tree index on Marks would be?",
+      "options": {
+        "A": "Marks IN (60, 80)",
+        "B": "Marks = 75",
+        "C": "Marks BETWEEN 60 AND 80",
+        "D": "Marks = 60 OR Marks = 75",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Hashing scatters nearby values, so it cannot find a range. It works well for equality tests, and the other conditions are equality tests.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D27-Q16",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Chomsky Hierarchy",
+      "concept": "three equal powers",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The language {a^n b^n c^n : n ≥ 1} is",
+      "options": {
+        "A": "recursively enumerable but not context-sensitive",
+        "B": "context-free but not regular",
+        "C": "regular and also context-free",
+        "D": "context-sensitive but not context-free",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "One stack can match only two of the three counts, so a PDA fails, but a linear bounded automaton can check all three.",
       "distractorMistakeType": {
         "A": "Conceptual",
         "B": "Confusion Between Concepts",
@@ -381,161 +435,53 @@
       }
     },
     {
-      "id": "D27-Q15",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Network Types",
-      "concept": "Smallest network",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "Which type of network covers the smallest area, such as devices around one person?",
-      "options": {
-        "A": "PAN",
-        "B": "LAN",
-        "C": "MAN",
-        "D": "WAN",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "A Personal Area Network (PAN) spans a few metres around an individual; LAN, MAN and WAN cover progressively larger areas.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D27-Q16",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AI Languages",
-      "concept": "LISP full form",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p31",
-      "question": "The AI language LISP stands for:",
-      "options": {
-        "A": "Language for Intelligent Systems Programming",
-        "B": "Logical Instruction Set Programming",
-        "C": "List Processing",
-        "D": "Linked Integer Search Program",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "LISP stands for List Processing; it was developed by John McCarthy and is one of the oldest AI languages.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
       "id": "D27-Q17",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "Codd's Rules",
-      "concept": "Rule 3 null values",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Codes",
+      "concept": "hamming parity bit count",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p24",
-      "question": "Which of Codd's rules deals with the systematic treatment of NULL values?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many parity bits are needed in a Hamming code for single-bit error correction of 8 data bits?",
       "options": {
-        "A": "Rule 3",
-        "B": "Rule 10",
-        "C": "Rule 6",
-        "D": "Rule 1",
+        "A": "8",
+        "B": "5",
+        "C": "3",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Rule 3 is Systematic Treatment of Null Values.",
+      "explanation": "The condition is 2^p >= m + p + 1. For m = 8, p = 4 gives 16 >= 13, but p = 3 gives 8 >= 12, which is false.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Calculation",
+        "C": "Calculation"
       }
     },
     {
       "id": "D27-Q18",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Digital Payment Terms",
-      "concept": "ECS",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Linked Lists",
+      "concept": "Doubly linked list statements",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "In banking, what does ECS stand for?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about a doubly linked list.\n1. Given a pointer to any node, its predecessor can be reached in O(1) time.\n2. It needs less memory than a singly linked list holding the same data.\nWhich is/are correct?",
       "options": {
-        "A": "Electronic Credit Scheme",
-        "B": "Encrypted Card Security",
-        "C": "Electric Cash Settlement",
-        "D": "Electronic Clearing System",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "ECS is the Electronic Clearing System (Service), used for bulk repetitive payments such as salary or EMI.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D27-Q19",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Storage Devices",
-      "concept": "Pen drive names",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q96",
-      "question": "Which of the following is NOT another name for a pen drive?",
-      "options": {
-        "A": "Data stick",
-        "B": "Flash drive",
-        "C": "Thumb drive",
-        "D": "Hard disk drive",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "A pen drive is a USB flash memory device also called a flash drive, thumb drive or data stick; a hard disk drive is magnetic storage.",
-      "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Question Misread",
-        "C": "Question Misread"
-      }
-    },
-    {
-      "id": "D27-Q20",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Chomsky Hierarchy",
-      "concept": "Every regular is CFL",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p46",
-      "question": "Which statement about the Chomsky hierarchy is correct?",
-      "options": {
-        "A": "Every context-free language is regular",
-        "B": "Every regular language is also context-free",
-        "C": "Context-sensitive languages are a subset of regular languages",
-        "D": "Every recursively enumerable language is context-sensitive",
+        "A": "2 only",
+        "B": "1 only",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "The classes are nested: Regular is a subset of CFL, which is a subset of CSL, which is a subset of RE. So every regular language is context-free.",
+      "explanation": "The prev pointer gives direct access to the previous node, but it is an extra field in every node, so a doubly linked list needs more memory.",
       "distractorMistakeType": {
         "A": "Conceptual",
         "C": "Conceptual",
@@ -543,138 +489,192 @@
       }
     },
     {
-      "id": "D27-Q21",
+      "id": "D27-Q19",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "as alias",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Decoders, Encoders and Comparators",
+      "concept": "priority encoder output",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "In the statement 'import numpy as np', what is the purpose of the keyword 'as'?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a 4-input priority encoder, D3 has the highest priority and D0 the lowest. If D3 D2 D1 D0 = 0 1 1 1, the output code is",
       "options": {
-        "A": "To declare a global variable",
-        "B": "To define an anonymous function",
-        "C": "To create an alias",
-        "D": "To import a specific function",
+        "A": "00",
+        "B": "01",
+        "C": "10",
+        "D": "11",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "'as' creates an alias, so numpy can be referred to by the shorter name np.",
+      "explanation": "The highest numbered active input is D2, so the output is 2 in binary, 10. The lower inputs are ignored.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
-      "id": "D27-Q22",
+      "id": "D27-Q20",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Boolean Laws",
-      "concept": "Absorption A+A'B",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "CPU Scheduling",
+      "concept": "Effect of job order in FCFS",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p6",
-      "question": "Using the absorption law, A + A'B simplifies to:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Three jobs with bursts 12, 3 and 3 ms are all available at time 0. By how much does the FCFS average waiting time fall if the 12 ms job is placed last instead of first?",
       "options": {
-        "A": "B",
-        "B": "A + B",
-        "C": "A",
-        "D": "AB",
+        "A": "3 ms",
+        "B": "12 ms",
+        "C": "6 ms",
+        "D": "9 ms",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "With the long job first the waits are 0, 12, 15 (average 9). With it last they are 0, 3, 6 (average 3), so the fall is 6 ms.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "B": "Calculation",
+        "D": "Question Misread"
+      }
+    },
+    {
+      "id": "D27-Q21",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "AI Search and Heuristics",
+      "concept": "Simulated annealing",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How does simulated annealing try to escape from a local optimum?",
+      "options": {
+        "A": "It explores all neighbours at every level",
+        "B": "It sometimes accepts a worse move",
+        "C": "It keeps a list of all visited states",
+        "D": "It always restarts from the initial state",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "A + A'B = (A + A')(A + B) = 1.(A + B) = A + B.",
+      "explanation": "A worse move is accepted with a probability that falls as the 'temperature' is lowered, which lets the search leave a local optimum.",
       "distractorMistakeType": {
-        "A": "Calculation",
+        "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
         "D": "Conceptual"
       }
     },
     {
-      "id": "D27-Q23",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "C++ Basics",
-      "concept": "C++ designer",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p25",
-      "question": "C++ was designed by:",
-      "options": {
-        "A": "James Gosling",
-        "B": "Bjarne Stroustrup",
-        "C": "Dennis Ritchie",
-        "D": "Guido van Rossum",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Bjarne Stroustrup created C++; Dennis Ritchie created C and James Gosling created Java.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D27-Q24",
+      "id": "D27-Q22",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Deadlock",
-      "concept": "Circular wait scenario",
+      "topic": "Software Engineering",
+      "subtopic": "Software Testing",
+      "concept": "Error fault failure terms",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p50",
-      "question": "Process P1 holds Resource 1 and waits for Resource 2, while P2 holds Resource 2 and waits for Resource 1. Which deadlock condition does this cycle illustrate?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A programmer misunderstands a rule, so a wrong condition is written in the code, and later the program gives a wrong bill. In order, these are examples of:",
       "options": {
-        "A": "Starvation",
-        "B": "Mutual exclusion",
-        "C": "Circular wait",
-        "D": "No preemption",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "A closed chain where each process waits for a resource held by the next is circular wait.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D27-Q25",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Trees",
-      "concept": "Edges in tree",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p33",
-      "question": "A tree contains 10 nodes. How many edges does it have?",
-      "options": {
-        "A": "9",
-        "B": "20",
-        "C": "11",
-        "D": "10",
+        "A": "error, fault, failure",
+        "B": "fault, error, failure",
+        "C": "failure, fault, error",
+        "D": "error, failure, fault",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Every node except the root has exactly one incoming edge from its parent, so a tree with n nodes has n - 1 edges.",
+      "explanation": "In standard testing terms, a human mistake is an error, the resulting defect in the code is a fault, and the wrong behaviour seen at run time is a failure.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D27-Q23",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Aggregates & GROUP BY",
+      "concept": "group by having sum output",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "SALE has these rows (City, Amt):\nPatna, 200\nGaya, 500\nPatna, 400\nGaya, 50\nAra, 700\nWhich cities are returned by this query?\nSELECT City FROM SALE WHERE Amt > 100 GROUP BY City HAVING SUM(Amt) > 550;",
+      "options": {
+        "A": "Ara only",
+        "B": "Gaya and Ara",
+        "C": "Patna, Gaya and Ara",
+        "D": "Patna and Ara",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "WHERE first removes the 50 row, so the sums are Patna 600, Gaya 500 and Ara 700. Gaya fails, though it would have equalled 550 even with that row.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "D27-Q24",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Pipelining and Speedup",
+      "concept": "CPI with branch stalls",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An ideal pipeline has a CPI of 1. If 20% of the instructions are branches and each branch causes 3 stall cycles, what is the effective CPI?",
+      "options": {
+        "A": "1.6",
+        "B": "0.6",
+        "C": "4.0",
+        "D": "3.2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Effective CPI = 1 + 0.20 x 3 = 1.6. The value 0.6 counts only the stall cycles.",
       "distractorMistakeType": {
         "B": "Calculation",
-        "C": "Calculation",
+        "C": "Careless Error",
         "D": "Calculation"
+      }
+    },
+    {
+      "id": "D27-Q25",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "ER Model",
+      "concept": "foreign key side in 1:N",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "One DEPARTMENT has many EMPLOYEEs, and each employee works in one department. While converting this ER design to tables, the usual place for the foreign key is:",
+      "options": {
+        "A": "In EMPLOYEE, referring to DEPARTMENT",
+        "B": "In both tables, referring to each other",
+        "C": "In a third table, as its only column",
+        "D": "In DEPARTMENT, referring to EMPLOYEE",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "For a 1:N relationship the key of the 'one' side is added to the table on the 'many' side, so each employee row holds one department number.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     }
   ]

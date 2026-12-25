@@ -5,456 +5,51 @@
     {
       "id": "S22-Q01",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "Computability",
-      "concept": "Identifying the classic unsolvable problem",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Tree Traversal",
+      "concept": "root first traversal",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "Which of the following tasks is a classic problem that cannot be solved by any Turing machine?",
+      "sourceRef": "TRE 3.0 level: Tree Traversal",
+      "question": "In which traversal of a binary tree is the root visited first?",
       "options": {
-        "A": "Accepting palindromes",
-        "B": "Simulating another Turing machine",
-        "C": "Deciding whether an arbitrary program halts",
-        "D": "Copying a string on the tape",
+        "A": "Postorder",
+        "B": "Inorder",
+        "C": "Preorder",
+        "D": "Reverse inorder",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Turing machines can copy strings, accept palindromes and simulate other TMs (universal TM), but the halting problem is unsolvable.",
+      "explanation": "Preorder visits root, then left subtree, then right subtree.",
       "distractorMistakeType": {
         "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S22-Q02",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "C++, Java & OOP",
-      "subtopic": "C++ Operators",
-      "concept": "Scope resolution operator symbol",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Boolean Algebra",
+      "concept": "consensus theorem",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "Which symbol is the scope resolution operator in C++?",
+      "sourceRef": "TRE 3.0 level: Boolean Algebra",
+      "question": "In A.B + A'.C + B.C, which term is redundant?",
       "options": {
-        "A": "::",
-        "B": "?:",
-        "C": "->",
-        "D": ".",
+        "A": "B.C",
+        "B": "A'.C",
+        "C": "No term is redundant",
+        "D": "A.B",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": ":: is the scope resolution operator. -> and . are member access (reference) operators and ?: is the ternary operator.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S22-Q03",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Software Engineering",
-      "subtopic": "Software Metrics",
-      "concept": "LOC full form",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "In software metrics, LOC stands for:",
-      "options": {
-        "A": "Lines of Code",
-        "B": "List of Components",
-        "C": "Level of Complexity",
-        "D": "Logic of Control",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "LOC means Lines of Code, a basic size metric for software.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S22-Q04",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Encoding Schemes",
-      "concept": "Count of 1 bits in ASCII DATA",
-      "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "In 7-bit ASCII, D = 1000100, A = 1000001 and T = 1010100. How many 1 bits are there in total when the word \"DATA\" is encoded?",
-      "options": {
-        "A": "8",
-        "B": "10",
-        "C": "9",
-        "D": "7",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "D has 2, A has 2, T has 3 and A has 2 ones: 2 + 2 + 3 + 2 = 9.",
-      "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Calculation",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "S22-Q05",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Access Specifiers",
-      "concept": "protected members accessible in derived classes",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Which C++ access specifier makes a member inaccessible from outside the class but accessible in derived classes?",
-      "options": {
-        "A": "protected",
-        "B": "friend",
-        "C": "private",
-        "D": "public",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "protected members can be accessed in derived classes. private members are not directly accessible outside the class, and public members are accessible everywhere.",
-      "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S22-Q06",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Stack Operations",
-      "concept": "Value returned by last pop in a push/pop sequence",
-      "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "Starting with an empty stack, the operations PUSH(5), PUSH(9), POP(), PUSH(2), PUSH(7), POP(), POP() are performed. What value is returned by the last POP()?",
-      "options": {
-        "A": "5",
-        "B": "9",
-        "C": "7",
-        "D": "2",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "After PUSH 5, 9 and POP (9), the stack is [5]. PUSH 2, 7 gives [5, 2, 7]; POP returns 7 and the final POP returns 2.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Careless Error",
-        "C": "Question Misread"
-      }
-    },
-    {
-      "id": "S22-Q07",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Verification and Validation",
-      "concept": "Verification checks the product is built right",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "A QA team reviews whether the software has been built correctly according to its specification. This activity is:",
-      "options": {
-        "A": "Reverse engineering",
-        "B": "Verification",
-        "C": "Validation",
-        "D": "Feasibility study",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Verification checks whether the product is built right and is done by testers/QA; validation checks whether the right product is built and involves all stakeholders.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S22-Q08",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Problem Solving",
-      "concept": "GCD of two numbers by common divisors",
-      "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "Using the algorithm of listing all divisors of both numbers and picking the largest common one, what is the GCD of 84 and 126?",
-      "options": {
-        "A": "14",
-        "B": "42",
-        "C": "252",
-        "D": "21",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Divisors of 84 and 126 that are common include 1, 2, 3, 6, 7, 14, 21, 42; the largest is 42. 252 is the LCM, not the GCD.",
-      "distractorMistakeType": {
-        "A": "Careless Error",
-        "C": "Confusion Between Concepts",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "S22-Q09",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "DFA",
-      "concept": "DFA as a machine without output",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which of the following finite-state models is described as a machine without output?",
-      "options": {
-        "A": "Turing machine with output tape",
-        "B": "Moore machine",
-        "C": "DFA",
-        "D": "Mealy machine",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "A DFA is a machine without output, while Moore and Mealy machines produce output.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S22-Q10",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Video Formats",
-      "concept": "WAV is not a video extension",
-      "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "Which of the following is NOT a video file extension?",
-      "options": {
-        "A": ".wav",
-        "B": ".mov",
-        "C": ".flv",
-        "D": ".avi",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": ".wav is a Waveform audio file; .avi, .flv and .mov are video file extensions.",
-      "distractorMistakeType": {
-        "B": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
-      }
-    },
-    {
-      "id": "S22-Q11",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Evolution of Computer",
-      "concept": "LSI enabled the microprocessor",
-      "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "What did Large Scale Integration (LSI) during the 1970s make possible?",
-      "options": {
-        "A": "Replacing vacuum tubes with transistors",
-        "B": "Integrating a complete CPU on a single chip, called a microprocessor",
-        "C": "Storing programs and data together in memory",
-        "D": "Replacing command-line systems with GUI operating systems",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "LSI in the 1970s allowed a complete CPU to be integrated on one chip, the microprocessor. Transistors replaced vacuum tubes earlier, and GUIs came later.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S22-Q12",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Types of IoT",
-      "concept": "Smart pacemakers as commercial IoT",
-      "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Smart pacemakers and monitoring systems in the healthcare and transport industries are classified under which type of IoT?",
-      "options": {
-        "A": "Consumer IoT",
-        "B": "Industrial IoT (IIoT)",
-        "C": "Military Things (IoMT)",
-        "D": "Commercial IoT",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Commercial IoT covers healthcare and transport industries, including smart pacemakers and monitoring. Consumer IoT is home appliances and IIoT is manufacturing and energy.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S22-Q13",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Database Administrator",
-      "concept": "Role of DBA",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Who is responsible for maintaining, securing and operating databases and ensuring data is correctly stored and retrieved?",
-      "options": {
-        "A": "Application tester",
-        "B": "End user",
-        "C": "Network administrator",
-        "D": "Database Administrator (DBA)",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "The DBA maintains, secures and operates databases and works with developers to design new features.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S22-Q14",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Infix to Prefix Conversion",
-      "concept": "Prefix of (A - B) * (C + D)",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "What is the prefix form of (A - B) * (C + D) ?",
-      "options": {
-        "A": "- A B + C D *",
-        "B": "* - A B + C D",
-        "C": "A B - C D + *",
-        "D": "* A - B + C D",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Each bracket converts to - A B and + C D, and the * is placed before both: * - A B + C D. A B - C D + * is the postfix form.",
-      "distractorMistakeType": {
-        "A": "Careless Error",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S22-Q15",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "E-commerce History",
-      "concept": "Chronological order of e-commerce milestones",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Arrange these milestones in chronological order: (P) PayPal founded, (Q) CompuServe begins, (R) Google AdWords launched, (S) Online shopping pioneered by Michael Aldrich.",
-      "options": {
-        "A": "S, Q, P, R",
-        "B": "Q, S, R, P",
-        "C": "Q, S, P, R",
-        "D": "Q, P, S, R",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "CompuServe (1969), Aldrich's online shopping (1979), PayPal (1998) and Google AdWords (2000) give the order Q, S, P, R.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Careless Error"
-      }
-    },
-    {
-      "id": "S22-Q16",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "Memory Management Basics",
-      "concept": "CPU generates logical address",
-      "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Which type of address is generated by the CPU and must be translated by the OS to access RAM?",
-      "options": {
-        "A": "Physical address",
-        "B": "Frame address",
-        "C": "MAC address",
-        "D": "Logical address",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "The CPU generates a logical address; the OS translates it into a physical address to access main memory.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S22-Q17",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Data Link Layer",
-      "concept": "Function not belonging to data link layer",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which of the following is NOT a function of the Data Link layer?",
-      "options": {
-        "A": "Routing and forwarding packets",
-        "B": "Error control",
-        "C": "Flow control",
-        "D": "MAC addressing",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Routing and forwarding belong to the Network layer; MAC addressing, flow control and error control are Data Link functions.",
+      "explanation": "By the consensus theorem, B.C is already covered by A.B and A'.C.",
       "distractorMistakeType": {
         "B": "Conceptual",
         "C": "Conceptual",
@@ -462,26 +57,26 @@
       }
     },
     {
-      "id": "S22-Q18",
+      "id": "S22-Q03",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Cryptography Basics",
-      "concept": "Encryption converts plaintext to ciphertext",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Transport Protocols",
+      "concept": "Why UDP suits real-time applications",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "The process of converting plaintext into ciphertext is called:",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Why is UDP commonly used for video streaming and online gaming?",
       "options": {
-        "A": "Decryption",
-        "B": "Steganography",
-        "C": "Encryption",
-        "D": "Cryptanalysis",
+        "A": "It guarantees ordered, acknowledged delivery",
+        "B": "It reserves a dedicated circuit for the session",
+        "C": "It is fast because it is connectionless",
+        "D": "It encrypts traffic using SSL/TLS",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Encryption converts plaintext to ciphertext; decryption converts ciphertext back to plaintext.",
+      "explanation": "UDP is connectionless with low overhead, making it fast; guaranteed ordered delivery is a TCP feature.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -489,29 +84,434 @@
       }
     },
     {
-      "id": "S22-Q19",
+      "id": "S22-Q04",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Basics",
+      "concept": "not a linear structure",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Basics",
+      "question": "Which of the following is NOT a linear data structure?",
+      "options": {
+        "A": "Stack",
+        "B": "Tree",
+        "C": "Array",
+        "D": "Queue",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A tree arranges data hierarchically, so it is non-linear.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S22-Q05",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Exceptions",
-      "concept": "Every syntax error is an exception but not vice versa",
+      "topic": "Theory of Computation",
+      "subtopic": "Chomsky Hierarchy",
+      "concept": "Type 0 unrestricted grammar generates recursively enumerable languages",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "Which statement about syntax errors and exceptions in Python is correct?",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "In the Chomsky hierarchy, Type 0 (unrestricted) grammar generates which class of languages, accepted by a Turing machine?",
       "options": {
-        "A": "Every syntax error is an exception, but every exception is not a syntax error",
-        "B": "Exceptions occur only when a program has syntax errors",
-        "C": "Every exception is a syntax error, but no syntax error is an exception",
-        "D": "Syntax errors and exceptions are completely unrelated",
+        "A": "Regular languages",
+        "B": "Context-free languages",
+        "C": "Recursively enumerable languages",
+        "D": "Context-sensitive languages",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Type 0 unrestricted grammar generates recursively enumerable languages, which are accepted by Turing machines. Type 1, 2 and 3 give context-sensitive, context-free and regular languages.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S22-Q06",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "root node",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Trees",
+      "question": "The only node of a tree that has no parent is the:",
+      "options": {
+        "A": "Root",
+        "B": "Subtree",
+        "C": "Sibling",
+        "D": "Leaf",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "SyntaxError is itself an exception, but most exceptions arise in programs that are already syntactically correct.",
+      "explanation": "Every node except the root has exactly one parent.",
       "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S22-Q07",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Disk Scheduling",
+      "concept": "SSTF full form",
+      "source": "Generated",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "In disk scheduling, what does SSTF stand for?",
+      "options": {
+        "A": "Smallest Sector Track First",
+        "B": "Shortest Seek Time First",
+        "C": "Shortest Search Track First",
+        "D": "Shortest Service Time First",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "SSTF is Shortest Seek Time First; other disk algorithms include FCFS, SCAN, C-SCAN, LOOK and C-LOOK.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S22-Q08",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Linked Lists",
+      "concept": "insert middle links changed",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Linked Lists",
+      "question": "How many links are set when a node is inserted between two nodes of a singly linked list?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "1",
+        "D": "4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The new node's link and the previous node's link are set.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S22-Q09",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "IoT Protocols",
+      "concept": "DDS for real-time data exchange",
+      "source": "Generated",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Which IoT protocol is mainly used where real-time data exchange is required, for example in autonomous vehicles, power generation and robotics?",
+      "options": {
+        "A": "AMQP",
+        "B": "NFC",
+        "C": "CoAP",
+        "D": "DDS",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "DDS is used in situations needing real-time data exchange such as autonomous vehicles, power generation and robotics. AMQP uses queues for asynchronous communication, and CoAP targets constrained devices.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S22-Q10",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Design Paradigms",
+      "concept": "lcs dynamic",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Design Paradigms",
+      "question": "Which of the following is a standard dynamic programming problem?",
+      "options": {
+        "A": "Quick sort",
+        "B": "Tower of Hanoi",
+        "C": "Binary search",
+        "D": "Longest common subsequence",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "It has overlapping subproblems and optimal substructure. Quick sort and binary search divide without overlap.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S22-Q11",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Cache Mapping",
+      "concept": "Direct mapping fixed cache location",
+      "source": "Generated",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "In which cache mapping technique is data picked from RAM placed at a fixed place in the cache?",
+      "options": {
+        "A": "Direct mapping",
+        "B": "Set-associative mapping",
+        "C": "Demand paging",
+        "D": "Associative mapping",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Direct mapping places each block at a fixed cache position; associative mapping can place it anywhere.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S22-Q12",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Inline Functions",
+      "concept": "inline keyword copies body to call site",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "In C++, which keyword creates a function whose body is copied to the location of the function call at compile time?",
+      "options": {
+        "A": "mutable",
+        "B": "inline",
+        "C": "static",
+        "D": "register",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "An inline function, created with the inline keyword, has its body copied to the call location at compile time, which may make execution faster.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S22-Q13",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Protocols and Ports",
+      "concept": "TCP three-way handshake",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Protocols and Ports",
+      "question": "Which protocol uses a three-way handshake to set up a connection?",
+      "options": {
+        "A": "UDP",
+        "B": "IP",
+        "C": "ICMP",
+        "D": "TCP",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "TCP exchanges SYN, SYN-ACK and ACK before sending data. UDP is connectionless.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S22-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Requirements Engineering",
+      "concept": "Identifying a functional requirement",
+      "source": "Generated",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "Which of the following statements is a functional requirement of a library system?",
+      "options": {
+        "A": "The system must allow a member to issue a book",
+        "B": "The server must be housed in an air-conditioned room",
+        "C": "The system must use a 64-bit operating system",
+        "D": "The system must run on a server with 16 GB RAM",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A functional requirement describes a task the program must complete, such as issuing a book. The others are system or physical requirements, which are non-functional.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S22-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Registers and Counters",
+      "concept": "serial to parallel",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Registers and Counters",
+      "question": "Which shift register converts serial data into parallel data?",
+      "options": {
+        "A": "SISO",
+        "B": "PIPO",
+        "C": "SIPO",
+        "D": "PISO",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "SIPO means serial-in parallel-out. PISO does the reverse conversion.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S22-Q16",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Spoofing, Sniffing and Spooling",
+      "concept": "Full form of spooling",
+      "source": "Generated",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "Spooling, the technique commonly used with printers, stands for:",
+      "options": {
+        "A": "Sequential Process Operations Offline",
+        "B": "Simultaneous Printer Output Offline",
+        "C": "Simultaneous Peripheral Operations Online",
+        "D": "Shared Peripheral Output Online",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Spooling stands for Simultaneous Peripheral Operations Online and is used in printers. It differs from spoofing (faking identity) and sniffing (capturing packets).",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Careless Error",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S22-Q17",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Computer Generations",
+      "concept": "first generation component",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Computer Generations",
+      "question": "Which electronic component was used in first generation computers?",
+      "options": {
+        "A": "Transistor",
+        "B": "Microprocessor",
+        "C": "Integrated circuit",
+        "D": "Vacuum tube",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "First generation computers used vacuum tubes. Transistors came in the second generation.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S22-Q18",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Multimedia Imaging",
+      "concept": "Rasterization",
+      "source": "Generated",
+      "sourceRef": "07_PDF_31_TO_35.md",
+      "question": "In multimedia, the process of converting vector images into bitmap images is called:",
+      "options": {
+        "A": "Morphing",
+        "B": "Thumbnailing",
+        "C": "Rasterization",
+        "D": "Compression",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Rasterization converts vector images into bitmap (pixel-based) images. Morphing distorts shapes in an image, and compression reduces file size.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S22-Q19",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Pointers and Arrays",
+      "concept": "Pointer dereference with array indexing",
+      "source": "Generated",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "What is the output of the following C++ code?\n\nint a[] = {5, 6, 7, 8, 9};\nint *p = a;\ncout << *(p + 1) + a[3];",
+      "options": {
+        "A": "17",
+        "B": "14",
+        "C": "15",
+        "D": "13",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "p points to a[0], so *(p + 1) dereferences the second element, 6. Array indexing starts at 0, so a[3] is 8. The output is 6 + 8 = 14.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Careless Error",
         "D": "Conceptual"
       }
     },
@@ -519,80 +519,80 @@
       "id": "S22-Q20",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Types of OS",
-      "concept": "Devices that use RTOS or embedded OS",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Systems",
+      "concept": "compare bases",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which group of devices typically runs a real-time or embedded operating system?",
+      "sourceRef": "TRE 3.0 level: Number Systems",
+      "question": "The digits 11 represent the largest value in which number system?",
       "options": {
-        "A": "Desktop PCs, laptops and workstations",
-        "B": "Web servers, mainframes and file servers",
-        "C": "Smartphones, tablets and notebooks",
-        "D": "Printers, routers and robots",
+        "A": "Octal",
+        "B": "Hexadecimal",
+        "C": "Binary",
+        "D": "Decimal",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "Fax machines, printers, scanners, routers and robots are listed as devices using RTOS or embedded OS.",
+      "explanation": "11 means base + 1, so the largest base gives the largest value: 17 in hexadecimal.",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S22-Q21",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AI History",
-      "concept": "Year AI term was coined",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Attribute Types",
+      "concept": "Single-valued attribute example",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "In which year did John McCarthy coin the term 'Artificial Intelligence'?",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "An entity PERSON has an attribute Gender that holds exactly one value for each person. What type of attribute is Gender?",
       "options": {
-        "A": "1999",
-        "B": "1960",
-        "C": "1956",
-        "D": "1950",
+        "A": "Composite attribute",
+        "B": "Single-valued attribute",
+        "C": "Multivalued attribute",
+        "D": "Derived attribute",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "John McCarthy, the founder of AI, coined the term in 1956. 1999 is when IoT was introduced.",
+      "explanation": "A single-valued attribute has exactly one value, such as DOB or gender.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S22-Q22",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL for Data Manipulation",
-      "concept": "Referenced row must exist before inserting foreign key",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "twos complement rule",
       "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "STUDENT.GUID is a foreign key referencing GUARDIAN.GUID. A new student and the student's guardian are both being added. In which order should the records be inserted?",
+      "sourceRef": "TRE 3.0 level: Complements and Signed Numbers",
+      "question": "The 2's complement of a binary number equals its 1's complement:",
       "options": {
-        "A": "Insert the STUDENT row with GUID left out permanently",
-        "B": "Insert the STUDENT row first, then the GUARDIAN row",
-        "C": "Insert the GUARDIAN row first, then the STUDENT row",
-        "D": "Insert both in any order since keys are checked later",
+        "A": "Divided by 2",
+        "B": "Plus 1",
+        "C": "Minus 1",
+        "D": "Multiplied by 2",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "When inserting a foreign key value, the referenced data should already exist, so the guardian must be inserted before the student who refers to it.",
+      "explanation": "Adding 1 to the 1's complement gives the 2's complement.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Conceptual",
+        "A": "Conceptual",
+        "C": "Conceptual",
         "D": "Conceptual"
       }
     },
@@ -600,81 +600,81 @@
       "id": "S22-Q23",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Firewall",
-      "concept": "Firewall filters using predefined rules",
+      "topic": "Operating Systems",
+      "subtopic": "Paging",
+      "concept": "pages in 32 bit space",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "A firewall decides whether to allow incoming and outgoing network traffic based on:",
+      "sourceRef": "TRE 3.0 level: Paging",
+      "question": "How many pages are there in a 32-bit logical address space with a 4 KB page size?",
       "options": {
-        "A": "the encryption key of each packet",
-        "B": "predefined security rules",
-        "C": "virus signatures in a definition file",
-        "D": "cookies stored by visited websites",
+        "A": "2^10",
+        "B": "2^12",
+        "C": "2^32",
+        "D": "2^20",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "A firewall acts as a network filter that monitors incoming and outgoing traffic based on predefined security rules.",
+      "explanation": "4 KB = 2^12 bytes, so the number of pages is 2^32 / 2^12 = 2^20.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Conceptual"
       }
     },
     {
       "id": "S22-Q24",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Introduction to Python",
-      "concept": "Python first release year",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL History",
+      "concept": "SQL old name SEQUEL",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "In which year was the first version of Python released?",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "What was the original name of SQL?",
       "options": {
-        "A": "2000",
-        "B": "1991",
-        "C": "1994",
-        "D": "1989",
+        "A": "SEQUEL",
+        "B": "QUEL",
+        "C": "QBE",
+        "D": "SQUARE",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Development began in 1989, and the first version was released on 20 February 1991. Python 1.0 came in 1994 and 2.0 in 2000.",
+      "explanation": "SQL was originally called SEQUEL, Structured English Query Language.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S22-Q25",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Network Topologies",
-      "concept": "Additional wires when expanding a full mesh",
+      "topic": "Operating Systems",
+      "subtopic": "Paging Address Calculation",
+      "concept": "Number of pages for 16-bit logical address and 4K page",
       "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "A fully connected mesh network of 8 nodes is expanded to 10 nodes. How many additional wires are needed?",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "A logical address is 16 bits long and the page size is 4 KB. How many pages does the logical address space contain?",
       "options": {
-        "A": "16",
-        "B": "45",
-        "C": "2",
-        "D": "17",
+        "A": "12",
+        "B": "4096",
+        "C": "4",
+        "D": "16",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Wires = n(n-1)/2: 10 nodes need 45 and 8 nodes need 28, so 45 - 28 = 17 extra wires.",
+      "explanation": "4 KB = 2^12, so the offset is 12 bits and the page number is 16 - 12 = 4 bits, giving 2^4 = 16 pages.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Question Misread",
-        "C": "Conceptual"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Calculation"
       }
     }
   ]

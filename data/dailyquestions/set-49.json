@@ -1,0 +1,681 @@
+{
+  "setId": 49,
+  "title": "Daily Set 49",
+  "questions": [
+    {
+      "id": "D49-Q01",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Database Architecture",
+      "concept": "order of database design",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Arrange these steps of database design in the correct order:\nP. Physical design (files, indexes)\nQ. Requirement analysis\nR. Logical design (tables)\nS. Conceptual design (ER diagram)",
+      "options": {
+        "A": "Q, R, S, P",
+        "B": "Q, S, P, R",
+        "C": "S, Q, R, P",
+        "D": "Q, S, R, P",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Requirements are collected first, then an ER model is drawn, it is converted into tables, and finally storage structures are chosen.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Careless Error"
+      }
+    },
+    {
+      "id": "D49-Q02",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graphs",
+      "concept": "Spanning trees of K4",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many different spanning trees does a complete graph with 4 labelled vertices have?",
+      "options": {
+        "A": "4",
+        "B": "12",
+        "C": "6",
+        "D": "16",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "By Cayley's formula the number is n^(n-2) = 4^2 = 16. The value 6 is the number of edges in the graph.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Calculation",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D49-Q03",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Unix/Linux",
+      "concept": "Inverted grep",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which command displays the lines of a.txt that do NOT contain the word pass?",
+      "options": {
+        "A": "grep -v pass a.txt",
+        "B": "grep -i pass a.txt",
+        "C": "grep -n pass a.txt",
+        "D": "grep -c pass a.txt",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The option -v inverts the match. -i ignores case, -n adds line numbers and -c prints the count of matching lines.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "D49-Q04",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory and Storage",
+      "concept": "Address and data lines",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A memory chip is organised as 512K x 16. How many address lines and data lines does it need?",
+      "options": {
+        "A": "9 address lines and 16 data lines",
+        "B": "19 address lines and 16 data lines",
+        "C": "20 address lines and 16 data lines",
+        "D": "16 address lines and 19 data lines",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "512K = 2^9 x 2^10 = 2^19 locations, so 19 address lines. Each location has 16 bits, so 16 data lines.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D49-Q05",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Software Engineering",
+      "subtopic": "Metrics and Estimation",
+      "concept": "Defect density",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "45 defects are found in a program of 15,000 lines of code. The defect density is:",
+      "options": {
+        "A": "0.3 defect per KLOC",
+        "B": "30 defects per KLOC",
+        "C": "45 defects per KLOC",
+        "D": "3 defects per KLOC",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "15,000 lines = 15 KLOC, so the density is 45 / 15 = 3 defects per KLOC.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D49-Q06",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Operator overloading",
+      "concept": "rules of operator overloading",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which statement about operator overloading in C++ is correct?",
+      "options": {
+        "A": "It can create a new operator symbol such as **",
+        "B": "It can redefine + for two int operands",
+        "C": "It can make + take three operands",
+        "D": "It cannot change the precedence of an operator",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Overloading gives a new meaning only for user-defined types. Precedence, associativity and number of operands stay fixed, and no new symbols can be invented.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D49-Q07",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Python Programming",
+      "subtopic": "Python SQL connectivity",
+      "concept": "order of connectivity steps",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Arrange the steps of Python-MySQL connectivity:\n1. Execute the query\n2. Create a cursor object\n3. Establish the connection\n4. Fetch the results",
+      "options": {
+        "A": "3, 2, 4, 1",
+        "B": "3, 1, 2, 4",
+        "C": "3, 2, 1, 4",
+        "D": "2, 3, 1, 4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The cursor is made from the connection object, the query is run through the cursor, and the results are then fetched from it.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D49-Q08",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary Search Trees",
+      "concept": "Replacement in BST deletion",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "When a node with two children is deleted from a binary search tree, its key can be replaced by the",
+      "options": {
+        "A": "largest key in its right subtree",
+        "B": "smallest key in its right subtree",
+        "C": "key of its right child in every case",
+        "D": "smallest key in its left subtree",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The smallest key of the right subtree is the inorder successor, so the search tree order is preserved. The largest key of the left subtree would also do.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D49-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Karnaugh Map",
+      "concept": "four corner group",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a K-map with variables A, B, C, D, the four corner cells m0, m2, m8, m10 combine to give",
+      "options": {
+        "A": "B'D'",
+        "B": "BD",
+        "C": "A'B'C'D'",
+        "D": "A'C'",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "In 0000, 0010, 1000, 1010 only B = 0 and D = 0 stay constant, so the term is B'D'.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D49-Q10",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Exception handling",
+      "concept": "stack unwinding output",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C++ code?\nclass T { public: T() { cout << \"S\"; } ~T() { cout << \"D\"; } };\nint main() {\n  try { T t; throw 1; cout << \"X\"; }\n  catch (int) { cout << \"C\"; }\n}",
+      "options": {
+        "A": "SDXC",
+        "B": "SCD",
+        "C": "SDC",
+        "D": "SXDC",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "When control leaves the try block because of throw, the local object t is destroyed first (D), and then the handler runs (C). The statement after throw is never reached.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D49-Q11",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "end around carry",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In subtraction by the 1's complement method, a carry out of the most significant bit is",
+      "options": {
+        "A": "reported as an overflow error",
+        "B": "discarded from the result",
+        "C": "placed as the sign bit of the result",
+        "D": "added to the least significant bit of the result",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "This is the end-around carry. Discarding the carry belongs to the 2's complement method.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D49-Q12",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Process Synchronisation",
+      "concept": "When spinlocks are useful",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): A spinlock is a good choice on a multiprocessor when the lock is held for a very short time.\nReason (R): A thread waiting on a spinlock is put to sleep and uses no CPU time.\nChoose the correct answer.",
+      "options": {
+        "A": "A and R are true, but R is not the correct explanation of A",
+        "B": "A and R are true, and R is the correct explanation of A",
+        "C": "A is true but R is false",
+        "D": "A is false but R is true",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A is true because short spinning costs less than two context switches. R is false: a spinning thread keeps using the CPU while it waits.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D49-Q13",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Theory of Computation",
+      "subtopic": "Pushdown Automata",
+      "concept": "nondeterministic pda only",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which language is accepted by a nondeterministic PDA but by NO deterministic PDA?",
+      "options": {
+        "A": "{ww^R : w in {a, b}*}",
+        "B": "{wcw^R : w in {a, b}*}",
+        "C": "{a^n b^n : n ≥ 1}",
+        "D": "{a^n b^m : n, m ≥ 1}",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Without a middle marker the PDA must guess the centre of the string. The marker c makes wcw^R deterministic.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D49-Q14",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "File Systems",
+      "concept": "RAID 1 technique",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "RAID level 1 protects data by:",
+      "options": {
+        "A": "keeping a mirror copy on another disk",
+        "B": "storing parity on one fixed disk",
+        "C": "striping data without any extra copy",
+        "D": "compressing data before storing it",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "RAID 1 is mirroring. Striping without redundancy is RAID 0, which gives speed but no protection.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D49-Q15",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Network Performance",
+      "concept": "Bandwidth-delay product",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A link has a bandwidth of 10 Mbps and a one-way propagation delay of 20 ms. How many bits can fill the link in one direction?",
+      "options": {
+        "A": "20,000",
+        "B": "2,000,000",
+        "C": "500,000",
+        "D": "200,000",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Bandwidth-delay product = 10 x 10^6 x 20 x 10^-3 = 200,000 bits.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "D49-Q16",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "JavaScript",
+      "concept": "loose and strict equality",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What does this JavaScript code display?\nconsole.log(7 == \"7\", 7 === \"7\");",
+      "options": {
+        "A": "false false",
+        "B": "false true",
+        "C": "true false",
+        "D": "true true",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "== converts the types before comparing, while === also needs the types to be the same.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D49-Q17",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary, Octal and Hex Arithmetic",
+      "concept": "hex addition",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "(1B)16 + (2F)16 =",
+      "options": {
+        "A": "(4A)16",
+        "B": "(3A)16",
+        "C": "(5A)16",
+        "D": "(40)16",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "B + F = 26 = 1A, so write A and carry 1; then 1 + 2 + 1 = 4. Forgetting the carry gives 3A.",
+      "distractorMistakeType": {
+        "B": "Careless Error",
+        "C": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D49-Q18",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Big Data and Data Mining",
+      "concept": "Association rule confidence",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Out of 100 bills, 40 contain bread and 30 contain both bread and butter. What is the confidence of the rule bread → butter?",
+      "options": {
+        "A": "40%",
+        "B": "75%",
+        "C": "70%",
+        "D": "30%",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Confidence = support(bread and butter) / support(bread) = 30 / 40 = 75%. The value 30% is the support of the rule.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Calculation",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D49-Q19",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Error Detection and Correction",
+      "concept": "Bit stuffing output",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A data link protocol uses the flag 01111110 and bit stuffing. If the data to be sent is 0111111011111, the bits after stuffing are",
+      "options": {
+        "A": "01111101011111",
+        "B": "011111100111110",
+        "C": "011111010111110",
+        "D": "0111111001111110",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A 0 is inserted after every five consecutive 1s: 011111 0 1 0 11111 0. The second run also has five 1s, so it also gets a stuffed 0.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D49-Q20",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Generations and Classification",
+      "concept": "Transistor over vacuum tube",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following was NOT an advantage of transistors over vacuum tubes?",
+      "options": {
+        "A": "They were smaller in size",
+        "B": "They were more reliable",
+        "C": "They needed a heated filament to work",
+        "D": "They consumed less power",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A heated filament is a feature of vacuum tubes, and it caused their high heat and failure rate. Transistors need no filament.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Question Misread"
+      }
+    },
+    {
+      "id": "D49-Q21",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "IPv4 Datagram",
+      "concept": "Protocol field of IPv4",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which IPv4 header field tells the destination host whether the data should be passed to TCP, UDP or ICMP?",
+      "options": {
+        "A": "Version",
+        "B": "Protocol",
+        "C": "Identification",
+        "D": "Type of service",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The Protocol field holds a number for the upper protocol, for example 6 for TCP and 17 for UDP. Identification is used to group fragments.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D49-Q22",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL Functions",
+      "concept": "instr first position",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In MySQL, what is the result of SELECT INSTR('COMPUTER SCIENCE', 'E');?",
+      "options": {
+        "A": "6",
+        "B": "7",
+        "C": "3",
+        "D": "12",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "INSTR returns the position of the first occurrence, counting from 1. In COMPUTER the letter E is at position 7.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "C": "Question Misread",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D49-Q23",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queues, Deques & Priority Queues",
+      "concept": "False overflow in linear queue",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a linear queue stored in an array, deletion only advances front. The queue may report overflow although free cells exist because",
+      "options": {
+        "A": "front and rear always point to the same cell of the array",
+        "B": "rear has reached the last index while cells before front are unused",
+        "C": "deleted elements continue to be counted as valid elements",
+        "D": "the array becomes smaller after every deletion",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The overflow test checks only whether rear is at the last index. The space released at the front is not reused, which is what a circular queue corrects.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D49-Q24",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "NULL Behaviour",
+      "concept": "check constraint and NULL",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A nullable column Age has the constraint CHECK (Age >= 18). According to the SQL standard, which value of Age will be accepted?",
+      "options": {
+        "A": "NULL",
+        "B": "0",
+        "C": "17",
+        "D": "-18",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A CHECK constraint rejects a row only when the condition is FALSE. With NULL it is UNKNOWN, so the row is accepted unless NOT NULL is also declared.",
+      "distractorMistakeType": {
+        "B": "Careless Error",
+        "C": "Careless Error",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D49-Q25",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Hashing",
+      "concept": "Choice of divisor in division method",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the division method h(k) = k mod m, a good choice for m is usually a",
+      "options": {
+        "A": "prime number not close to a power of 2",
+        "B": "multiple of the smallest key",
+        "C": "power of 2",
+        "D": "power of 10",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "With such a prime the remainder depends on all the digits of the key. If m is a power of 2 or 10, only the last few bits or digits matter.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    }
+  ]
+}

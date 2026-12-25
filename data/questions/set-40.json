@@ -6,215 +6,215 @@
       "id": "S40-Q01",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "TCP/IP",
-      "concept": "TCP ordering and reassembly",
+      "topic": "Operating Systems",
+      "subtopic": "Scheduling",
+      "concept": "SJF average waiting",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "In TCP/IP, which component is responsible for ordering packets and reassembling them at the destination?",
+      "sourceRef": "TRE 3.0 level: Scheduling",
+      "question": "Three processes with bursts 9, 3 and 6 ms arrive together. What is the average waiting time under SJF?",
       "options": {
-        "A": "IP",
-        "B": "TCP",
-        "C": "HTTP",
-        "D": "DNS",
+        "A": "7 ms",
+        "B": "6 ms",
+        "C": "3 ms",
+        "D": "4 ms",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "TCP breaks messages into packets, guarantees delivery and reassembles them in order; IP handles addressing.",
+      "explanation": "The order is 3, 6, 9, so the waiting times are 0, 3 and 9. The average is 12 / 3 = 4 ms.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Calculation"
       }
     },
     {
       "id": "S40-Q02",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Web Tracking",
-      "concept": "Cookies definition",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Linked Lists",
+      "concept": "doubly pointer count",
       "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "In the context of e-commerce websites, cookies are:",
+      "sourceRef": "TRE 3.0 level: Linked Lists",
+      "question": "How many pointer fields does each node of a doubly linked list have?",
       "options": {
-        "A": "Advertisements that open underneath the current page",
-        "B": "Text files stored in the browser about the user's interaction with a website",
-        "C": "Small programs that encrypt card numbers during checkout",
-        "D": "Server logs that record only payment failures",
+        "A": "1",
+        "B": "2",
+        "C": "4",
+        "D": "3",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Cookies are text files stored in a browser that relate to a user's interaction with a website.",
+      "explanation": "One pointer goes to the previous node and the other to the next node.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Conceptual",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S40-Q03",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Linked List vs Array",
-      "concept": "Memory allocation time of linked list vs array",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "Normalisation",
+      "concept": "1NF atomic values",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "Which statement correctly compares memory allocation in arrays and linked lists?",
+      "sourceRef": "TRE 3.0 level: Normalisation",
+      "question": "A relation is in 1NF if all its attributes contain only:",
       "options": {
-        "A": "Array memory is allocated at compile time; linked list memory at run time",
-        "B": "Array memory is allocated at run time; linked list memory at compile time",
-        "C": "Both allocate memory only at run time",
-        "D": "Both allocate memory only at compile time",
+        "A": "Atomic values",
+        "B": "Non-null values",
+        "C": "Numeric values",
+        "D": "Unique values",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Arrays have static memory allocated at compile time, while linked lists are dynamic, allocating memory at run time so they can grow and shrink.",
+      "explanation": "First normal form does not allow repeating groups or multivalued attributes, so every value is atomic.",
       "distractorMistakeType": {
-        "B": "Careless Error",
+        "B": "Conceptual",
         "C": "Conceptual",
-        "D": "Conceptual"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S40-Q04",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Loop Control Statements",
-      "concept": "goto is the jump statement transferring control",
+      "difficulty": "Hard",
+      "topic": "Software Engineering",
+      "subtopic": "Re-engineering and Reverse Engineering",
+      "concept": "Purpose of reverse engineering",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which C++ statement, also known as a jump statement, transfers control to another (labelled) part of the program?",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "Which process is used mainly to understand and document existing software?",
       "options": {
-        "A": "goto",
-        "B": "switch",
-        "C": "continue",
-        "D": "return",
+        "A": "Prototyping",
+        "B": "Feasibility study",
+        "C": "Reverse engineering",
+        "D": "Regression testing",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "goto transfers control to a labelled statement elsewhere in the program. continue only skips the current iteration and switch selects among cases.",
+      "explanation": "Reverse engineering is used mainly to understand and document existing software. Regression testing reruns previous test cases, and a feasibility study is a cost/benefit analysis.",
       "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S40-Q05",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Evolution of Computer",
-      "concept": "IBM first personal computer year",
+      "subtopic": "Addressing Modes",
+      "concept": "zero address instructions",
       "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "In which year did IBM introduce the first personal computer for home users?",
+      "sourceRef": "TRE 3.0 level: Addressing Modes",
+      "question": "Zero-address instructions are used in which type of computer organisation?",
       "options": {
-        "A": "1971",
-        "B": "1984",
-        "C": "1977",
-        "D": "1981",
+        "A": "General register organisation",
+        "B": "Stack organisation",
+        "C": "Memory to memory organisation",
+        "D": "Accumulator organisation",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "IBM introduced the first PC for home users in 1981. Apple's Macintosh came in 1984 and the Intel 4004 microprocessor in 1971.",
+      "explanation": "Operands are taken from the top of the stack, so no address is needed. An accumulator machine uses one-address instructions.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact"
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S40-Q06",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Turing Machine Variants",
-      "concept": "Two-way infinite tape TM as a listed variation",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "quick sort bad input",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Which of the following is listed as a variation of the Turing machine?",
+      "sourceRef": "TRE 3.0 level: Sorting",
+      "question": "Quick sort with the first element as pivot performs worst when the list is:",
       "options": {
-        "A": "Output-only Turing machine",
-        "B": "Stack-based Turing machine",
-        "C": "Two-way infinite tape Turing machine",
-        "D": "Read-only tape Turing machine",
+        "A": "Made of even numbers",
+        "B": "Very short",
+        "C": "Randomly arranged",
+        "D": "Already sorted",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Listed variations are multiple track, two-way infinite tape, multi-tape, multi-tape multi-head and multi-dimensional tape TMs.",
+      "explanation": "The pivot is always the smallest element, so the partitions are extremely unequal.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
+        "C": "Conceptual"
       }
     },
     {
       "id": "S40-Q07",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Computing Concepts",
-      "concept": "Hadoop in cloud computing",
+      "topic": "Theory of Computation",
+      "subtopic": "Turing Machine Architecture",
+      "concept": "Unbounded tape versus finite state set",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which open-source framework stores and processes large amounts of data across a network of computers and is a key technology for big data analytics in the cloud?",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "Which of the following in a Turing machine is unbounded rather than finite?",
       "options": {
-        "A": "Pandas",
-        "B": "VMware",
-        "C": "Hadoop",
-        "D": "Arduino",
+        "A": "The tape",
+        "B": "The set of states",
+        "C": "The tape alphabet",
+        "D": "The set of final states",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "Hadoop is the open-source framework for distributed storage and processing of big data. Pandas is a Python analysis library and VMware is a virtualization/private cloud vendor.",
+      "explanation": "A TM is a finite-state controller with an unbounded tape; the state set and tape symbol set are finite.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S40-Q08",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "User Interfaces",
-      "concept": "CLI example MS-DOS",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Types of Hackers",
+      "concept": "White hat hacker is a penetration tester",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Which operating system is a typical example of a Command Line (Character User) Interface?",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "An ethical hacker who legally tests a system with the owner's permission, also called a penetration tester, is a:",
       "options": {
-        "A": "Windows 11",
-        "B": "MS-DOS",
-        "C": "macOS",
-        "D": "Android",
+        "A": "Grey hat hacker",
+        "B": "Security cracker",
+        "C": "White hat hacker",
+        "D": "Black hat hacker",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "In a CLI the user types keyboard commands; MS-DOS is the standard example, while Windows is the GUI example.",
+      "explanation": "White hat hackers are ethical hackers or penetration testers who have permission to hack the system.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
@@ -222,428 +222,50 @@
       "id": "S40-Q09",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Reading from a Text File",
-      "concept": "readline() returns empty string at EOF",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary Search Tree",
+      "concept": "bst comparisons",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "What does readline() return once the end of the file has been reached?",
+      "sourceRef": "TRE 3.0 level: Binary Search Tree",
+      "question": "A BST is built by inserting 50, 30, 70, 60, 80 in order. How many keys are compared to find 60?",
       "options": {
-        "A": "None",
-        "B": "The last line again",
-        "C": "-1",
-        "D": "An empty string",
+        "A": "2",
+        "B": "5",
+        "C": "4",
+        "D": "3",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "readline() returns an empty string at EOF, which is why a loop such as while str: stops reading.",
+      "explanation": "The search path is 50, 70, 60, so three keys are compared.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
+        "A": "Careless Error",
+        "B": "Calculation",
+        "C": "Conceptual"
       }
     },
     {
       "id": "S40-Q10",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing Types",
-      "concept": "Back-end testing is database testing",
-      "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "Which testing type is also called database testing, in which the GUI is not involved?",
-      "options": {
-        "A": "Sanity testing",
-        "B": "Browser compatibility testing",
-        "C": "Back-end testing",
-        "D": "Interface testing",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Back-end testing is database testing and does not involve the GUI; interface testing is GUI testing.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S40-Q11",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "Formal Definitions",
-      "concept": "Sum of LBA and Moore machine tuple counts",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "If you add the number of tuples in the formal definition of a Linear Bounded Automaton to the number of tuples in a Moore machine, what total do you get?",
-      "options": {
-        "A": "15",
-        "B": "14",
-        "C": "13",
-        "D": "12",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "An LBA is an 8-tuple and a Moore machine is a 6-tuple, so 8 + 6 = 14.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "C": "Calculation",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "S40-Q12",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Sensors",
-      "concept": "Analog versus digital sensors",
-      "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "Which statement about IoT input components is FALSE?",
-      "options": {
-        "A": "A photoresistor light sensor is an analog sensor",
-        "B": "A microphone is a digital sensor",
-        "C": "A keyboard is a digital sensor",
-        "D": "A push button is a digital sensor",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "A microphone produces a continuously varying signal and is not a digital sensor. A photoresistor is analog, while push buttons and keyboards are digital.",
-      "distractorMistakeType": {
-        "A": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
-      }
-    },
-    {
-      "id": "S40-Q13",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Transport Layer",
-      "concept": "Host-to-host vs node-to-node delivery",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Host-to-host delivery and node-to-node delivery are the responsibilities of which layers, respectively?",
-      "options": {
-        "A": "Transport layer and Data Link layer",
-        "B": "Transport layer and Network layer",
-        "C": "Data Link layer and Transport layer",
-        "D": "Network layer and Data Link layer",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Host-to-host (end-to-end, process-to-process) is Transport; node-to-node is Data Link.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Careless Error",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S40-Q14",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Project Based Learning",
-      "concept": "Final step of a project is its outcome",
-      "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "Among the steps for solving a project (identification, defining a plan, fixing time frame and processing, guidance and monitoring, outcome), which step comes last?",
-      "options": {
-        "A": "Fixing time frame and processing",
-        "B": "Providing guidance and monitoring",
-        "C": "Outcome of the project",
-        "D": "Defining a plan",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "The project steps end with the outcome of the project, after guidance and monitoring.",
-      "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Careless Error",
-        "D": "Careless Error"
-      }
-    },
-    {
-      "id": "S40-Q15",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "ASCII",
-      "concept": "7-bit binary of lowercase c",
-      "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "Uppercase 'A' is 65 in ASCII and each lowercase letter is 32 more than its uppercase form. What is the 7-bit binary ASCII code of lowercase 'c'?",
-      "options": {
-        "A": "1000011",
-        "B": "1100010",
-        "C": "1100011",
-        "D": "1100111",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "'C' = 67, so 'c' = 67 + 32 = 99 = 1100011. 1000011 is uppercase 'C' and 1100010 is 'b'.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Careless Error",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "S40-Q16",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "Round Robin Scheduling",
-      "concept": "Round robin average waiting time with quantum 4",
-      "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "Processes P1, P2 and P3 arrive at time 0 in that order with CPU bursts of 24 ms, 3 ms and 3 ms. Using Round Robin with a time quantum of 4 ms, what is the average waiting time?",
-      "options": {
-        "A": "About 7.33 ms",
-        "B": "17 ms",
-        "C": "3 ms",
-        "D": "About 5.67 ms",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Timeline: P1 0-4, P2 4-7, P3 7-10, P1 10-30. Waiting times are P1 = 6, P2 = 4, P3 = 7, giving 17 / 3 = about 5.67 ms.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S40-Q17",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Linear Search",
-      "concept": "Alternate names of linear search",
-      "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "Linear search is also known as:",
-      "options": {
-        "A": "Binary or interval search",
-        "B": "Hash search",
-        "C": "Sequential or serial search",
-        "D": "Indexed search",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Linear search compares elements one by one, so it is also called sequential search or serial search.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S40-Q18",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "List Operations",
-      "concept": "List and string cannot be concatenated",
-      "source": "Generated",
-      "sourceRef": "02_PDF_06_TO_10.md",
-      "question": "What happens when the following code runs?\nlst = [1, 2]\nprint(lst + '3')",
-      "options": {
-        "A": "It prints [1, 2, '3']",
-        "B": "It prints [1, 2, 3]",
-        "C": "It prints 12",
-        "D": "TypeError is raised",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "The + operator joins a list only with another list. A list cannot be concatenated with a string, so TypeError is raised.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "S40-Q19",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Malware Types",
-      "concept": "Adware generates revenue via advertisements",
-      "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "Which malware is created mainly to generate revenue for its developer by displaying advertisements?",
-      "options": {
-        "A": "Adware",
-        "B": "Keylogger",
-        "C": "Ransomware",
-        "D": "Spyware",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Adware is malware created to generate revenue by displaying advertisements; it is usually annoying and may show unsafe links.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S40-Q20",
-      "type": "single",
-      "difficulty": "Hard",
       "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Electronic Data Interchange",
-      "concept": "EDI developed in the 1960s",
+      "subtopic": "Digital Marketing",
+      "concept": "Affiliate marketing as a three-party process",
       "source": "Generated",
       "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "Electronic Data Interchange (EDI), regarded as one of the early forms of e-commerce, was developed in which decade?",
+      "question": "Affiliate marketing is best described as a marketing process involving:",
       "options": {
-        "A": "1970s",
-        "B": "1980s",
-        "C": "1960s",
-        "D": "1990s",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "EDI was developed in the 1960s, well before web-based online shopping, which is why it is called an early form of e-commerce.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S40-Q21",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Types of Data Communication",
-      "concept": "Full-duplex implementation options",
-      "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "Full-duplex communication may be implemented using:",
-      "options": {
-        "A": "Two physically separate simplex lines or a single shared channel",
-        "B": "Only a dedicated circuit-switched path",
-        "C": "Only an optical fiber pair",
-        "D": "Only a single simplex line that switches direction",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Full duplex may use two separate simplex lines or one shared channel whose capacity is split between both directions.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S40-Q22",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Query Order",
-      "concept": "Complete clause order of SQL query",
-      "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "Which sequence shows the correct order of clauses in an SQL query?",
-      "options": {
-        "A": "SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY",
-        "B": "SELECT, WHERE, FROM, GROUP BY, ORDER BY, HAVING",
-        "C": "SELECT, FROM, GROUP BY, WHERE, HAVING, ORDER BY",
-        "D": "SELECT, FROM, WHERE, HAVING, GROUP BY, ORDER BY",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The order is SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY; HAVING follows GROUP BY because it filters grouped aggregates.",
-      "distractorMistakeType": {
-        "B": "Careless Error",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S40-Q23",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Combating Malware",
-      "concept": "Scanning removable devices before use",
-      "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "Which of the following is a recommended practice for combating malware?",
-      "options": {
-        "A": "Share login credentials only with close friends",
-        "B": "Delay security patches to keep the system fast",
-        "C": "Prefer pirated software from popular websites",
-        "D": "Scan removable storage devices before using them",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Recommended practices include scanning removable devices, using legitimate software, applying security patches and never sharing passwords or login credentials.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "S40-Q24",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "main() Function",
-      "concept": "Return value of main used by runtime library",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "In C++, the value returned from main() is used by:",
-      "options": {
-        "A": "The preprocessor",
-        "B": "The runtime library",
-        "C": "The iostream header",
-        "D": "The class constructor",
+        "A": "Two parties: buyer and seller only",
+        "B": "Three parties: publisher, advertiser and consumer",
+        "C": "Four parties: bank, buyer, seller and government",
+        "D": "One party: the advertiser promoting itself",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "main() is the starting point of execution, and its return value is passed back to and used by the runtime library.",
+      "explanation": "Affiliate marketing is a three-party process where the publisher earns by referring consumers to the advertiser.",
       "distractorMistakeType": {
         "A": "Conceptual",
         "C": "Conceptual",
@@ -651,30 +273,408 @@
       }
     },
     {
-      "id": "S40-Q25",
+      "id": "S40-Q11",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Codd's Rules",
-      "concept": "Database following Codd's rules is a True RDBMS",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Evolution of Networking",
+      "concept": "Networking evolution timeline",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "What is a database that follows all of Codd's 12 rules called?",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "Which year-event pairing from the evolution of networking timeline is correct?",
       "options": {
-        "A": "A NoSQL database",
-        "B": "A hierarchical DBMS",
-        "C": "A flat-file database",
-        "D": "A true RDBMS",
+        "A": "1969: E-mail developed by Roy Tomlinson",
+        "B": "1983: Domain Name System introduced",
+        "C": "1986: TCP/IP made standard on ARPANET",
+        "D": "1974: NSFNET expanded connectivity",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "DNS was introduced in 1983. ARPANET became functional in 1969, e-mail came in 1971, TCP/IP became the ARPANET standard in 1982 and NSFNET expanded in 1986.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S40-Q12",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Deadlock",
+      "concept": "request edge",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Deadlock",
+      "question": "In a resource allocation graph, an edge from a process to a resource is called a:",
+      "options": {
+        "A": "Tree edge",
+        "B": "Assignment edge",
+        "C": "Mutex edge",
+        "D": "Request edge",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "If a database follows Codd's 12 rules it is called a True RDBMS, ensuring consistency, accessibility and integrity.",
+      "explanation": "Process to resource means a request. An edge from resource to process is an assignment edge.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S40-Q13",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Protocols and Ports",
+      "concept": "FTP control port",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Protocols and Ports",
+      "question": "Which port does FTP use for its control connection?",
+      "options": {
+        "A": "20",
+        "B": "21",
+        "C": "23",
+        "D": "25",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "FTP uses port 21 for control commands and port 20 for data transfer.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S40-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Keys",
+      "concept": "Entity integrity NULL",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Keys",
+      "question": "Which integrity rule says that a primary key cannot be NULL?",
+      "options": {
+        "A": "User-defined integrity",
+        "B": "Entity integrity",
+        "C": "Referential integrity",
+        "D": "Domain integrity",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Entity integrity forbids NULL in a primary key. Referential integrity concerns foreign key values.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S40-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java Basics",
+      "concept": "super keyword",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Java Basics",
+      "question": "Which Java keyword refers to the immediate parent class object?",
+      "options": {
+        "A": "this",
+        "B": "parent",
+        "C": "base",
+        "D": "super",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The super keyword refers to the parent class, while this refers to the current object.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S40-Q16",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graph",
+      "concept": "vertex degree",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Graph",
+      "question": "The number of edges connected to a vertex in an undirected graph is called its:",
+      "options": {
+        "A": "Degree",
+        "B": "Order",
+        "C": "Depth",
+        "D": "Weight",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Degree counts the edges incident on a vertex.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S40-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "OOPS Concepts",
+      "concept": "Abstraction implemented using encapsulation",
+      "source": "Generated",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Which OOP feature can be implemented using encapsulation?",
+      "options": {
+        "A": "Polymorphism",
+        "B": "Function overloading",
+        "C": "Inheritance",
+        "D": "Abstraction",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "By wrapping data inside a class and exposing only selected members, encapsulation makes it possible to achieve abstraction.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S40-Q18",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "AVL Tree",
+      "concept": "avl balance factors",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: AVL Tree",
+      "question": "Which of the following is NOT an allowed balance factor in an AVL tree?",
+      "options": {
+        "A": "-1",
+        "B": "0",
+        "C": "1",
+        "D": "2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The balance factor must be -1, 0 or 1. A value of 2 needs a rotation.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S40-Q19",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Boolean Algebra",
+      "concept": "functions of two variables",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Boolean Algebra",
+      "question": "How many different Boolean functions are possible with 2 variables?",
+      "options": {
+        "A": "8",
+        "B": "2",
+        "C": "16",
+        "D": "4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "There are 4 input rows and each can be 0 or 1, so 2^4 = 16 functions.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Conceptual",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "S40-Q20",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory",
+      "concept": "not secondary storage",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Memory",
+      "question": "Which of the following is NOT a secondary storage device?",
+      "options": {
+        "A": "Cache memory",
+        "B": "Hard disk",
+        "C": "Pen drive",
+        "D": "CD-ROM",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Cache is a small, fast memory that works directly with the CPU. The others store data permanently.",
+      "distractorMistakeType": {
+        "B": "Question Misread",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S40-Q21",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Canonical Forms",
+      "concept": "Canonical SOP from truth table rows",
+      "source": "Generated",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "A 3-input function F(A, B, C) has output 1 only for inputs 001 and 110. What is its canonical SOP expression?",
+      "options": {
+        "A": "A'B'C + ABC'",
+        "B": "A'B'C · ABC'",
+        "C": "(A + B + C')(A' + B' + C)",
+        "D": "AB'C' + A'BC",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "SOP sums the minterms of rows with output 1: 001 gives A'B'C and 110 gives ABC'. The sum-term product is a POS form.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S40-Q22",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Virtualization",
+      "concept": "Resource pooling called virtualization",
+      "source": "Generated",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "Sharing and pooling of resources in cloud computing, which forms its backbone, is called:",
+      "options": {
+        "A": "Thin clienting",
+        "B": "Prototyping",
+        "C": "Virtualization",
+        "D": "Data mining",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Virtualization creates virtual versions of servers, storage, networks and operating systems and is the backbone of cloud computing.",
       "distractorMistakeType": {
         "A": "Conceptual",
         "B": "Conceptual",
-        "C": "Conceptual"
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S40-Q23",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Latches and Flip-Flops",
+      "concept": "JK toggle",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Latches and Flip-Flops",
+      "question": "What does a J-K flip-flop do on a clock edge when J = K = 1?",
+      "options": {
+        "A": "Toggles its output",
+        "B": "Holds its output",
+        "C": "Sets its output to 1",
+        "D": "Resets its output to 0",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "With J = K = 1 the output changes to its complement. J = K = 0 holds the output.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S40-Q24",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Process State Transitions",
+      "concept": "Valid state sequence for a process that performs I/O",
+      "source": "Generated",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "A new process is created, runs, issues one I/O request, resumes after the I/O and then finishes. Which sequence of states is valid?",
+      "options": {
+        "A": "New, Ready, Running, Ready, Wait, Running, Terminated",
+        "B": "New, Ready, Running, Wait, Running, Terminated",
+        "C": "New, Ready, Running, Wait, Ready, Running, Terminated",
+        "D": "New, Running, Wait, Ready, Running, Terminated",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A process is admitted to Ready, dispatched to Running, moves to Wait on I/O, returns to Ready on completion (never directly to Running), is dispatched again and then exits.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S40-Q25",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "NOR low output",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Logic Gates",
+      "question": "Which gate gives a low output whenever one or more of its inputs are high?",
+      "options": {
+        "A": "XOR",
+        "B": "OR",
+        "C": "NOR",
+        "D": "NAND",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "NOR is the inverse of OR, so any high input makes the output low. NAND needs all inputs high for a low output.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     }
   ]

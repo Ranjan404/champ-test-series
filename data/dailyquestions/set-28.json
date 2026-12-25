@@ -6,212 +6,266 @@
       "id": "D28-Q01",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Minterms",
-      "concept": "Minterm for given inputs",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Hashing and Digital Signatures",
+      "concept": "Verifying a digital signature",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q77",
-      "question": "Which minterm corresponds to A = 0, B = 1?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Rahul receives a document digitally signed by Meena. To verify the signature, his computer uses",
       "options": {
-        "A": "A'B",
-        "B": "A'B'",
-        "C": "AB",
-        "D": "AB'",
+        "A": "Meena's public key",
+        "B": "Rahul's private key",
+        "C": "Rahul's public key",
+        "D": "Meena's private key",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "A = 0 appears complemented (A') and B = 1 appears uncomplemented (B), giving the minterm A'B.",
+      "explanation": "The signature was made with Meena's private key, which only she has, so anyone can verify it with her public key.",
       "distractorMistakeType": {
-        "B": "Careless Error",
-        "C": "Careless Error",
-        "D": "Careless Error"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D28-Q02",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "MAC Address",
-      "concept": "MAC size",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Deadlock",
+      "concept": "Safe sequence with single resource",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p12",
-      "question": "A MAC address is how long?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A system has 12 units of one resource. Process: Allocation / Maximum are P1: 5 / 10, P2: 2 / 4, P3: 2 / 9. Which is a safe sequence?",
       "options": {
-        "A": "128 bits (16 bytes)",
-        "B": "32 bits (4 bytes)",
-        "C": "48 bits (6 bytes)",
-        "D": "64 bits (8 bytes)",
+        "A": "P3, P2, P1",
+        "B": "P2, P1, P3",
+        "C": "P2, P3, P1",
+        "D": "P1, P2, P3",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "A MAC (Media Access Control) address is 48 bits or 6 bytes, usually written as six hexadecimal pairs.",
+      "explanation": "Available = 12 - 9 = 3. P2 needs 2 and then frees 4 in all (available 5); P1 needs 5, then 10 are available, enough for P3, which needs 7.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Calculation",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D28-Q03",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Commands",
-      "concept": "TRUNCATE vs DELETE",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks & Expressions",
+      "concept": "Operators between operands in postfix",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p21",
-      "question": "Which statement about TRUNCATE is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the postfix form of A + (B * C - (D / E ^ F) * G) * H, how many operators appear between the operands F and G?",
       "options": {
-        "A": "It is a DML command that can be filtered row by row",
-        "B": "It removes only rows that match a WHERE condition",
-        "C": "It removes all rows, is faster than DELETE and cannot use a WHERE clause",
-        "D": "It removes the table structure along with its data",
+        "A": "0",
+        "B": "3",
+        "C": "2",
+        "D": "1",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "TRUNCATE is a DDL command that quickly removes all rows without WHERE; the table structure remains.",
+      "explanation": "The postfix form is A B C * D E F ^ / G * - H * +. Both ^ and / are output after F, before G is read.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "D": "Calculation"
       }
     },
     {
       "id": "D28-Q04",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Storage",
-      "concept": "Purpose of RAID",
+      "topic": "DBMS & SQL",
+      "subtopic": "Subqueries",
+      "concept": "correlated subquery",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p19",
-      "question": "What is the main purpose of RAID?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A subquery that refers to a column of the outer query, and is logically evaluated once for each row of the outer query, is called a:",
       "options": {
-        "A": "Storing data across multiple disks to improve performance, redundancy or both",
-        "B": "Encrypting database tables for security",
-        "C": "Compressing data on a single disk to save space",
-        "D": "Converting a relational database into a NoSQL database",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "RAID spreads data across several disks to enhance performance, increase data redundancy, or both.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D28-Q05",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Queue",
-      "concept": "Circular queue advantage",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p33",
-      "question": "Which type of queue connects the last position back to the first, so that freed space at the front can be reused?",
-      "options": {
-        "A": "Input-restricted deque",
-        "B": "Circular queue",
-        "C": "Simple queue",
-        "D": "Priority queue",
+        "A": "Inline view",
+        "B": "Correlated subquery",
+        "C": "Scalar subquery",
+        "D": "Recursive query",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "A circular queue wraps the rear around to the front, avoiding the wasted space problem of a simple linear queue.",
+      "explanation": "Because the inner query depends on the current outer row, it is evaluated again for each row. An ordinary nested subquery is evaluated once.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Memory/Fact"
       }
     },
     {
-      "id": "D28-Q06",
+      "id": "D28-Q05",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Character Encoding",
-      "concept": "Unicode full form",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Heaps",
+      "concept": "Insertion in max heap trace",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p27",
-      "question": "Unicode is best described as:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A max heap is stored in the array 50, 30, 40, 10, 20, 35. After inserting 60, the array becomes",
       "options": {
-        "A": "An IBM mainframe-only character code",
-        "B": "A compression format for images",
-        "C": "A 7-bit code for English characters only",
-        "D": "A universal character encoding standard covering most of the world's scripts",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Unicode (Universal Character Encoding) represents characters from almost all writing systems, unlike 7-bit ASCII.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D28-Q07",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Networks",
-      "concept": "LoRaWAN full form",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p18",
-      "question": "LoRaWAN stands for:",
-      "options": {
-        "A": "Long Range Wide Area Network",
-        "B": "Local Range Wireless Access Network",
-        "C": "Long Radio Wireless Area Node",
-        "D": "Low Radio Wide Area Network",
+        "A": "60, 30, 50, 10, 20, 35, 40",
+        "B": "60, 50, 30, 40, 10, 20, 35",
+        "C": "60, 50, 40, 10, 20, 35, 30",
+        "D": "60, 30, 40, 10, 20, 35, 50",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "LoRaWAN is Long Range Wide Area Network, an LPWAN technology.",
+      "explanation": "60 is placed at the end as a child of 40, is exchanged with 40 and then with the root 50.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "B": "Conceptual",
+        "C": "Careless Error",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D28-Q06",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "WHERE, LIKE & Operators",
+      "concept": "not between count",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The Marks column has the values 30, 40, 50, 60 and 70. How many rows are returned by WHERE Marks NOT BETWEEN 40 AND 60?",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "3",
+        "D": "1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "BETWEEN includes both limits (40, 50, 60), so NOT BETWEEN leaves only 30 and 70.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Question Misread",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D28-Q07",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary Search Trees",
+      "concept": "Inorder successor location",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If a node of a binary search tree has a right subtree, its inorder successor is the",
+      "options": {
+        "A": "leftmost node of the right subtree",
+        "B": "rightmost node of the left subtree",
+        "C": "rightmost node of the right subtree",
+        "D": "parent of the node",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The next larger key is the smallest key in the right subtree. The rightmost node of the left subtree is the inorder predecessor.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D28-Q08",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory",
-      "concept": "Contents of main memory",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Conversion",
+      "concept": "octal fraction to binary",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q36",
-      "question": "What does main memory (primary memory) store while a program is running?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The binary form of the octal fraction (0.54)8 is",
       "options": {
-        "A": "Program instructions only",
-        "B": "Program instructions, data and results",
-        "C": "Data only",
-        "D": "Results only",
+        "A": "0.110101",
+        "B": "0.101100",
+        "C": "0.100101",
+        "D": "0.011010",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Main memory holds the program instructions being executed along with the input data and the intermediate and final results being processed.",
+      "explanation": "Each octal digit becomes 3 bits: 5 = 101 and 4 = 100, giving 0.101100.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Careless Error",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D28-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Relational Algebra",
+      "concept": "cascade of selections",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In relational algebra, applying selection with condition c1 to the result of selection with condition c2 on R is equivalent to selecting from R with the condition:",
+      "options": {
+        "A": "c1 only",
+        "B": "NOT (c1 AND c2)",
+        "C": "c1 OR c2",
+        "D": "c1 AND c2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A tuple must pass both selections one after the other, so both conditions must be true.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D28-Q10",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "CPU Scheduling",
+      "concept": "Multilevel feedback queue feature",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which feature separates multilevel feedback queue scheduling from ordinary multilevel queue scheduling?",
+      "options": {
+        "A": "A queue can use Round Robin",
+        "B": "A process can move between queues",
+        "C": "Queues can have different priorities",
+        "D": "There is more than one ready queue",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Both schemes have several queues with their own priorities and algorithms, but only the feedback version lets a process change its queue based on its behaviour.",
       "distractorMistakeType": {
         "A": "Conceptual",
         "C": "Conceptual",
@@ -219,350 +273,269 @@
       }
     },
     {
-      "id": "D28-Q09",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Multimedia Basics",
-      "concept": "Elements of multimedia",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p28",
-      "question": "Which of the following is NOT listed as an element (media type) of multimedia?",
-      "options": {
-        "A": "Animation",
-        "B": "Compiler",
-        "C": "Still images",
-        "D": "Audio",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "The elements of multimedia are text, drawings, still images/graphics, moving images (video), audio and animation. A compiler is system software, not a media type.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D28-Q10",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gates",
-      "concept": "XNOR equality",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p6",
-      "question": "A 2-input XNOR gate outputs 1 when:",
-      "options": {
-        "A": "The inputs are equal",
-        "B": "The inputs are different",
-        "C": "Only A is 1",
-        "D": "Only B is 1",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "XNOR gives 1 for 00 and 11, so it acts as an equality detector.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Question Misread",
-        "D": "Question Misread"
-      }
-    },
-    {
       "id": "D28-Q11",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "DBMS Software",
-      "concept": "Proprietary DBMS",
+      "topic": "Software Engineering",
+      "subtopic": "SDLC Models",
+      "concept": "Agile manifesto preference",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p19",
-      "question": "Which of the following database systems is NOT open source?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "According to the Agile Manifesto, which is valued more than comprehensive documentation?",
       "options": {
-        "A": "MariaDB",
-        "B": "MySQL",
-        "C": "Microsoft Access",
-        "D": "SQLite",
+        "A": "Following a plan",
+        "B": "Processes and tools",
+        "C": "Contract negotiation",
+        "D": "Working software",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Microsoft Access is a proprietary Microsoft product; MySQL, SQLite and MariaDB are open source.",
+      "explanation": "The manifesto values working software over comprehensive documentation. The other three choices are the items it values less in its remaining statements.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact"
       }
     },
     {
       "id": "D28-Q12",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Data Types",
-      "concept": "Boolean type",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Codes",
+      "concept": "iscii code structure",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p40",
-      "question": "The values True and False belong to which Python data type?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "ISCII, the code for Indian scripts, has 256 codes. How many of them are left for Indian language characters after keeping all the ASCII codes?",
       "options": {
-        "A": "int only",
-        "B": "str",
-        "C": "bool",
-        "D": "NoneType",
+        "A": "96",
+        "B": "255",
+        "C": "128",
+        "D": "64",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "True and False are values of the bool data type, which is immutable.",
+      "explanation": "ISCII is an 8-bit code with 2^8 = 256 codes. It retains the 128 ASCII codes, which leaves 128 for Indian language characters.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Conceptual"
+        "A": "Conceptual",
+        "B": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D28-Q13",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Session Layer",
-      "concept": "NetBIOS layer",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p11",
-      "question": "NetBIOS (Network Basic Input Output System) is associated with which OSI layer?",
-      "options": {
-        "A": "Session layer",
-        "B": "Data Link layer",
-        "C": "Physical layer",
-        "D": "Network layer",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "NetBIOS provides session services allowing applications on different computers to communicate, so it is placed at the Session layer.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D28-Q14",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Queue",
-      "concept": "Circular queue name",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q154",
-      "question": "A circular queue is also called a:",
-      "options": {
-        "A": "Square buffer",
-        "B": "Curve buffer",
-        "C": "Rectangle buffer",
-        "D": "Ring buffer",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "A circular queue wraps around the end of the array like a ring, hence ring (circular) buffer.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D28-Q15",
-      "type": "single",
       "difficulty": "Medium",
       "topic": "Computer Networks",
-      "subtopic": "Network Protocols",
-      "concept": "ARP function",
+      "subtopic": "OSI and TCP/IP Models",
+      "concept": "Order of headers in a frame",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q28",
-      "question": "Which protocol finds the MAC address corresponding to a known IP address?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An Ethernet frame carries a web page request. In what order do the headers appear in the frame, starting from the outermost one?",
       "options": {
-        "A": "RARP",
-        "B": "ARP",
-        "C": "Telnet",
-        "D": "ICMP",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "ARP (Address Resolution Protocol) resolves an IP address to a MAC address. RARP does the reverse, mapping a MAC address to an IP address.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D28-Q16",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Branches of AI",
-      "concept": "NLP full form",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p31",
-      "question": "In AI, NLP stands for:",
-      "options": {
-        "A": "Natural Learning Process",
-        "B": "Network Layer Protocol",
-        "C": "Natural Language Processing",
-        "D": "Neural Logic Programming",
+        "A": "Ethernet, TCP, IP, HTTP",
+        "B": "HTTP, TCP, IP, Ethernet",
+        "C": "Ethernet, IP, TCP, HTTP",
+        "D": "IP, Ethernet, TCP, HTTP",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "NLP is Natural Language Processing, the branch of AI that enables machines to understand human language.",
+      "explanation": "Each lower layer wraps the unit from the layer above, so the data link header is outermost and the application header is innermost.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
+        "A": "Conceptual",
+        "B": "Question Misread",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D28-Q14",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Decoders, Encoders and Comparators",
+      "concept": "two bit comparator combinations",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "For two 2-bit unsigned numbers A and B, how many of the 16 input combinations make the output A > B equal to 1?",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "4",
+        "D": "10",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A = B in 4 cases. The other 12 are shared equally between A > B and A < B, so each has 6.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D28-Q15",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "E-commerce",
+      "concept": "value added network in EDI",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In traditional EDI, the third-party service that receives, stores and forwards the business documents of trading partners is called a:",
+      "options": {
+        "A": "Payment gateway",
+        "B": "Value Added Network (VAN)",
+        "C": "Certification Authority (CA)",
+        "D": "Virtual Private Server (VPS)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A VAN works like an electronic post office with a mailbox for every trading partner.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
         "D": "Memory/Fact"
       }
     },
     {
-      "id": "D28-Q17",
+      "id": "D28-Q16",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "Python Implementations",
-      "concept": "Jython",
+      "topic": "Computer Networks",
+      "subtopic": "Signals and Encoding",
+      "concept": "Shannon capacity",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p38",
-      "question": "Which Python implementation runs on the Java platform (JVM)?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A noisy channel has a bandwidth of 1 MHz and a signal-to-noise ratio of 63 (not in dB). Its theoretical maximum capacity is",
       "options": {
-        "A": "IronPython",
-        "B": "CPython",
-        "C": "PyPy",
-        "D": "Jython",
+        "A": "12 Mbps",
+        "B": "63 Mbps",
+        "C": "7 Mbps",
+        "D": "6 Mbps",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Jython is the Python implementation written for the Java Virtual Machine.",
+      "explanation": "Shannon capacity = B log2(1 + SNR) = 1 MHz x log2(64) = 6 Mbps. The factor 2 belongs to the Nyquist formula for a noiseless channel.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
+        "B": "Calculation",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "D28-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C control flow",
+      "concept": "nested loop break count",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C code?\nint c = 0;\nfor (int i = 1; i <= 3; i++)\n  for (int j = 1; j <= 4; j++) {\n    if (j > i) break;\n    c++;\n  }\nprintf(\"%d\", c);",
+      "options": {
+        "A": "3",
+        "B": "10",
+        "C": "9",
+        "D": "6",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The break leaves only the inner loop, which runs i times for each i. So the total is 1 + 2 + 3 = 6.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Careless Error",
         "C": "Conceptual"
       }
     },
     {
       "id": "D28-Q18",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "ER Model",
-      "concept": "Diamond relationship",
+      "difficulty": "Medium",
+      "topic": "Python Programming",
+      "subtopic": "Stack and queue",
+      "concept": "deque operations output",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p23",
-      "question": "Which symbol represents a relationship in an ER diagram?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following Python code?\nfrom collections import deque\nd = deque([2, 3, 4])\nd.appendleft(1)\nd.popleft()\nd.pop()\nprint(list(d))",
       "options": {
-        "A": "Diamond",
-        "B": "Double ellipse",
-        "C": "Ellipse",
-        "D": "Rectangle",
+        "A": "[2, 3]",
+        "B": "[3, 2]",
+        "C": "[1, 2]",
+        "D": "[1, 3]",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "A diamond denotes a relationship between entity sets.",
+      "explanation": "appendleft(1) gives 1, 2, 3, 4. popleft() then removes 1 from the left and pop() removes 4 from the right.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Careless Error",
+        "C": "Conceptual",
+        "D": "Calculation"
       }
     },
     {
       "id": "D28-Q19",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "CSS",
-      "concept": "Site-wide style",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Neural Networks",
+      "concept": "XOR and single layer perceptron",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p43",
-      "question": "To apply the same look to all 50 pages of a website from a single file, the best type of CSS to use is:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A single-layer perceptron cannot learn the XOR function because XOR is",
       "options": {
-        "A": "Internal CSS",
-        "B": "External CSS",
-        "C": "Inline CSS",
-        "D": "No CSS; use <font> tags",
+        "A": "not differentiable at zero",
+        "B": "not a Boolean function",
+        "C": "not linearly separable",
+        "D": "not defined for two inputs",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "An external stylesheet can be linked by every page, so one file controls the style of the whole site.",
+      "explanation": "No single straight line can separate the XOR outputs 0 and 1. A hidden layer is needed.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Confusion Between Concepts",
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
         "D": "Conceptual"
       }
     },
     {
       "id": "D28-Q20",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "File Systems",
-      "concept": "exFAT full form",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Application Layer",
+      "concept": "SNMP purpose",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p49",
-      "question": "exFAT stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A network administrator wants to monitor and manage routers and switches from a central station. Which application layer protocol is meant for this?",
       "options": {
-        "A": "Executable FAT",
-        "B": "Extended File Allocation Table",
-        "C": "Expanded File Archive Table",
-        "D": "External File Access Table",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "exFAT means Extended File Allocation Table, designed by Microsoft for flash storage.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D28-Q21",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "De Morgan's Theorem",
-      "concept": "Bubbled AND",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p7",
-      "question": "A NOR gate is equivalent to which of the following?",
-      "options": {
-        "A": "A NAND gate with output inverted",
-        "B": "An XOR gate with one input inverted",
-        "C": "An AND gate with both inputs inverted (negative-AND)",
-        "D": "An OR gate with both inputs inverted",
+        "A": "NNTP",
+        "B": "HTTP",
+        "C": "SNMP",
+        "D": "SMTP",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "(A + B)' = A'.B', so NOR equals a bubbled AND (negative-AND).",
+      "explanation": "Simple Network Management Protocol lets a manager station collect data from agents on devices. SMTP is the similarly named mail protocol.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -570,57 +543,84 @@
       }
     },
     {
+      "id": "D28-Q21",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Memory Management",
+      "concept": "Buddy system block size",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a buddy system memory allocator with power-of-two blocks, a request for 70 KB is given a block of:",
+      "options": {
+        "A": "64 KB",
+        "B": "128 KB",
+        "C": "256 KB",
+        "D": "72 KB",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The request is rounded up to the next power of two, which is 128 KB. The remaining 58 KB is internal fragmentation.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
       "id": "D28-Q22",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "TOC Basics",
-      "concept": "Complexity theory scope",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "Expression tree node count",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p45",
-      "question": "The branch of TOC that studies what makes some problems computationally hard and others easy is:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An arithmetic expression uses 6 binary operators and no unary operator. How many nodes does its expression tree have?",
       "options": {
-        "A": "Decidability theory",
-        "B": "Computability theory",
-        "C": "Automata theory",
-        "D": "Computational complexity theory",
+        "A": "12",
+        "B": "7",
+        "C": "6",
+        "D": "13",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Computational complexity theory classifies problems by the resources (time, space) needed to solve them, explaining why some are hard and others easy.",
+      "explanation": "Operators are internal nodes with two children, so there are 6 + 1 = 7 operand leaves, making 13 nodes.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Question Misread",
+        "C": "Question Misread"
       }
     },
     {
       "id": "D28-Q23",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Hard",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Computer Generations",
-      "concept": "First generation hardware",
+      "subtopic": "Cache Memory",
+      "concept": "Direct mapped miss count",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p1",
-      "question": "First-generation computers used which main electronic component?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A direct mapped cache with 4 lines is initially empty. How many misses occur for the block reference sequence 0, 4, 1, 0, 5, 1?",
       "options": {
-        "A": "Microprocessor",
-        "B": "Integrated circuit",
-        "C": "Transistor",
-        "D": "Vacuum tube",
+        "A": "3",
+        "B": "5",
+        "C": "4",
+        "D": "6",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "First-generation computers (around 1946-54) were built with vacuum tubes.",
+      "explanation": "Blocks 0 and 4 share line 0, and blocks 1 and 5 share line 1. Each repeated block has been replaced before its reuse, so all 6 are misses.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Calculation"
       }
     },
     {
@@ -628,53 +628,53 @@
       "type": "single",
       "difficulty": "Easy",
       "topic": "C, C++, Java & OOP",
-      "subtopic": "Java Program Execution",
-      "concept": "Bytecode file extension",
+      "subtopic": "Class members",
+      "concept": "defining function outside class",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p46",
-      "question": "Java bytecode produced by the compiler is stored in a file with which extension?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which is the correct way to define the member function area() of class Circle outside the class in C++?",
       "options": {
-        "A": ".exe",
-        "B": ".java",
-        "C": ".obj",
-        "D": ".class",
+        "A": "float Circle.area() { ... }",
+        "B": "float area::Circle() { ... }",
+        "C": "float Circle::area() { ... }",
+        "D": "Circle::float area() { ... }",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "javac produces bytecode in .class files, which are then executed by the JVM.",
+      "explanation": "The return type comes first, followed by the class name, the scope resolution operator :: and the function name.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Confusion Between Concepts",
+        "B": "Careless Error",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D28-Q25",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Expression Notation",
-      "concept": "Precedence order",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Pipelining and Speedup",
+      "concept": "Pipeline clock with latch delay",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p32",
-      "question": "Which operator group has the highest priority among the following when evaluating an infix expression?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A four-stage pipeline has stage delays of 50, 70, 60 and 90 ns and a latch delay of 5 ns. What is the minimum clock period?",
       "options": {
-        "A": "^",
-        "B": "* and /",
-        "C": "+ and -",
-        "D": "= (assignment)",
+        "A": "72.5 ns",
+        "B": "90 ns",
+        "C": "275 ns",
+        "D": "95 ns",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "After brackets, exponent (^) has the highest priority, followed by * and /, and then + and -.",
+      "explanation": "The clock must fit the slowest stage and the latch: 90 + 5 = 95 ns.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Calculation",
+        "B": "Careless Error",
+        "C": "Calculation"
       }
     }
   ]

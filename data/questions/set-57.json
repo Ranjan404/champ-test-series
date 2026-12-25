@@ -1,0 +1,681 @@
+{
+  "setId": 57,
+  "title": "Set 57",
+  "questions": [
+    {
+      "id": "S57-Q01",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Python Programming",
+      "subtopic": "List Methods",
+      "concept": "list.pop(index) return value and effect",
+      "source": "Generated",
+      "sourceRef": "02_PDF_06_TO_10.md",
+      "question": "What is the output of the following Python code?\nlst = [10, 20, 30, 40, 50]\nx = lst.pop(3)\nprint(x, len(lst))",
+      "options": {
+        "A": "40 5",
+        "B": "30 4",
+        "C": "40 4",
+        "D": "50 4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "pop(3) returns and removes the element at index 3, which is 40. The list then has 4 elements.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S57-Q02",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL Functions",
+      "concept": "Scalar vs aggregate functions",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "Which of the following is an SQL scalar function rather than an aggregate function?",
+      "options": {
+        "A": "COUNT()",
+        "B": "FIRST()",
+        "C": "LAST()",
+        "D": "MID()",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "MID() extracts characters from a text field and is a scalar function. FIRST(), LAST() and COUNT() return a single value from a column and are aggregate functions.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S57-Q03",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Paging",
+      "concept": "page table contents",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Paging",
+      "question": "In paging, what does each page table entry mainly store?",
+      "options": {
+        "A": "File name",
+        "B": "Segment length",
+        "C": "Process ID",
+        "D": "Frame number",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The page table maps each page number to the frame that holds the page.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S57-Q04",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Turing Machine",
+      "concept": "TM as finite automaton with read write erase on infinite tape",
+      "source": "Generated",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "A Turing machine is described as a finite automaton that can additionally do what?",
+      "options": {
+        "A": "Read symbols only on a bounded tape",
+        "B": "Push and pop symbols on a single stack",
+        "C": "Read, write and erase symbols on an infinitely long tape",
+        "D": "Produce output on each state change",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A TM reads, writes and erases on an infinite tape; a stack is the PDA's memory and a bounded tape is the LBA's.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S57-Q05",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Types of Operating Systems",
+      "concept": "OS type and example pairing",
+      "source": "Generated",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "Which pairing of operating system type and example is correct?",
+      "options": {
+        "A": "Single-user, single-tasking: MS-DOS",
+        "B": "Single-user, single-tasking: Windows Server",
+        "C": "Multi-user, multi-tasking: MS-DOS",
+        "D": "Real-time OS: Windows 2000",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "MS-DOS is single-user, single-tasking. Windows Server is multi-user, multi-tasking, and Windows 2000 is listed as a client/server OS.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S57-Q06",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Data Transfer Rate",
+      "concept": "Data transfer rate calculation",
+      "source": "Generated",
+      "sourceRef": "05_PDF_21_TO_25.md",
+      "question": "A user uploads a text document at 10 pages per 20 seconds. If 1 page = 1600 characters and 1 character = 8 bits, what is the data transfer rate?",
+      "options": {
+        "A": "128000 bps",
+        "B": "6400 bps",
+        "C": "800 bps",
+        "D": "3200 bps",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Bits sent = 10 x 1600 x 8 = 128000 bits in 20 seconds, so the rate is 128000 / 20 = 6400 bits per second.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "S57-Q07",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Disk Scheduling",
+      "concept": "not disk scheduling",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Disk Scheduling",
+      "question": "Which of the following is NOT a disk scheduling algorithm?",
+      "options": {
+        "A": "C-SCAN",
+        "B": "LOOK",
+        "C": "LRU",
+        "D": "SSTF",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "LRU is a page replacement algorithm. The other three decide the order of disk requests.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Question Misread"
+      }
+    },
+    {
+      "id": "S57-Q08",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "XNOR gate behaviour",
+      "source": "Generated",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "Which gate gives a high output when both inputs are low and also when both inputs are high, but low otherwise?",
+      "options": {
+        "A": "XNOR",
+        "B": "NOR",
+        "C": "NAND",
+        "D": "XOR",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "XNOR outputs true when both inputs are equal. NOR is high only when both inputs are low.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S57-Q09",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C++ Basics",
+      "concept": "cin and cout are stream objects",
+      "source": "Generated",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "In C++, cin and cout are predefined:",
+      "options": {
+        "A": "Functions declared in main()",
+        "B": "Objects of the input and output streams",
+        "C": "Operators of the iostream library",
+        "D": "Keywords reserved by the compiler",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "cin is an object of the input stream and cout is an object of the output stream, both provided by iostream.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S57-Q10",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Boolean Algebra",
+      "concept": "commutative law",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Boolean Algebra",
+      "question": "The identity A + B = B + A represents which law?",
+      "options": {
+        "A": "Commutative",
+        "B": "Distributive",
+        "C": "Associative",
+        "D": "Absorption",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The commutative law says the order of variables does not matter. The associative law deals with grouping.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S57-Q11",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "IEEE Standards",
+      "concept": "IEEE 802.5 Token Ring",
+      "source": "Generated",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "IEEE 802.5 is the standard for:",
+      "options": {
+        "A": "Token Ring",
+        "B": "Wireless LAN",
+        "C": "Ethernet",
+        "D": "Token Bus",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "IEEE 802.5 is Token Ring. Token Bus is 802.4, Ethernet is 802.3 and WLAN (Wi-Fi) is 802.11.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S57-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Software Design",
+      "concept": "Cohesion and coupling goals",
+      "source": "Generated",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "Which combination is desirable for a well-designed software module?",
+      "options": {
+        "A": "Low cohesion and low coupling",
+        "B": "Low cohesion and high coupling",
+        "C": "High cohesion and high coupling",
+        "D": "High cohesion and low coupling",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Cohesion measures the functional strength of a module and coupling measures interdependence between modules. Cohesion should be strong and coupling should be low.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S57-Q13",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Karnaugh Map",
+      "concept": "Allowed K-map group sizes",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "When simplifying with a Karnaugh map, which group size is NOT allowed?",
+      "options": {
+        "A": "4 cells",
+        "B": "6 cells",
+        "C": "8 cells",
+        "D": "2 cells",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "K-map groups must be a power of 2 (1, 2, 4, 8 or 16 cells). A group of 6 cells is not allowed.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "C": "Question Misread",
+        "D": "Question Misread"
+      }
+    },
+    {
+      "id": "S57-Q14",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks",
+      "concept": "invalid pop sequence",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Stacks",
+      "question": "If 1, 2, 3 are pushed in order with pops allowed in between, which output is NOT possible?",
+      "options": {
+        "A": "3, 1, 2",
+        "B": "3, 2, 1",
+        "C": "1, 2, 3",
+        "D": "2, 1, 3",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "When 3 comes out first, 2 is above 1, so 2 must be popped before 1.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S57-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "HTML Defaults",
+      "concept": "Default HTML font size",
+      "source": "Generated",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "What is the default font size in HTML?",
+      "options": {
+        "A": "12 pixels",
+        "B": "14 pixels",
+        "C": "18 pixels",
+        "D": "16 pixels",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The default font size in HTML is 16 pixels, and the default background colour is white.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S57-Q16",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Shortest Path",
+      "concept": "dijkstra negative weights",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Shortest Path",
+      "question": "Dijkstra's algorithm may give a wrong result when the graph has:",
+      "options": {
+        "A": "More than ten vertices",
+        "B": "Negative edge weights",
+        "C": "Equal edge weights",
+        "D": "Directed edges",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "It never revises a finalised vertex, so a later negative edge can make its answer wrong.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S57-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Buffer Memory",
+      "concept": "Buffer memory holds data in RAM during transfer between devices",
+      "source": "Generated",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "Which memory is a temporary storage area located in RAM that holds data while it is being transferred between devices?",
+      "options": {
+        "A": "Buffer memory",
+        "B": "Virtual memory",
+        "C": "Register memory",
+        "D": "Cache memory",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Buffer memory is temporary storage in RAM used while transferring data between devices. Virtual memory borrows secondary storage to give the illusion of a larger RAM, and registers reside inside the CPU.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S57-Q18",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Expressions",
+      "concept": "prefix evaluation",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Expressions",
+      "question": "What is the value of the prefix expression - * 4 5 6 ?",
+      "options": {
+        "A": "26",
+        "B": "-4",
+        "C": "34",
+        "D": "14",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "4 * 5 = 20 and then 20 - 6 = 14.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Calculation",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S57-Q19",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Cache Memory",
+      "concept": "temporal locality",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Cache Memory",
+      "question": "The tendency of a program to access the same memory location again within a short time is called:",
+      "options": {
+        "A": "Sequential access",
+        "B": "Spatial locality",
+        "C": "Random access",
+        "D": "Temporal locality",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Temporal locality is repeated use over time. Spatial locality is the use of nearby addresses.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S57-Q20",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "PostgreSQL",
+      "concept": "PostgreSQL implementation language",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "PostgreSQL, the free and open-source RDBMS, is written in which programming language?",
+      "options": {
+        "A": "Java",
+        "B": "C++",
+        "C": "C",
+        "D": "Python",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "PostgreSQL (also called Postgres) is written in the C language.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S57-Q21",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java Basics",
+      "concept": "Java interface multiple inheritance",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Java Basics",
+      "question": "In Java, multiple inheritance is achieved with the help of:",
+      "options": {
+        "A": "Packages",
+        "B": "Abstract classes",
+        "C": "Interfaces",
+        "D": "Final classes",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A Java class can extend only one class but can implement many interfaces.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S57-Q22",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Linked List Types",
+      "concept": "Null pointers in circular linked list",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "How many NULL pointers are present in a circular linked list?",
+      "options": {
+        "A": "Zero",
+        "B": "Two",
+        "C": "One per node",
+        "D": "One",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "In a circular linked list the last node points back to the head, so there are zero NULL pointers. A singly linked list has one and a doubly linked list has two.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S57-Q23",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Latches and Flip-Flops",
+      "concept": "flip-flop wrong statement",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Latches and Flip-Flops",
+      "question": "Which statement about a flip-flop is NOT correct?",
+      "options": {
+        "A": "It stores a single bit",
+        "B": "It has two complementary outputs",
+        "C": "It has three stable states",
+        "D": "It is a sequential element",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A flip-flop is bistable, so it has only two stable states.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "B": "Question Misread",
+        "D": "Question Misread"
+      }
+    },
+    {
+      "id": "S57-Q24",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "IoT Protocols",
+      "concept": "Secure MQTT port number",
+      "source": "Generated",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "What is the standard port number used by secure MQTT?",
+      "options": {
+        "A": "5683",
+        "B": "8883",
+        "C": "443",
+        "D": "1883",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The standard port for secure MQTT is 8883. MQTT is a lightweight machine-to-machine IoT protocol whose messages are secured through SSL/TLS.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S57-Q25",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary Search Tree",
+      "concept": "bst worst search",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Binary Search Tree",
+      "question": "What is the worst-case time complexity of searching in a binary search tree with n nodes?",
+      "options": {
+        "A": "O(n log n)",
+        "B": "O(n)",
+        "C": "O(log n)",
+        "D": "O(1)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A skewed tree behaves like a linked list. O(log n) holds when the tree is balanced.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    }
+  ]
+}

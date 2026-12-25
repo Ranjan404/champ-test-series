@@ -3,7 +3,7 @@ export const ALL_OPTIONS = ["A", "B", "C", "D", "E"] as const;
 export type Letter = (typeof LETTERS)[number];
 export type OptionKey = (typeof ALL_OPTIONS)[number];
 
-export const TOTAL_SETS = 50;
+export const TOTAL_SETS = 60;
 export const QUESTIONS_PER_SET = 25;
 /** Practice sets are timed like the Daily Question: 25 minutes for 25 questions. */
 export const PRACTICE_DURATION_SECONDS = 25 * 60;
@@ -123,15 +123,34 @@ export interface PracticeTrack {
   history: HistoryEntry[];
 }
 
+/**
+ * Version of the practice-set questions in data/questions. Set numbers and question ids are reused when the sets are
+ * rebuilt, so raise this then: results saved for an older version are archived instead of being shown against new questions.
+ */
+export const PRACTICE_VERSION = 2;
+
+/** The same for the GK/GS questions in data/gk_questions. */
+export const GK_VERSION = 2;
+
 export interface Progress extends PracticeTrack {
+  /** PRACTICE_VERSION the practice results belong to. Missing in progress saved before the sets were first rebuilt (version 1). */
+  practiceVersion?: number;
+  /** Practice results from earlier versions of the questions, kept for the record. */
+  practiceArchive?: { version: number; sets: PracticeTrack["sets"]; history: PracticeTrack["history"] }[];
   /** Daily Question tests. Missing in progress saved before the feature existed. */
   daily?: DailyProgress;
   /** PYQ sets (same rules as practice sets). Missing in progress saved before the feature existed. */
   pyq?: PracticeTrack;
   /** Full Length Tests (practice-set rules, but 150 questions and a pausable 150-minute timer). */
   fullLength?: PracticeTrack;
+  /** TRE4 Full Length Tests (same rules as Full Length Tests). Missing in progress saved before the feature existed. */
+  tre4?: PracticeTrack;
   /** GK/GS sets (same rules as practice sets). Missing in progress saved before the feature existed. */
   gk?: PracticeTrack;
+  /** GK_VERSION the GK/GS results belong to. Missing in progress saved before the sets were first rebuilt (version 1). */
+  gkVersion?: number;
+  /** GK/GS results from earlier versions of the questions, kept for the record. */
+  gkArchive?: { version: number; sets: PracticeTrack["sets"]; history: PracticeTrack["history"] }[];
 }
 
 /** Daily Question: one set per day (IST), 25 questions, 25 minutes, unlimited attempts. */

@@ -5,28 +5,28 @@
     {
       "id": "S16-Q01",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Payment Systems",
-      "concept": "RTGS full form",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Design Paradigms",
+      "concept": "dynamic programming feature",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "In e-commerce payment systems, RTGS stands for:",
+      "sourceRef": "TRE 3.0 level: Design Paradigms",
+      "question": "Which technique stores the results of overlapping subproblems for reuse?",
       "options": {
-        "A": "Rapid Transfer Gateway System",
-        "B": "Real Time Gateway Settlement",
-        "C": "Real Time Gross Settlement",
-        "D": "Remote Transaction Gross Service",
+        "A": "Dynamic programming",
+        "B": "Branch and bound",
+        "C": "Divide and conquer",
+        "D": "Greedy method",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "RTGS stands for Real Time Gross Settlement, one of the electronic fund transfer systems listed with NEFT, IMPS and UPI.",
+      "explanation": "Saving subproblem results avoids solving them again.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Careless Error",
-        "D": "Memory/Fact"
+        "B": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
@@ -34,188 +34,188 @@
       "type": "single",
       "difficulty": "Hard",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Signed Number Representation",
-      "concept": "1's complement of a negative number",
+      "subtopic": "Pseudocode",
+      "concept": "Tracing a WHILE loop that halves n",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "What is the 8-bit 1's complement representation of -60?",
+      "sourceRef": "01_PDF_01_TO_05.md",
+      "question": "Trace this pseudocode: INPUT n (n = 20); count = 0; WHILE n > 0: n = n DIV 2 (integer division), INCREMENT count; PRINT count. What is printed?",
       "options": {
-        "A": "11000011",
-        "B": "11000100",
-        "C": "10111100",
-        "D": "00111100",
+        "A": "6",
+        "B": "5",
+        "C": "10",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "60 = 00111100. Flipping all bits gives the 1's complement 11000011. Adding 1 (11000100) would be the 2's complement.",
+      "explanation": "n goes 20, 10, 5, 2, 1, 0, so the loop body runs 5 times and count = 5.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Calculation",
+        "C": "Question Misread",
+        "D": "Careless Error"
       }
     },
     {
       "id": "S16-Q03",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Interrupts",
-      "concept": "Non-maskable interrupt in 8085",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Protocols and Ports",
+      "concept": "ICMP error reporting",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "Which hardware interrupt of the 8085 microprocessor is non-maskable?",
+      "sourceRef": "TRE 3.0 level: Protocols and Ports",
+      "question": "Which protocol reports errors in the delivery of IP packets to the sender?",
       "options": {
-        "A": "RST 7.5",
-        "B": "RST 5.5",
-        "C": "INTR",
-        "D": "TRAP",
+        "A": "IGMP",
+        "B": "ARP",
+        "C": "ICMP",
+        "D": "SMTP",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "The 8085 has 5 hardware interrupts. TRAP is non-maskable and cannot be ignored by the CPU; RST 7.5, RST 6.5, RST 5.5 and INTR are maskable.",
+      "explanation": "ICMP sends messages such as destination unreachable. IGMP manages multicast groups.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
+        "A": "Confusion Between Concepts",
         "B": "Memory/Fact",
-        "C": "Memory/Fact"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S16-Q04",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "List Methods",
-      "concept": "list.extend() appends each element of another list",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Halting Problem",
+      "concept": "Meaning of the reject state",
       "source": "Generated",
-      "sourceRef": "02_PDF_06_TO_10.md",
-      "question": "What is the value of lst after executing: lst = [10, 20, 30]; lst.extend([40, 50])?",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "When a Turing machine halts in the reject state, what does it indicate?",
       "options": {
-        "A": "[10, 20, 30, [40, 50]]",
-        "B": "[40, 50, 10, 20, 30]",
-        "C": "[10, 20, 30, 40, 50]",
-        "D": "[10, 20, 30, 90]",
+        "A": "The computation was successful",
+        "B": "The machine will run forever",
+        "C": "The tape has become full",
+        "D": "The computation was unsuccessful",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "extend() appends each element of the given list at the end of the list. append() would instead add [40, 50] as a single nested element.",
+      "explanation": "Accept state means computation successful and reject state means computation unsuccessful; running forever is the non-halting case.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "D": "Calculation"
+        "A": "Careless Error",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
       }
     },
     {
       "id": "S16-Q05",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Automata Basics",
-      "concept": "Alphabet is a finite set of symbols",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queues",
+      "concept": "dequeue operation",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "In automata theory, a finite set of symbols is called a(n):",
+      "sourceRef": "TRE 3.0 level: Queues",
+      "question": "The operation that removes an element from a queue is called:",
       "options": {
-        "A": "Word",
-        "B": "Language",
-        "C": "Alphabet",
-        "D": "Grammar",
+        "A": "Push",
+        "B": "Dequeue",
+        "C": "Peek",
+        "D": "Enqueue",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "A symbol is a character and an alphabet is a finite set of symbols. A word is built from alphabets and a language is a set of words.",
+      "explanation": "Dequeue deletes the front element, while enqueue inserts at the rear.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S16-Q06",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "Codd's Rules",
-      "concept": "Number and numbering of Codd's rules",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "overflow condition",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "Codd's 12 rules for a true RDBMS actually consist of how many rules, numbered how?",
+      "sourceRef": "TRE 3.0 level: Complements and Signed Numbers",
+      "question": "In 2's complement addition, overflow can occur only when the two numbers have:",
       "options": {
-        "A": "12 rules, numbered 1 to 12",
-        "B": "13 rules, numbered 0 to 12",
-        "C": "12 rules, numbered 0 to 11",
-        "D": "13 rules, numbered 1 to 13",
+        "A": "Different signs",
+        "B": "The same sign",
+        "C": "Equal magnitudes",
+        "D": "Odd values",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Codd's 12 rules are a set of thirteen rules numbered 0 to 12, starting with Rule 0, the Foundation Rule.",
+      "explanation": "Numbers of different signs always give a sum within range, so overflow needs two numbers of the same sign.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S16-Q07",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Data Transfer Rate",
-      "concept": "Data transfer rate calculation",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "huffman coding",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "A user uploads a text document at 10 pages per 20 seconds. If 1 page = 1600 characters and 1 character = 8 bits, what is the data transfer rate?",
+      "sourceRef": "TRE 3.0 level: Trees",
+      "question": "Huffman coding is mainly used for:",
       "options": {
-        "A": "128000 bps",
-        "B": "6400 bps",
-        "C": "800 bps",
-        "D": "3200 bps",
+        "A": "Data encryption",
+        "B": "Data compression",
+        "C": "Data searching",
+        "D": "Data sorting",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Bits sent = 10 x 1600 x 8 = 128000 bits in 20 seconds, so the rate is 128000 / 20 = 6400 bits per second.",
+      "explanation": "It gives shorter codes to frequent symbols, which reduces the size of the data.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "C": "Calculation",
-        "D": "Calculation"
+        "A": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S16-Q08",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Protocols",
-      "concept": "AMQP asynchronous queues",
+      "topic": "DBMS & SQL",
+      "subtopic": "MySQL Data Types",
+      "concept": "VARCHAR length range 0 to 65535",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "Which IoT protocol uses queues of data so that connected systems can communicate asynchronously and better handle traffic spikes?",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "In MySQL, what is the permitted range of the length n in the data type VARCHAR(n)?",
       "options": {
-        "A": "MQTT",
-        "B": "CoAP",
-        "C": "DDS",
-        "D": "AMQP",
+        "A": "0 to 65535",
+        "B": "0 to 32767",
+        "C": "1 to 4000",
+        "D": "0 to 255",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "AMQP uses queues of data, enabling asynchronous communication and better handling of traffic spikes. DDS is used for real-time data exchange such as autonomous vehicles.",
+      "explanation": "VARCHAR(n) is a variable-length type with n from 0 to 65535; the 0 to 255 range belongs to CHAR(n).",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
       }
     },
     {
@@ -223,211 +223,49 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "Software Engineering",
-      "subtopic": "Process Models",
-      "concept": "RAD as high-speed adaptation of the linear sequential model",
+      "subtopic": "Verification and Validation",
+      "concept": "Verification checks the product is built right",
       "source": "Generated",
       "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Which software process model is described as a high-speed adaptation of the linear sequential model?",
+      "question": "A QA team reviews whether the software has been built correctly according to its specification. This activity is:",
       "options": {
-        "A": "Spiral model",
-        "B": "Prototyping model",
-        "C": "RAD model",
-        "D": "Build & Fix model",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "RAD (Rapid Application Development) is the high-speed adaptation of the linear sequential model and has 5 phases.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S16-Q10",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Polymorphism in Java",
-      "concept": "Overloading vs overriding binding",
-      "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Which statement correctly distinguishes method overloading from method overriding in Java?",
-      "options": {
-        "A": "Overloading needs the same signature; overriding needs a new one",
-        "B": "Overloading spans parent and child; overriding stays in one class",
-        "C": "Both are resolved only at runtime through dynamic binding",
-        "D": "Overloading is resolved at compile time; overriding at runtime",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Overloading uses the same name with different signatures within a class and static binding at compile time. Overriding uses the same signature between parent and child classes with dynamic binding at runtime.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "S16-Q11",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Computer Virus",
-      "concept": "Retrovirus",
-      "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Which type of virus is capable of deleting anti-virus software?",
-      "options": {
-        "A": "Macro virus",
-        "B": "Retrovirus",
-        "C": "Boot sector virus",
-        "D": "Time bomb",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "A retrovirus is a virus that can delete anti-virus software. A macro virus spreads in application software, and a time bomb is a logic bomb triggered by time.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S16-Q12",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Firmware",
-      "concept": "Firmware stored in ROM holds the BIOS",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Software that is permanently stored in ROM, helps in booting and is used to store the BIOS is called:",
-      "options": {
-        "A": "Middleware",
-        "B": "Shareware",
-        "C": "Freeware",
-        "D": "Firmware",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Firmware is non-volatile software stored in ROM. It helps in booting and stores the BIOS; remote controls, TVs and ACs use it.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S16-Q13",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversal",
-      "concept": "Postorder traversal sequence",
-      "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "A binary tree has root A, with left child B and right child C; B has a left child D. What is its postorder traversal?",
-      "options": {
-        "A": "A B D C",
-        "B": "D B A C",
-        "C": "B D C A",
-        "D": "D B C A",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Postorder visits Left, Right, Root. The left subtree gives D B, then the right subtree C, then the root A: D B C A.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Careless Error"
-      }
-    },
-    {
-      "id": "S16-Q14",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "CPU Scheduling",
-      "concept": "Starvation-free Round Robin",
-      "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "Which CPU scheduling algorithm avoids starvation by giving every process a fixed time quantum?",
-      "options": {
-        "A": "Shortest Job First",
-        "B": "Priority scheduling",
-        "C": "Round Robin",
-        "D": "Shortest Remaining Time First",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Round Robin is preemptive and gives each process a fixed time quantum, so there is no starvation. SJF and Priority scheduling can cause starvation.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S16-Q15",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "ERP",
-      "concept": "ERP integrates and automates core business processes",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Software used by a company to manage key parts of its business by integrating and automating core business processes is called:",
-      "options": {
-        "A": "ERP",
-        "B": "EDI",
-        "C": "ECS",
-        "D": "MICR",
+        "A": "Verification",
+        "B": "Validation",
+        "C": "Feasibility study",
+        "D": "Reverse engineering",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "ERP (Enterprise Resource Planning) software integrates and automates core business processes of a company.",
+      "explanation": "Verification checks whether the product is built right and is done by testers/QA; validation checks whether the right product is built and involves all stakeholders.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
-      "id": "S16-Q16",
+      "id": "S16-Q10",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "Myhill-Nerode Theorem",
-      "concept": "Purpose of the Myhill-Nerode theorem",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "CPU Architecture Types",
+      "concept": "EPIC uses compiler for parallelism",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "The Myhill-Nerode theorem (1958) is used for:",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Which processor architecture allows instructions to execute in parallel by making use of compilers?",
       "options": {
-        "A": "Proving that a language is not context-free",
-        "B": "Testing regularity and minimizing DFA states",
-        "C": "Converting an NFA directly into a Turing machine",
-        "D": "Defining the 8-tuple of a linear bounded automaton",
+        "A": "RISC",
+        "B": "EPIC",
+        "C": "Single-core",
+        "D": "CISC",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "The Myhill-Nerode theorem gives necessary and sufficient conditions for a language to be regular and can minimize states in a DFA. The pumping lemma is used to show a language is not context-free.",
+      "explanation": "EPIC (Explicitly Parallel Instruction Computing) relies on the compiler to expose instruction-level parallelism; IA-64 is an example.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Conceptual",
@@ -435,246 +273,408 @@
       }
     },
     {
-      "id": "S16-Q17",
+      "id": "S16-Q11",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "Everything is an Object",
-      "concept": "Object identity with id()",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "System Calls",
+      "concept": "system call definition",
       "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "Following the syllabus example, what does this Python code print?\nnum1 = 20\nnum2 = 30 - 10\nprint(id(num1) == id(num2))",
+      "sourceRef": "TRE 3.0 level: System Calls",
+      "question": "Which mechanism does a user program use to request a service from the operating system?",
       "options": {
-        "A": "False",
-        "B": "True",
-        "C": "20",
-        "D": "Error",
+        "A": "Macro expansion",
+        "B": "Context switch",
+        "C": "Function overloading",
+        "D": "System call",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "Every value in Python is an object with a unique identity returned by id(). In the syllabus example, num1 = 20 and num2 = 30 - 10 refer to the same object 20, so both ids are equal and True is printed.",
+      "explanation": "A system call is the programming interface between a running program and the kernel.",
       "distractorMistakeType": {
         "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S16-Q12",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Systems",
+      "concept": "nibble",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Number Systems",
+      "question": "A group of four bits is called a:",
+      "options": {
+        "A": "Word",
+        "B": "Byte",
+        "C": "Nibble",
+        "D": "Octet",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Four bits form a nibble and eight bits form a byte or octet.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S16-Q13",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Page Replacement",
+      "concept": "FIFO page faults",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Page Replacement",
+      "question": "With 3 empty frames and FIFO, how many page faults occur for the string 1, 2, 3, 4, 1, 2?",
+      "options": {
+        "A": "5",
+        "B": "3",
+        "C": "4",
+        "D": "6",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Page 4 replaces 1, then 1 replaces 2, and 2 replaces 3. Every reference causes a fault, giving 6.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Careless Error",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "S16-Q14",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Operators",
+      "concept": "Bitwise AND and OR output",
+      "source": "Generated",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "What is the output of this C++ code?\n\nint a = 12, b = 10;\ncout << (a & b) << \" \" << (a | b);",
+      "options": {
+        "A": "6 14",
+        "B": "8 6",
+        "C": "8 14",
+        "D": "14 8",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "12 = 1100 and 10 = 1010. AND gives 1000 = 8 and OR gives 1110 = 14. 6 (0110) would be the XOR result.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S16-Q15",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Online Advertising",
+      "concept": "Click-through definition",
+      "source": "Generated",
+      "sourceRef": "07_PDF_31_TO_35.md",
+      "question": "In online advertising, the count of users who click an ad and reach the advertiser's site is called:",
+      "options": {
+        "A": "Impression share",
+        "B": "Conversion",
+        "C": "Click-through",
+        "D": "Chargeback",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Click-through counts users who click an ad and land on the advertiser's site; conversion counts visitors who actually buy.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S16-Q16",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Process States",
+      "concept": "Starving is not a valid process state",
+      "source": "Generated",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "Which of the following is NOT a valid process state?",
+      "options": {
+        "A": "Starving",
+        "B": "Waiting",
+        "C": "Ready",
+        "D": "New",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "New, ready, running and waiting are valid process states. Starvation is a scheduling problem, not a state a process is placed in.",
+      "distractorMistakeType": {
+        "B": "Question Misread",
         "C": "Question Misread",
-        "D": "Conceptual"
+        "D": "Question Misread"
+      }
+    },
+    {
+      "id": "S16-Q17",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Malware Types",
+      "concept": "Adware generates revenue via advertisements",
+      "source": "Generated",
+      "sourceRef": "05_PDF_21_TO_25.md",
+      "question": "Which malware is created mainly to generate revenue for its developer by displaying advertisements?",
+      "options": {
+        "A": "Keylogger",
+        "B": "Ransomware",
+        "C": "Spyware",
+        "D": "Adware",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Adware is malware created to generate revenue by displaying advertisements; it is usually annoying and may show unsafe links.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S16-Q18",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Networking Commands",
-      "concept": "NBTSTAT troubleshoots NetBIOS issues",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number System Complements",
+      "concept": "8's complement of an octal number",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which networking command is used to troubleshoot NetBIOS over TCP/IP issues?",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "What is the 8's complement of the octal number 5670?",
       "options": {
-        "A": "NetStat",
-        "B": "NBTSTAT",
-        "C": "Getmac",
-        "D": "Tracert",
+        "A": "2107",
+        "B": "2110",
+        "C": "2101",
+        "D": "3110",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "NBTSTAT troubleshoots NetBIOS over TCP/IP issues. NetStat shows network statistics and connections.",
+      "explanation": "8's complement = 8^n - number. For 5670 (n = 4): 7777 - 5670 = 2107 (7's complement), then add 1 to get 2110.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "S16-Q19",
       "type": "single",
-      "difficulty": "Medium",
+      "difficulty": "Hard",
       "topic": "DBMS & SQL",
-      "subtopic": "Database Schema",
-      "concept": "Logical schema",
+      "subtopic": "HAVING Clause",
+      "concept": "Tracing GROUP BY with HAVING on attendance",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "Which type of database schema defines views, integrity constraints and tables, and uses ER modeling?",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "ATTENDANCE has two days of records for roll numbers 1 to 6. Absences ('A'): roll 3 and 5 on day 1, roll 3 and 4 on day 2; all other entries are 'P'. Which roll numbers does this query return? SELECT RollNumber FROM ATTENDANCE WHERE AttendanceStatus = 'P' GROUP BY RollNumber HAVING COUNT(*) = 2;",
       "options": {
-        "A": "Logical schema",
-        "B": "Physical schema",
-        "C": "View schema",
-        "D": "Storage schema",
+        "A": "1, 2 and 6",
+        "B": "3 only",
+        "C": "1, 2, 4, 5 and 6",
+        "D": "4 and 5",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "The logical schema defines views, integrity constraints and tables and how attributes are linked; ER modeling is used here. The physical schema covers storage in files and indices.",
+      "explanation": "Only students present on both days have a count of 2 among 'P' rows: rolls 1, 2 and 6. Rolls 4 and 5 have a count of 1 and roll 3 has none.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Question Misread",
+        "D": "Calculation"
       }
     },
     {
       "id": "S16-Q20",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "LPWAN Technologies",
-      "concept": "5G IoT peak data rate",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Encoders, Decoders and Comparators",
+      "concept": "octal encoder outputs",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "According to the syllabus, 5G IoT offers peak data rates of up to:",
+      "sourceRef": "TRE 3.0 level: Encoders, Decoders and Comparators",
+      "question": "How many output lines does an octal-to-binary encoder have?",
       "options": {
-        "A": "20 Gbps",
-        "B": "100 Mbps",
-        "C": "1 Gbps",
-        "D": "10 Gbps",
+        "A": "3",
+        "B": "4",
+        "C": "8",
+        "D": "2",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "5G IoT offers peak data rates of up to 20 Gbps, with average data rates of 100+ Mbps.",
+      "explanation": "It converts 8 input lines into a 3-bit binary code.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "C": "Confusion Between Concepts",
+        "D": "Calculation"
       }
     },
     {
       "id": "S16-Q21",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Phishing Variants",
-      "concept": "Vishing",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Red-Black Tree",
+      "concept": "Red-Black tree colouring rules",
       "source": "Generated",
       "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "An attacker uses VoIP calls and voicemails to trick victims into revealing confidential information. This is called:",
+      "question": "Which of the following is a rule of a Red-Black tree?",
       "options": {
-        "A": "Smishing",
-        "B": "Phishing",
-        "C": "Vishing",
-        "D": "Spooling",
+        "A": "The root is always red",
+        "B": "Two consecutive red nodes are allowed",
+        "C": "The root is always black",
+        "D": "A red node must have red children",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Vishing (voice phishing) uses voice calls and voicemails, often placed through VoIP. Smishing uses SMS, and phishing uses emails and links.",
+      "explanation": "In a Red-Black tree the root is always black, nodes are red or black, and red nodes cannot have red children (no two consecutive red nodes on any path).",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S16-Q22",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Java Data Types",
-      "concept": "Truncation of floating-point to integer",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Inheritance",
+      "concept": "Hierarchical inheritance",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "In Java, when a floating-point value such as 4.75 is assigned to an integer type, the fractional part is discarded and the result is 4. This is called:",
+      "sourceRef": "TRE 3.0 level: Inheritance",
+      "question": "Several classes derived from a single base class is an example of:",
       "options": {
-        "A": "Rounding",
-        "B": "Widening",
-        "C": "Truncation",
-        "D": "Overflow",
+        "A": "Virtual inheritance",
+        "B": "Multilevel inheritance",
+        "C": "Multiple inheritance",
+        "D": "Hierarchical inheritance",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Truncation occurs when a floating-point value is assigned to an integer type; the fractional part is discarded, so 4.75 becomes 4. Rounding would give 5.",
+      "explanation": "In hierarchical inheritance one base class has many derived classes.",
       "distractorMistakeType": {
-        "A": "Conceptual",
+        "A": "Memory/Fact",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S16-Q23",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Cache Memory",
-      "concept": "Cache performance measured by hit ratio",
+      "topic": "Computer Networks",
+      "subtopic": "World Wide Web",
+      "concept": "Technologies used to create the WWW",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "The performance of cache memory is measured by its:",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "Which three technologies did Tim Berners-Lee use to create the World Wide Web in 1990?",
       "options": {
-        "A": "Hit ratio",
-        "B": "Seek time",
-        "C": "Clock rate",
-        "D": "Refresh rate",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "If the requested word is found in cache it is a hit, otherwise a miss. Cache performance is measured by the hit ratio.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S16-Q24",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Shortest Path Algorithms",
-      "concept": "Bellman-Ford properties",
-      "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "Which algorithm finds shortest paths correctly even with negative weight edges, uses dynamic programming and runs in O(V x E)?",
-      "options": {
-        "A": "Dijkstra's algorithm",
-        "B": "Prim's algorithm",
-        "C": "Kruskal's MST algorithm",
-        "D": "Bellman-Ford algorithm",
+        "A": "TCP/IP, URL and SMTP",
+        "B": "HTML, DNS and FTP",
+        "C": "XML, URI and HTTPS",
+        "D": "HTML, URI/URL and HTTP",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Bellman-Ford handles negative weight edges, uses dynamic programming and runs in O(V x E). Dijkstra is greedy and O(E log V); Prim and Kruskal build minimum spanning trees.",
+      "explanation": "The WWW was built on HTML for pages, URI/URL for addressing and HTTP for transfer.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S16-Q24",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks",
+      "concept": "stack full condition",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Stacks",
+      "question": "A stack is stored in an array of size MAX with indexing from 0. It is full when:",
+      "options": {
+        "A": "TOP = MAX + 1",
+        "B": "TOP = 0",
+        "C": "TOP = MAX - 1",
+        "D": "TOP = -1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The last valid index is MAX - 1, so no more elements can be pushed.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Careless Error"
       }
     },
     {
       "id": "S16-Q25",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Software Engineering",
-      "subtopic": "Requirements Engineering",
-      "concept": "SRS full form",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "MQTT Protocol",
+      "concept": "Three roles in MQTT",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "In software engineering, SRS stands for:",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "Which set correctly lists the roles in MQTT communication?",
       "options": {
-        "A": "Software Requirements Specification",
-        "B": "System Resource Scheduling",
-        "C": "Software Release Strategy",
-        "D": "System Requirements Survey",
+        "A": "Client, Server, Proxy",
+        "B": "Sender, Receiver, Router",
+        "C": "Producer, Consumer, Gateway",
+        "D": "Publisher, Subscriber, Broker",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "SRS stands for Software Requirements Specification, the document describing what the software must do.",
+      "explanation": "MQTT works with a Publisher, a Subscriber and a Broker.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Careless Error"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     }
   ]

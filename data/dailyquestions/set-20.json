@@ -6,106 +6,106 @@
       "id": "D20-Q01",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Data Structure Basics",
-      "concept": "Definition of data structure",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Boolean Algebra",
+      "concept": "input giving zero for sum term",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q277",
-      "question": "A particular way of storing and organizing data in a computer's memory is called a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "For which input values is A + B' + C equal to 0?",
       "options": {
-        "A": "Pseudocode",
-        "B": "Flowchart",
-        "C": "Algorithm",
-        "D": "Data structure",
+        "A": "A = 0, B = 0, C = 0",
+        "B": "A = 1, B = 0, C = 1",
+        "C": "A = 0, B = 1, C = 0",
+        "D": "A = 0, B = 1, C = 1",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "A data structure (array, list, tree, etc.) is a way of organizing data in memory so it can be used efficiently. An algorithm is a step-by-step procedure.",
+      "explanation": "A sum is 0 only when every literal is 0, so A = 0, B' = 0 (B = 1) and C = 0.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D20-Q02",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "Normalization",
-      "concept": "4NF multivalued dependency",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Network Devices",
+      "concept": "Hub and switch statements",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p23",
-      "question": "A table in BCNF still has an issue where one key independently determines two sets of values. Which normal form addresses multivalued dependency?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements.\n1. A hub sends out incoming bits without examining any address.\n2. A layer-2 switch replaces the source MAC address of a frame with its own address.\nWhich is/are correct?",
       "options": {
-        "A": "4NF",
-        "B": "2NF",
-        "C": "1NF",
-        "D": "3NF",
+        "A": "2 only",
+        "B": "Both 1 and 2",
+        "C": "Neither 1 nor 2",
+        "D": "1 only",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "4NF requires that the table has no non-trivial multivalued dependencies.",
+      "explanation": "A hub works only on bits. A switch forwards frames unchanged; it is a router that puts new MAC addresses on a frame.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D20-Q03",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Network Commands",
-      "concept": "tracert",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java strings",
+      "concept": "string equality operators",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q137",
-      "question": "Which command displays the possible route (path) of packets and measures their transit delays?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following Java code?\nString a = new String(\"Bihar\");\nString b = new String(\"Bihar\");\nSystem.out.println((a == b) + \" \" + a.equals(b));",
       "options": {
-        "A": "tracert",
-        "B": "tracerouter",
-        "C": "tracenetwork",
-        "D": "traceaddress",
+        "A": "false false",
+        "B": "true true",
+        "C": "false true",
+        "D": "true false",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "tracert (traceroute on Unix) lists each hop on the path to a destination along with round-trip times.",
+      "explanation": "== compares references, and two separate objects made with new are different. equals() compares the characters, which are the same.",
       "distractorMistakeType": {
-        "B": "Careless Error",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D20-Q04",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Canonical Forms",
-      "concept": "Identifying SOP",
+      "topic": "Operating Systems",
+      "subtopic": "Unix/Linux",
+      "concept": "Background execution",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q39",
-      "question": "The expression Y = AB + BC + AC is in which form?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a Linux shell, putting & at the end of a command makes it:",
       "options": {
-        "A": "SOP (sum of products)",
-        "B": "NAND",
-        "C": "EX-OR",
-        "D": "POS (product of sums)",
+        "A": "run only after a reboot",
+        "B": "run in the background",
+        "C": "repeat until it is stopped",
+        "D": "run as the root user",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Y is a sum (OR) of product (AND) terms AB, BC and AC, so it is in sum-of-products form.",
+      "explanation": "The shell does not wait for the command to finish and shows the prompt at once. Running as root is done with sudo.",
       "distractorMistakeType": {
-        "B": "Conceptual",
+        "A": "Conceptual",
         "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
@@ -113,107 +113,107 @@
     {
       "id": "D20-Q05",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "Keyword definition",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "RISC and CISC",
+      "concept": "Average CPI",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p38",
-      "question": "Which statement about keywords in Python is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a program, 50% of the instructions take 1 cycle, 30% take 2 cycles and 20% take 4 cycles. What is the average CPI?",
       "options": {
-        "A": "They are user-defined names given to variables",
-        "B": "They are predefined, reserved words whose meaning is already known to the compiler/interpreter",
-        "C": "They can be redefined freely by the programmer",
-        "D": "They are names of built-in library modules",
+        "A": "1.5",
+        "B": "2.33",
+        "C": "7.0",
+        "D": "1.9",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "Keywords are predefined reserved words with special meaning; they cannot be used as identifiers.",
+      "explanation": "CPI = 0.5 x 1 + 0.3 x 2 + 0.2 x 4 = 1.9. The value 2.33 is the simple average that ignores the frequencies.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Conceptual"
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Calculation"
       }
     },
     {
       "id": "D20-Q06",
       "type": "single",
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Expression Notation",
-      "concept": "A^B^C postfix",
+      "subtopic": "Heaps",
+      "concept": "Last non-leaf node of heap",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p32",
-      "question": "Using the right-to-left associativity of ^, what is the postfix form of A ^ B ^ C?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Bottom-up heap construction on 15 elements stored at indices 1 to 15 starts sifting down from which index?",
       "options": {
-        "A": "A B C ^ ^",
-        "B": "A ^ B C ^",
-        "C": "^ ^ A B C",
-        "D": "A B ^ C ^",
+        "A": "15",
+        "B": "7",
+        "C": "8",
+        "D": "1",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "A^B^C = A^(B^C), so B C ^ is formed first and then A is raised to it: A B C ^ ^.",
+      "explanation": "The last node that has a child is at index floor(15 / 2) = 7. Nodes 8 to 15 are leaves and are already heaps.",
       "distractorMistakeType": {
-        "B": "Careless Error",
-        "C": "Confusion Between Concepts",
+        "A": "Conceptual",
+        "C": "Careless Error",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D20-Q07",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Data Types",
-      "concept": "Double for precision",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Functional Dependencies",
+      "concept": "number of candidate keys",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p26",
-      "question": "Which C++ data type is best for storing a value like 3.333333333 with higher precision?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "R(A, B, C, D, E) has the functional dependencies AB → C, C → D, D → E and E → A. How many candidate keys does R have?",
       "options": {
-        "A": "bool",
-        "B": "double",
-        "C": "int",
-        "D": "char",
+        "A": "1",
+        "B": "4",
+        "C": "2",
+        "D": "5",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "double stores floating point numbers with greater precision than float.",
+      "explanation": "B never appears on a right side, so it is in every key. AB, BC, BD and BE each determine all attributes, while B alone does not.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D20-Q08",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "File Formats and Extensions",
-      "concept": "MOV QuickTime",
+      "difficulty": "Hard",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Public Key Cryptography",
+      "concept": "Diffie-Hellman shared key",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "The .MOV video extension is associated with:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In Diffie-Hellman with p = 23 and g = 5, Alice chooses the secret 6 and Bob chooses the secret 15. The shared secret key is",
       "options": {
-        "A": "Flash Video",
-        "B": "Windows Media Video",
-        "C": "QuickTime Movie (Apple)",
-        "D": "Moving Picture Experts Group",
+        "A": "21",
+        "B": "19",
+        "C": "2",
+        "D": "8",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "MOV is the QuickTime Movie format developed by Apple.",
+      "explanation": "Alice sends 5^6 mod 23 = 8 and Bob sends 5^15 mod 23 = 19. The shared key is 19^6 mod 23 = 8^15 mod 23 = 2.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
+        "A": "Careless Error",
         "B": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
@@ -221,51 +221,321 @@
     {
       "id": "D20-Q09",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Hexadecimal Codes",
-      "concept": "1110 hex digit",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p4",
-      "question": "The 4-bit binary pattern 1110 corresponds to which hexadecimal digit?",
-      "options": {
-        "A": "D",
-        "B": "C",
-        "C": "E",
-        "D": "F",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "1110 = 8 + 4 + 2 = 14, which is E in hexadecimal.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Calculation",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "D20-Q10",
-      "type": "single",
       "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Network Topology",
-      "concept": "Mesh ports per device",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "AVL Trees",
+      "concept": "Rotations in AVL insertion and deletion",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "In a fully connected mesh of 8 devices, how many I/O ports does each device need?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about an AVL tree with n nodes.\n1. After an insertion, one single or one double rotation is enough to restore balance.\n2. After a deletion, rotations may be needed at more than one node on the path to the root.\nWhich is/are correct?",
       "options": {
-        "A": "7",
-        "B": "8",
-        "C": "28",
-        "D": "56",
+        "A": "Both 1 and 2",
+        "B": "1 only",
+        "C": "2 only",
+        "D": "Neither 1 nor 2",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Each device connects directly to every other device, so it needs n-1 = 7 ports.",
+      "explanation": "A rotation after insertion restores the old height of the subtree, so nothing above is affected. After a deletion the subtree may become shorter, so imbalance can move up, needing up to O(log n) rotations.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D20-Q10",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Network Performance",
+      "concept": "Bottleneck throughput",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A file passes from a server to a client over three links of 10 Mbps, 2 Mbps and 5 Mbps. If there is no other traffic, the maximum end-to-end throughput is",
+      "options": {
+        "A": "10 Mbps",
+        "B": "17 Mbps",
+        "C": "5 Mbps",
+        "D": "2 Mbps",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The slowest link (the bottleneck) limits the whole path, so the throughput cannot exceed 2 Mbps.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Calculation",
+        "C": "Careless Error"
+      }
+    },
+    {
+      "id": "D20-Q11",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "CSS",
+      "concept": "class and id selectors",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In CSS, which selectors apply a style to the elements with class=\"note\" and to the element with id=\"top\" respectively?",
+      "options": {
+        "A": ".note and #top",
+        "B": "#note and .top",
+        "C": "note and top",
+        "D": "*note and &top",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A dot selects a class and a hash selects an id. A plain name selects an HTML tag.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "D20-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Deadlock",
+      "concept": "Releasing held resources on refusal",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If a request cannot be granted at once, a process must release everything it already holds and ask again later. Which deadlock condition does this mainly attack?",
+      "options": {
+        "A": "Circular wait",
+        "B": "Bounded waiting",
+        "C": "Mutual exclusion",
+        "D": "No preemption",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The held resources are in effect taken away from the process, so the 'no preemption' condition no longer holds. Bounded waiting is not a deadlock condition.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D20-Q13",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Transactions & Schedules",
+      "concept": "lost update numeric",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An account has a balance of 1000. T1 and T2 both read 1000. T1 withdraws 100 and writes the balance; then T2 deposits 200, using its old value, and writes. The final balance and the problem are:",
+      "options": {
+        "A": "1100, lost update",
+        "B": "1100, phantom read",
+        "C": "1200, lost update",
+        "D": "1200, dirty read",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "T2 writes 1000 + 200 = 1200 over T1's 900, so T1's update is lost. The correct balance after both should be 1100.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D20-Q14",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "OS Types and Functions",
+      "concept": "Spooling versus buffering",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which statement correctly separates spooling from buffering?",
+      "options": {
+        "A": "Spooling uses only a small area of main memory and never uses the disk",
+        "B": "Spooling can overlap the I/O of one job with the processing of other jobs",
+        "C": "Buffering uses the disk as a very large store for the output of many jobs",
+        "D": "Buffering is possible only for output devices such as printers and plotters",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Spooling keeps data on disk, so several jobs can continue while one is being printed. Buffering normally overlaps the I/O and computation of the same job using main memory.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D20-Q15",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Distributed & NoSQL",
+      "concept": "sharding",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Splitting the rows of a very large collection across several servers, for example users A-M on one server and N-Z on another, is called:",
+      "options": {
+        "A": "Sharding",
+        "B": "Mirroring",
+        "C": "Replication",
+        "D": "Normalization",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Sharding is horizontal partitioning of data over machines to share the load. Replication and mirroring keep copies of the same data.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D20-Q16",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Algorithm Design Paradigms",
+      "concept": "Valid prefix code",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which set of codes satisfies the prefix property required in Huffman coding?",
+      "options": {
+        "A": "1, 10, 100, 000",
+        "B": "0, 10, 01, 11",
+        "C": "0, 01, 011, 111",
+        "D": "0, 10, 110, 111",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "No code word may be the beginning of another. In each of the other sets, a one-bit code such as 0 or 1 begins a longer code word.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D20-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Families",
+      "concept": "cmos static power",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The main advantage of CMOS over standard TTL is its",
+      "options": {
+        "A": "need for a fixed 5 V supply only",
+        "B": "much higher static current",
+        "C": "very low static power dissipation",
+        "D": "use of bipolar transistors only",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "In a steady state one of the complementary MOSFETs is off, so almost no current flows from the supply.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D20-Q18",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Project Management",
+      "concept": "PERT expected time",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "For an activity the optimistic, most likely and pessimistic times are 4, 6 and 14 days. The PERT expected time is:",
+      "options": {
+        "A": "6 days",
+        "B": "7 days",
+        "C": "8 days",
+        "D": "9 days",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Expected time = (4 + 4 x 6 + 14) / 6 = 42 / 6 = 7 days. The simple average of the three values gives 8.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D20-Q19",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "no carry in twos complement subtraction",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Two unsigned binary numbers are subtracted by adding the 2's complement of the subtrahend. If there is NO final carry, the result is",
+      "options": {
+        "A": "negative and in 2's complement form",
+        "B": "positive and in true form",
+        "C": "negative and in true magnitude form",
+        "D": "zero in every case",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "No end carry means the subtrahend was larger. The answer is negative, and its magnitude is found by taking the 2's complement again.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D20-Q20",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "IoT Architecture, Protocols and Devices",
+      "concept": "ADC resolution",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 10-bit ADC in an IoT board has a 5 V reference. Taking step size = reference voltage / number of levels, what is the approximate step size?",
+      "options": {
+        "A": "4.88 mV",
+        "B": "19.5 mV",
+        "C": "500 mV",
+        "D": "1.22 mV",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "10 bits give 1024 levels, so the step is 5 / 1024 V = 4.88 mV. The values 19.5 mV and 1.22 mV are for 8-bit and 12-bit converters.",
       "distractorMistakeType": {
         "B": "Calculation",
         "C": "Calculation",
@@ -273,242 +543,26 @@
       }
     },
     {
-      "id": "D20-Q11",
+      "id": "D20-Q21",
       "type": "single",
       "difficulty": "Medium",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Computer History",
-      "concept": "ENIAC inventors",
+      "subtopic": "Memory and Storage",
+      "concept": "Types of locality",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p1",
-      "question": "ENIAC, the first general-purpose electronic digital computer (1946), was developed by:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A loop adds the elements of an array one after another. The repeated use of the loop instructions and the access to neighbouring array elements show, respectively,",
       "options": {
-        "A": "Bill Gates and Paul Allen",
-        "B": "John Von Neumann and Alan Turing",
-        "C": "Charles Babbage and Ada Lovelace",
-        "D": "J.P. Eckert and J.W. Mauchly",
+        "A": "temporal locality in each case",
+        "B": "spatial and temporal locality",
+        "C": "spatial locality in each case",
+        "D": "temporal and spatial locality",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "ENIAC was designed by J. Presper Eckert and John W. Mauchly and completed in 1946.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D20-Q12",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Commands",
-      "concept": "ALTER modifies attributes",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p21",
-      "question": "Which DDL command is used to add, delete, modify or rename the attributes (columns) of a relation?",
-      "options": {
-        "A": "UPDATE",
-        "B": "CHANGE",
-        "C": "MODIFY",
-        "D": "ALTER",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "ALTER (DDL) changes the structure of a table; UPDATE (DML) changes existing records.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D20-Q13",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Machine Learning",
-      "concept": "Supervised classification",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q18",
-      "question": "You are given reviews of a few Netflix series labelled positive, negative or neutral. Classifying the reviews of a new Netflix series using this data is an example of:",
-      "options": {
-        "A": "Reinforcement learning",
-        "B": "Unsupervised learning",
-        "C": "Semi-supervised learning",
-        "D": "Supervised learning",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "The model learns from labelled examples (reviews with known sentiment) and predicts labels for new data, which is supervised learning (classification).",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D20-Q14",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Stack",
-      "concept": "Stack removal order",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q212",
-      "question": "If the elements A, B, C and D are pushed onto a stack in that order and then popped one at a time, in what order are they removed?",
-      "options": {
-        "A": "ABCD",
-        "B": "DCBA",
-        "C": "ABDC",
-        "D": "DCAB",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "A stack is LIFO, so elements come out in reverse order of insertion: D, C, B, A.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Careless Error",
-        "D": "Careless Error"
-      }
-    },
-    {
-      "id": "D20-Q15",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "HTML",
-      "concept": "h4 size",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p42",
-      "question": "Which HTML heading has a default size equal to the normal 16px body text?",
-      "options": {
-        "A": "<h5>",
-        "B": "<h6>",
-        "C": "<h4>",
-        "D": "<h3>",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "<h4> is 1em, i.e. 16px, the same as normal text.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D20-Q16",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Theory of Computation",
-      "subtopic": "Automata Types",
-      "concept": "FA recognises regular languages",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p45",
-      "question": "A finite automaton can recognise only which class of languages?",
-      "options": {
-        "A": "Context-sensitive languages",
-        "B": "Context-free languages",
-        "C": "Regular languages",
-        "D": "Recursively enumerable languages",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Finite automata have no auxiliary memory, so they recognise exactly the regular languages (simple patterns like phone numbers).",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D20-Q17",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "CPU Registers",
-      "concept": "Accumulator stores ALU results",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q310",
-      "question": "Which of the following is used by the ALU to store intermediate results?",
-      "options": {
-        "A": "Hard disk",
-        "B": "Accumulator",
-        "C": "Program counter",
-        "D": "Heap memory",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "The accumulator is a special CPU register that holds operands and intermediate results of ALU operations.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D20-Q18",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Comments",
-      "concept": "Multi-line comment",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p26",
-      "question": "Which symbols are used for a multi-line comment in C++?",
-      "options": {
-        "A": "#",
-        "B": "/* ... */",
-        "C": "<!-- ... -->",
-        "D": "//",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "/* */ encloses multi-line comments; // starts a single-line comment.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D20-Q19",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AI Basics",
-      "concept": "AI system components",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p30",
-      "question": "AI systems are made up of which combination?",
-      "options": {
-        "A": "Only software algorithms",
-        "B": "Databases and spreadsheets only",
-        "C": "Only sensors and actuators",
-        "D": "Machines, hardware and software",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "AI systems combine machines (physical devices), hardware such as processors and sensors, and software algorithms that let them learn and act.",
+      "explanation": "Reusing the same instructions soon is temporal locality. Accessing nearby addresses is spatial locality.",
       "distractorMistakeType": {
         "A": "Conceptual",
         "B": "Confusion Between Concepts",
@@ -516,165 +570,111 @@
       }
     },
     {
-      "id": "D20-Q20",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Network Topology",
-      "concept": "Star uses hub",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "In which topology are all computers connected to a central hub?",
-      "options": {
-        "A": "Mesh",
-        "B": "Ring",
-        "C": "Star",
-        "D": "Bus",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "In star topology every node connects to a central hub or switch.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D20-Q21",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gates",
-      "concept": "XOR expression",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p6",
-      "question": "Which Boolean expression represents A XOR B?",
-      "options": {
-        "A": "A'B + AB'",
-        "B": "A.B",
-        "C": "(A + B)'",
-        "D": "AB + A'B'",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "A XOR B = A'B + AB', which is 1 only when exactly one input is 1; AB + A'B' is XNOR.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
       "id": "D20-Q22",
       "type": "single",
       "difficulty": "Easy",
       "topic": "Python Programming",
-      "subtopic": "Python Basics",
-      "concept": "File extension",
+      "subtopic": "Sets",
+      "concept": "empty set creation",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p38",
-      "question": "Python source code is saved in a file with which extension?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which statement creates an empty set in Python?",
       "options": {
-        "A": ".pn",
-        "B": ".py",
-        "C": ".pyt",
-        "D": ".pt",
+        "A": "s = ()",
+        "B": "s = {}",
+        "C": "s = []",
+        "D": "s = set()",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "Python programs are written in files with the .py extension.",
+      "explanation": "{} creates an empty dictionary, [] an empty list and () an empty tuple. Only set() gives an empty set.",
       "distractorMistakeType": {
-        "A": "Careless Error",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D20-Q23",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Encryption",
-      "concept": "RSA asymmetric",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "IPv4 Datagram",
+      "concept": "Recomputing IP checksum",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p44",
-      "question": "RSA is an example of which type of encryption?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): Every router has to recalculate the header checksum of an IPv4 packet it forwards.\nReason (R): The IPv4 header checksum covers the header as well as the data of the packet.",
       "options": {
-        "A": "Hashing",
-        "B": "Steganography",
-        "C": "Asymmetric encryption",
-        "D": "Symmetric encryption",
+        "A": "A and R are true, but R does not explain A",
+        "B": "A is false, but R is true",
+        "C": "A is true, but R is false",
+        "D": "A and R are true, and R explains A",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "RSA is a public-key algorithm that uses a public and a private key.",
+      "explanation": "A is true because the TTL value changes at each router. R is false because the checksum covers only the header, not the data.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
+        "A": "Conceptual",
         "B": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     },
     {
       "id": "D20-Q24",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "File Systems",
-      "concept": "FAT32 max volume",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Linked Lists",
+      "concept": "Pointer order on insertion",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p48",
-      "question": "The theoretical maximum volume size supported by FAT32 is about:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A new node N is to be inserted after node P in a singly linked list. Which is the correct order of statements?",
       "options": {
-        "A": "16 TB",
-        "B": "16 EB",
-        "C": "2 GB",
-        "D": "4 GB",
+        "A": "P->next = N->next; N->next = P;",
+        "B": "N->next = P->next; P->next = N;",
+        "C": "P->next = N; N->next = P->next;",
+        "D": "N->next = P; P->next = N->next;",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "FAT32 uses 28-bit cluster addresses and a 32-bit sector count, giving a theoretical volume limit of about 16 TB with 4 KB sectors (2 TB with 512-byte sectors), although the maximum single-file size is 4 GB.",
+      "explanation": "N must first copy the link of P. If P->next is changed first, the address of the rest of the list is lost and N ends up pointing to itself.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Careless Error",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D20-Q25",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Languages",
-      "concept": "DCL commands",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Class members",
+      "concept": "functions defined inside class",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p21",
-      "question": "Which SQL commands belong to DCL (Data Control Language)?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A member function whose body is written inside the class definition in C++ is automatically treated as:",
       "options": {
-        "A": "CREATE and DROP",
-        "B": "INSERT and UPDATE",
-        "C": "COMMIT and ROLLBACK",
-        "D": "GRANT and REVOKE",
+        "A": "inline",
+        "B": "static",
+        "C": "friend",
+        "D": "virtual",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "DCL controls access rights with GRANT and REVOKE.",
+      "explanation": "Functions defined inside the class are implicitly inline. They become virtual, static or friend only if those keywords are written.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     }
   ]

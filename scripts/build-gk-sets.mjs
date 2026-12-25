@@ -3,10 +3,10 @@
 // Usage: node scripts/build-gk-sets.mjs <draft.json> [more drafts ...]
 //
 // A draft question has no option letters yet:
-//   { set, topic, subtopic, difficulty, concept, page?, question, answer, distractors: [{ text, mistake }] x3, explanation }
-// `page` is the Lucent book page (sourceRef LUCENT_GK_2024#p<page>); Bihar GK and Maths drafts have no page and get
-// EXPERT#Bihar / EXPERT#Maths. For every set found in the drafts this script orders the 25 questions so that no topic
-// comes twice in a row, places the correct answer on a spread of letters (7/6/6/6 across A-D), and writes the set file.
+//   { set, topic, subtopic, difficulty, concept, question, options: [correct, wrong, wrong, wrong], mistakes: [x3], explanation, ref }
+// `ref` becomes sourceRef: LUCENT_GK_2024#p<page>, EXPERT#<area>, or WEB#<yyyy-mm of the event> <url> for current affairs.
+// For every set found in the drafts this script orders the 25 questions so that no topic comes twice in a row, places the
+// correct answer on a spread of letters (7/6/6/6 across A-D), and writes the set file.
 // Ordering and letters are seeded by the set number, so rebuilding gives the same file.
 // Run `npm run validate:gk` afterwards.
 import fs from "node:fs";
@@ -16,7 +16,6 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "data", "gk_questions");
 const LETTERS = ["A", "B", "C", "D"];
-const EXPERT = { "बिहार सामान्य ज्ञान": "EXPERT#Bihar", "प्रारंभिक गणित": "EXPERT#Maths" };
 const pad = (n) => String(n).padStart(2, "0");
 
 /** Small deterministic PRNG (mulberry32). */
@@ -64,13 +63,13 @@ function build(setId, drafts) {
   const extra = LETTERS[(setId - 1) % 4]; // which letter is correct 7 times instead of 6
   const letters = shuffle([...LETTERS.flatMap((l) => Array(l === extra ? 7 : 6).fill(l))], rand);
   const questions = ordered.map((d, i) => {
-    if (d.distractors?.length !== 3) throw new Error(`set ${setId}: "${d.question}" needs exactly 3 distractors`);
+    if (d.options?.length !== 4 || d.mistakes?.length !== 3) throw new Error(`set ${setId}: "${d.question}" needs 4 options and 3 mistakes`);
     const correct = letters[i];
-    const wrong = shuffle(d.distractors, rand);
+    const wrong = shuffle(d.mistakes.map((mistake, j) => ({ text: d.options[j + 1], mistake })), rand);
     const options = {};
     const mistakes = {};
     for (const l of LETTERS) {
-      if (l === correct) options[l] = d.answer;
+      if (l === correct) options[l] = d.options[0];
       else {
         const w = wrong.shift();
         options[l] = w.text;
@@ -78,7 +77,6 @@ function build(setId, drafts) {
       }
     }
     options.E = "Not Attempted";
-    const sourceRef = EXPERT[d.topic] ?? `LUCENT_GK_2024#p${d.page}`;
     return {
       id: `G${pad(setId)}-Q${pad(i + 1)}`,
       type: "single",
@@ -87,7 +85,7 @@ function build(setId, drafts) {
       subtopic: d.subtopic,
       concept: d.concept,
       source: "Generated",
-      sourceRef,
+      sourceRef: d.ref,
       question: d.question,
       options,
       correct: [correct],

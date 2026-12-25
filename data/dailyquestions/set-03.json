@@ -6,77 +6,23 @@
       "id": "D03-Q01",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Connectors",
-      "concept": "RJ full form",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "AI Search and Heuristics",
+      "concept": "Greedy best first evaluation",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p15",
-      "question": "In RJ-45, the letters 'RJ' stand for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Greedy best-first search chooses the next node to expand on the basis of",
       "options": {
-        "A": "Registered Joint",
-        "B": "Registered Jack",
-        "C": "Router Jack",
-        "D": "Remote Junction",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "RJ means Registered Jack; RJ-45 is used for Ethernet and RJ-11 for telephones.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D03-Q02",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Sorting Algorithms",
-      "concept": "Sorted output",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p35",
-      "question": "Sorting the array [10, 3, 5, 2, 11] in ascending order gives:",
-      "options": {
-        "A": "[11, 10, 5, 3, 2]",
-        "B": "[3, 2, 5, 10, 11]",
-        "C": "[2, 3, 5, 10, 11]",
-        "D": "[2, 3, 10, 5, 11]",
+        "A": "the actual cost from the start to the node",
+        "B": "the depth of the node in the tree",
+        "C": "the estimated cost from the node to the goal",
+        "D": "the order in which nodes were generated",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Ascending order arranges elements from smallest to largest: 2, 3, 5, 10, 11.",
-      "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Careless Error",
-        "D": "Careless Error"
-      }
-    },
-    {
-      "id": "D03-Q03",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Normalization",
-      "concept": "3NF transitive dependency",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p23",
-      "question": "Which normal form removes transitive dependency?",
-      "options": {
-        "A": "1NF",
-        "B": "4NF",
-        "C": "3NF",
-        "D": "2NF",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "3NF requires that no non-key attribute be transitively dependent on the primary key.",
+      "explanation": "Greedy best-first uses only h(n), the estimated cost to the goal. Using the actual path cost g(n) is uniform cost search.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -84,188 +30,242 @@
       }
     },
     {
-      "id": "D03-Q04",
+      "id": "D03-Q02",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Class members",
+      "concept": "static object counter",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C++ code?\nclass T { public: static int n; T() { n++; } ~T() { n--; } };\nint T::n = 0;\nint main() { T a; { T x, y; } T d; cout << T::n; }",
+      "options": {
+        "A": "3",
+        "B": "1",
+        "C": "4",
+        "D": "2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "a makes the count 1, then x and y raise it to 3, but both are destroyed at the inner closing brace, bringing it back to 1. Creating d makes it 2.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Careless Error",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D03-Q03",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Octal to Binary",
-      "concept": "Bits per octal digit",
+      "topic": "Theory of Computation",
+      "subtopic": "Grammars",
+      "concept": "balanced parentheses grammar",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p3",
-      "question": "Each octal digit is represented by how many binary bits?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The grammar S → SS | (S) | ε generates",
       "options": {
-        "A": "4",
-        "B": "3",
-        "C": "2",
-        "D": "8",
+        "A": "strings with more ( than )",
+        "B": "only strings of the form (((...)))",
+        "C": "all balanced strings of parentheses",
+        "D": "all strings of ( and )",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "(S) gives nesting and SS gives strings placed side by side, such as ()(), so all balanced strings are produced.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D03-Q04",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Wireless and Mobile Networks",
+      "concept": "Scatternet",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Two or more Bluetooth piconets connected through a common device form a",
+      "options": {
+        "A": "supernet",
+        "B": "scatternet",
+        "C": "extranet",
+        "D": "subnet",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Since 8 = 2^3, each octal digit corresponds to exactly 3 binary bits.",
+      "explanation": "A device that belongs to two piconets links them, and the combined network is called a scatternet.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Calculation",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D03-Q05",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Connectors",
-      "concept": "LC connector",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Complexity & Recurrences",
+      "concept": "Scaling of a quadratic algorithm",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p16",
-      "question": "In fibre optic cabling, the LC connector stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An algorithm whose running time is proportional to n^2 takes 5 seconds for n = 1000. About how long will it take for n = 3000?",
       "options": {
-        "A": "Light Cable connector",
-        "B": "Linear Coupler",
-        "C": "Local Connector",
-        "D": "Lucent Connector",
+        "A": "15 seconds",
+        "B": "30 seconds",
+        "C": "45 seconds",
+        "D": "125 seconds",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "LC stands for Lucent Connector (developed by Lucent Technologies), a small form-factor fibre connector.",
+      "explanation": "The input becomes 3 times as large, so the time becomes 3^2 = 9 times, that is 45 seconds. The answer 15 assumes linear growth.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D03-Q06",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Machine Learning",
-      "concept": "Supervised predicts",
+      "topic": "DBMS & SQL",
+      "subtopic": "Relational Model",
+      "concept": "extension of a relation",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p31",
-      "question": "Predicting the next value (e.g. a house price) from labelled training data is an example of:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The set of tuples present in a relation at a particular moment is called its:",
       "options": {
-        "A": "Supervised learning",
-        "B": "Fuzzy logic",
-        "C": "Unsupervised learning",
-        "D": "Reinforcement learning",
+        "A": "Extension",
+        "B": "Degree",
+        "C": "Domain",
+        "D": "Intension",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Supervised learning uses labelled data to predict the next value/output.",
+      "explanation": "The extension (instance) changes as rows change. The intension is the fixed schema of the relation.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "B": "Memory/Fact",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D03-Q07",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Queue",
-      "concept": "Queue underflow",
+      "difficulty": "Easy",
+      "topic": "Python Programming",
+      "subtopic": "Lists",
+      "concept": "remove deletes first occurrence",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q225",
-      "question": "In an array implementation of a queue where front is initialised to -1, which condition indicates underflow (empty queue)?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following Python code?\nL = [5, 3, 5]\nL.remove(5)\nprint(L)",
       "options": {
-        "A": "front = 0",
-        "B": "front = -2",
-        "C": "front = -1",
-        "D": "front = 2",
+        "A": "[5, 3]",
+        "B": "[3]",
+        "C": "[3, 5]",
+        "D": "[3, 5, 5]",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "With front initialised to -1, front == -1 means no element is present, so a deletion would cause underflow.",
+      "explanation": "remove(5) searches by value and deletes only the first matching element. The later 5 remains in the list.",
       "distractorMistakeType": {
         "A": "Careless Error",
         "B": "Conceptual",
-        "D": "Conceptual"
+        "D": "Careless Error"
       }
     },
     {
       "id": "D03-Q08",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Computing",
-      "concept": "Control order",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "B-Trees & B+ Trees",
+      "concept": "Range queries on B+ tree",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p41",
-      "question": "Which option correctly orders the cloud service models from LEAST to MOST user control?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Why is a B+ tree well suited to range queries such as finding all roll numbers from 100 to 200?",
       "options": {
-        "A": "SaaS < PaaS < IaaS",
-        "B": "SaaS < IaaS < PaaS",
-        "C": "PaaS < SaaS < IaaS",
-        "D": "IaaS < PaaS < SaaS",
+        "A": "Its leaf nodes are linked in key order",
+        "B": "Its keys are stored in random order",
+        "C": "Its root holds every key of the file",
+        "D": "Its nodes have at most two children",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "SaaS gives the least control and IaaS the most, with PaaS in between.",
+      "explanation": "After the first key is located, the remaining keys are read by following the links between leaves, without going back to upper levels.",
       "distractorMistakeType": {
         "B": "Conceptual",
-        "C": "Memory/Fact",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D03-Q09",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Digital Payment Terms",
-      "concept": "NEFT",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Boolean Algebra",
+      "concept": "xnor from pos product",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "What is the full form of NEFT?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Multiplying out the POS form (A + B')(A' + B) shows that it is the function of which gate?",
       "options": {
-        "A": "National Electronic Funds Transfer",
-        "B": "National Encrypted Funds Transfer",
-        "C": "National Electronic Fast Transfer",
-        "D": "Net Electronic Funds Transaction",
+        "A": "NOR",
+        "B": "XNOR",
+        "C": "NAND",
+        "D": "XOR",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "NEFT stands for National Electronic Funds Transfer, an RBI-run system for transferring money between bank accounts.",
+      "explanation": "Multiplying gives AA' + AB + A'B' + BB' = AB + A'B', which is 1 when the inputs are equal.",
       "distractorMistakeType": {
-        "B": "Conceptual",
+        "A": "Conceptual",
         "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D03-Q10",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Binary Arithmetic",
-      "concept": "Binary subtraction example",
+      "topic": "Operating Systems",
+      "subtopic": "File Systems",
+      "concept": "Bitmap size for free space",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p4",
-      "question": "What is (11001)2 - (01110)2?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 1 GB disk has 4 KB blocks. The free-space bitmap, with one bit for each block, needs:",
       "options": {
-        "A": "01011",
-        "B": "01101",
-        "C": "00111",
-        "D": "01010",
+        "A": "32 KB",
+        "B": "1 MB",
+        "C": "8 KB",
+        "D": "256 KB",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "11001 = 25 and 01110 = 14; 25 - 14 = 11 = (01011)2.",
+      "explanation": "There are 2^30 / 2^12 = 2^18 blocks, so 2^18 bits = 2^15 bytes = 32 KB. The value 256 KB forgets to convert bits into bytes.",
       "distractorMistakeType": {
         "B": "Calculation",
         "C": "Calculation",
@@ -276,23 +276,23 @@
       "id": "D03-Q11",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "Virtual Memory",
-      "concept": "Demand paging",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "ALU and Control Unit",
+      "concept": "Control memory content",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q255",
-      "question": "The mechanism that brings a page into memory only when it is needed is called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a microprogrammed control unit, the control memory stores",
       "options": {
-        "A": "Page replacement",
-        "B": "Demand paging",
-        "C": "Fragmentation",
-        "D": "Segmentation",
+        "A": "interrupt vectors",
+        "B": "microinstructions",
+        "C": "user programs",
+        "D": "operands of the ALU",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "In demand paging a page is loaded only when a page fault shows it is actually referenced, instead of loading the whole process up front.",
+      "explanation": "The microprogram, a sequence of microinstructions that specify the control signals, is held in the control memory.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -302,298 +302,298 @@
     {
       "id": "D03-Q12",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Joins",
-      "concept": "Types of outer joins",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "CPU Scheduling",
+      "concept": "Response ratio formula",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q95",
-      "question": "How many types of outer joins are there in SQL?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In Highest Response Ratio Next scheduling, a process has waited 20 ms and needs a CPU burst of 5 ms. Its response ratio is:",
       "options": {
         "A": "4",
-        "B": "5",
-        "C": "2",
-        "D": "3",
+        "B": "25",
+        "C": "0.25",
+        "D": "5",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "The three outer joins are LEFT OUTER, RIGHT OUTER and FULL OUTER JOIN.",
+      "explanation": "Response ratio = (waiting time + burst) / burst = (20 + 5) / 5 = 5. Dividing only waiting time by burst gives 4, which is wrong.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Calculation",
+        "C": "Careless Error"
       }
     },
     {
       "id": "D03-Q13",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Computer Generations",
-      "concept": "Fifth generation AI languages",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p1",
-      "question": "Languages such as LISP and Prolog, used for AI, robotics and machine intelligence, are linked to which generation?",
-      "options": {
-        "A": "Fifth",
-        "B": "Third",
-        "C": "Second",
-        "D": "Fourth",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Fifth-generation computing focuses on artificial intelligence; LISP and Prolog are the classic AI languages associated with it.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D03-Q14",
-      "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Network Commands",
-      "concept": "getmac command",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C operators",
+      "concept": "comma operator value",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q183",
-      "question": "Which Windows command displays the MAC address of a computer?",
-      "options": {
-        "A": "getmac",
-        "B": "getmacid",
-        "C": "getmacaddress",
-        "D": "macget",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The getmac command lists the MAC (physical) addresses of the network adapters on a Windows system.",
-      "distractorMistakeType": {
-        "B": "Careless Error",
-        "C": "Careless Error",
-        "D": "Careless Error"
-      }
-    },
-    {
-      "id": "D03-Q15",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Number Systems",
-      "concept": "Invalid octal",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p3",
-      "question": "Which of the following is NOT a valid octal number?",
-      "options": {
-        "A": "(1027)8",
-        "B": "(745)8",
-        "C": "(377)8",
-        "D": "(658)8",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Octal digits go from 0 to 7; (658)8 contains the digit 8, which is invalid in base 8.",
-      "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Question Misread",
-        "C": "Question Misread"
-      }
-    },
-    {
-      "id": "D03-Q16",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "Data Hierarchy",
-      "concept": "Byte equals 8 bits",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p19",
-      "question": "In the data hierarchy, a byte (character) is made up of how many bits?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the value of x after the C statement x = (3, 5, 8); where x is an int?",
       "options": {
         "A": "8",
-        "B": "4",
-        "C": "2",
+        "B": "5",
+        "C": "3",
         "D": "16",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "A byte, which stores one character, is a group of 8 bits.",
+      "explanation": "The comma operator evaluates its operands from left to right and gives the value of the last one, 8.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
+        "B": "Conceptual",
+        "C": "Conceptual",
         "D": "Calculation"
       }
     },
     {
-      "id": "D03-Q17",
+      "id": "D03-Q14",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Storage",
-      "concept": "RAID full form",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Multiplexers and Demultiplexers",
+      "concept": "mux implementing majority",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p19",
-      "question": "What does RAID stand for?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "F(A, B, C) is made with a 4-to-1 multiplexer. A and B drive S1 and S0, and I0 to I3 are connected to 0, C, C, 1. The function F is",
       "options": {
-        "A": "Random Access Integrated Disks",
-        "B": "Redundant Array of Independent Disks",
-        "C": "Rapid Array of Internal Drives",
-        "D": "Redundant Allocation of Indexed Data",
+        "A": "AB + BC + CA",
+        "B": "A + B + C",
+        "C": "A ⊕ B ⊕ C",
+        "D": "ABC",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "F = A'BC + AB'C + AB, which is 1 when at least two inputs are 1. This is the carry output of a full adder.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D03-Q15",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "AVL Trees",
+      "concept": "Minimum nodes in AVL tree",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the minimum number of nodes in an AVL tree of height 4, where a single node has height 0?",
+      "options": {
+        "A": "7",
+        "B": "12",
+        "C": "16",
+        "D": "31",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "RAID stands for Redundant Array of Independent (originally Inexpensive) Disks.",
+      "explanation": "N(h) = 1 + N(h-1) + N(h-2) with N(0) = 1 and N(1) = 2 gives 4, 7 and 12 for heights 2, 3 and 4. The value 31 is the maximum.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "C": "Calculation",
+        "D": "Confusion Between Concepts"
       }
     },
     {
-      "id": "D03-Q18",
+      "id": "D03-Q16",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "IP Addressing",
-      "concept": "IPv4 size",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Relational Algebra",
+      "concept": "division operation",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p12",
-      "question": "An IPv4 address is how many bits long?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "ENROL(Student, Course) = {(Ria, C1), (Ria, C2), (Aman, C1), (Neha, C2), (Neha, C1), (Neha, C3)} and REQ(Course) = {C1, C2}. What is ENROL ÷ REQ?",
       "options": {
-        "A": "128 bits",
-        "B": "64 bits",
-        "C": "48 bits",
-        "D": "32 bits",
+        "A": "{Ria, Aman, Neha}",
+        "B": "{Ria}",
+        "C": "{Neha}",
+        "D": "{Ria, Neha}",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "IPv4 addresses are 32 bits (4 bytes), written as four decimal octets such as 192.168.2.33.",
+      "explanation": "Division returns students linked with every course in REQ. Ria and Neha have both C1 and C2; Neha's extra course C3 does not matter, and Aman lacks C2.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D03-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Registers, Buses and Instruction Cycle",
+      "concept": "Flags after addition",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The 8-bit addition 11111111 + 00000001 is performed. What are the carry (C) and zero (Z) flags after it?",
+      "options": {
+        "A": "C = 1, Z = 0",
+        "B": "C = 0, Z = 0",
+        "C": "C = 0, Z = 1",
+        "D": "C = 1, Z = 1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The sum is 1 00000000. The 8-bit result is zero, so Z = 1, and the bit carried out sets C = 1.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "D03-Q18",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arrays",
+      "concept": "Locality in 2-D traversal",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In C, a very large 2-D array is summed using two nested loops. Making the row index the outer loop and the column index the inner loop is usually faster because",
+      "options": {
+        "A": "C stores two-dimensional arrays in column-major order",
+        "B": "consecutive accesses are adjacent in memory and use the cache well",
+        "C": "the time complexity falls from O(n^2) to O(n)",
+        "D": "fewer additions are performed than in the column-wise order",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "C uses row-major order, so moving along a row touches adjacent memory locations. The number of operations and the time complexity stay the same.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D03-Q19",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Java Data Types",
-      "concept": "short range",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Conversion",
+      "concept": "non terminating binary fraction",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p46",
-      "question": "Which Java primitive type has the range -32,768 to 32,767?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of these decimal fractions CANNOT be represented exactly in a finite number of binary digits?",
       "options": {
-        "A": "char",
-        "B": "short",
-        "C": "int",
-        "D": "byte",
+        "A": "0.5",
+        "B": "0.625",
+        "C": "0.2",
+        "D": "0.375",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "short is a 16-bit signed integer: -2^15 to 2^15 - 1 = -32,768 to 32,767.",
+      "explanation": "0.2 = 1/5 has a repeating binary form 0.00110011... The others have denominators 2 or 8, so they terminate.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Question Misread",
+        "B": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D03-Q20",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Generative AI",
-      "concept": "ChatGPT",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Software Testing",
+      "concept": "Stubs in top-down integration",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q175",
-      "question": "Which AI chatbot was developed by the San Francisco-based company OpenAI?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "During top-down integration testing, lower-level modules that are not ready are replaced by:",
       "options": {
-        "A": "Sophia",
-        "B": "Bard",
-        "C": "Fred",
-        "D": "ChatGPT",
+        "A": "baselines",
+        "B": "patches",
+        "C": "drivers",
+        "D": "stubs",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "ChatGPT was developed by OpenAI. Bard was Google's chatbot and Sophia is a humanoid robot by Hanson Robotics.",
+      "explanation": "A stub is a dummy called module that returns simple values. Drivers are dummy calling modules, used in bottom-up integration.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "C": "Memory/Fact"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D03-Q21",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing",
-      "concept": "Back-end testing",
+      "topic": "Computer Networks",
+      "subtopic": "OSI and TCP/IP Models",
+      "concept": "Addresses changed by router",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "Back-end testing mainly focuses on:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A router forwards an IP packet from one Ethernet LAN to another without using NAT. Which addresses in the frame are different on the second LAN?",
       "options": {
-        "A": "Browser compatibility",
-        "B": "The GUI look and feel",
-        "C": "Customer feedback",
-        "D": "The database",
+        "A": "Source and destination MAC addresses",
+        "B": "Destination MAC and destination IP addresses",
+        "C": "Source and destination port numbers",
+        "D": "Source and destination IP addresses",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "Back-end (database) testing verifies data storage, integrity, schemas and queries in the database.",
+      "explanation": "A new frame is built for each link, so both MAC addresses change. The IP addresses identify the end hosts and stay the same without NAT.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D03-Q22",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "None vs null",
+      "topic": "DBMS & SQL",
+      "subtopic": "ER Model",
+      "concept": "match ER symbols",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Which of the following is NOT a keyword in Python?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the ER diagram symbols with their meanings:\nP. Double diamond  Q. Double rectangle  R. Double ellipse  S. Dashed ellipse\n1. Multivalued attribute  2. Derived attribute  3. Identifying relationship  4. Weak entity",
       "options": {
-        "A": "None",
-        "B": "pass",
-        "C": "null",
-        "D": "del",
+        "A": "P-4, Q-3, R-1, S-2",
+        "B": "P-1, Q-4, R-3, S-2",
+        "C": "P-3, Q-4, R-2, S-1",
+        "D": "P-3, Q-4, R-1, S-2",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Python represents the null value with None; 'null' is used in languages like Java and JavaScript, not Python.",
+      "explanation": "The weak entity is a double rectangle and its identifying relationship is a double diamond. A double ellipse is multivalued and a dashed one is derived.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Conceptual"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
@@ -601,52 +601,52 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "Operating Systems",
-      "subtopic": "OS Types",
-      "concept": "Single-user multitasking",
+      "subtopic": "Process Synchronisation",
+      "concept": "Peterson solution variables",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p47",
-      "question": "A desktop OS that lets one user run a browser, a music player and a word processor simultaneously is classified as:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Peterson's solution for two processes uses which shared variables?",
       "options": {
-        "A": "Single-user, single-task",
-        "B": "Single-user, multi-tasking",
-        "C": "Batch OS",
-        "D": "Real-time OS",
+        "A": "A single lock set by hardware",
+        "B": "An integer turn and an array flag",
+        "C": "A counting semaphore and a queue",
+        "D": "A page table and a valid bit",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "One user running many programs at once is single-user, multi-tasking, as in desktop Windows and macOS.",
+      "explanation": "flag[i] shows that process i wants to enter, and turn decides who goes first when both want to enter. It is a purely software solution.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     },
     {
       "id": "D03-Q24",
       "type": "single",
-      "difficulty": "Medium",
+      "difficulty": "Hard",
       "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "E-commerce Models",
-      "concept": "G2G scenario",
+      "subtopic": "Payment Systems & Security",
+      "concept": "digital signature order",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "The central government electronically shares data and funds with a state government department. Which e-commerce model is this?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A buyer digitally signs an online order. Which keys are used to create and to verify the signature, respectively?",
       "options": {
-        "A": "G2C",
-        "B": "C2G",
-        "C": "G2G",
-        "D": "B2G",
+        "A": "Seller's private key and buyer's public key",
+        "B": "Buyer's public key and buyer's private key",
+        "C": "Buyer's private key and buyer's public key",
+        "D": "Seller's public key and seller's private key",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Transactions between two government bodies are Government-to-Government (G2G).",
+      "explanation": "Only the buyer has the private key, so signing with it proves who sent the order; anyone can verify it with the buyer's public key. The seller's key pair is used for secrecy.",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "B": "Memory/Fact",
+        "B": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
@@ -654,27 +654,27 @@
       "id": "D03-Q25",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Queue",
-      "concept": "Number of queue types",
+      "topic": "Computer Networks",
+      "subtopic": "Network Performance",
+      "concept": "Transmission delay",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p33",
-      "question": "In standard data structure classification, queues are divided into how many main types?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The time needed to put a 1500-byte packet on a 10 Mbps link is",
       "options": {
-        "A": "3",
-        "B": "2",
-        "C": "4",
-        "D": "5",
+        "A": "1.5 ms",
+        "B": "0.15 ms",
+        "C": "1.2 ms",
+        "D": "12 ms",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "The four types are linear (simple) queue, circular queue, priority queue and deque (double-ended queue).",
+      "explanation": "Transmission delay = 1500 x 8 / 10,000,000 = 0.0012 s = 1.2 ms. Forgetting to convert bytes to bits gives 0.15 ms.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Calculation"
       }
     }
   ]

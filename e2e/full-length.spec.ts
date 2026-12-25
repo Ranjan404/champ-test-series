@@ -21,10 +21,10 @@ const timeLeft = async (page: Page) => {
 async function openTest(page: Page, isMobile: boolean, name: string) {
   if (isMobile) {
     await page.getByRole("button", { name: "Open menu" }).click();
-    await page.locator("#mobile-nav").getByRole("link", { name: new RegExp(name) }).click();
+    await page.locator("#mobile-nav").getByRole("link", { name: new RegExp(`^${name}`) }).click();
   } else {
     await page.getByRole("button", { name: "Test", exact: true }).click();
-    await page.getByRole("menu", { name: "Tests" }).getByRole("menuitem", { name: new RegExp(name) }).click();
+    await page.getByRole("menu", { name: "Tests" }).getByRole("menuitem", { name: new RegExp(`^${name}`) }).click();
   }
 }
 

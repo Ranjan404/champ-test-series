@@ -5,81 +5,81 @@
     {
       "id": "D08-Q01",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Machine Learning",
-      "concept": "Unsupervised learning",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks & Expressions",
+      "concept": "Recovering infix from compiler output",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q234",
-      "question": "The problem of finding hidden structure in unlabelled data is called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A compiler generated the postfix string P Q R - S * / for an arithmetic expression. The original expression was",
       "options": {
-        "A": "Unsupervised learning",
-        "B": "Reinforcement learning",
-        "C": "Regression",
-        "D": "Supervised learning",
+        "A": "P / ((Q - R) * S)",
+        "B": "(P / (Q - R)) * S",
+        "C": "((P - Q) * R) / S",
+        "D": "P / (Q - R * S)",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Unsupervised learning (e.g. clustering) discovers patterns in data that has no labels. Supervised learning and regression need labelled outputs.",
+      "explanation": "Q R - gives (Q - R), then S * gives (Q - R) * S, and the final / divides P by this whole result.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Careless Error",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D08-Q02",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Sorting",
-      "concept": "External sorting definition",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Polymorphism",
+      "concept": "match binding types",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q263",
-      "question": "What is an external sorting algorithm?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the C++ feature with the binding or relation it shows:\nP. Function overloading\nQ. Virtual function call through a base pointer\nR. Object as a member of another class\n1. Late binding  2. Early binding  3. Composition",
       "options": {
-        "A": "An algorithm that uses tape or disk during the sort",
-        "B": "An algorithm that uses only main memory during the sort",
-        "C": "An algorithm that sorts only by swapping adjacent elements",
-        "D": "An algorithm that sorts data using only CPU registers",
+        "A": "P-2, Q-3, R-1",
+        "B": "P-1, Q-2, R-3",
+        "C": "P-2, Q-1, R-3",
+        "D": "P-3, Q-1, R-2",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "External sorting is used when data is too large for main memory, so it keeps runs on tape or disk (e.g., external merge sort). Sorting entirely in RAM is internal sorting.",
+      "explanation": "Overloaded calls are resolved by the compiler (early binding), virtual calls are resolved at run time (late binding), and a member object is composition.",
       "distractorMistakeType": {
+        "A": "Careless Error",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
         "D": "Conceptual"
       }
     },
     {
       "id": "D08-Q03",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Network Devices",
-      "concept": "Types of network devices",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Hashing",
+      "concept": "Perfect hash function",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p12",
-      "question": "Which of the following is NOT a network device?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A hash function that maps every key of a given set to a different slot is called a",
       "options": {
-        "A": "Compiler",
-        "B": "Access point",
-        "C": "Bridge",
-        "D": "Gateway",
+        "A": "perfect hash function",
+        "B": "folding hash function",
+        "C": "universal hash function",
+        "D": "cryptographic hash function",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Access points, bridges, gateways, hubs, switches and routers are network devices; a compiler is system software.",
+      "explanation": "A perfect hash function causes no collisions for the given set of keys.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "C": "Memory/Fact",
         "D": "Confusion Between Concepts"
       }
     },
@@ -87,378 +87,378 @@
       "id": "D08-Q04",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Number Systems",
-      "concept": "Octal digits",
+      "topic": "DBMS & SQL",
+      "subtopic": "Keys & Constraints",
+      "concept": "candidate and alternate count",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p3",
-      "question": "Which set of digits is used in the octal number system?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In STUDENT(RollNo, AadhaarNo, Email, Name), each of RollNo, AadhaarNo and Email is unique for every student, but names may repeat. If RollNo is chosen as primary key, the number of alternate keys is:",
       "options": {
-        "A": "0 to 7",
-        "B": "1 to 8",
-        "C": "0 to 8",
-        "D": "0 to 9",
+        "A": "1",
+        "B": "4",
+        "C": "3",
+        "D": "2",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Octal has base 8, so its digits are 0 through 7.",
+      "explanation": "There are three candidate keys. After choosing RollNo, the other two (AadhaarNo and Email) are alternate keys.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Careless Error",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Careless Error"
       }
     },
     {
       "id": "D08-Q05",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Constraints",
-      "concept": "DEFAULT constraint",
+      "topic": "Operating Systems",
+      "subtopic": "Memory Management",
+      "concept": "Purpose of multilevel paging",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p24",
-      "question": "Which constraint assigns a value to a column automatically when no value is supplied?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Two-level paging is used mainly so that:",
       "options": {
-        "A": "UNIQUE",
-        "B": "CHECK",
-        "C": "DEFAULT",
-        "D": "NOT NULL",
+        "A": "a large page table need not be stored in one contiguous block",
+        "B": "each memory access needs fewer memory references",
+        "C": "internal fragmentation in the last page is removed",
+        "D": "the page size can be different for each process",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "DEFAULT sets a default value if none is passed.",
+      "explanation": "The page table is itself divided into pages, and unused parts need not be kept. It actually increases the memory references needed on a TLB miss.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D08-Q06",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Stack",
-      "concept": "Push operation",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Normalization",
+      "concept": "insertion anomaly example",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q104",
-      "question": "The process of inserting an element into a stack is called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In EMP_DEPT(EmpID, EName, DeptNo, DeptName) with key EmpID, details of a new department with no employee cannot be stored. This is an example of:",
       "options": {
-        "A": "Pop",
-        "B": "Create",
-        "C": "Evaluation",
-        "D": "Push",
+        "A": "Update anomaly",
+        "B": "Referential violation",
+        "C": "Deletion anomaly",
+        "D": "Insertion anomaly",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Push adds an element at the top of the stack; pop removes the top element.",
+      "explanation": "A department row would need an EmpID, but the key cannot be NULL. Splitting the table into EMP and DEPT solves this.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Conceptual",
-        "C": "Conceptual"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D08-Q07",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Minterms and Maxterms",
-      "concept": "Minterm to maxterm conversion",
+      "difficulty": "Easy",
+      "topic": "Python Programming",
+      "subtopic": "Data types",
+      "concept": "implicit conversion result type",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q123",
-      "question": "For a 3-variable function, the minterm expression Σm(1,3,5,6) is equal to which maxterm expression?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In Python, what is the data type of the result of 10 + 5.0 ?",
       "options": {
-        "A": "ΠM(1,3,5,6)",
-        "B": "ΠM(0,2,4,7)",
-        "C": "ΠM(0,3,7)",
-        "D": "ΠM(0,3,4,7)",
+        "A": "float",
+        "B": "str",
+        "C": "complex",
+        "D": "int",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "The maxterms are the indices missing from the minterm list among 0-7: 0, 2, 4, 7.",
+      "explanation": "Python automatically converts the int to float (implicit conversion) so that no information is lost, giving 15.0.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Careless Error",
-        "D": "Careless Error"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D08-Q08",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Hard",
       "topic": "DBMS & SQL",
-      "subtopic": "SQL Basics",
-      "concept": "Standard RDBMS language",
+      "subtopic": "Transactions & Schedules",
+      "concept": "interleavings of two transactions",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q84",
-      "question": "Which is the standard language for relational database management systems?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Transaction T1 has 2 operations and T2 has 3 operations. How many different schedules (serial or not) can be formed, keeping the order of operations within each transaction?",
       "options": {
-        "A": "C++",
-        "B": "C",
-        "C": "PHP",
-        "D": "SQL",
+        "A": "10",
+        "B": "6",
+        "C": "2",
+        "D": "120",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "SQL (Structured Query Language) is the ANSI/ISO standard language for defining and querying relational databases.",
+      "explanation": "Choose the positions of T1's 2 operations among 5: C(5, 2) = 10. The number 120 ignores the fixed order inside each transaction.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "B": "Calculation",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D08-Q09",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Transport Layer",
-      "concept": "Node-to-node vs end-to-end",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Public Key Cryptography",
+      "concept": "RSA encryption calculation",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p11",
-      "question": "Which statement is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In RSA, the public key is (e = 7, n = 33). The ciphertext for the message M = 2 is",
       "options": {
-        "A": "Node-to-node delivery is done by the Transport layer, while end-to-end delivery is done by the Data Link layer",
-        "B": "Both node-to-node and end-to-end delivery are done by the Network layer",
-        "C": "End-to-end delivery is done by the Physical layer",
-        "D": "Node-to-node delivery is done by the Data Link layer, while end-to-end delivery is done by the Transport layer",
+        "A": "14",
+        "B": "26",
+        "C": "29",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "The Data Link layer moves frames between adjacent nodes, while the Transport layer provides end-to-end (host-to-host, process-to-process) communication.",
+      "explanation": "C = M^e mod n = 2^7 mod 33 = 128 mod 33 = 29, since 33 x 3 = 99 and 128 - 99 = 29.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
+        "B": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D08-Q10",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Protocols",
-      "concept": "Not IoT protocol",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Requirements Engineering",
+      "concept": "Requirement engineering activity order",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p18",
-      "question": "Which of the following is NOT an IoT messaging protocol?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Arrange the requirements engineering activities in the usual order:\n(1) Specification\n(2) Elicitation\n(3) Validation\n(4) Analysis",
       "options": {
-        "A": "CoAP",
-        "B": "MQTT",
-        "C": "AMQP",
-        "D": "RARP",
+        "A": "2, 4, 3, 1",
+        "B": "2, 4, 1, 3",
+        "C": "2, 1, 4, 3",
+        "D": "4, 2, 1, 3",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "Common IoT messaging protocols include MQTT, HTTP, CoAP, DDS and AMQP; RARP is a Network layer address resolution protocol.",
+      "explanation": "Requirements are first collected, then analysed for conflicts and gaps, then written in the SRS, and finally the SRS is validated with the customer.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D08-Q11",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "File Systems",
-      "concept": "HFS full form",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C memory allocation",
+      "concept": "calloc versus malloc",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p49",
-      "question": "What is the full form of HFS?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How does calloc() differ from malloc() in C?",
       "options": {
-        "A": "Hierarchical File System",
-        "B": "Hybrid Folder Structure",
-        "C": "High-speed File System",
-        "D": "Hard Format System",
+        "A": "calloc() allocates memory at compile time",
+        "B": "calloc() can only resize an old block",
+        "C": "calloc() returns memory that needs no free()",
+        "D": "calloc() sets the allocated bytes to zero",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "HFS stands for Hierarchical File System, used by Apple Mac OS.",
+      "explanation": "calloc(n, size) also takes two arguments and zero-fills the block, while malloc(size) leaves garbage in it. Resizing is done by realloc().",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D08-Q12",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Computer Generations",
-      "concept": "Fifth generation ULSI",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queues, Deques & Priority Queues",
+      "concept": "Priority queue trace",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p1",
-      "question": "Ultra Large Scale Integration (ULSI) and bio-chips are associated with which generation of computers?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a priority queue, a smaller number means a higher priority. The jobs (P, 3), (Q, 1), (R, 2), (S, 1) are inserted in this order, and jobs of equal priority are served in FIFO order. The service order is",
       "options": {
-        "A": "Third",
-        "B": "Second",
-        "C": "Fourth",
-        "D": "Fifth",
+        "A": "S, Q, R, P",
+        "B": "Q, S, R, P",
+        "C": "P, R, Q, S",
+        "D": "P, Q, R, S",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "Fifth-generation computers (present and future) are based on ULSI technology and bio-chips, aiming at AI.",
+      "explanation": "Q and S have priority 1 and Q arrived first. Then come R with priority 2 and P with priority 3.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts"
+        "A": "Careless Error",
+        "C": "Question Misread",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D08-Q13",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "HTML",
-      "concept": "Heading levels",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "File Systems",
+      "concept": "Access control list",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p42",
-      "question": "How many levels of headings are available in HTML?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An access control list (ACL) is a list attached to each:",
       "options": {
-        "A": "5",
-        "B": "8",
-        "C": "6",
-        "D": "7",
+        "A": "disk, showing the blocks that are free",
+        "B": "process, showing the pages it has in memory",
+        "C": "object, showing which users may access it",
+        "D": "user, showing all the objects he may access",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "HTML provides six heading tags, <h1> to <h6>.",
+      "explanation": "An ACL corresponds to a column of the access matrix. A list kept for each user or domain is a capability list, corresponding to a row.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D08-Q14",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Data Types",
-      "concept": "Unsigned positive only",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "number from its eights complement",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p26",
-      "question": "A variable declared as unsigned int can store:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The 8's complement of a 4-digit octal number is 4514. The original octal number is",
       "options": {
-        "A": "Only negative values",
-        "B": "Both positive and negative values",
-        "C": "Only non-negative values",
-        "D": "Only floating point values",
+        "A": "3263",
+        "B": "3264",
+        "C": "5486",
+        "D": "4513",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "unsigned accepts only positive (non-negative) values; signed accepts both.",
+      "explanation": "The complement of a complement gives the number back: 7777 - 4514 = 3263, and adding 1 gives 3264.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D08-Q15",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Codd's Rules",
-      "concept": "Physical data independence",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Payment Systems & Security",
+      "concept": "order of card payment",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p24",
-      "question": "Codd's rule 8 and rule 9 respectively deal with:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Arrange the steps of an online card payment in the correct order:\nP. The payment gateway sends the card details to the bank network\nQ. The customer enters the card details at checkout\nR. The merchant's site confirms the order\nS. The card-issuing bank approves the payment",
       "options": {
-        "A": "Logical data independence and physical data independence",
-        "B": "Integrity independence and distribution independence",
-        "C": "Physical data independence and logical data independence",
-        "D": "View updating and null values",
+        "A": "Q, S, P, R",
+        "B": "P, Q, S, R",
+        "C": "Q, P, R, S",
+        "D": "Q, P, S, R",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Rule 8 is Physical Data Independence and Rule 9 is Logical Data Independence.",
+      "explanation": "The details go from the customer to the gateway and then to the issuing bank. Only after its approval does the merchant confirm the order.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Careless Error",
+        "B": "Careless Error",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D08-Q16",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Digital Payment Terms",
-      "concept": "MICR",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "nor count for product of sums",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "The MICR code printed at the bottom of a cheque stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If only uncomplemented inputs are given, the minimum number of two-input NOR gates needed for F = (A + B)(C + D) is",
       "options": {
-        "A": "Magnetic Integrated Cheque Reader",
-        "B": "Magnetic Ink Character Recognition",
-        "C": "Machine Ink Character Recognition",
-        "D": "Magnetic Ink Code Reader",
+        "A": "2",
+        "B": "3",
+        "C": "6",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "MICR is Magnetic Ink Character Recognition, which lets machines read cheque details printed in magnetic ink.",
+      "explanation": "(A+B)' and (C+D)' use two gates, and the NOR of these outputs gives (A + B)(C + D).",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "C": "Confusion Between Concepts",
+        "D": "Calculation"
       }
     },
     {
       "id": "D08-Q17",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Application Protocols",
-      "concept": "TELNET remote terminal",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Cloud and Grid Computing",
+      "concept": "PaaS responsibility",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q72",
-      "question": "Which protocol provides a remote terminal connection service?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the PaaS model, which component is managed by the customer rather than by the cloud provider?",
       "options": {
-        "A": "RARP",
-        "B": "TELNET",
-        "C": "FTP",
-        "D": "UDP",
+        "A": "Virtualisation layer",
+        "B": "Operating system patches",
+        "C": "Server hardware",
+        "D": "Deployed application code",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "TELNET lets a user log in to a remote host and use it as a terminal over TCP port 23.",
+      "explanation": "A PaaS customer handles only applications and data. The provider manages the runtime, operating system, virtualisation and hardware.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Question Misread",
+        "C": "Conceptual"
       }
     },
     {
@@ -466,80 +466,80 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "Digital Logic & Number Systems",
-      "subtopic": "Boolean Laws",
-      "concept": "Involution law",
+      "subtopic": "Binary, Octal and Hex Arithmetic",
+      "concept": "octal subtraction",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q252",
-      "question": "According to the involution law of Boolean algebra, (A')' is equal to:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "(724)8 - (356)8 =",
       "options": {
-        "A": "A'",
-        "B": "0",
-        "C": "1",
-        "D": "A",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Involution (double complement) law: complementing a variable twice gives back the variable, so (A')' = A.",
-      "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D08-Q19",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Algorithm Design",
-      "concept": "Floyd-Warshall approach",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q188",
-      "question": "Which algorithmic approach is followed in the Floyd-Warshall algorithm?",
-      "options": {
-        "A": "Linear programming",
-        "B": "Greedy technique",
-        "C": "Dynamic programming",
-        "D": "Backtracking",
+        "A": "(368)8",
+        "B": "(446)8",
+        "C": "(346)8",
+        "D": "(356)8",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Floyd-Warshall builds all-pairs shortest paths by reusing solutions of subproblems (paths through intermediate vertices 1..k), which is dynamic programming.",
+      "explanation": "A borrow in octal brings 8, so 14 - 6 = 6, 11 - 5 = 4 and 6 - 3 = 3 when worked in octal digits. The value 368 comes from borrowing 10.",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "B": "Careless Error",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D08-Q19",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Error Detection and Correction",
+      "concept": "Hamming bits for 16 data bits",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many parity bits are needed by a Hamming code to correct single-bit errors in 16-bit data?",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "We need 2^r >= m + r + 1. For m = 16, r = 4 gives 16 >= 21 (false) and r = 5 gives 32 >= 22 (true).",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D08-Q20",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Input/Output Devices",
-      "concept": "Input device identification",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graphs",
+      "concept": "Edge left out of DFS tree",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p2",
-      "question": "Which of the following is an INPUT device?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Depth-first search starts at vertex 1 of the undirected graph with edges 1-2, 1-3, 2-4, 3-4 and 3-5, always choosing the smallest-numbered unvisited neighbour. Which edge does not become part of the DFS tree?",
       "options": {
-        "A": "Light pen",
-        "B": "Speaker",
-        "C": "Plotter",
-        "D": "Projector",
+        "A": "3-5",
+        "B": "3-4",
+        "C": "2-4",
+        "D": "1-3",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "A light pen is used to give input by pointing on the screen; plotters, projectors and speakers are output devices.",
+      "explanation": "The search goes 1, 2, 4, 3, 5 using edges 1-2, 2-4, 4-3 and 3-5. When 3 is reached, 1 is already visited, so 1-3 is a back edge. BFS would have left out 3-4 instead.",
       "distractorMistakeType": {
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Careless Error"
       }
     },
     {
@@ -547,79 +547,79 @@
       "type": "single",
       "difficulty": "Hard",
       "topic": "Operating Systems",
-      "subtopic": "Banker's Algorithm",
-      "concept": "Banker's safe state",
+      "subtopic": "CPU Scheduling",
+      "concept": "Round Robin switch count",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p50",
-      "question": "In the Banker's algorithm, a resource request is granted only if:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "P1, P2, P3 arrive at time 0 in this order with bursts 6, 4 and 2 ms. With Round Robin and a 3 ms quantum, how many times does the CPU switch from one process to another?",
       "options": {
-        "A": "At least one resource is idle",
-        "B": "The resulting state is a safe state",
-        "C": "The process has already finished",
-        "D": "The requesting process has the highest priority",
+        "A": "2",
+        "B": "4",
+        "C": "5",
+        "D": "3",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "The algorithm simulates the allocation and grants it only if a safe sequence for all processes still exists.",
+      "explanation": "The order is P1, P2, P3, P1, P2: five CPU turns and so four switches between them. The first loading is not a switch between processes.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "C": "Careless Error",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D08-Q22",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Encryption",
-      "concept": "Cipher text",
+      "topic": "Computer Networks",
+      "subtopic": "Signals and Encoding",
+      "concept": "Steps of PCM",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p44",
-      "question": "Data that has been encrypted is called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the correct order of steps in converting an analog signal to digital data by Pulse Code Modulation (PCM)?",
       "options": {
-        "A": "Source text",
-        "B": "Cipher text",
-        "C": "Plain text",
-        "D": "Clear text",
+        "A": "Sampling, quantization, encoding",
+        "B": "Quantization, sampling, encoding",
+        "C": "Encoding, sampling, quantization",
+        "D": "Sampling, encoding, quantization",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Encryption converts plain text into unreadable cipher text.",
+      "explanation": "The signal is first sampled at regular intervals, the samples are rounded to fixed levels (quantized), and each level is then encoded into bits.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "B": "Memory/Fact",
+        "C": "Careless Error",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D08-Q23",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Data Types",
-      "concept": "Mutable list",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory and Storage",
+      "concept": "Memory access and cycle time",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p40",
-      "question": "Which of the following data types is mutable in Python?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about main memory:\n1. Access time is the time from a read request to the availability of data.\n2. Memory cycle time is never less than the access time.\nWhich is/are correct?",
       "options": {
-        "A": "str",
-        "B": "tuple",
-        "C": "list",
-        "D": "int",
+        "A": "1 only",
+        "B": "Both 1 and 2",
+        "C": "2 only",
+        "D": "Neither 1 nor 2",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Lists can be changed after creation, whereas tuple, str and int are immutable.",
+      "explanation": "Cycle time is the minimum gap between two successive accesses. It includes the access time plus any recovery time.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
+        "A": "Conceptual",
+        "C": "Conceptual",
         "D": "Conceptual"
       }
     },
@@ -627,54 +627,54 @@
       "id": "D08-Q24",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing",
-      "concept": "Interface testing",
+      "topic": "Computer Networks",
+      "subtopic": "IPv4 Datagram",
+      "concept": "Size of IP options",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "Testing the GUI, look and mock-up screens of an application is called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The header length (IHL) field of an IPv4 packet contains the value 8. How many bytes of options are present in the header?",
       "options": {
-        "A": "Interface testing",
-        "B": "Back-end testing",
-        "C": "Unit testing",
-        "D": "Boundary value testing",
+        "A": "32",
+        "B": "8",
+        "C": "20",
+        "D": "12",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Interface testing covers the GUI, look and feel and mock-up screens.",
+      "explanation": "IHL counts 4-byte words, so the header is 8 x 4 = 32 bytes. The fixed part is 20 bytes, leaving 12 bytes of options.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Question Misread",
+        "B": "Conceptual",
+        "C": "Careless Error"
       }
     },
     {
       "id": "D08-Q25",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Networks",
-      "concept": "Short-range network",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Interrupts, DMA and I/O",
+      "concept": "Daisy chain priority",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p17",
-      "question": "Which of the following is a low-power, short-range IoT network?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In daisy chaining, several devices send interrupt requests at the same time. Which device is serviced first?",
       "options": {
-        "A": "LoRaWAN",
-        "B": "Zigbee",
-        "C": "Sigfox",
-        "D": "NB-IoT",
+        "A": "The device farthest from the CPU in the chain",
+        "B": "The device with the fastest data rate",
+        "C": "The device closest to the CPU in the chain",
+        "D": "The device that was connected last",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "Zigbee is short-range; Sigfox, LoRaWAN and NB-IoT are LPWAN technologies.",
+      "explanation": "The acknowledge signal passes from device to device, starting from the one nearest the CPU, and the first requesting device blocks it.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     }
   ]

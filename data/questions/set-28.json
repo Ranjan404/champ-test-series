@@ -5,81 +5,81 @@
     {
       "id": "S28-Q01",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Computer Virus Types",
-      "concept": "Resident vs non-resident virus",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Heap",
+      "concept": "heap shape",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "A virus that installs itself and stays in RAM is a ____, whereas one that does not stay in RAM is a ____.",
+      "sourceRef": "TRE 3.0 level: Heap",
+      "question": "A binary heap is always a:",
       "options": {
-        "A": "non-resident virus; resident virus",
-        "B": "boot sector virus; macro virus",
-        "C": "polymorphic virus; retrovirus",
-        "D": "resident virus; non-resident virus",
+        "A": "Complete binary tree",
+        "B": "Threaded binary tree",
+        "C": "Skewed binary tree",
+        "D": "Binary search tree",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "A resident virus stays in RAM, while a non-resident virus does not stay in RAM.",
+      "explanation": "All levels are full except possibly the last, which is filled from the left.",
       "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S28-Q02",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "NoSQL Databases",
-      "concept": "NoSQL does not require fixed schema",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number System Complements",
+      "concept": "16's complement of a hexadecimal number",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "Which statement about NoSQL databases is correct?",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "What is the 16's complement of (1BA)16?",
       "options": {
-        "A": "They cannot be distributed",
-        "B": "They do not require a fixed schema",
-        "C": "They always enforce full ACID",
-        "D": "They store only structured tables",
+        "A": "(F46)16",
+        "B": "(E46)16",
+        "C": "(E56)16",
+        "D": "(E45)16",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "NoSQL is used for unstructured data, needs no fixed schema, supports distributed databases and generally does not support ACID.",
+      "explanation": "The 15's complement is FFF - 1BA = E45. Adding 1 gives the 16's complement, (E46)16.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S28-Q03",
       "type": "single",
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Types of Binary Tree",
-      "concept": "Complete versus perfect binary tree",
+      "subtopic": "Linked Lists",
+      "concept": "polynomial representation",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "A binary tree has levels 0 and 1 completely filled, and its last level holds only 2 of 4 possible nodes, placed from the left. Which classification fits it?",
+      "sourceRef": "TRE 3.0 level: Linked Lists",
+      "question": "Which data structure is commonly used to represent a polynomial with a variable number of terms?",
       "options": {
-        "A": "Perfect binary tree",
-        "B": "General tree",
-        "C": "Complete binary tree",
-        "D": "Degenerate binary tree",
+        "A": "Queue",
+        "B": "Linked list",
+        "C": "Hash table",
+        "D": "Stack",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "A complete binary tree fills all levels completely except possibly the last. A perfect binary tree requires all levels, including the last, to be completely filled.",
+      "explanation": "Each node stores a coefficient, an exponent and a link to the next term.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Conceptual",
+        "C": "Memory/Fact",
         "D": "Conceptual"
       }
     },
@@ -87,536 +87,536 @@
       "id": "S28-Q04",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Java Comments",
-      "concept": "Documentation comments exist in Java",
+      "topic": "Theory of Computation",
+      "subtopic": "Mealy Machine",
+      "concept": "Mealy machine tuple count",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Java supports single-line (//) and multi-line (/* */) comments like C++. What is the third type of comment listed for Java?",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "A Mealy machine is formally defined as how many tuples?",
       "options": {
-        "A": "Nested comments",
-        "B": "Inline assembly comments",
-        "C": "Documentation comments",
-        "D": "Preprocessor comments",
+        "A": "Five",
+        "B": "Seven",
+        "C": "Eight",
+        "D": "Six",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Java has three comment types: single-line, multi-line and documentation (doc) comments.",
+      "explanation": "A Mealy machine is a six-tuple (Q, input alphabet, delta, q0, output alphabet, lambda); seven is the TM and eight the LBA.",
       "distractorMistakeType": {
         "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S28-Q05",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing Types",
-      "concept": "Sanity testing versus smoke testing",
+      "difficulty": "Medium",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Malware Types",
+      "concept": "Polymorphic virus",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "A new build has already passed the check that it has no major issues. The QA team now quickly verifies that the menus, functions and commands work. This second check is:",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "A virus that keeps changing its type and signature is called a:",
       "options": {
-        "A": "Smoke testing",
-        "B": "Sanity testing",
-        "C": "Unit testing",
-        "D": "Integration testing",
+        "A": "Polymorphic virus",
+        "B": "Resident virus",
+        "C": "Boot sector virus",
+        "D": "Macro virus",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Sanity testing is where QA verifies menus, functions and commands. Smoke (build) testing is the earlier check that the new build has no major issues.",
+      "explanation": "Polymorphic viruses keep changing their type and signature. Resident viruses stay in RAM, and boot sector viruses infect boot sectors.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Conceptual"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S28-Q06",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Types of Networks",
-      "concept": "MAN coverage range",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Multiplexers and Demultiplexers",
+      "concept": "mux tree",
       "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "As per the syllabus, a Metropolitan Area Network (MAN) typically covers about:",
+      "sourceRef": "TRE 3.0 level: Multiplexers and Demultiplexers",
+      "question": "How many 2-to-1 multiplexers are needed to build a 4-to-1 multiplexer?",
       "options": {
-        "A": "1-5 km",
-        "B": "30-40 km",
-        "C": "Up to 1 km",
-        "D": "10 metres",
+        "A": "4",
+        "B": "2",
+        "C": "1",
+        "D": "3",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "MAN is larger than LAN and covers 30-40 km; 10 m is PAN, up to 1 km is LAN and 1-5 km is CAN.",
+      "explanation": "Two multiplexers form the first stage and one more selects between their outputs.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Confusion Between Concepts",
+        "C": "Calculation"
       }
     },
     {
       "id": "S28-Q07",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Windows Versions",
-      "concept": "Windows 8 lacks a Start button",
+      "topic": "Computer Networks",
+      "subtopic": "Network Protocols",
+      "concept": "RARP purpose",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Which Windows version is noted for not having a Start button?",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Which protocol is used to find an IP address when only the MAC address is known?",
       "options": {
-        "A": "Windows 8",
-        "B": "Windows 7",
-        "C": "Windows Vista",
-        "D": "Windows 10",
+        "A": "RARP",
+        "B": "ARP",
+        "C": "DHCP",
+        "D": "DNS",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Windows 8 shipped without the traditional Start button, which was restored in later versions.",
+      "explanation": "RARP finds the IP address when only the MAC address is known. ARP does the reverse, finding a MAC address from a known IP address.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S28-Q08",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Multimedia History",
-      "concept": "Shockwave format developer",
-      "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "The Shockwave multimedia format was developed by which company?",
-      "options": {
-        "A": "Microsoft",
-        "B": "Macromedia",
-        "C": "Corel",
-        "D": "Apple",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Shockwave was developed by Macromedia, the same company behind Flash and Director before Adobe acquired them.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S28-Q09",
-      "type": "single",
       "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Robotics",
-      "concept": "Sensors as prime components of robots",
-      "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "Which of the following is considered a prime component of a robot?",
-      "options": {
-        "A": "Printers",
-        "B": "Routers",
-        "C": "Optical disks",
-        "D": "Sensors",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Sensors are prime components of a robot because they let it observe its environment.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "S28-Q10",
-      "type": "single",
-      "difficulty": "Medium",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Adders",
-      "concept": "Half adder output for 1 and 1",
+      "subtopic": "CPU Organisation",
+      "concept": "control unit function",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "A half adder receives inputs A = 1 and B = 1. What are its outputs?",
+      "sourceRef": "TRE 3.0 level: CPU Organisation",
+      "question": "Which unit of the CPU directs and coordinates all operations of the computer?",
       "options": {
-        "A": "Sum = 1, Carry = 0",
-        "B": "Sum = 0, Carry = 1",
-        "C": "Sum = 1, Carry = 1",
-        "D": "Sum = 0, Carry = 0",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Sum = A XOR B = 0 and Carry = A AND B = 1.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "C": "Calculation",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "S28-Q11",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Deadlock",
-      "concept": "Circular wait condition",
-      "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "P1 waits for a resource held by P2, P2 waits for a resource held by P3, and P3 waits for a resource held by P1. Which deadlock condition does this illustrate?",
-      "options": {
-        "A": "Mutual Exclusion",
-        "B": "Hold and Wait",
-        "C": "Circular Wait",
-        "D": "No Pre-emption",
+        "A": "Arithmetic logic unit",
+        "B": "Memory unit",
+        "C": "Control unit",
+        "D": "Output unit",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Each process waits for a resource held by the next one, forming a cycle back to the first; this is circular wait.",
+      "explanation": "The control unit generates timing and control signals. The ALU only performs calculations and comparisons.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S28-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "OOP History",
+      "concept": "First OOP language versus first pure OOP language",
+      "source": "Generated",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "According to OOP history, which pairing is correct?",
+      "options": {
+        "A": "First OOP language: Smalltalk; first pure OOP language: JavaScript",
+        "B": "First OOP language: Java; first pure OOP language: C#",
+        "C": "First OOP language: C++; first pure OOP language: Simula",
+        "D": "First OOP language: Simula; first pure OOP language: Smalltalk",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Simula (1967) was the first OOP language and Smalltalk (1970s) was the first pure, 100% object-oriented language. OOP was founded by Alan Kay.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S28-Q10",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Linux Commands",
+      "concept": "pwd command",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Linux Commands",
+      "question": "Which Linux command displays the current working directory?",
+      "options": {
+        "A": "ls",
+        "B": "dir",
+        "C": "cd",
+        "D": "pwd",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "pwd means print working directory. cd changes the directory.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S28-Q11",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Software Engineering",
+      "subtopic": "Requirements Engineering",
+      "concept": "Physical requirement classified as non-functional",
+      "source": "Generated",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "A requirement states that the computer terminals must be installed in a dust-free room near the counter. How is this requirement classified?",
+      "options": {
+        "A": "Design constraint on module cohesion",
+        "B": "Functional requirement, because it supports a task",
+        "C": "Functional requirement, because it is in the SRS",
+        "D": "Non-functional requirement, as a physical requirement",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Physical and system requirements are examples of non-functional requirements; functional requirements describe tasks the program must perform. Appearing in the SRS does not make a requirement functional.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
       "id": "S28-Q12",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "HTML History",
-      "concept": "HTML developing organisations",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks",
+      "concept": "linked stack push position",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "HTML is developed and maintained by which organisations?",
+      "sourceRef": "TRE 3.0 level: Stacks",
+      "question": "In a linked list implementation of a stack, where is a new element inserted for constant time push?",
       "options": {
-        "A": "W3C and WHATWG",
-        "B": "IEEE and ISO",
-        "C": "ANSI and ECMA",
-        "D": "IETF and ICANN",
+        "A": "At the head",
+        "B": "At the middle",
+        "C": "At the tail",
+        "D": "Just before the tail",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "HTML is developed by W3C (World Wide Web Consortium) and WHATWG (Web Hypertext Application Technology Working Group).",
+      "explanation": "Inserting and deleting at the head of a singly linked list both take O(1) time.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Conceptual",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S28-Q13",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Operators",
-      "concept": "Post-increment and pre-increment trace",
+      "topic": "DBMS & SQL",
+      "subtopic": "Three-Level Schema Architecture",
+      "concept": "Mapping three-tier levels to alternate names",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "What is the output of this C++ code?\n\nint a = 5;\nint b = a++;\nint c = ++a;\ncout << a << b << c;",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "Which mapping of the three-tier DBMS levels to their alternate names is correct?",
       "options": {
-        "A": "666",
-        "B": "767",
-        "C": "757",
-        "D": "756",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "b = a++ stores 5 then makes a 6. c = ++a makes a 7 first and stores 7. So a = 7, b = 5, c = 7.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "S28-Q14",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Introduction to Python",
-      "concept": "Interpreter translates statements one at a time",
-      "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "How does the Python interpreter convert a program into machine language?",
-      "options": {
-        "A": "It translates and executes statements one by one, sequentially",
-        "B": "It converts the program directly into an executable .exe file",
-        "C": "It asks the programmer to write binary instructions",
-        "D": "It translates the entire source code as a whole before running it",
+        "A": "External = view, conceptual = logical, internal = physical",
+        "B": "External = logical, conceptual = view, internal = physical",
+        "C": "External = physical, conceptual = logical, internal = view",
+        "D": "External = view, conceptual = physical, internal = logical",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "An interpreter processes statements one at a time, translating and executing each in sequence, while a compiler translates the whole source code at once.",
+      "explanation": "The three levels are external (view), conceptual (logical) and internal (physical).",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
+        "B": "Confusion Between Concepts",
         "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
     {
-      "id": "S28-Q15",
+      "id": "S28-Q14",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Attack Methods",
-      "concept": "Brute force attack",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Types of Networks",
+      "concept": "Range of a Campus Area Network",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "An attacker uses software to try a huge number of username and password combinations until one works. This is a:",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "A Campus Area Network (CAN), a group of interconnected LANs, typically covers what range?",
       "options": {
-        "A": "Skimming attack",
-        "B": "Phishing attack",
-        "C": "SQL injection",
-        "D": "Brute force attack",
+        "A": "50 to 100 km",
+        "B": "1 to 5 km",
+        "C": "About 10 metres",
+        "D": "100 to 500 metres",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "A brute force attack tries many username and password combinations repeatedly.",
+      "explanation": "A CAN (Campus or Corporate Area Network) is a group of interconnected LANs with a range of 1 to 5 km. About 10 metres is the range of a PAN.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S28-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "BCD, Gray and Excess-3 Codes",
+      "concept": "EBCDIC bits",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: BCD, Gray and Excess-3 Codes",
+      "question": "EBCDIC is a character code that uses how many bits per character?",
+      "options": {
+        "A": "7",
+        "B": "4",
+        "C": "8",
+        "D": "6",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "EBCDIC is an 8-bit code, so it can represent 256 characters. Standard ASCII uses 7 bits.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S28-Q16",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Infix to Postfix Conversion",
-      "concept": "Postfix of A + B * C - D / E",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Evolution of Computer",
+      "concept": "LSI enabled the microprocessor",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "Using the stack based infix to postfix algorithm with standard precedence, what is the postfix form of A + B * C - D / E ?",
+      "sourceRef": "01_PDF_01_TO_05.md",
+      "question": "What did Large Scale Integration (LSI) during the 1970s make possible?",
       "options": {
-        "A": "A B C * + D E / -",
-        "B": "A B + C * D E / -",
-        "C": "A B C + * D - E /",
-        "D": "A B C * D E / - +",
+        "A": "Replacing vacuum tubes with transistors",
+        "B": "Storing programs and data together in memory",
+        "C": "Integrating a complete CPU on a single chip, called a microprocessor",
+        "D": "Replacing command-line systems with GUI operating systems",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "B*C binds first and is added to A (A B C * +); D/E is formed next (D E /) and + and - have equal precedence, left to right, so '-' is applied last.",
+      "explanation": "LSI in the 1970s allowed a complete CPU to be integrated on one chip, the microprocessor. Transistors replaced vacuum tubes earlier, and GUIs came later.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Calculation",
-        "D": "Conceptual"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S28-Q17",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Theory of Computation",
-      "subtopic": "Chomsky Hierarchy",
-      "concept": "Number of grammar types in Chomsky hierarchy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Inheritance",
+      "concept": "Hybrid inheritance",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "How many types of grammar are there in the Chomsky hierarchy?",
+      "sourceRef": "TRE 3.0 level: Inheritance",
+      "question": "A combination of two or more types of inheritance is called:",
       "options": {
-        "A": "Four",
-        "B": "Five",
-        "C": "Seven",
-        "D": "Three",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The Chomsky hierarchy has four grammar types, Type 0 to Type 3.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S28-Q18",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Architecture",
-      "concept": "Order of IoT architecture components",
-      "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Which sequence correctly shows the five components of IoT architecture in the order data flows through them?",
-      "options": {
-        "A": "Things, Cloud, Gateway, Analytics, User Interface",
-        "B": "Gateway, Things, Analytics, Cloud, User Interface",
-        "C": "Things, Gateway, Analytics, User Interface, Cloud",
-        "D": "Things, Gateway, Cloud, Analytics, User Interface",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Devices collect data, the gateway pre-processes and secures it, the cloud stores it, analytics applies ML/AI, and the user interface monitors and controls it.",
-      "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Careless Error",
-        "C": "Careless Error"
-      }
-    },
-    {
-      "id": "S28-Q19",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Types of Trees",
-      "concept": "Balanced tree height difference rule",
-      "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "In a balanced tree, what is the allowed relationship between the heights of the left and right sub-trees?",
-      "options": {
-        "A": "Difference must be exactly 2",
-        "B": "Equal, or differing by not more than 1",
-        "C": "Left must be exactly twice the right",
-        "D": "Right must always be taller than left",
+        "A": "Multilevel inheritance",
+        "B": "Hybrid inheritance",
+        "C": "Hierarchical inheritance",
+        "D": "Multiple inheritance",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "A balanced tree has left and right sub-tree heights equal or differing by at most 1.",
+      "explanation": "Hybrid inheritance mixes types such as hierarchical and multiple. Multiple inheritance only means several base classes.",
       "distractorMistakeType": {
-        "A": "Calculation",
+        "A": "Confusion Between Concepts",
         "C": "Conceptual",
-        "D": "Conceptual"
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S28-Q18",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Payment Systems",
+      "concept": "MMID used for IMPS transfers",
+      "source": "Generated",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "MMID (Mobile Money Identifier) is a unique 7-digit number used to initiate transfers through which payment service?",
+      "options": {
+        "A": "NEFT",
+        "B": "IMPS",
+        "C": "RTGS",
+        "D": "ECS",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "MMID is a unique 7-digit number used to initiate IMPS (Immediate Payment Service) transfers.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S28-Q19",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Basics",
+      "concept": "primitive data type",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Basics",
+      "question": "Which of the following is a primitive data structure?",
+      "options": {
+        "A": "Array",
+        "B": "Linked list",
+        "C": "Integer",
+        "D": "Stack",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Integers are handled directly by machine instructions. The others are built from primitive types.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S28-Q20",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "String Methods",
-      "concept": "upper() followed by count()",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "Normalisation",
+      "concept": "3NF transitive dependency",
       "source": "Generated",
-      "sourceRef": "02_PDF_06_TO_10.md",
-      "question": "What is the output of the following code?\ns = 'hello WORLD!'\nprint(s.upper().count('L'))",
+      "sourceRef": "TRE 3.0 level: Normalisation",
+      "question": "Transitive dependency is removed in which normal form?",
       "options": {
-        "A": "3",
-        "B": "0",
-        "C": "1",
-        "D": "2",
+        "A": "2NF",
+        "B": "3NF",
+        "C": "1NF",
+        "D": "4NF",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "s.upper() returns 'HELLO WORLD!', which contains three 'L' characters (two in HELLO, one in WORLD). On the original string, the uppercase 'L' appears only once.",
+      "explanation": "A relation in 2NF that has no transitive dependency of non-key attributes is in 3NF.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Conceptual",
-        "D": "Careless Error"
+        "A": "Confusion Between Concepts",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S28-Q21",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Character Encoding",
-      "concept": "Unicode initiated year",
+      "topic": "Operating Systems",
+      "subtopic": "OS Types",
+      "concept": "multiprogramming objective",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "In which year was the Unicode project initiated?",
+      "sourceRef": "TRE 3.0 level: OS Types",
+      "question": "What is the main objective of multiprogramming?",
       "options": {
-        "A": "1963",
-        "B": "1991",
-        "C": "1987",
-        "D": "1961",
+        "A": "To increase disk capacity",
+        "B": "To reduce the size of programs",
+        "C": "To improve network speed",
+        "D": "To increase CPU utilisation",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Unicode was initiated in 1987; the Unicode Consortium was founded and the first version released in 1991. 1961/1963 relate to ASCII.",
+      "explanation": "By keeping several jobs in memory, the CPU can switch to another job when one waits for I/O, so it stays busy.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Memory/Fact"
       }
     },
     {
       "id": "S28-Q22",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "File System to DBMS",
-      "concept": "GUID added to uniquely identify guardians",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Complexity",
+      "concept": "nested loop complexity",
       "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "While moving the school records from files to a DBMS, guardian data is split into a separate GUARDIAN table to reduce redundancy. Which attribute is added to uniquely identify each guardian?",
+      "sourceRef": "TRE 3.0 level: Complexity",
+      "question": "Two nested loops each run n times. What is the time complexity?",
       "options": {
-        "A": "AttendanceDate",
-        "B": "GPhone",
-        "C": "RollNumber",
-        "D": "GUID (Guardian ID)",
+        "A": "O(n)",
+        "B": "O(log n)",
+        "C": "O(n²)",
+        "D": "O(2n)",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "A GUID (Guardian ID, a 12-digit Aadhaar number) is added as the primary key of GUARDIAN so each guardian is uniquely identified.",
+      "explanation": "The inner statement executes n x n times.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Careless Error",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S28-Q23",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Internet Connections",
-      "concept": "Dial-up as slowest connection",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Parity and Error Codes",
+      "concept": "parity generator gate",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which internet connection uses telephone lines with a modem and is the slowest?",
+      "sourceRef": "TRE 3.0 level: Parity and Error Codes",
+      "question": "Which gate is mainly used to build a parity generator circuit?",
       "options": {
-        "A": "DSL connection",
-        "B": "WiMax connection",
-        "C": "Fibre optic broadband",
-        "D": "Dial-up connection",
+        "A": "OR",
+        "B": "AND",
+        "C": "NAND",
+        "D": "XOR",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Dial-up uses telephone lines and a modem and is the slowest; DSL is a fast broadband connection.",
+      "explanation": "XOR gives 1 for an odd number of 1s, which is exactly the parity test.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -627,54 +627,54 @@
       "id": "S28-Q24",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing Types",
-      "concept": "System testing from the user's perspective",
+      "topic": "Operating Systems",
+      "subtopic": "Semaphores",
+      "concept": "Semaphore Wait (P) operation effect",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Which testing level validates the functionality of the complete, integrated software from the user's perspective?",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "In process synchronization, what does the Wait (P) operation do to a semaphore?",
       "options": {
-        "A": "Smoke testing",
-        "B": "Unit testing",
-        "C": "System testing",
-        "D": "Integration testing",
+        "A": "Decrements its value (block call)",
+        "B": "Increments its value (wakeup call)",
+        "C": "Sets its value permanently to zero",
+        "D": "Resets its value back to one",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "System testing validates the whole system's functionality from the user's perspective; unit and integration testing target components and their interactions.",
+      "explanation": "Wait (P) decrements the semaphore value and acts as a block system call. Signal (V) increments it and acts as a wakeup call.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S28-Q25",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Theory of Computation",
-      "subtopic": "Introduction to TOC",
-      "concept": "Core question addressed by TOC",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Robotics",
+      "concept": "Sophia as a humanoid robot",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Theory of Computation mainly deals with which question?",
+      "sourceRef": "01_PDF_01_TO_05.md",
+      "question": "Sophia, which uses AI, visual data processing, facial recognition and human-like gestures, is an example of which type of robot?",
       "options": {
-        "A": "How to assemble computer hardware components",
-        "B": "How to store data efficiently in databases",
-        "C": "How to design user-friendly software interfaces",
-        "D": "Which problems a computer can and cannot solve",
+        "A": "Wheeled robot",
+        "B": "Drone",
+        "C": "Humanoid",
+        "D": "Manipulator",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "TOC studies what kinds of problems a computer can solve and what kinds it cannot, using algorithms and abstract models.",
+      "explanation": "Sophia is a humanoid, a robot that resembles humans.",
       "distractorMistakeType": {
-        "A": "Conceptual",
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Conceptual"
+        "D": "Confusion Between Concepts"
       }
     }
   ]

@@ -5,107 +5,107 @@
     {
       "id": "D36-Q01",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Raster and Vector Graphics",
-      "concept": "Vector made of paths",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Recursion",
+      "concept": "Output of double recursive call",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "Vector images are made from:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of f(3) for this C function?\nvoid f(int n) {\n  if (n > 0) {\n    f(n - 1);\n    printf(\"%d\", n);\n    f(n - 1);\n  }\n}",
       "options": {
-        "A": "A grid of tiny coloured squares",
-        "B": "Compressed audio samples",
-        "C": "Scanned photographs only",
-        "D": "Mathematical paths of points, lines and curves",
+        "A": "1231231",
+        "B": "1112233",
+        "C": "1213121",
+        "D": "3211123",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "Vector graphics consist of points, lines and curves defined by mathematical equations.",
+      "explanation": "f(1) prints 1, f(2) prints 121, and f(3) prints f(2), then 3, then f(2) again, giving 1213121.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Conceptual"
+        "A": "Careless Error",
+        "B": "Careless Error",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D36-Q02",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Transactions",
-      "concept": "Atomicity all or nothing",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Families",
+      "concept": "tri state output",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p20",
-      "question": "A bank transfer debits one account but the system crashes before crediting the other, so the whole transaction is undone. Which ACID property ensures this?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The third state of a tri-state buffer is",
       "options": {
-        "A": "Consistency",
-        "B": "Durability",
-        "C": "Isolation",
-        "D": "Atomicity",
+        "A": "high impedance",
+        "B": "logic LOW",
+        "C": "toggling",
+        "D": "logic HIGH",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "Atomicity means a transaction is all or nothing: either every operation completes or none does.",
+      "explanation": "In the high impedance state the output is effectively disconnected, so many devices can share one bus line.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D36-Q03",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Registers",
-      "concept": "Instruction buffer register",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Big Data and Data Mining",
+      "concept": "HDFS stored block copies",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q120",
-      "question": "In the IAS computer, an instruction that is not to be executed immediately is placed in the:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 1 GB file is stored in HDFS with a block size of 128 MB and a replication factor of 3. How many block copies are stored in the cluster?",
       "options": {
-        "A": "Instruction Buffer Register",
-        "B": "Current Instruction Register",
-        "C": "Program Counter",
-        "D": "Memory Address Register",
+        "A": "8",
+        "B": "11",
+        "C": "3",
+        "D": "24",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "The Instruction Buffer Register holds an instruction (e.g. the second of a fetched pair) that will be executed later.",
+      "explanation": "The file has 1024 / 128 = 8 blocks, and each is stored 3 times, giving 24 copies.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D36-Q04",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversal",
-      "concept": "Postorder small tree",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Multiplexing",
+      "concept": "WDM",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p34",
-      "question": "A tree has root A with left child B and right child C, and B has children D and E. What is the postorder traversal?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which multiplexing technique combines several light signals of different wavelengths on a single optical fibre?",
       "options": {
-        "A": "D E C B A",
-        "B": "D B E A C",
-        "C": "D E B C A",
-        "D": "A B D E C",
+        "A": "STDM",
+        "B": "TDM",
+        "C": "WDM",
+        "D": "CDM",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Left, Right, Root: subtree B gives D E B, then C, then root A: D E B C A.",
+      "explanation": "Wavelength division multiplexing is an analog technique, similar in idea to FDM, designed for the high capacity of optical fibre.",
       "distractorMistakeType": {
-        "A": "Careless Error",
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
@@ -113,213 +113,213 @@
     {
       "id": "D36-Q05",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Transmission Media",
-      "concept": "Infrared short range",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "Shell sort pass with gap three",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q30",
-      "question": "Which waves are used for short-range communication, such as between a PC and a nearby peripheral device or a TV remote?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Shell sort is applied to 9, 5, 7, 2, 8, 1. The list after the pass with gap 3 is",
       "options": {
-        "A": "Infrared waves",
-        "B": "Microwaves",
-        "C": "Long-wave radio",
-        "D": "Fiber optic light",
+        "A": "1, 2, 5, 7, 8, 9",
+        "B": "5, 7, 9, 1, 2, 8",
+        "C": "2, 5, 1, 9, 8, 7",
+        "D": "2, 5, 7, 9, 8, 1",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "Infrared waves are used for short-range, line-of-sight communication like remote controls and older PC-peripheral links; they cannot penetrate walls.",
+      "explanation": "Elements 3 positions apart are sorted: (9, 2), (5, 8) and (7, 1) become (2, 9), (5, 8) and (1, 7).",
       "distractorMistakeType": {
+        "A": "Question Misread",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "D": "Careless Error"
       }
     },
     {
       "id": "D36-Q06",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Character Encoding",
-      "concept": "UTF bit sizes",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "Views",
+      "concept": "view for security",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p27",
-      "question": "Which of the following is NOT a standard Unicode encoding form?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Clerks should see the Name and Phone of employees but not their Salary. Without splitting the table, the best way is to:",
       "options": {
-        "A": "UTF-16",
-        "B": "UTF-12",
-        "C": "UTF-32",
-        "D": "UTF-8",
+        "A": "Create a view with Name and Phone and grant access to it",
+        "B": "Add a UNIQUE constraint on the Name and Phone columns",
+        "C": "Create an index on Name and Phone and grant access to it",
+        "D": "Add a CHECK constraint on the Salary column",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Unicode is encoded as UTF-8, UTF-16 or UTF-32, with 8, 16 and 32 bit code units.",
+      "explanation": "A view can show selected columns only, so sensitive columns stay hidden when users get rights on the view and not on the table.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D36-Q07",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Expression Conversion",
-      "concept": "Infix to postfix",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Flow Control and Sliding Window",
+      "concept": "Go-Back-N maximum window",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q269",
-      "question": "What is the postfix form of the infix expression A*B+C/D?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If 3 bits are used for sequence numbers, the maximum sender window size in Go-Back-N ARQ is",
       "options": {
-        "A": "*AB/CD+",
-        "B": "AB*CD/+",
-        "C": "A*BC+/D",
-        "D": "ABCD+/*",
+        "A": "4",
+        "B": "3",
+        "C": "8",
+        "D": "7",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "* and / have higher precedence than +, so A*B becomes AB* and C/D becomes CD/; adding them gives AB*CD/+.",
+      "explanation": "Go-Back-N allows a window of at most 2^m - 1 = 7. A window of 8 would make a new frame indistinguishable from an old one, and 4 is the limit for Selective Repeat.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Careless Error",
-        "D": "Conceptual"
+        "B": "Conceptual",
+        "C": "Calculation"
       }
     },
     {
       "id": "D36-Q08",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "Page Replacement",
-      "concept": "LRU full form",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Linked Lists",
+      "concept": "AVAIL list purpose",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q235",
-      "question": "What does LRU stand for in page replacement?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In linked list memory management, the AVAIL list keeps track of",
       "options": {
-        "A": "Low Required Usage",
-        "B": "Low Rate Usage",
-        "C": "Least Rate Usage",
-        "D": "Least Recently Used",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "LRU (Least Recently Used) replaces the page that has not been used for the longest time.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D36-Q09",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Languages",
-      "concept": "DDL full form",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p21",
-      "question": "In SQL, DDL stands for:",
-      "options": {
-        "A": "Data Dictionary Language",
-        "B": "Data Definition Language",
-        "C": "Data Description Language",
-        "D": "Database Design Language",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "DDL is Data Definition Language, used to define structures (CREATE, ALTER, DROP, TRUNCATE, RENAME).",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D36-Q10",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Translators",
-      "concept": "Assembler",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p27",
-      "question": "Which translator converts assembly language into machine code?",
-      "options": {
-        "A": "Compiler",
-        "B": "Linker",
-        "C": "Assembler",
-        "D": "Interpreter",
+        "A": "nodes in current use, in sorted order",
+        "B": "nodes that hold duplicate data",
+        "C": "free nodes that can be allocated",
+        "D": "the addresses of all header nodes",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "An assembler translates assembly language; compilers and interpreters translate high-level languages.",
+      "explanation": "New nodes are taken from the AVAIL (free storage) list and deleted nodes are returned to it.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D36-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "8085 and 8086 Microprocessors",
+      "concept": "ALE signal",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the 8085, the purpose of the ALE signal is to",
+      "options": {
+        "A": "acknowledge an interrupt request",
+        "B": "insert wait states for slow memory",
+        "C": "enable the arithmetic and logic unit",
+        "D": "latch the lower address byte from the AD0-AD7 lines",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "AD0-AD7 carry both address and data. ALE (Address Latch Enable) marks the time when they hold the low-order address.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D36-Q10",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Virtual Memory",
+      "concept": "FIFO faults from 3 to 4 frames",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "For the reference string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 under FIFO, what happens when the number of frames is raised from 3 to 4?",
+      "options": {
+        "A": "Page faults stay the same at 9",
+        "B": "Page faults rise from 9 to 10",
+        "C": "Page faults fall from 10 to 8",
+        "D": "Page faults fall from 9 to 6",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "FIFO gives 9 faults with 3 frames and 10 with 4, an example of Belady's anomaly. The fall from 10 to 8 is what LRU gives on this string.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D36-Q11",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Networks",
-      "concept": "Not LPWAN",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Public Key Cryptography",
+      "concept": "Hybrid encryption in TLS",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p18",
-      "question": "Which of the following is NOT an LPWAN technology?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): TLS encrypts the bulk of the data with a symmetric key instead of a public key.\nReason (R): Symmetric encryption is much faster than asymmetric encryption.",
       "options": {
-        "A": "Sigfox",
-        "B": "Cat-1",
-        "C": "Z-Wave",
-        "D": "NB-IoT",
+        "A": "A is false, but R is true",
+        "B": "A and R are true, but R does not explain A",
+        "C": "A and R are true, and R explains A",
+        "D": "A is true, but R is false",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Z-Wave is a low-power short-range network; Sigfox, NB-IoT and Cat-1 are LPWAN technologies.",
+      "explanation": "Public key methods are used only during the handshake to authenticate and set up the session key. The faster symmetric cipher then protects the data.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D36-Q12",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Transport Layer",
-      "concept": "UDP connectionless",
+      "difficulty": "Easy",
+      "topic": "Software Engineering",
+      "subtopic": "Software Testing",
+      "concept": "Load testing purpose",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p11",
-      "question": "A video streaming application needs a fast, connectionless Transport layer service and can tolerate some loss. Which protocol fits best?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A result website is tested with the number of simultaneous users expected on result day to see whether it responds in time. This is:",
       "options": {
-        "A": "SMTP",
-        "B": "UDP",
-        "C": "ARP",
-        "D": "TCP",
+        "A": "recovery testing",
+        "B": "load testing",
+        "C": "usability testing",
+        "D": "compatibility testing",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "UDP (User Datagram Protocol) is connectionless with no acknowledgements, making it fast; TCP is connection oriented and reliable.",
+      "explanation": "Load testing measures performance under the expected workload. Recovery testing checks how the system comes back after a crash.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -330,27 +330,27 @@
       "id": "D36-Q13",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "File Formats and Extensions",
-      "concept": "PNG full form",
+      "topic": "DBMS & SQL",
+      "subtopic": "Relational Algebra",
+      "concept": "natural join count",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "PNG stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "R(A, B) = {(1, 2), (3, 2), (4, 5)} and S(B, C) = {(2, 6), (2, 7), (5, 8)}. How many tuples are in the natural join of R and S?",
       "options": {
-        "A": "Picture Network Group",
-        "B": "Portable Native Graphics",
-        "C": "Portable Network Graphics",
-        "D": "Printable Network Graphics",
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "9",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "PNG is Portable Network Graphics, a lossless raster image format.",
+      "explanation": "B = 2 gives 2 x 2 = 4 tuples and B = 5 gives 1 x 1 = 1 tuple, so the total is 5. The Cartesian product would give 9.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Calculation",
+        "D": "Confusion Between Concepts"
       }
     },
     {
@@ -358,241 +358,241 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "Digital Logic & Number Systems",
-      "subtopic": "Canonical Forms",
-      "concept": "Identify POS",
+      "subtopic": "Floating Point Representation",
+      "concept": "exponent versus fraction bits",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p8",
-      "question": "Which expression is in POS form?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about a floating-point format:\n1. More exponent bits increase the range of numbers.\n2. More fraction bits increase the precision of numbers.\nWhich is/are correct?",
       "options": {
-        "A": "(A + B).(A + B' + C).(A + B')",
-        "B": "AB + A'B'C",
-        "C": "A'B + AB'",
-        "D": "ABC + A'BC",
+        "A": "Both 1 and 2",
+        "B": "2 only",
+        "C": "Neither 1 nor 2",
+        "D": "1 only",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "POS combines sum (OR) terms with AND, like (A + B)(A + B' + C)(A + B').",
+      "explanation": "The exponent decides how large or small a number can be, and the fraction decides how many significant bits are kept.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D36-Q15",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Software Engineering",
-      "subtopic": "SDLC Models",
-      "concept": "Scrum and Kanban agile",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Inter-process Communication",
+      "concept": "Ordinary pipe in UNIX",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "Scrum and Kanban are frameworks belonging to which development approach?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An ordinary (unnamed) pipe in UNIX is typically used for:",
       "options": {
-        "A": "V-model",
-        "B": "Waterfall",
-        "C": "Big Bang",
-        "D": "Agile",
+        "A": "sharing the page table of two processes",
+        "B": "one-way communication between related processes",
+        "C": "two-way communication between any two computers",
+        "D": "storing data permanently after a process ends",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "Scrum (sprints) and Kanban (visual boards, WIP limits) are Agile frameworks.",
+      "explanation": "An unnamed pipe carries bytes in one direction, usually between a parent and child. Unrelated processes use named pipes, and different machines use sockets.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D36-Q16",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "Logical operators",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Audio & Video",
+      "concept": "sampling 20 kHz",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Which of the following Python keywords is NOT a logical operator?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "By the Nyquist theorem, sound with frequencies up to 20 kHz must be sampled at a rate of at least:",
       "options": {
-        "A": "is",
-        "B": "or",
-        "C": "not",
-        "D": "and",
+        "A": "40 kHz",
+        "B": "10 kHz",
+        "C": "80 kHz",
+        "D": "20 kHz",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "and, or and not are logical operators; 'is' is an identity operator that checks whether two names refer to the same object.",
+      "explanation": "The sampling rate must be at least twice the highest frequency. This is why CD audio uses 44.1 kHz.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "B": "Confusion Between Concepts",
+        "C": "Calculation",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D36-Q17",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "Normalization",
-      "concept": "5NF join dependency",
+      "difficulty": "Medium",
+      "topic": "Python Programming",
+      "subtopic": "Python SQL connectivity",
+      "concept": "commit after insert",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p23",
-      "question": "Fifth Normal Form (5NF) is based on which kind of dependency?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A Python program connected to MySQL runs an INSERT through cursor.execute() without any error, but the row is not saved in the table. Which call on the connection object is missing?",
       "options": {
-        "A": "Join dependency",
-        "B": "Transitive dependency",
-        "C": "Multivalued dependency",
-        "D": "Partial dependency",
+        "A": "fetchall()",
+        "B": "cursor()",
+        "C": "rollback()",
+        "D": "commit()",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "5NF (Project-Join Normal Form) deals with join dependencies.",
+      "explanation": "Changes made by INSERT, UPDATE and DELETE become permanent only after con.commit(). fetchall() is used on the cursor for reading SELECT results.",
       "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D36-Q18",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Buses",
-      "concept": "Types of system bus",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Transport Layer",
+      "concept": "Window-limited throughput",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q324",
-      "question": "Which of the following is NOT a type of bus commonly used in microprocessors?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A TCP sender has a window of 10,000 bytes and the round-trip time is 100 ms. Ignoring other limits, the maximum throughput is",
       "options": {
-        "A": "Control bus",
-        "B": "Cache bus",
-        "C": "Address bus",
-        "D": "Data bus",
+        "A": "8 Mbps",
+        "B": "800 kbps",
+        "C": "100 kbps",
+        "D": "80 kbps",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "A microprocessor system bus has three parts: the address bus, data bus and control bus. Cache bus is not one of the standard bus types.",
+      "explanation": "At most one window can be sent per RTT: 10,000 x 8 bits / 0.1 s = 800,000 bps.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D36-Q19",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Java Data Types",
-      "concept": "long size",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Recovery",
+      "concept": "write-ahead logging",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p46",
-      "question": "The Java long type has range -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807. How many bits does it use?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The write-ahead logging (WAL) rule says that:",
       "options": {
-        "A": "64",
-        "B": "16",
-        "C": "128",
-        "D": "32",
+        "A": "The log is written to the disk only when a crash occurs",
+        "B": "The log is erased from the disk before each commit",
+        "C": "The changed data reaches the disk before the log record",
+        "D": "The log record reaches the disk before the changed data",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "long is a 64-bit signed integer, giving range -2^63 to 2^63 - 1.",
+      "explanation": "With the log safely stored first, a change can be undone or redone after a crash. If data went first, an uncommitted change could not be undone.",
       "distractorMistakeType": {
-        "B": "Calculation",
-        "C": "Calculation",
-        "D": "Calculation"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D36-Q20",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Session Layer",
-      "concept": "PPTP full form",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "B-Trees & B+ Trees",
+      "concept": "B+ tree search statements",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p11",
-      "question": "PPTP stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about a B+ tree.\n1. A key value may appear both in an internal node and in a leaf node.\n2. Every successful search for a record ends at a leaf node.\nWhich is/are correct?",
       "options": {
-        "A": "Peer-to-Peer Transfer Protocol",
-        "B": "Point-to-Point Tunneling Protocol",
-        "C": "Point-to-Point Transmission Protocol",
-        "D": "Packet Path Tracking Protocol",
+        "A": "Both 1 and 2",
+        "B": "Neither 1 nor 2",
+        "C": "1 only",
+        "D": "2 only",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "PPTP is the Point-to-Point Tunneling Protocol, an older method for implementing VPNs.",
+      "explanation": "Keys in internal nodes are copies used only to guide the search, while the record pointers are in the leaves. So even if the key is seen higher up, the search continues to a leaf.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D36-Q21",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "E-commerce Models",
-      "concept": "B2A full form",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Inheritance",
+      "concept": "name hiding of base function",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "In e-commerce, what does B2A stand for?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the result of compiling and running the following C++ code?\nclass Base { public: void show() { cout << \"Base\"; } };\nclass Derived : public Base { public: void show(int x) { cout << \"Derived\"; } };\nint main() { Derived d; d.show(); }",
       "options": {
-        "A": "Buyer-to-Authority",
-        "B": "Business-to-Account",
-        "C": "Business-to-Agent",
-        "D": "Business-to-Administration",
+        "A": "It prints Base",
+        "B": "Run-time error at d.show()",
+        "C": "It prints Derived",
+        "D": "Compile-time error at d.show()",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "B2A means Business-to-Administration and is another name for Business-to-Government (B2G).",
+      "explanation": "show(int) in Derived hides every show in Base, whatever its parameters. So d.show() finds only the one needing an int; d.Base::show() would work.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D36-Q22",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Binary Arithmetic",
-      "concept": "1+1 rule",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Generations and Classification",
+      "concept": "Analog device example",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p4",
-      "question": "In binary addition, 1 + 1 gives:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A mercury thermometer and a car's needle speedometer represent data as continuously varying physical quantities. They work on the principle of",
       "options": {
-        "A": "Sum 1, Carry 1",
-        "B": "Sum 1, Carry 0",
-        "C": "Sum 0, Carry 1",
-        "D": "Sum 2, Carry 0",
+        "A": "analog computers",
+        "B": "hybrid computers",
+        "C": "digital computers",
+        "D": "quantum computers",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "1 + 1 = 2 = (10)2, so the sum bit is 0 and the carry is 1.",
+      "explanation": "Analog devices measure continuous quantities, while digital computers count discrete values.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
         "D": "Conceptual"
       }
     },
@@ -600,81 +600,81 @@
       "id": "D36-Q23",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "File Systems",
-      "concept": "exFAT capacity",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C control flow",
+      "concept": "switch fall through",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p48",
-      "question": "Which file system has a theoretical maximum of 16 exabytes and is widely used on SD cards and USB drives?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C code?\nint n = 2;\nswitch (n) {\n  case 1: printf(\"A\");\n  case 2: printf(\"B\");\n  case 3: printf(\"C\"); break;\n  default: printf(\"D\");\n}",
       "options": {
-        "A": "exFAT",
-        "B": "FAT16",
-        "C": "FAT12",
-        "D": "HFS",
+        "A": "B",
+        "B": "BC",
+        "C": "ABC",
+        "D": "BCD",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "exFAT (Extended File Allocation Table) supports up to 16 EB and is designed for flash media such as SD cards and USB drives.",
+      "explanation": "Execution starts at case 2 and, as there is no break after it, falls into case 3. The break there stops it before default.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D36-Q24",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Protocols",
-      "concept": "CoAP full form",
+      "topic": "Operating Systems",
+      "subtopic": "System Calls and Modes",
+      "concept": "Mode change on system call",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p18",
-      "question": "CoAP stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "When a user program makes a system call, the processor:",
       "options": {
-        "A": "Connected Asset Protocol",
-        "B": "Controlled Access Protocol",
-        "C": "Common Application Protocol",
-        "D": "Constrained Application Protocol",
+        "A": "is restarted in single-user mode",
+        "B": "changes from kernel mode to user mode",
+        "C": "stays in user mode until the call ends",
+        "D": "changes from user mode to kernel mode",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "CoAP is the Constrained Application Protocol, designed for resource-constrained IoT devices.",
+      "explanation": "A trap switches the CPU to kernel mode so that the service routine can run; user mode is restored on return.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "B": "Careless Error",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D36-Q25",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Graph Algorithms",
-      "concept": "Dijkstra single source",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Decoders, Encoders and Comparators",
+      "concept": "decoder expansion",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q192",
-      "question": "Dijkstra's algorithm solves the ____ shortest path problem.",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 5-to-32 decoder is built only from 3-to-8 decoders and one 2-to-4 decoder, all with enable inputs. How many 3-to-8 decoders are needed?",
       "options": {
-        "A": "Multiple destination",
-        "B": "Multiple source",
-        "C": "Single source",
-        "D": "Single destination",
+        "A": "5",
+        "B": "4",
+        "C": "3",
+        "D": "8",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Dijkstra's algorithm finds the shortest paths from one source vertex to all other vertices (single-source shortest paths) in a graph with non-negative weights.",
+      "explanation": "32 outputs / 8 = 4 decoders. The 2-to-4 decoder uses the two highest inputs to enable one of them at a time.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Confusion Between Concepts"
       }
     }
   ]

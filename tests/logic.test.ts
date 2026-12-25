@@ -1,10 +1,11 @@
 import { describe, expect, it } from "vitest";
 import { evaluate, netScore, normaliseAnswer } from "@/lib/scoring";
 import { applyReset, finalizeIfExpired, isUnlocked, ProgressError, savePractice, startPractice, submitPractice } from "@/lib/progress";
-import { emptyProgress } from "@/lib/store";
+import { getAllSets } from "@/lib/questions";
+import { emptyProgress, upgradeProgress } from "@/lib/store";
 import { buildSetReport } from "@/lib/report";
-import type { OptionKey, Question, QuestionSet } from "@/lib/types";
-import { PRACTICE_DURATION_SECONDS } from "@/lib/types";
+import type { OptionKey, Progress, Question, QuestionSet } from "@/lib/types";
+import { PRACTICE_DURATION_SECONDS, PRACTICE_VERSION } from "@/lib/types";
 
 function q(i: number, setId: number, extra: Partial<Question> = {}): Question {
   const id = `S${String(setId).padStart(2, "0")}-Q${String(i + 1).padStart(2, "0")}`;
@@ -138,5 +139,29 @@ describe("progress, unlock and reset", () => {
     expect(r.timeTaken).toBe(60);
     expect(r.revisionPlan.some((x) => x.repeated)).toBe(true);
     expect(r.mistakes[0].type).toBe("Conceptual");
+  });
+});
+
+describe("rebuilt practice questions", () => {
+  it("archives results made on the old questions once, and keeps unlocked sets and other sections", () => {
+    const pyq = { unlockedUpTo: 3, sets: {}, history: [] };
+    const old = {
+      unlockedUpTo: 12,
+      sets: { "1": { status: "completed", answers: { "S01-Q01": ["A"] } } },
+      history: [{ setId: 1, attemptNo: 1, score: 20, correct: 20, incorrect: 0, notAttempted: 5, wrong: [], date: "2026-11-01T00:00:00Z" }],
+      pyq,
+    } as unknown as Progress;
+    const p = upgradeProgress(old);
+    expect(p).toMatchObject({ practiceVersion: PRACTICE_VERSION, unlockedUpTo: 12, sets: {}, history: [] });
+    expect(p.practiceArchive).toHaveLength(1);
+    expect(p.practiceArchive![0]).toMatchObject({ version: 1, history: [{ score: 20 }] });
+    expect(p.pyq).toBe(pyq);
+    upgradeProgress(p);
+    expect(p.practiceArchive).toHaveLength(1);
+  });
+  it("has 60 installed sets of 25 questions", async () => {
+    const sets = await getAllSets();
+    expect(sets).toHaveLength(60);
+    expect(sets.every((s) => s.questions.length === 25)).toBe(true);
   });
 });

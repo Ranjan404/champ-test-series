@@ -7,76 +7,49 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "DBMS & SQL",
-      "subtopic": "SQL Constraints",
-      "concept": "Referential integrity",
+      "subtopic": "Functional Dependencies",
+      "concept": "closure of AD",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p24",
-      "question": "Which SQL constraint is also called the referential integrity constraint?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "R(A, B, C, D, E) has the functional dependencies A → B, B → C and CD → E. What is the closure of {A, D}?",
       "options": {
-        "A": "UNIQUE",
-        "B": "FOREIGN KEY",
-        "C": "NOT NULL",
-        "D": "CHECK",
+        "A": "{A, D, E}",
+        "B": "{A, B, D}",
+        "C": "{A, B, C, D, E}",
+        "D": "{A, B, C, D}",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "A FOREIGN KEY constraint enforces referential integrity by referencing a row in another table.",
+      "explanation": "A gives B, B gives C, and then C with D gives E. So all attributes are reached and AD is a super key.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D17-Q02",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Protocols",
-      "concept": "DDS full form",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p18",
-      "question": "In IoT, DDS stands for:",
-      "options": {
-        "A": "Data Distribution Service",
-        "B": "Distributed Data System",
-        "C": "Digital Data Storage",
-        "D": "Device Discovery Service",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "DDS is the Data Distribution Service, a real-time publish-subscribe middleware standard.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D17-Q03",
-      "type": "single",
-      "difficulty": "Hard",
       "topic": "Computer Networks",
-      "subtopic": "IP Addressing",
-      "concept": "IPv6 vs IPv4 address space",
+      "subtopic": "Flow Control and Sliding Window",
+      "concept": "Stop-and-Wait efficiency",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p12",
-      "question": "By what factor is the number of possible IPv6 addresses larger than the number of possible IPv4 addresses?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In Stop-and-Wait, the transmission time of a frame is 1 ms and the one-way propagation delay is 4.5 ms. If the ACK transmission time is negligible, the link utilisation is",
       "options": {
-        "A": "2^4",
-        "B": "2^96",
-        "C": "2^32",
-        "D": "96",
+        "A": "18%",
+        "B": "10%",
+        "C": "20%",
+        "D": "22%",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "IPv6 has 2^128 addresses and IPv4 has 2^32, so the ratio is 2^(128-32) = 2^96.",
+      "explanation": "Efficiency = Tt / (Tt + 2Tp) = 1 / (1 + 9) = 10%. Using only one propagation delay gives the wrong 18%.",
       "distractorMistakeType": {
         "A": "Calculation",
         "C": "Calculation",
@@ -84,53 +57,161 @@
       }
     },
     {
-      "id": "D17-Q04",
+      "id": "D17-Q03",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Balanced Trees",
-      "concept": "AVL tree property",
+      "topic": "Operating Systems",
+      "subtopic": "File Systems",
+      "concept": "Space used with clusters",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q17",
-      "question": "Which statement about AVL trees is true?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A disk allocates space in clusters of 4 KB. A file of 9 KB will occupy how much disk space?",
       "options": {
-        "A": "They do not require balancing.",
-        "B": "They are designed to store duplicate keys.",
-        "C": "They are a type of self-balancing binary search tree.",
-        "D": "They support only insertion operations.",
+        "A": "12 KB",
+        "B": "9 KB",
+        "C": "16 KB",
+        "D": "8 KB",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "An AVL tree is a height-balanced binary search tree that rebalances itself with rotations after insertions and deletions.",
+      "explanation": "The file needs 3 clusters, that is 12 KB. The unused 3 KB in the last cluster is internal fragmentation.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D17-Q04",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Interrupts, DMA and I/O",
+      "concept": "DMA initialisation",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Before a DMA transfer starts, which information does the CPU NOT need to load into the DMA controller?",
+      "options": {
+        "A": "Direction of transfer (read or write)",
+        "B": "Actual data words of the block",
+        "C": "Starting memory address",
+        "D": "Number of words to transfer",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The CPU supplies the start address, word count and direction. The data words then move directly between the device and memory.",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "B": "Conceptual",
+        "C": "Question Misread",
         "D": "Conceptual"
       }
     },
     {
       "id": "D17-Q05",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Boolean Functions",
-      "concept": "Degree of a Boolean term",
+      "difficulty": "Easy",
+      "topic": "Python Programming",
+      "subtopic": "CSV files",
+      "concept": "writerow versus writerows",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q51",
-      "question": "What is the degree of the Boolean function F(X, Y, Z, M) = X'Y'Z'M'?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which method of a Python csv writer object writes a list of several records to the file in one call?",
       "options": {
-        "A": "5",
-        "B": "1",
-        "C": "4",
-        "D": "2",
+        "A": "writerows()",
+        "B": "writelines()",
+        "C": "dump()",
+        "D": "writerow()",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "writerows() takes a nested list and writes each inner list as one row. writerow() writes a single record.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D17-Q06",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "JVM and memory",
+      "concept": "JIT compiler",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the JVM, the work of the JIT (Just-In-Time) compiler is to:",
+      "options": {
+        "A": "convert bytecode into native machine code at run time",
+        "B": "remove unused objects from the heap at run time",
+        "C": "convert Java source code into bytecode before running",
+        "D": "check the syntax of the source code while typing",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "JIT compiles frequently used bytecode to machine code during execution for speed. The source to bytecode step is done earlier by javac.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D17-Q07",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "OS Types and Functions",
+      "concept": "Monolithic kernel advantage",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Compared with a microkernel, a monolithic kernel usually has:",
+      "options": {
+        "A": "faster service calls and stronger fault isolation",
+        "B": "slower service calls but stronger fault isolation",
+        "C": "faster service calls but weaker fault isolation",
+        "D": "slower service calls and weaker fault isolation",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "The degree of a Boolean function (term) is the number of literals/variables in it; X'Y'Z'M' has four variables, so the degree is 4.",
+      "explanation": "All services share the kernel address space, so message-passing overhead is avoided, but a fault in one service can crash the whole kernel.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D17-Q08",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "Transactions & Schedules",
+      "concept": "number of serial schedules",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many different serial schedules are possible for 4 transactions?",
+      "options": {
+        "A": "16",
+        "B": "4",
+        "C": "24",
+        "D": "8",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "In a serial schedule the transactions run one after another, so the count is the number of orders: 4! = 24.",
       "distractorMistakeType": {
         "A": "Calculation",
         "B": "Conceptual",
@@ -138,434 +219,353 @@
       }
     },
     {
-      "id": "D17-Q06",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Microprocessors",
-      "concept": "Microprocessor definition",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q110",
-      "question": "A CPU on a single chip is called a:",
-      "options": {
-        "A": "Solid state drive",
-        "B": "Motherboard",
-        "C": "Microcontroller",
-        "D": "Microprocessor",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "A microprocessor implements the CPU on a single integrated circuit; a microcontroller adds memory and I/O on the chip too.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D17-Q07",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Application Protocols",
-      "concept": "HTTP for web browsing",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q290",
-      "question": "The HTTP protocol is mainly used for:",
-      "options": {
-        "A": "File transfers",
-        "B": "E-mail communication",
-        "C": "Web browsing",
-        "D": "Remote terminal access",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "HTTP transfers web pages between browsers and web servers. E-mail uses SMTP, file transfer uses FTP and remote terminal access uses Telnet/SSH.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D17-Q08",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Computing",
-      "concept": "Deployment models",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p41",
-      "question": "Which of the following is NOT a cloud deployment model?",
-      "options": {
-        "A": "Hybrid cloud",
-        "B": "Public cloud",
-        "C": "Private cloud",
-        "D": "SaaS",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Deployment models are public, private and hybrid; SaaS is a service model.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact"
-      }
-    },
-    {
       "id": "D17-Q09",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Hard",
       "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gates",
-      "concept": "Universal gates",
+      "subtopic": "Boolean Algebra",
+      "concept": "xor plus and gives or",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p5",
-      "question": "Which gates are called universal gates?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The expression A ⊕ B ⊕ AB is equivalent to",
       "options": {
-        "A": "NAND and NOR",
-        "B": "XOR and XNOR",
-        "C": "AND and OR",
-        "D": "AND and NOT",
+        "A": "(A + B)'",
+        "B": "A ⊕ B",
+        "C": "AB",
+        "D": "A + B",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "NAND and NOR are universal gates because any Boolean function can be built using only one of them.",
+      "explanation": "AB is 1 only when A = B = 1, exactly where A ⊕ B is 0, so XORing the two gives 1 for every input except 00.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Careless Error",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D17-Q10",
       "type": "single",
-      "difficulty": "Medium",
+      "difficulty": "Hard",
       "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "E-commerce Models",
-      "concept": "B2B examples",
+      "subtopic": "Compression",
+      "concept": "mpeg I frame",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "Alibaba and IndiaMART are classic examples of which e-commerce model?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In MPEG video compression, which type of frame is coded on its own, without reference to any other frame?",
       "options": {
-        "A": "C2C (Consumer-to-Consumer)",
-        "B": "B2C (Business-to-Consumer)",
-        "C": "B2B (Business-to-Business)",
-        "D": "C2B (Consumer-to-Business)",
+        "A": "P-frame",
+        "B": "D-block",
+        "C": "B-frame",
+        "D": "I-frame",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Alibaba and IndiaMART connect manufacturers and wholesalers with other businesses, so they are B2B platforms.",
+      "explanation": "I (intra) frames are complete pictures. P-frames use an earlier frame and B-frames use earlier and later frames, so these are smaller.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D17-Q11",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Python Basics",
-      "concept": "Output function",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "SDLC Models",
+      "concept": "Radial dimension of spiral model",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p38",
-      "question": "Which function displays output on the screen in Python?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In Boehm's spiral model, the radius of the spiral at any point represents the:",
       "options": {
-        "A": "echo()",
-        "B": "print()",
-        "C": "printf()",
-        "D": "cout()",
+        "A": "progress in the current phase",
+        "B": "cumulative cost so far",
+        "C": "number of users",
+        "D": "number of errors found",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "print() is Python's output function; printf is from C, cout from C++ and echo from shell/PHP.",
+      "explanation": "The radial dimension shows the cost spent so far, while the angular dimension shows progress in the current cycle.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D17-Q12",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Queries",
-      "concept": "WHERE vs HAVING",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Complexity & Recurrences",
+      "concept": "Counting triangular loop executions",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p21",
-      "question": "To list only departments whose total salary exceeds 5 lakh, the condition SUM(salary) > 500000 should be placed in which clause?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many times is the statement x++ executed?\nfor (i = 1; i <= 6; i++)\n  for (j = 1; j <= i; j++)\n    x++;",
       "options": {
-        "A": "ORDER BY",
-        "B": "SELECT",
-        "C": "WHERE",
-        "D": "HAVING",
+        "A": "21",
+        "B": "12",
+        "C": "36",
+        "D": "15",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "Conditions on aggregate functions like SUM go in HAVING, after GROUP BY.",
+      "explanation": "The inner loop runs 1, 2, 3, 4, 5 and 6 times, which adds up to 21.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "C": "Conceptual",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D17-Q13",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Searching",
-      "concept": "Binary search comparisons",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p35",
-      "question": "What is the maximum number of comparisons binary search needs to find an element in a sorted array of 1023 elements?",
-      "options": {
-        "A": "1023",
-        "B": "11",
-        "C": "512",
-        "D": "10",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "For n = 2^k - 1 elements, binary search needs at most k comparisons; 1023 = 2^10 - 1, so 10 comparisons.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Calculation",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "D17-Q14",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "CPU Scheduling",
-      "concept": "SJF waiting time calc",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p50",
-      "question": "Three processes with CPU burst times of 24, 3 and 3 ms all arrive at time 0. What is the average waiting time under non-preemptive SJF scheduling?",
-      "options": {
-        "A": "6 ms",
-        "B": "17 ms",
-        "C": "9 ms",
-        "D": "3 ms",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "SJF runs 3, 3, then 24: waiting times 0, 3 and 6; average = 9 / 3 = 3 ms.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Confusion Between Concepts",
-        "C": "Calculation"
-      }
-    },
-    {
-      "id": "D17-Q15",
-      "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Identifiers",
-      "concept": "Digit start invalid",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Multiplexers and Demultiplexers",
+      "concept": "mux tree 16 from 4",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p40",
-      "question": "Which of the following is an INVALID identifier in Python?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many 4-to-1 multiplexers are needed to build a 16-to-1 multiplexer without any other gates?",
       "options": {
-        "A": "Value_2",
-        "B": "value2",
-        "C": "2value",
-        "D": "_value",
+        "A": "3",
+        "B": "6",
+        "C": "5",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "An identifier cannot start with a digit; it must begin with a letter (A-Z, a-z) or an underscore.",
+      "explanation": "Four multiplexers handle the 16 inputs and one more selects among their four outputs. Counting only the first level gives 4.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Question Misread",
+        "A": "Calculation",
+        "B": "Calculation",
         "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D17-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Database Architecture",
+      "concept": "DML compiler",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which component of a DBMS translates the DML statements of a query into low-level instructions for the query evaluation engine?",
+      "options": {
+        "A": "DDL interpreter",
+        "B": "Authorization manager",
+        "C": "Buffer manager",
+        "D": "DML compiler",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The DML compiler produces (and optimises) the evaluation plan. The DDL interpreter only records definitions in the data dictionary.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D17-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "OSI and TCP/IP Models",
+      "concept": "Layer that adds trailer",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which OSI layer normally adds a trailer as well as a header to the data unit it receives from the layer above?",
+      "options": {
+        "A": "Network layer",
+        "B": "Data link layer",
+        "C": "Session layer",
+        "D": "Transport layer",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The data link layer places a trailer (usually the frame check sequence for CRC) at the end of the frame. Other layers add only headers.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D17-Q16",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Encryption",
-      "concept": "Asymmetric keys",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "General tree to binary tree",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p44",
-      "question": "Asymmetric encryption uses which pair of keys?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the usual conversion of a general tree into a binary tree, the left and right pointers of a node represent respectively its",
       "options": {
-        "A": "A public key and a private key",
-        "B": "Two identical secret keys",
-        "C": "Two public keys",
-        "D": "A master key and a session key only",
+        "A": "first child and last child",
+        "B": "parent and first child",
+        "C": "next sibling and first child",
+        "D": "first child and next sibling",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Asymmetric (public-key) encryption uses a mathematically related public-private key pair.",
+      "explanation": "This is the left-child right-sibling representation. It allows a node with any number of children to be stored with only two pointers.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Conceptual"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Careless Error"
       }
     },
     {
       "id": "D17-Q17",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "DBMS Software",
-      "concept": "Open source DBMS",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "output column to expression",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p19",
-      "question": "Which of the following DBMS is open source?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "For inputs AB = 00, 01, 10, 11, the output of a circuit is 0, 0, 1, 0. The circuit implements",
       "options": {
-        "A": "Microsoft SQL Server",
-        "B": "Oracle",
-        "C": "Microsoft Access",
-        "D": "PostgreSQL",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "PostgreSQL is open source, while Oracle, SQL Server and Access are proprietary products.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D17-Q18",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AI Languages",
-      "concept": "Prolog full form",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p31",
-      "question": "PROLOG stands for:",
-      "options": {
-        "A": "Programming in Logic",
-        "B": "Procedural Logic",
-        "C": "Prototype Logic",
-        "D": "Program Logic Generator",
+        "A": "AB'",
+        "B": "A'B",
+        "C": "(A + B)'",
+        "D": "A XOR B",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Prolog means Programming in Logic, a declarative language widely used in AI.",
+      "explanation": "The output is 1 only for A = 1 and B = 0, whose product term is AB'.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "B": "Careless Error",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
-      "id": "D17-Q19",
+      "id": "D17-Q18",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Theory of Computation",
-      "subtopic": "Chomsky Hierarchy",
-      "concept": "Most powerful machine",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Searching",
+      "concept": "Average probes in binary search",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p45",
-      "question": "Among the four primary machines of the Chomsky hierarchy, which is the most powerful and capable of simulating any computation?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Binary search is used on 7 sorted elements, each equally likely to be the key. What is the average number of elements examined in a successful search?",
       "options": {
-        "A": "Pushdown automaton",
-        "B": "Turing machine",
-        "C": "Linear bounded automaton",
-        "D": "DFA",
+        "A": "4",
+        "B": "17/7",
+        "C": "12/7",
+        "D": "3",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "The Turing machine (Type 0) is the most powerful, able to simulate any computation.",
+      "explanation": "One element needs 1 probe, two need 2 and four need 3, so the average is (1 + 4 + 12) / 7 = 17/7. The value 4 is the average for linear search.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D17-Q19",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Machine Learning",
+      "concept": "Entropy of balanced set",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A decision tree node contains 8 positive and 8 negative examples. What is the entropy of this node?",
+      "options": {
+        "A": "0.5 bit",
+        "B": "1 bit",
+        "C": "0 bit",
+        "D": "2 bits",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "With two equally likely classes, entropy = -0.5 log2 0.5 - 0.5 log2 0.5 = 1, the maximum for two classes. A pure node has entropy 0.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Calculation"
       }
     },
     {
       "id": "D17-Q20",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Primary Memory",
-      "concept": "Main memory properties",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q322",
-      "question": "Which of the following statements about the main memory (RAM) of a computer is NOT correct?",
-      "options": {
-        "A": "Main memory is made of semiconductors",
-        "B": "Main memory is slower than secondary memory such as hard disks",
-        "C": "Data in main memory is lost when power is switched off",
-        "D": "Main memory is faster than secondary memory but slower than registers",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "RAM is volatile, semiconductor-based, and faster than secondary storage while slower than registers. So saying it is slower than hard disks is false.",
-      "distractorMistakeType": {
-        "A": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
-      }
-    },
-    {
-      "id": "D17-Q21",
-      "type": "single",
-      "difficulty": "Medium",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Stacks",
-      "concept": "Stack overflow",
+      "subtopic": "Heaps",
+      "concept": "Position of second largest in max heap",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q70",
-      "question": "Pushing an element onto a stack of size 5 that already holds five elements results in:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a max heap of distinct keys with more than two elements, the second largest key is always",
       "options": {
-        "A": "Underflow",
-        "B": "Crash",
-        "C": "Overflow",
-        "D": "An empty stack",
+        "A": "the last element of the array",
+        "B": "the left child of the root",
+        "C": "a child of the root",
+        "D": "a leaf node",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Inserting into a full stack causes stack overflow; underflow occurs when popping from an empty stack.",
+      "explanation": "Every other node has at least one ancestor besides the root that is larger than it, so only a child of the root can be second largest. It may be the left or the right child.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Careless Error",
         "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D17-Q21",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Theory of Computation",
+      "subtopic": "Decidability",
+      "concept": "language and complement re",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If a language L and its complement are both recursively enumerable, then L is",
+      "options": {
+        "A": "recursive",
+        "B": "regular",
+        "C": "undecidable",
+        "D": "context-free",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Run both recognisers in parallel: one of them must accept, so membership in L is always decided.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
         "D": "Conceptual"
       }
     },
@@ -573,27 +573,27 @@
       "id": "D17-Q22",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Data Types",
-      "concept": "bool not in C",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Instruction Formats and Addressing Modes",
+      "concept": "Addressing mode uses match",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p26",
-      "question": "Which of these data types is a built-in keyword in C++ but not in traditional (C89) C?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the addressing mode with its most natural use:\nP. Indexed   Q. PC-relative   R. Immediate   S. Base register\n1. Loading a constant into a register\n2. Accessing successive array elements\n3. Position independent branching\n4. Relocating a program in memory",
       "options": {
-        "A": "bool",
-        "B": "int",
-        "C": "char",
-        "D": "double",
+        "A": "P-3, Q-2, R-1, S-4",
+        "B": "P-2, Q-1, R-3, S-4",
+        "C": "P-4, Q-3, R-2, S-1",
+        "D": "P-2, Q-3, R-1, S-4",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "C++ has a built-in bool type holding true(1) or false(0); traditional C did not have bool.",
+      "explanation": "Indexing steps through arrays, relative mode suits branches, immediate mode supplies constants and a base register supports relocation.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
@@ -601,80 +601,80 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "Computer Networks",
-      "subtopic": "Network Topology",
-      "concept": "Topology types",
+      "subtopic": "Network Performance",
+      "concept": "Propagation delay independent of size",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p13",
-      "question": "Which of the following is NOT a network topology?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If the length of a packet is doubled on the same link, which delay does NOT change?",
       "options": {
-        "A": "Bus",
-        "B": "Square",
-        "C": "Mesh",
-        "D": "Ring",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "The standard topologies are Bus, Ring, Star, Tree, Mesh and Hybrid; 'Square' is not one.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D17-Q24",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "De Morgan's Theorem",
-      "concept": "Bubbled OR",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p7",
-      "question": "A 'bubbled OR' gate (an OR gate with inverted inputs) is equivalent to which gate?",
-      "options": {
-        "A": "NAND",
-        "B": "AND",
-        "C": "XOR",
-        "D": "NOR",
+        "A": "Propagation delay",
+        "B": "Store-and-forward delay",
+        "C": "Transmission delay",
+        "D": "Total delay",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "A' + B' = (AB)', so an OR gate with bubbled inputs (negative-OR) behaves as a NAND gate.",
+      "explanation": "Propagation delay depends only on the distance and signal speed. Transmission delay is packet length divided by bandwidth, so it doubles.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "C": "Question Misread",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D17-Q24",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Streams and files",
+      "concept": "stream class for both read write",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which C++ stream class is used when the same file object has to perform both reading and writing?",
+      "options": {
+        "A": "ifstream",
+        "B": "ofstream",
+        "C": "fstream",
+        "D": "istream",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "ifstream is meant for input from files and ofstream for output to files, while fstream supports both. istream is the general input class.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D17-Q25",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Raster and Vector Graphics",
-      "concept": "Vector disadvantage",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Memory Management",
+      "concept": "Page table size 32-bit",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "Which of the following is a disadvantage of vector images?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A system has 32-bit logical addresses, 4 KB pages and 4-byte page table entries. The size of a single-level page table for a full address space is:",
       "options": {
-        "A": "They are time consuming to create and need specific talent",
-        "B": "They can only be stored in BMP format",
-        "C": "They cannot be used for logos",
-        "D": "They become pixelated when zoomed in",
+        "A": "16 MB",
+        "B": "4 KB",
+        "C": "1 MB",
+        "D": "4 MB",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Vector images stay smooth at any zoom, but creating them is time consuming and requires specific skill.",
+      "explanation": "There are 2^32 / 2^12 = 2^20 pages. With 4 bytes for each entry the table takes 4 MB. The value 1 M is the number of entries.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Careless Error"
       }
     }
   ]

@@ -6,31 +6,382 @@
       "id": "S19-Q01",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Networking Commands",
-      "concept": "nslookup resolves a DNS domain name to an IP address",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "XOR with one",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which networking command is used to find the IP address corresponding to a DNS domain name?",
+      "sourceRef": "TRE 3.0 level: Logic Gates",
+      "question": "If one input of an XOR gate is fixed at 1, the output is:",
       "options": {
-        "A": "ping",
-        "B": "nslookup",
-        "C": "netstat",
-        "D": "getmac",
+        "A": "Always 0",
+        "B": "Always 1",
+        "C": "Complement of the other input",
+        "D": "Same as the other input",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A XOR 1 = A'. With the fixed input at 0, the output would equal the other input.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S19-Q02",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Protocols and Ports",
+      "concept": "Telnet use",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Protocols and Ports",
+      "question": "Telnet is a protocol used for:",
+      "options": {
+        "A": "File compression",
+        "B": "Sending e-mail",
+        "C": "Name resolution",
+        "D": "Remote login",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Telnet lets a user log in to a remote computer and work on it through a terminal.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S19-Q03",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "BCD, Gray and Excess-3 Codes",
+      "concept": "gray code property",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: BCD, Gray and Excess-3 Codes",
+      "question": "In Gray code, two successive numbers differ in how many bits?",
+      "options": {
+        "A": "Two",
+        "B": "One",
+        "C": "Four",
+        "D": "Three",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "nslookup (name server lookup) finds the IP address of a DNS domain name. ping tests reachability, netstat shows network statistics and getmac shows the MAC address.",
+      "explanation": "Only one bit changes between successive Gray code values, which reduces reading errors.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S19-Q04",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graph",
+      "concept": "degree sum numeric",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Graph",
+      "question": "An undirected graph has 9 edges. What is the sum of the degrees of its vertices?",
+      "options": {
+        "A": "18",
+        "B": "9",
+        "C": "36",
+        "D": "81",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The sum of degrees = 2 x number of edges = 18.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Careless Error",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S19-Q05",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Pillars of OOPS",
+      "concept": "Encapsulation definition",
+      "source": "Generated",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "Which OOPS concept binds data and functions together into a single unit?",
+      "options": {
+        "A": "Encapsulation",
+        "B": "Polymorphism",
+        "C": "Data Abstraction",
+        "D": "Inheritance",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Encapsulation binds data and functions together and supports data hiding. Abstraction shows only essential information, and polymorphism means having more than one form.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S19-Q06",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Deep Learning",
+      "concept": "Deep learning associated with Geoffrey Hinton",
+      "source": "Generated",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "Deep learning is associated with which computer scientist?",
+      "options": {
+        "A": "Arthur Samuel",
+        "B": "Geoffrey Hinton",
+        "C": "Alan Turing",
+        "D": "John McCarthy",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Deep learning, a subset of machine learning built on multi-layer neural networks, is associated with Geoffrey Everest Hinton. John McCarthy coined Artificial Intelligence and Arthur Samuel coined Machine Learning.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S19-Q07",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graph Traversal",
+      "concept": "backtracking traversal",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Graph Traversal",
+      "question": "Which graph traversal goes as deep as possible before backtracking?",
+      "options": {
+        "A": "Uniform cost search",
+        "B": "Level order traversal",
+        "C": "Breadth First Search",
+        "D": "Depth First Search",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "DFS follows one branch to its end and then backtracks.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S19-Q08",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Adders and Subtractors",
+      "concept": "adder-subtractor gate",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Adders and Subtractors",
+      "question": "Which gate is used in a parallel adder to make it work as a subtractor also?",
+      "options": {
+        "A": "AND",
+        "B": "NOR",
+        "C": "OR",
+        "D": "XOR",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "An XOR gate passes or inverts each bit of B according to a control input, so the same adder can subtract.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S19-Q09",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Minimum Spanning Tree",
+      "concept": "Total weight of MST using Kruskal",
+      "source": "Generated",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "A connected graph has vertices A, B, C, D and weighted edges A-B = 4, A-C = 1, B-C = 2, B-D = 5, C-D = 8. Using Kruskal's algorithm, what is the total weight of the minimum spanning tree?",
+      "options": {
+        "A": "15",
+        "B": "7",
+        "C": "8",
+        "D": "11",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Kruskal picks A-C (1), B-C (2), skips A-B (4) as it forms a cycle, then picks B-D (5): total 1 + 2 + 5 = 8.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "S19-Q10",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Software Types",
+      "concept": "system software example",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Software Types",
+      "question": "Which of the following is an example of system software?",
+      "options": {
+        "A": "Spreadsheet",
+        "B": "Operating system",
+        "C": "Web browser",
+        "D": "Word processor",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "System software runs and controls the computer. The others are application software for user tasks.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S19-Q11",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Turing Machine History",
+      "concept": "Turing machine introduced by Alan Turing in 1936",
+      "source": "Generated",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "In which year did Alan Turing introduce the Turing machine?",
+      "options": {
+        "A": "1956",
+        "B": "1928",
+        "C": "1936",
+        "D": "1943",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Alan Turing introduced the Turing machine in 1936.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
         "D": "Memory/Fact"
       }
     },
     {
-      "id": "S19-Q02",
+      "id": "S19-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "E-Marketplace",
+      "concept": "Horizontal marketplace example",
+      "source": "Generated",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "An e-marketplace that serves a wide variety of industries as a digital one-stop shop, such as Flipkart, is a:",
+      "options": {
+        "A": "Niche marketplace",
+        "B": "Government marketplace",
+        "C": "Horizontal marketplace",
+        "D": "Vertical marketplace",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Horizontal marketplaces span many industries (Amazon, Flipkart); vertical marketplaces target one niche.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S19-Q13",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "Relational Tables",
+      "concept": "Degree of a relation",
+      "source": "Generated",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "In a relational database table, the number of columns defines the ____ of the relation.",
+      "options": {
+        "A": "schema",
+        "B": "degree",
+        "C": "cardinality",
+        "D": "domain",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The number of columns (attributes) in a table defines the degree of the relation.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S19-Q14",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Threads",
+      "concept": "Thread as a lightweight process",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "The smallest unit of a program, such as the spell checker running inside MS Word, is a thread. A thread is also called a:",
+      "options": {
+        "A": "Daemon process",
+        "B": "Child process",
+        "C": "Heavyweight process",
+        "D": "Lightweight process",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A thread is the smallest unit of a program and is also called a lightweight process. In MS Word, spell checking, file saving and text styling can run as separate threads.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S19-Q15",
       "type": "single",
       "difficulty": "Easy",
       "topic": "Python Programming",
@@ -40,396 +391,45 @@
       "sourceRef": "03_PDF_11_TO_15.md",
       "question": "In Python, the process of converting a Python object into a byte stream is called:",
       "options": {
-        "A": "Unpickling",
+        "A": "Compilation",
         "B": "Deserialization",
-        "C": "Compilation",
-        "D": "Pickling",
+        "C": "Pickling",
+        "D": "Unpickling",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
       "explanation": "Pickling converts a Python object into a byte stream. Unpickling (deserialization) converts the byte stream back into a Python object.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "S19-Q03",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Infix to Postfix Conversion",
-      "concept": "Converting (x + y)/(z*8) from infix to postfix",
-      "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "Using a stack, what is the postfix form of the infix expression (x + y)/(z*8)?",
-      "options": {
-        "A": "xy+z8*/",
-        "B": "xy+/z8*",
-        "C": "xyz8+*/",
-        "D": "/+xy*z8",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Each parenthesised part becomes postfix first: (x + y) gives xy+ and (z*8) gives z8*. The division operator comes last, giving xy+z8*/.",
-      "distractorMistakeType": {
-        "B": "Careless Error",
-        "C": "Calculation",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S19-Q04",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Interrupts",
-      "concept": "Non-maskable hardware interrupt in 8085",
-      "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "In the 8085 microprocessor, which hardware interrupt is non-maskable and cannot be ignored by the CPU?",
-      "options": {
-        "A": "RST 7.5",
-        "B": "INTR",
-        "C": "TRAP",
-        "D": "RST 6.5",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Of the five 8085 hardware interrupts, only TRAP is non-maskable. RST 7.5, RST 6.5, RST 5.5 and INTR are all maskable.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S19-Q05",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "File Extensions",
-      "concept": "FLAC audio format full form",
-      "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "In multimedia file formats, what is the full form of the audio format FLAC?",
-      "options": {
-        "A": "Free Lossless Audio Codec",
-        "B": "Fast Linear Audio Compression",
-        "C": "Flash Lossless Audio Container",
-        "D": "File Layer Audio Codec",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "FLAC stands for Free Lossless Audio Codec. It is an audio format that compresses sound without losing original quality.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S19-Q06",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Chomsky Hierarchy",
-      "concept": "Type 0 unrestricted grammar generates recursively enumerable languages",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "In the Chomsky hierarchy, Type 0 (unrestricted) grammar generates which class of languages, accepted by a Turing machine?",
-      "options": {
-        "A": "Context-sensitive languages",
-        "B": "Context-free languages",
-        "C": "Recursively enumerable languages",
-        "D": "Regular languages",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Type 0 unrestricted grammar generates recursively enumerable languages, which are accepted by Turing machines. Type 1, 2 and 3 give context-sensitive, context-free and regular languages.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S19-Q07",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Cryptographic Protocols",
-      "concept": "TLS protects HTTP connections",
-      "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "Which cryptographic protocol is used to protect an HTTP connection?",
-      "options": {
-        "A": "SMTP",
-        "B": "TLS",
-        "C": "ARP",
-        "D": "FTP",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "TLS (Transport Layer Security) is the cryptographic protocol that protects HTTP connections, as in HTTPS.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Conceptual",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S19-Q08",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "Codd's Rules",
-      "concept": "Codd's Rule 3 identification",
-      "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "Which of the following is Rule 3 of Codd's 12 rules for a relational database?",
-      "options": {
-        "A": "Guaranteed Access Rule",
-        "B": "View Updating Rule",
-        "C": "Systematic Treatment of Null Values",
-        "D": "Information Rule",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Rule 3 is the Systematic Treatment of Null Values. Rule 1 is the Information Rule, Rule 2 is the Guaranteed Access Rule and Rule 6 is the View Updating Rule.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S19-Q09",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Machine Learning",
-      "concept": "Father of machine learning",
-      "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "Who coined the term \"machine learning\" and is called the father of machine learning?",
-      "options": {
-        "A": "Arthur Samuel",
-        "B": "John McCarthy",
-        "C": "Alan Turing",
-        "D": "Marvin Minsky",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Arthur Samuel coined the term machine learning and is known as its father. John McCarthy coined the term Artificial Intelligence.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S19-Q10",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Java Program Execution",
-      "concept": "Order of the Java program execution flow",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Which sequence correctly shows the Java program execution flow?",
-      "options": {
-        "A": "Byte code (.class) -> javac -> Source code (.java) -> JVM",
-        "B": "Source code (.java) -> javac -> Byte code (.class) -> JVM",
-        "C": "Source code (.java) -> JVM -> Byte code (.class) -> javac",
-        "D": "Source code (.class) -> javac -> Byte code (.java) -> JVM",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "The .java source file is compiled by javac into byte code stored in a .class file. The JVM then executes this byte code during the run phase.",
-      "distractorMistakeType": {
-        "A": "Careless Error",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S19-Q11",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Complements",
-      "concept": "15's complement of a hexadecimal number",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "What is the 15's complement of the hexadecimal number (12D)16?",
-      "options": {
-        "A": "(FD2)16",
-        "B": "(ED3)16",
-        "C": "(E2D)16",
-        "D": "(ED2)16",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "15's complement is found by subtracting each digit from F: F-1 = E, F-2 = D, F-D = 2. So the answer is (ED2)16. Adding 1 would give the 16's complement ED3.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Confusion Between Concepts",
-        "C": "Careless Error"
-      }
-    },
-    {
-      "id": "S19-Q12",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Software Engineering",
-      "subtopic": "Project Based Learning",
-      "concept": "Modular approach in projects",
-      "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "In project based learning, what does the modular approach involve?",
-      "options": {
-        "A": "Assigning the entire project to a single member to finish",
-        "B": "Coding the whole system first and defining modules later",
-        "C": "Dividing the project into modules with defined inputs and outputs",
-        "D": "Skipping the plan and directly reporting results to the guide",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "The modular approach divides a project into manageable modules, and each module has a defined task with inputs and outputs. The modules are solved and then integrated.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S19-Q13",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Hashing",
-      "concept": "Remainder method hash index",
-      "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "Using the remainder method h(element) = element % size(hash table) with a hash table of 10 positions, at which index will the element 86 be placed?",
-      "options": {
-        "A": "6",
-        "B": "8",
-        "C": "0",
-        "D": "9",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "86 % 10 = 6, so the element goes to index 6. Using the quotient (8) instead of the remainder is a common mistake.",
-      "distractorMistakeType": {
-        "B": "Calculation",
-        "C": "Calculation",
-        "D": "Careless Error"
-      }
-    },
-    {
-      "id": "S19-Q14",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "CPU Scheduling",
-      "concept": "Starvation-prone scheduling algorithms",
-      "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "Which pair of CPU scheduling algorithms can lead to starvation?",
-      "options": {
-        "A": "FCFS and Round Robin",
-        "B": "FCFS and SJF",
-        "C": "Round Robin and Priority",
-        "D": "SJF and Priority",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "SJF and Priority scheduling can starve some processes. FCFS has no starvation, and Round Robin avoids it by giving every process a fixed time quantum.",
-      "distractorMistakeType": {
         "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S19-Q15",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Network Topology",
-      "concept": "Links in a fully connected mesh",
-      "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "How many total links are required to connect 12 devices in a fully connected mesh network?",
-      "options": {
-        "A": "132",
-        "B": "11",
-        "C": "66",
-        "D": "78",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "A full mesh needs n(n-1)/2 links. For 12 devices: 12 x 11 / 2 = 66.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Conceptual",
-        "D": "Calculation"
+        "D": "Question Misread"
       }
     },
     {
       "id": "S19-Q16",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Computer Virus",
-      "concept": "VIRUS acronym full form",
+      "topic": "Operating Systems",
+      "subtopic": "Page Replacement",
+      "concept": "not page replacement",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "What does VIRUS stand for in cyber security?",
+      "sourceRef": "TRE 3.0 level: Page Replacement",
+      "question": "Which of the following is NOT a page replacement algorithm?",
       "options": {
-        "A": "Vital Information Resource Under Seize",
-        "B": "Very Important Resource Under Siege",
-        "C": "Virtual Information Routine Under Security",
-        "D": "Vital Internet Resource Using Software",
+        "A": "SCAN",
+        "B": "FIFO",
+        "C": "LRU",
+        "D": "Optimal",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "VIRUS stands for Vital Information Resource Under Seize. A computer virus copies itself and infects a computer without the owner's permission or knowledge.",
+      "explanation": "SCAN is a disk scheduling algorithm. The other three choose a page to replace.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
+        "B": "Question Misread",
         "C": "Memory/Fact",
         "D": "Memory/Fact"
       }
@@ -437,51 +437,186 @@
     {
       "id": "S19-Q17",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Version History",
-      "concept": "Python 3.0 release year",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Recursion",
+      "concept": "recursion definition",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "In which year was Python 3.0 released?",
+      "sourceRef": "TRE 3.0 level: Recursion",
+      "question": "A function that calls itself is known as:",
       "options": {
-        "A": "2000",
-        "B": "2008",
-        "C": "1994",
-        "D": "2019",
+        "A": "Recursive function",
+        "B": "Virtual function",
+        "C": "Inline function",
+        "D": "Library function",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Python 3.0 came out in 2008 with 33 keywords. Python 2.0 was released in 2000, 1.0 in 1994 and 3.8 in 2019.",
+      "explanation": "A recursive function solves a problem by calling itself on a smaller case.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "B": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S19-Q18",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Turing Machine",
-      "concept": "Finite control component of Turing machine",
+      "topic": "Operating Systems",
+      "subtopic": "Contiguous Memory Allocation",
+      "concept": "Advantage and drawback of contiguous allocation",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which component of a Turing machine keeps track of its different states, acting like a CPU?",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "Which statement about contiguous memory allocation is correct?",
       "options": {
-        "A": "Input tape",
-        "B": "Read/write head",
-        "C": "Stack",
-        "D": "Finite control",
+        "A": "Access is slow, but it never suffers from any fragmentation",
+        "B": "It needs a page table, which causes internal fragmentation only",
+        "C": "Access is fast and address translation is easy, but it suffers from external fragmentation",
+        "D": "It divides processes into pages placed anywhere in memory",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Contiguous allocation gives fast access and easy translation, but free space may be scattered, causing external fragmentation.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S19-Q19",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks",
+      "concept": "push pop complexity",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Stacks",
+      "question": "What is the time complexity of push and pop operations on a stack?",
+      "options": {
+        "A": "O(log n)",
+        "B": "O(1)",
+        "C": "O(n)",
+        "D": "O(n log n)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Both operations work only at the top, so they take constant time.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S19-Q20",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Analog and Digital Systems",
+      "concept": "digital signal",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Analog and Digital Systems",
+      "question": "A digital signal is one that has:",
+      "options": {
+        "A": "Discrete values",
+        "B": "Random values",
+        "C": "Continuous values",
+        "D": "Only negative values",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A digital signal takes a limited set of levels, usually 0 and 1. An analog signal varies continuously.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S19-Q21",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Storage Specifiers",
+      "concept": "Static local variable retains value",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "What is the output of the following C++ code?\n\nvoid f() { static int c; c++; cout << c; }\nint main() { f(); f(); f(); return 0; }",
+      "options": {
+        "A": "012",
+        "B": "000",
+        "C": "111",
+        "D": "123",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "The finite control keeps track of the Turing machine's states, much like a CPU. The input tape is infinite in both directions, and the read/write head observes symbols.",
+      "explanation": "A static variable is initialized only once, has default value 0 and exists till the end of the program. So c becomes 1, 2, 3 across the three calls, printing 123.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S19-Q22",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "NoSQL Databases",
+      "concept": "NoSQL does not require fixed schema",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "Which statement about NoSQL databases is correct?",
+      "options": {
+        "A": "They do not require a fixed schema",
+        "B": "They cannot be distributed",
+        "C": "They store only structured tables",
+        "D": "They always enforce full ACID",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "NoSQL is used for unstructured data, needs no fixed schema, supports distributed databases and generally does not support ACID.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S19-Q23",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Session Layer",
+      "concept": "Dialogue control and token management",
+      "source": "Generated",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Dialogue control and token management are responsibilities of which OSI layer?",
+      "options": {
+        "A": "Presentation layer",
+        "B": "Data Link layer",
+        "C": "Transport layer",
+        "D": "Session layer",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The Session layer acts as the dialog controller and manages synchronization and tokens.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -489,192 +624,57 @@
       }
     },
     {
-      "id": "S19-Q19",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "E-commerce Segments",
-      "concept": "OLX as a C2C e-commerce example",
-      "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "OLX, where individuals sell used goods directly to other individuals, is an example of which e-commerce model?",
-      "options": {
-        "A": "B2B",
-        "B": "C2C",
-        "C": "B2C",
-        "D": "G2C",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "OLX is an example of C2C (consumer-to-consumer) e-commerce. Flipkart, Amazon and Myntra are examples of B2C.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S19-Q20",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Java Keywords",
-      "concept": "final keyword defines constants and prevents method overriding",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Which Java keyword is used to define a constant variable and also to prevent a method from being overridden in a subclass?",
-      "options": {
-        "A": "final",
-        "B": "super",
-        "C": "static",
-        "D": "interface",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "final defines a constant variable and prevents method overriding in subclasses. super calls the parent class constructor or superclass methods.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S19-Q21",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "ACID Properties",
-      "concept": "Durability keeps committed changes permanent",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "A bank transaction is committed, and then the server suffers a power failure. After restart, the committed changes are still present. Which ACID property does this show?",
-      "options": {
-        "A": "Atomicity",
-        "B": "Durability",
-        "C": "Isolation",
-        "D": "Consistency",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Durability means changes become permanent once a transaction is committed. Atomicity is all or nothing, isolation keeps transactions from affecting each other and consistency maintains a valid state.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S19-Q22",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "ChatGPT",
-      "concept": "RLHF training of ChatGPT",
-      "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "ChatGPT is trained using which technique?",
-      "options": {
-        "A": "Unsupervised clustering without human feedback",
-        "B": "Rule-based expert system programming",
-        "C": "RLHF (Reinforcement Learning from Human Feedback)",
-        "D": "Genetic algorithm based evolution",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "ChatGPT, developed by OpenAI, is trained using RLHF (Reinforcement Learning from Human Feedback). GPT stands for Generative Pre-trained Transformer.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S19-Q23",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Karnaugh Map",
-      "concept": "Allowed K-map group sizes",
-      "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "When simplifying with a Karnaugh map, which group size is NOT allowed?",
-      "options": {
-        "A": "2 cells",
-        "B": "4 cells",
-        "C": "6 cells",
-        "D": "8 cells",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "K-map groups must be a power of 2 (1, 2, 4, 8 or 16 cells). A group of 6 cells is not allowed.",
-      "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Question Misread",
-        "D": "Question Misread"
-      }
-    },
-    {
       "id": "S19-Q24",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "IP Datagram",
-      "concept": "Maximum IPv4 datagram length",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory",
+      "concept": "chips required",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "What is the maximum length (in bytes) of an IPv4 datagram?",
+      "sourceRef": "TRE 3.0 level: Memory",
+      "question": "How many 256 x 4 RAM chips are needed to build a 1K x 8 memory?",
       "options": {
-        "A": "1500",
-        "B": "65536",
-        "C": "32768",
-        "D": "65535",
+        "A": "4",
+        "B": "16",
+        "C": "8",
+        "D": "2",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "The largest IPv4 datagram is 65535 bytes, which is the maximum value of a 16-bit length field (2^16 - 1).",
+      "explanation": "4 chips are needed for 1K words and 2 for the 8-bit width, so 4 x 2 = 8 chips.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Calculation",
         "B": "Calculation",
-        "C": "Calculation"
+        "D": "Conceptual"
       }
     },
     {
       "id": "S19-Q25",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Linear Search",
-      "concept": "Linear search comparison count",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Design Quality",
+      "concept": "Cohesion and coupling goal",
       "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "Linear search is used to find key 17 in numList = [8, -4, 7, 17, 0, 2, 19]. How many comparisons are made?",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "Which combination is recommended for good software module design?",
       "options": {
-        "A": "3",
-        "B": "4",
-        "C": "7",
-        "D": "17",
+        "A": "Low cohesion, high coupling",
+        "B": "High cohesion, low coupling",
+        "C": "Low cohesion, low coupling",
+        "D": "High cohesion, high coupling",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Linear search compares 8, -4, 7 and then 17, so the key is found on the 4th comparison, at position 4.",
+      "explanation": "Cohesion measures a module's functional strength and should be strong. Coupling measures interdependence between modules and should be low.",
       "distractorMistakeType": {
-        "A": "Careless Error",
-        "C": "Conceptual",
-        "D": "Question Misread"
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     }
   ]

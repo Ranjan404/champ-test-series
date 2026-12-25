@@ -1,0 +1,681 @@
+{
+  "setId": 60,
+  "title": "Set 60",
+  "questions": [
+    {
+      "id": "S60-Q01",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "BCD, Gray and Excess-3 Codes",
+      "concept": "invalid BCD code",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: BCD, Gray and Excess-3 Codes",
+      "question": "Which of the following is NOT a valid 8421 BCD code?",
+      "options": {
+        "A": "1011",
+        "B": "0000",
+        "C": "1001",
+        "D": "0111",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "BCD codes go only up to 1001 (nine), so 1011 is not used.",
+      "distractorMistakeType": {
+        "B": "Question Misread",
+        "C": "Question Misread",
+        "D": "Question Misread"
+      }
+    },
+    {
+      "id": "S60-Q02",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "File System to DBMS",
+      "concept": "GUID added to uniquely identify guardians",
+      "source": "Generated",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "While moving the school records from files to a DBMS, guardian data is split into a separate GUARDIAN table to reduce redundancy. Which attribute is added to uniquely identify each guardian?",
+      "options": {
+        "A": "AttendanceDate",
+        "B": "RollNumber",
+        "C": "GUID (Guardian ID)",
+        "D": "GPhone",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A GUID (Guardian ID, a 12-digit Aadhaar number) is added as the primary key of GUARDIAN so each guardian is uniquely identified.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S60-Q03",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks",
+      "concept": "stack count after operations",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Stacks",
+      "question": "After 6 push and 4 pop operations on an empty stack, without underflow, how many elements remain?",
+      "options": {
+        "A": "4",
+        "B": "2",
+        "C": "10",
+        "D": "6",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Each push adds one element and each pop removes one, so 6 - 4 = 2.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "C": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S60-Q04",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "References",
+      "concept": "Call by reference output",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: References",
+      "question": "What is the output of this C++ code?\nvoid f(int &a, int b) { a = a + 5; b = b + 5; }\n// in main:\nint x = 1, y = 2;\nf(x, y);\ncout << x << \" \" << y;",
+      "options": {
+        "A": "6 7",
+        "B": "1 7",
+        "C": "1 2",
+        "D": "6 2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Only x is passed by reference, so it becomes 6. The variable y is passed by value and stays 2.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S60-Q05",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Transmission Media",
+      "concept": "Unguided medium",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Transmission Media",
+      "question": "Which of the following is NOT a guided transmission medium?",
+      "options": {
+        "A": "Coaxial cable",
+        "B": "Radio waves",
+        "C": "Twisted pair cable",
+        "D": "Optical fibre",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Radio waves travel through air without a physical path, so they are an unguided medium.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "C": "Question Misread",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S60-Q06",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Chomsky Hierarchy",
+      "concept": "Type 2 languages and pushdown automata",
+      "source": "Generated",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "In the Chomsky hierarchy, Type 2 (context-free) languages are recognized by which machine?",
+      "options": {
+        "A": "Pushdown automata",
+        "B": "Linear-bounded automata",
+        "C": "Turing machines",
+        "D": "Finite automata",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Type 2 grammars generate context-free languages, which pushdown automata recognize. Finite automata recognize Type 3 (regular) languages, and Turing machines recognize Type 0 languages.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S60-Q07",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Codd's Rules",
+      "concept": "Number and numbering of Codd's rules",
+      "source": "Generated",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "Codd's 12 rules for a true RDBMS actually consist of how many rules, numbered how?",
+      "options": {
+        "A": "12 rules, numbered 1 to 12",
+        "B": "13 rules, numbered 1 to 13",
+        "C": "13 rules, numbered 0 to 12",
+        "D": "12 rules, numbered 0 to 11",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Codd's 12 rules are a set of thirteen rules numbered 0 to 12, starting with Rule 0, the Foundation Rule.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S60-Q08",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "IoT Data Processing",
+      "concept": "Edge computing reduces latency",
+      "source": "Generated",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "In IoT, what is the main advantage of processing data with edge computing rather than sending everything to the cloud?",
+      "options": {
+        "A": "Unlimited storage capacity",
+        "B": "No security requirements",
+        "C": "No need for any sensors",
+        "D": "Reduced latency in processing",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Edge computing processes data close to where it is generated, so its main advantage over cloud processing is reduced latency. It is the technology used for real-time data processing in IoT.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S60-Q09",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Boolean Algebra",
+      "concept": "De Morgan three variables",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Boolean Algebra",
+      "question": "The complement of A + B + C is:",
+      "options": {
+        "A": "(A.B.C)'",
+        "B": "A' + B' + C'",
+        "C": "A.B.C",
+        "D": "A'.B'.C'",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The complement of a sum is the product of the complements.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S60-Q10",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Shortest Path Algorithms",
+      "concept": "Dijkstra's algorithm properties",
+      "source": "Generated",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "Which statement about Dijkstra's algorithm is correct?",
+      "options": {
+        "A": "It gives correct results for negative weight edge cycles",
+        "B": "It works only for directed graphs",
+        "C": "It uses dynamic programming to find shortest paths",
+        "D": "It is a weighted version of BFS that uses a priority queue",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Dijkstra's algorithm is a weighted version of breadth-first search that uses a priority queue and a greedy approach. It fails for negative weight edge cycles and works for both directed and undirected graphs.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S60-Q11",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Flip-Flops",
+      "concept": "Inverter on SR inputs gives D flip-flop",
+      "source": "Generated",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "When an inverter is added to an S-R flip-flop so that its two inputs are always complements of each other, the result is a:",
+      "options": {
+        "A": "J-K flip-flop",
+        "B": "D flip-flop",
+        "C": "T flip-flop",
+        "D": "Master-slave flip-flop",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Adding an inverter so S and R are always complementary removes the invalid state and yields a D flip-flop.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S60-Q12",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "heap sort complexity",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Sorting",
+      "question": "What is the time complexity of heap sort in the worst case?",
+      "options": {
+        "A": "O(log n)",
+        "B": "O(n)",
+        "C": "O(n log n)",
+        "D": "O(n²)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Each of the n deletions takes O(log n) time.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S60-Q13",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "File Systems",
+      "concept": "NTFS full form",
+      "source": "Generated",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "What does NTFS stand for?",
+      "options": {
+        "A": "Network Transfer File System",
+        "B": "New Table File Structure",
+        "C": "New Technology File System",
+        "D": "Native Tree File System",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "NTFS is the New Technology File System used by Windows NT/2000/XP and later versions.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S60-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Hashing",
+      "concept": "primary clustering",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Hashing",
+      "question": "Primary clustering is a problem of which method?",
+      "options": {
+        "A": "Double hashing",
+        "B": "Separate chaining",
+        "C": "Linear probing",
+        "D": "Quadratic probing",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Linear probing fills adjacent slots, forming long runs of occupied cells.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S60-Q15",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Interrupts",
+      "concept": "vectored interrupt",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Interrupts",
+      "question": "An interrupt in which the device supplies the address of its service routine is called a:",
+      "options": {
+        "A": "Non-vectored interrupt",
+        "B": "Masked interrupt",
+        "C": "Software interrupt",
+        "D": "Vectored interrupt",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "In a vectored interrupt, the source provides the branch information to the CPU.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S60-Q16",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Deadlock",
+      "concept": "Hold and Wait condition",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "A process acquires the resources currently available to it and then waits for the remaining resources it needs. Which deadlock condition does this describe?",
+      "options": {
+        "A": "No Pre-emption",
+        "B": "Mutual Exclusion",
+        "C": "Hold & Wait",
+        "D": "Circular Wait",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Hold & Wait means a process holds the available resources and waits for the remaining ones. It is one of the four necessary conditions for deadlock.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S60-Q17",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Encryption Standards",
+      "concept": "RSA full form",
+      "source": "Generated",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "The public-key algorithm RSA is named after:",
+      "options": {
+        "A": "Rivest, Shamir and Adleman",
+        "B": "Ross, Shannon and Atkins",
+        "C": "Rivest, Smith and Anderson",
+        "D": "Ritchie, Stroustrup and Aho",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "RSA stands for the Rivest-Shamir-Adleman algorithm, a commonly used public-key method.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S60-Q18",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Software Engineering",
+      "subtopic": "Design Concepts",
+      "concept": "Reasoning about module design from cohesion and coupling",
+      "source": "Generated",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "Module X performs one well-defined function and exchanges data with only one other module. Module Y performs several unrelated jobs and depends on six other modules. Which statement is correct?",
+      "options": {
+        "A": "X has high cohesion and low coupling",
+        "B": "Y has low coupling but low cohesion",
+        "C": "X has low cohesion and high coupling",
+        "D": "Y has high cohesion and low coupling",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Cohesion measures functional strength (X is focused, so high) and coupling measures interdependence (X has few dependencies, so low). Y is the opposite: low cohesion and high coupling.",
+      "distractorMistakeType": {
+        "B": "Careless Error",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S60-Q19",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Adders",
+      "concept": "Gate count in full adder from half adders",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "A full adder is built from 2 half adders and 1 OR gate, where each half adder uses one XOR gate and one AND gate. How many XOR and AND gates does the full adder contain in total?",
+      "options": {
+        "A": "2 XOR and 1 AND",
+        "B": "2 XOR and 2 AND",
+        "C": "1 XOR and 2 AND",
+        "D": "3 XOR and 2 AND",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Each of the two half adders contributes one XOR and one AND, giving 2 XOR and 2 AND gates, plus the single OR gate for the carry.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S60-Q20",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Classes and Objects",
+      "concept": "Audi Nissan Volvo as objects of Car class",
+      "source": "Generated",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "If Car is a class, then Audi, Nissan and Volvo are best described as:",
+      "options": {
+        "A": "Derived classes of Car",
+        "B": "Member functions of Car",
+        "C": "Access specifiers of Car",
+        "D": "Objects (instances) of Car",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A class is a group of similar objects; Audi, Nissan and Volvo are individual objects of the Car class.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S60-Q21",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Web Development Tools",
+      "concept": "DHTML for dynamic webpages",
+      "source": "Generated",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "Which of the following is used to create dynamic webpages?",
+      "options": {
+        "A": "DHTML",
+        "B": "XML",
+        "C": "CSS",
+        "D": "HTML",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "DHTML (Dynamic Hypertext Markup Language) is used to create dynamic webpages, while HTML is used to create static webpages.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S60-Q22",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Synchronisation",
+      "concept": "critical section",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Synchronisation",
+      "question": "The part of a program in which shared resources are accessed is called the:",
+      "options": {
+        "A": "Critical section",
+        "B": "Entry section",
+        "C": "Remainder section",
+        "D": "Data section",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The critical section accesses shared data, so only one process should execute it at a time.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S60-Q23",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Subnetting",
+      "concept": "Subnets from borrowed bits",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Subnetting",
+      "question": "If 3 bits are borrowed from the host part, how many subnets can be created?",
+      "options": {
+        "A": "16",
+        "B": "8",
+        "C": "12",
+        "D": "3",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Borrowing n bits gives 2^n subnets, so 2^3 = 8.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Conceptual",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "S60-Q24",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Design Paradigms",
+      "concept": "not greedy algorithm",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Design Paradigms",
+      "question": "Which of the following is NOT a greedy algorithm?",
+      "options": {
+        "A": "Huffman's algorithm",
+        "B": "Kruskal's algorithm",
+        "C": "Prim's algorithm",
+        "D": "Floyd-Warshall algorithm",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Floyd-Warshall uses dynamic programming.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S60-Q25",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "CPU Registers",
+      "concept": "Program counter function",
+      "source": "Generated",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Which CPU register contains the address of the next instruction to be executed?",
+      "options": {
+        "A": "Memory buffer register",
+        "B": "Program counter",
+        "C": "Accumulator",
+        "D": "Memory address register",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The program counter contains the address of the next instruction to be executed. The accumulator stores intermediate ALU results, and the memory buffer register holds the content of the accessed memory word.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
+      }
+    }
+  ]
+}

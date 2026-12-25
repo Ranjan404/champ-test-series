@@ -5,375 +5,132 @@
     {
       "id": "S05-Q01",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "OSI Session Layer",
-      "concept": "Session layer protocol identification",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "max children binary",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "As per the OSI layer-wise protocol list, which protocol belongs to the Session Layer?",
+      "sourceRef": "TRE 3.0 level: Trees",
+      "question": "What is the maximum number of children a node can have in a binary tree?",
       "options": {
-        "A": "MIME",
-        "B": "PPTP",
-        "C": "SLIP",
-        "D": "IGMP",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Session Layer protocols are PPTP, PAP, NetBIOS and ASP. MIME is a Presentation Layer protocol, SLIP is Data Link and IGMP is Network Layer.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S05-Q02",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Number System Complements",
-      "concept": "8's complement of an octal number",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "What is the 8's complement of the octal number 5670?",
-      "options": {
-        "A": "2107",
-        "B": "3110",
-        "C": "2110",
-        "D": "2101",
+        "A": "3",
+        "B": "4",
+        "C": "2",
+        "D": "1",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "8's complement = 8^n - number. For 5670 (n = 4): 7777 - 5670 = 2107 (7's complement), then add 1 to get 2110.",
+      "explanation": "Each node of a binary tree has at most a left child and a right child.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Calculation",
-        "D": "Calculation"
+        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S05-Q02",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "IoT Actuators",
+      "concept": "Arduino is not an actuator",
+      "source": "Generated",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Which of the following is NOT an actuator in IoT?",
+      "options": {
+        "A": "LED",
+        "B": "Stepper motor",
+        "C": "Arduino board",
+        "D": "Fan",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Stepper motors, fans and LEDs produce physical output and act as actuators; Arduino is a microcontroller platform, not an actuator.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Question Misread",
+        "D": "Question Misread"
       }
     },
     {
       "id": "S05-Q03",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Antivirus Detection Methods",
-      "concept": "Sandbox detection",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Exception Handling",
+      "concept": "Unhandled exception terminates the program",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "Which malware identification method runs a suspicious file inside a virtual environment and observes its behaviour?",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "By default, what does a C++ program do when it detects an exception that is not handled?",
       "options": {
-        "A": "Sandbox detection",
-        "B": "Signature-based detection",
-        "C": "Heuristics",
-        "D": "Real-time protection",
+        "A": "It restarts execution from main()",
+        "B": "It silently removes the exception",
+        "C": "It continues running from the next statement",
+        "D": "It terminates the program",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Sandbox detection executes the suspicious file in a virtual environment, so it cannot access real system resources while its behaviour is analysed.",
+      "explanation": "If an exception is raised and not caught by a matching handler, the default result is termination of the program.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
       "id": "S05-Q04",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Version History",
-      "concept": "Keyword count by Python version",
+      "difficulty": "Easy",
+      "topic": "Theory of Computation",
+      "subtopic": "Chomsky Hierarchy",
+      "concept": "Type 3 grammar name",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "According to Python's version history, which release had 33 keywords?",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "In the Chomsky hierarchy, a Type 3 grammar is also called:",
       "options": {
-        "A": "Python 2.0 (2000)",
-        "B": "Python 3.8 (2019)",
-        "C": "Python 1.0 (1994)",
-        "D": "Python 3.0 (2008)",
+        "A": "Regular grammar",
+        "B": "Context-sensitive grammar",
+        "C": "Unrestricted grammar",
+        "D": "Context-free grammar",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "Python 2.0 (2000) had 30 keywords, Python 3.0 (2008) had 33 keywords and Python 3.8 (2019) had 35 keywords.",
+      "explanation": "Type 3 is regular grammar, accepted by finite automata.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S05-Q05",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "Paging",
-      "concept": "Number of pages from logical address bits",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "SOP, POS and K-Map",
+      "concept": "quad elimination",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "A system has a 27-bit logical address, a 21-bit physical address and a page size of 1 KB. How many pages are there in the logical address space?",
+      "sourceRef": "TRE 3.0 level: SOP, POS and K-Map",
+      "question": "In a K-map, a group of four adjacent 1s eliminates how many variables?",
       "options": {
-        "A": "2048",
-        "B": "131072",
-        "C": "1024",
-        "D": "2097152",
+        "A": "3",
+        "B": "2",
+        "C": "1",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Page size 1 KB = 2^10, so the offset d = 10 bits. Page bits P = 27 - 10 = 17, giving 2^17 = 131072 pages. 2048 (2^11) is the number of frames.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "S05-Q06",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "Turing Machine Variants",
-      "concept": "Models equivalent to a Turing machine",
-      "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "Which of the following is described as an equivalent model of a Turing machine?",
-      "options": {
-        "A": "Pushdown automaton",
-        "B": "Finite automaton",
-        "C": "Register machine",
-        "D": "Linear bounded automaton",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Register machines, multi-tape and multi-track Turing machines are listed as equivalent models of the Turing machine. Finite automata, PDAs and LBAs are less powerful.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S05-Q07",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "DDL Commands",
-      "concept": "TRUNCATE vs DELETE",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "A developer must remove every row from a table quickly while keeping the table structure, without using a WHERE clause. Which command fits?",
-      "options": {
-        "A": "DELETE",
-        "B": "DROP",
-        "C": "ALTER",
-        "D": "TRUNCATE",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "TRUNCATE deletes all rows faster and keeps the table structure; WHERE is not used. DELETE removes selected rows with WHERE, and DROP removes the whole table.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "S05-Q08",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Computing Concepts",
-      "concept": "Cloud Cube Model dimensions",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which of the following is NOT one of the four dimensions of the Cloud Cube Model (CCM)?",
-      "options": {
-        "A": "Public / Private",
-        "B": "Internal / External",
-        "C": "Proprietary / Open",
-        "D": "Insourced / Outsourced",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The Cloud Cube Model classifies networks as Internal/External, Insourced/Outsourced, Proprietary/Open and Perimeterized/De-perimeterized. Public/Private describes deployment types, not CCM dimensions.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S05-Q09",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Storage Specifiers",
-      "concept": "Static local variable retains value",
-      "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "What is the output of the following C++ code?\n\nvoid f() { static int c; c++; cout << c; }\nint main() { f(); f(); f(); return 0; }",
-      "options": {
-        "A": "111",
-        "B": "000",
-        "C": "123",
-        "D": "012",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "A static variable is initialized only once, has default value 0 and exists till the end of the program. So c becomes 1, 2, 3 across the three calls, printing 123.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "D": "Careless Error"
-      }
-    },
-    {
-      "id": "S05-Q10",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Image Types",
-      "concept": "Vector image format",
-      "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Which of the following is a vector image format?",
-      "options": {
-        "A": "BMP",
-        "B": "SVG",
-        "C": "TIFF",
-        "D": "GIF",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Vector images are made from mathematical paths; examples include SVG, EPS, WMF and AI. BMP, TIFF and GIF are raster (bitmap) formats.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S05-Q11",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Stack",
-      "concept": "Stack overflow condition",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "What is the condition called when an attempt is made to push an element into a stack that is already full?",
-      "options": {
-        "A": "Underflow",
-        "B": "Pop",
-        "C": "Push",
-        "D": "Overflow",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Overflow occurs when trying to push an element into a full stack. Underflow occurs when trying to remove an element from an empty stack.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "S05-Q12",
-      "type": "multiple",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "OSI Presentation Layer",
-      "concept": "Presentation layer functions",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which of the following are functions of the OSI Presentation Layer? (Select all that apply)",
-      "options": {
-        "A": "Translation",
-        "B": "Dialog control",
-        "C": "Compression",
-        "D": "Routing",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A",
-        "C"
-      ],
-      "explanation": "Presentation Layer functions are translation, encryption, decryption and compression. Dialog control belongs to the Session Layer and routing to the Network Layer.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S05-Q13",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Design Concepts",
-      "concept": "Coupling definition",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Which term refers to the measure of interdependence between software modules?",
-      "options": {
-        "A": "Coupling",
-        "B": "Cohesion",
-        "C": "Function points",
-        "D": "Cyclomatic complexity",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Coupling measures interdependence between modules, while cohesion measures the functional strength of a module. Good design has low coupling and strong cohesion.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S05-Q14",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Network Security Threats",
-      "concept": "Snooping (sniffing) vs eavesdropping",
-      "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "Which network threat, also known as sniffing, is the secret capture and analysis of network traffic, which may be analysed later?",
-      "options": {
-        "A": "Eavesdropping",
-        "B": "Snooping",
-        "C": "Network intrusion",
-        "D": "DDoS attack",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Snooping is the secret capture and analysis of network traffic and is also known as sniffing. Eavesdropping is real-time interception of private communication.",
+      "explanation": "A group of 2^k cells removes k variables, so a quad removes 2.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -381,161 +138,215 @@
       }
     },
     {
-      "id": "S05-Q15",
+      "id": "S05-Q06",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "Page Fault and Thrashing",
-      "concept": "Thrashing",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "RDBMS Concepts",
+      "concept": "Cardinality calculation from rows",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "What is the condition called when the CPU spends more time swapping pages, resulting in low CPU utilization due to a high number of page faults?",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "A table records attendance of 6 students for each of 2 days, one row per student per day, with columns Date, RollNumber and Status. What are its degree and cardinality?",
       "options": {
-        "A": "Compaction",
-        "B": "Segmentation",
-        "C": "Thrashing",
-        "D": "Spooling",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Thrashing is when the CPU spends more time swapping pages between memory, resulting in low CPU utilization; it is caused by a high number of page faults.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S05-Q16",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "assert keyword purpose",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which Python keyword is used for debugging?",
-      "options": {
-        "A": "pass",
-        "B": "yield",
-        "C": "with",
-        "D": "assert",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "assert is used for debugging. pass executes nothing, yield returns values from a generator and with is used for the exception-handling context.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S05-Q17",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Laws of Boolean Algebra",
-      "concept": "Absorption law identification",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which law of Boolean algebra is expressed by the identity A + A·B = A?",
-      "options": {
-        "A": "Absorption Law",
-        "B": "Idempotent Law",
-        "C": "Distributive Law",
-        "D": "Annulment Law",
+        "A": "Degree 3, cardinality 12",
+        "B": "Degree 12, cardinality 3",
+        "C": "Degree 3, cardinality 6",
+        "D": "Degree 6, cardinality 2",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "The Absorption Law states A + A·B = A and A + A'·B = A + B. The Idempotent Law is A + A = A, and the Annulment Law is A + 1 = 1.",
+      "explanation": "Degree is the number of columns (3) and cardinality is the number of tuples (6 x 2 = 12).",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Calculation",
+        "D": "Question Misread"
       }
     },
     {
-      "id": "S05-Q18",
+      "id": "S05-Q07",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Selection Sort",
+      "concept": "Selection sort first pass result",
+      "source": "Generated",
+      "sourceRef": "03_PDF_11_TO_15.md",
+      "question": "Selection sort (ascending) is applied to the list [8, 7, 13, 1, -9, 4]. What is the list after the first pass?",
+      "options": {
+        "A": "[-9, 7, 13, 1, 8, 4]",
+        "B": "[7, 8, 1, -9, 4, 13]",
+        "C": "[7, 8, 13, 1, -9, 4]",
+        "D": "[-9, 8, 7, 13, 1, 4]",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "In each pass, selection sort picks the smallest element of the unsorted part and swaps it to the front. The smallest value -9 is swapped with 8, giving [-9, 7, 13, 1, 8, 4].",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S05-Q08",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Church-Turing Thesis",
-      "concept": "Church's thesis statement",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "single zero representation",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "Which principle states that any function computable by an algorithm is computable by a Turing machine?",
+      "sourceRef": "TRE 3.0 level: Complements and Signed Numbers",
+      "question": "Which signed number representation has only one form of zero?",
       "options": {
-        "A": "Pumping lemma",
-        "B": "Halting problem",
-        "C": "Church's thesis",
-        "D": "Myhill-Nerode theorem",
+        "A": "Sign-magnitude",
+        "B": "9's complement",
+        "C": "2's complement",
+        "D": "1's complement",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Church's thesis states that any function computable by an algorithm is computable by a Turing machine, linking algorithms and Turing machines.",
+      "explanation": "In 2's complement, negating zero gives zero again. The 1's complement and sign-magnitude forms have both +0 and -0.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "B": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
     {
-      "id": "S05-Q19",
+      "id": "S05-Q09",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Basics",
-      "concept": "SQL language generation",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Network Topologies",
+      "concept": "Ring topology one-direction data flow",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "SQL belongs to which generation of programming languages?",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "In which topology is each node connected to exactly two other devices, with data travelling in one direction only?",
       "options": {
-        "A": "Third generation",
-        "B": "Fourth generation",
-        "C": "Fifth generation",
-        "D": "Second generation",
+        "A": "Mesh topology",
+        "B": "Ring topology",
+        "C": "Bus topology",
+        "D": "Star topology",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "SQL is a 4th generation language, along with FoxPro, Access and Oracle. 3rd generation covers languages like C, C++ and Java.",
+      "explanation": "In a ring, each node links to two neighbours forming a loop and data travels in one direction.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
-      "id": "S05-Q20",
+      "id": "S05-Q10",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Tree Terminology",
+      "concept": "Degree of a tree from a given structure",
+      "source": "Generated",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "In a tree, root A has children B, C and D; B has children E and F; C has child G. What is the degree of the tree?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "7",
+        "D": "6",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Degree of a node is its number of children and degree of the tree is the maximum among all nodes. A has 3 children, which is the maximum.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "C": "Question Misread",
+        "D": "Question Misread"
+      }
+    },
+    {
+      "id": "S05-Q11",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Software Testing Types",
+      "concept": "White box testing alternate name",
+      "source": "Generated",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "White box testing, where the internal structure and code are visible to the tester, is also known as:",
+      "options": {
+        "A": "Closed box testing",
+        "B": "Glass box testing",
+        "C": "Boundary value testing",
+        "D": "Functional testing",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "White box testing is also called Open, Glass or Transparent Box Testing because the code is visible. Black box testing is based on requirements with code hidden.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S05-Q12",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Front-end",
-      "concept": "Thin client example",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queues",
+      "concept": "queue principle",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which of the following is an example of a thin client?",
+      "sourceRef": "TRE 3.0 level: Queues",
+      "question": "A queue works on which principle?",
       "options": {
-        "A": "MS Word",
-        "B": "Notepad++",
-        "C": "MS Outlook",
-        "D": "Gmail",
+        "A": "Highest Value First",
+        "B": "Last In First Out",
+        "C": "First In Last Out",
+        "D": "First In First Out",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "A thin client relies on a central server for most computation; examples are Gmail, Office 365 and search engines. MS Word, Notepad++ and MS Outlook are thick clients.",
+      "explanation": "The element inserted first is removed first.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S05-Q13",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Process Concept",
+      "concept": "Program in execution is a process",
+      "source": "Generated",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "In operating system terminology, what is a program in execution called?",
+      "options": {
+        "A": "A thread pool",
+        "B": "A dispatcher",
+        "C": "A semaphore",
+        "D": "A process",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A program becomes a process when it is loaded and executing; it then moves through states such as new, ready, running and waiting.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -543,80 +354,134 @@
       }
     },
     {
-      "id": "S05-Q21",
+      "id": "S05-Q14",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "IEEE Standards",
-      "concept": "IEEE 802.16 WiMAX",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "BCD, Gray and Excess-3 Codes",
+      "concept": "excess-3 method",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which IEEE standard is associated with WiMAX?",
+      "sourceRef": "TRE 3.0 level: BCD, Gray and Excess-3 Codes",
+      "question": "The Excess-3 code of a decimal digit is obtained by adding 3 to its:",
       "options": {
-        "A": "IEEE 802.16",
-        "B": "IEEE 802.11",
-        "C": "IEEE 802.14",
-        "D": "IEEE 802.15.1",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "IEEE 802.16 is WiMAX (Worldwide Interoperability for Microwave Access). 802.11 is WLAN, 802.14 is cable modems and 802.15.1 is Bluetooth.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S05-Q22",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Operator Precedence",
-      "concept": "Right-to-left associativity of exponentiation",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "In the operator precedence rules used for expression conversion, which operator group is evaluated from right to left?",
-      "options": {
-        "A": "Parentheses",
-        "B": "Multiplication and division",
-        "C": "Exponentiation (^)",
-        "D": "Addition and subtraction",
+        "A": "Gray code",
+        "B": "ASCII code",
+        "C": "BCD code",
+        "D": "1's complement",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Exponentiation (^) is evaluated right to left. Parentheses, multiplication/division and addition/subtraction are evaluated left to right.",
+      "explanation": "Excess-3 code = 8421 BCD code + 0011.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Conceptual",
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
         "D": "Conceptual"
       }
     },
     {
-      "id": "S05-Q23",
+      "id": "S05-Q15",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Image Manipulation",
-      "concept": "Morphing",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java Program Execution",
+      "concept": "JVM executes bytecode",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "In multimedia, which effect is an animation that changes one image slowly into another?",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "Which component executes Java bytecode during the run phase?",
       "options": {
-        "A": "Warping",
-        "B": "Morphing",
-        "C": "Rasterization",
-        "D": "Vectorization",
+        "A": "Java source editor",
+        "B": "javac (Java compiler)",
+        "C": "jdb (Java Debugger)",
+        "D": "JVM (Java Virtual Machine)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The JVM executes the bytecode in .class files. javac only compiles source to bytecode and jdb is a debugger.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S05-Q16",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Scheduling",
+      "concept": "response ratio HRRN",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Scheduling",
+      "question": "In HRRN scheduling, what is the response ratio of a process with waiting time 10 and burst time 5?",
+      "options": {
+        "A": "15",
+        "B": "3",
+        "C": "2",
+        "D": "1.5",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Morphing is animation that changes one image slowly into another, while warping is distortion of one static image to another.",
+      "explanation": "Response ratio = (waiting time + burst time) / burst time = (10 + 5) / 5 = 3.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S05-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "AVL Tree",
+      "concept": "avl insertion root",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: AVL Tree",
+      "question": "Keys 10, 20, 30 are inserted in order into an empty AVL tree. What is the root after balancing?",
+      "options": {
+        "A": "15",
+        "B": "30",
+        "C": "10",
+        "D": "20",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Inserting 30 causes an RR imbalance, and a single left rotation makes 20 the root.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Careless Error"
+      }
+    },
+    {
+      "id": "S05-Q18",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Evolution of Networking",
+      "concept": "Creator of ARPANET",
+      "source": "Generated",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "ARPANET, the first network, was created in 1969 by:",
+      "options": {
+        "A": "ISO",
+        "B": "The US Department of Defense",
+        "C": "VSNL",
+        "D": "CERN",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "ARPANET was created by the US DoD in 1969; VSNL launched India's first public Internet service in 1995.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -624,57 +489,192 @@
       }
     },
     {
-      "id": "S05-Q24",
+      "id": "S05-Q19",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "C vs C++",
-      "concept": "Memory release operator in C++",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Encoding Schemes",
+      "concept": "Decryption converts cipher back",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "In C++, which operator is used to release memory that was allocated with new?",
+      "sourceRef": "01_PDF_01_TO_05.md",
+      "question": "The process of converting a cipher back into the actual content is called:",
       "options": {
-        "A": "free()",
-        "B": "malloc()",
-        "C": "calloc()",
-        "D": "delete",
+        "A": "Compilation",
+        "B": "Encoding",
+        "C": "Encryption",
+        "D": "Decryption",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "C++ allocates memory with the new operator and releases it with delete. C uses malloc()/calloc() to allocate and free() to release.",
+      "explanation": "Encryption converts data into cipher; decryption converts the cipher back to the actual content.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S05-Q20",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Disk Scheduling",
+      "concept": "C-SCAN",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Disk Scheduling",
+      "question": "Which disk scheduling algorithm serves requests in one direction only and then returns to the start?",
+      "options": {
+        "A": "FCFS",
+        "B": "SCAN",
+        "C": "C-SCAN",
+        "D": "SSTF",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "C-SCAN serves requests only while moving one way. SCAN serves requests in both directions.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S05-Q21",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Problem Solving",
+      "concept": "GCD of two numbers by common divisors",
+      "source": "Generated",
+      "sourceRef": "01_PDF_01_TO_05.md",
+      "question": "Using the algorithm of listing all divisors of both numbers and picking the largest common one, what is the GCD of 84 and 126?",
+      "options": {
+        "A": "42",
+        "B": "252",
+        "C": "14",
+        "D": "21",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Divisors of 84 and 126 that are common include 1, 2, 3, 6, 7, 14, 21, 42; the largest is 42. 252 is the LCM, not the GCD.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Careless Error",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "S05-Q22",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "E-commerce Metrics",
+      "concept": "Conversion rate",
+      "source": "Generated",
+      "sourceRef": "07_PDF_31_TO_35.md",
+      "question": "In e-commerce, the percentage of site visitors who actually make a purchase is called the:",
+      "options": {
+        "A": "Conversion rate",
+        "B": "Chargeback ratio",
+        "C": "Click-through count",
+        "D": "SERP ranking",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Conversion rate is the percentage of visitors who buy after visiting the site. Click-through counts users who click an ad and reach the advertiser's site.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S05-Q23",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Flynn's Classification",
+      "concept": "not Flynn class",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Flynn's Classification",
+      "question": "Which of the following is NOT a category in Flynn's classification?",
+      "options": {
+        "A": "MIMO",
+        "B": "SISD",
+        "C": "SIMD",
+        "D": "MIMD",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The four categories are SISD, SIMD, MISD and MIMD.",
+      "distractorMistakeType": {
+        "B": "Question Misread",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S05-Q24",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Python Programming",
+      "subtopic": "File Handling",
+      "concept": "write() vs writelines() return value",
+      "source": "Generated",
+      "sourceRef": "03_PDF_11_TO_15.md",
+      "question": "Which statement about Python's write() and writelines() file methods is correct?",
+      "options": {
+        "A": "write() accepts a list of strings; writelines() accepts only one string",
+        "B": "Both write() and writelines() return the number of lines written",
+        "C": "write() returns the number of characters written; writelines() does not",
+        "D": "writelines() returns the number of characters written; write() does not",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "write() writes a single string and returns the number of characters written. writelines() accepts an iterable of strings and does not return a count.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Question Misread",
-        "C": "Question Misread"
+        "B": "Memory/Fact",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S05-Q25",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Adders",
-      "concept": "Full adder construction",
+      "topic": "DBMS & SQL",
+      "subtopic": "MySQL Data Types",
+      "concept": "CHAR vs VARCHAR storage",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "A full adder is constructed using:",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "Which statement about the MySQL data types CHAR(n) and VARCHAR(n) is correct?",
       "options": {
-        "A": "Two half adders and one OR gate",
-        "B": "Two half adders and one AND gate",
-        "C": "One half adder and two OR gates",
-        "D": "Three half adders and one XOR gate",
+        "A": "CHAR(n) pads shorter values with spaces; VARCHAR(n) uses only needed bytes",
+        "B": "Both CHAR(n) and VARCHAR(n) allow a maximum length of 255",
+        "C": "CHAR(n) allows lengths up to 65535; VARCHAR(n) only up to 255",
+        "D": "VARCHAR(n) pads shorter values with spaces; CHAR(n) uses only needed bytes",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "A full adder adds three inputs and produces two outputs; it is constructed using 2 half adders and 1 OR gate.",
+      "explanation": "CHAR(n) is fixed-length (0 to 255) and pads remaining spaces. VARCHAR(n) is variable-length (0 to 65535) and uses only the bytes actually needed.",
       "distractorMistakeType": {
         "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     }
   ]

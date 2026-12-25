@@ -6,187 +6,187 @@
       "id": "S01-Q01",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Data Types",
-      "concept": "CHAR fixed-length padding",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Design Paradigms",
+      "concept": "fractional knapsack",
       "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "In MySQL, a column is declared as CHAR(10) and the value 'Ravi' is stored in it. Per the syllabus, what happens?",
+      "sourceRef": "TRE 3.0 level: Design Paradigms",
+      "question": "Which problem is solved optimally by the greedy method?",
       "options": {
-        "A": "It occupies all 10 positions, padded with spaces",
-        "B": "Only the 4 characters are stored, as in VARCHAR",
-        "C": "An error is raised because the value is too short",
-        "D": "The column is automatically altered to VARCHAR(4)",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "CHAR(n) is a fixed-length type: if the entered value is shorter, the remaining positions are padded with spaces. VARCHAR(n) is the variable-length type that uses only the bytes actually needed.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S01-Q02",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Identifiers",
-      "concept": "Valid identifier naming rules",
-      "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "Which of the following is a valid Python identifier?",
-      "options": {
-        "A": "2ndValue",
-        "B": "total-marks",
-        "C": "_marks1",
-        "D": "global",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "An identifier may begin with a letter or underscore followed by letters, digits or underscores. It cannot start with a digit, contain special symbols such as '-', or be a keyword like global.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Careless Error",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S01-Q03",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Network Topologies",
-      "concept": "Mesh topology wire count",
-      "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "A fully connected mesh topology has 6 nodes. How many wires are required to connect them?",
-      "options": {
-        "A": "30",
-        "B": "15",
-        "C": "12",
-        "D": "36",
+        "A": "0/1 knapsack",
+        "B": "Fractional knapsack",
+        "C": "Longest common subsequence",
+        "D": "Travelling salesman",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "A fully connected mesh with n nodes needs n(n-1)/2 wires. For n = 6: 6 x 5 / 2 = 15.",
+      "explanation": "Taking items by highest value per unit weight is optimal when fractions are allowed. It can fail for 0/1 knapsack.",
       "distractorMistakeType": {
-        "A": "Calculation",
+        "A": "Confusion Between Concepts",
         "C": "Conceptual",
-        "D": "Calculation"
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S01-Q02",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "IP Address Classes",
+      "concept": "Class D IPv4 used for multicast",
+      "source": "Generated",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "IPv4 Class D addresses (first octet 224 to 239) are reserved for:",
+      "options": {
+        "A": "Loopback and diagnostic functions",
+        "B": "Large networks in N.H.H.H format",
+        "C": "Multicast",
+        "D": "Experimental and research use",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Class D (224 to 239) is used for multicast. Class E (240 to 254) is experimental, 127.x.x.x is reserved for loopback, and Class A uses the N.H.H.H format.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S01-Q03",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Destructors",
+      "concept": "Destructor symbol",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Destructors",
+      "question": "Which symbol is placed before the class name to declare a destructor in C++?",
+      "options": {
+        "A": "&",
+        "B": "!",
+        "C": "#",
+        "D": "~",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A destructor is written as ~ClassName() and is called when the object is destroyed.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
       }
     },
     {
       "id": "S01-Q04",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Network Security Threats",
-      "concept": "Snooping vs eavesdropping",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Types of Graph",
+      "concept": "Bipartite graph definition",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "An attacker secretly captures packets travelling on a network and analyses the captured traffic later. Per the syllabus, this threat is best termed:",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "A graph whose vertices are divided into two sets such that no edge joins two vertices of the same set is called a:",
       "options": {
-        "A": "Eavesdropping",
-        "B": "Denial of Service",
-        "C": "Keylogging",
-        "D": "Snooping",
+        "A": "Acyclic graph",
+        "B": "Connected graph",
+        "C": "Bipartite graph",
+        "D": "Complete graph",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "Snooping (also called sniffing) is the secret capture and analysis of network traffic, which may be analysed later. Eavesdropping is unauthorized real-time interception of private communication.",
+      "explanation": "In a bipartite graph the vertices are divided into two sets with no edges within the same set. A complete graph connects every vertex to every other vertex, and an acyclic graph contains no cycles.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S01-Q05",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Chomsky Hierarchy",
-      "concept": "Type 2 languages and pushdown automata",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Input/Output Devices",
+      "concept": "soft copy device",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "In the Chomsky hierarchy, Type 2 (context-free) languages are recognized by which machine?",
+      "sourceRef": "TRE 3.0 level: Input/Output Devices",
+      "question": "Which device produces a soft copy of the output?",
       "options": {
-        "A": "Finite automata",
-        "B": "Pushdown automata",
-        "C": "Linear-bounded automata",
-        "D": "Turing machines",
+        "A": "Scanner",
+        "B": "Plotter",
+        "C": "Monitor",
+        "D": "Printer",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "Type 2 grammars generate context-free languages, which pushdown automata recognize. Finite automata recognize Type 3 (regular) languages, and Turing machines recognize Type 0 languages.",
+      "explanation": "Output on a screen is a soft copy. Printers and plotters give a hard copy on paper.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S01-Q06",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Stack Applications",
-      "concept": "Postfix expression evaluation",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Virtual Memory",
+      "concept": "demand paging",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "Using a stack, evaluate the postfix expression: 6 2 3 + * 4 -",
+      "sourceRef": "TRE 3.0 level: Virtual Memory",
+      "question": "In demand paging, when is a page loaded into main memory?",
       "options": {
-        "A": "26",
-        "B": "11",
-        "C": "-26",
-        "D": "34",
+        "A": "When the program is compiled",
+        "B": "When the process ends",
+        "C": "When the system boots",
+        "D": "When it is referenced",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Push 6, 2, 3; '+' pops 3 and 2 and pushes 5; '*' pops 5 and 6 and pushes 30; push 4; '-' pops 4 and 30 and pushes 30 - 4 = 26.",
+      "explanation": "A page is brought in only when the process tries to access it, through a page fault.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Careless Error",
-        "D": "Calculation"
+        "A": "Conceptual",
+        "B": "Memory/Fact",
+        "C": "Conceptual"
       }
     },
     {
       "id": "S01-Q07",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Big Data",
-      "concept": "Veracity characteristic of big data",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Registers and Counters",
+      "concept": "register composition",
       "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "Which characteristic of Big Data refers to data that may be inconsistent, biased, noisy or abnormal?",
+      "sourceRef": "TRE 3.0 level: Registers and Counters",
+      "question": "A register is a group of:",
       "options": {
-        "A": "Velocity",
-        "B": "Variety",
-        "C": "Value",
-        "D": "Veracity",
+        "A": "Half adders",
+        "B": "Decoders",
+        "C": "Multiplexers",
+        "D": "Flip-flops",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Veracity concerns the trustworthiness of data, which may be inconsistent, biased, noisy or abnormal. Velocity is the rate of generation, Variety the forms of data, and Value the hidden useful knowledge.",
+      "explanation": "Each flip-flop stores one bit, and a register holds a complete binary word.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts"
       }
@@ -195,53 +195,53 @@
       "id": "S01-Q08",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Classes and Access",
-      "concept": "Default access of class members",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Time Complexity",
+      "concept": "Constant time algorithm complexity",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "In C++, the data members and member functions of a class are by default:",
+      "sourceRef": "03_PDF_11_TO_15.md",
+      "question": "An algorithm whose running time does not depend on the size of the input is said to have a time complexity of:",
       "options": {
-        "A": "public",
-        "B": "protected",
-        "C": "private",
-        "D": "static",
+        "A": "n^2",
+        "B": "n",
+        "C": "log n",
+        "D": "1",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Unless an access specifier is given, members of a C++ class are private by default.",
+      "explanation": "A constant time algorithm has time complexity 1; linear is n and quadratic is n^2.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Conceptual"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Memory/Fact"
       }
     },
     {
       "id": "S01-Q09",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Encoding Schemes",
-      "concept": "ISCII bit size and code layout",
+      "topic": "Python Programming",
+      "subtopic": "Data Types",
+      "concept": "bool as subtype of int",
       "source": "Generated",
       "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "Which statement about ISCII is correct?",
+      "question": "In Python, the bool data type is a subtype of which type?",
       "options": {
-        "A": "It is a 7-bit code that represents only 128 characters",
-        "B": "It is an 8-bit code retaining all 128 ASCII codes",
-        "C": "It is a 16-bit code covering all world scripts",
-        "D": "It places Indian aksharas in codes 0 to 127",
+        "A": "complex",
+        "B": "int",
+        "C": "str",
+        "D": "float",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "ISCII, developed in India in the mid-1980s, is an 8-bit code (256 characters). It retains all 128 ASCII codes and uses the upper region (160-255) for Indian language aksharas.",
+      "explanation": "bool is a subtype of integer with two constants, True and False; False is the value zero.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "A": "Memory/Fact",
+        "C": "Conceptual",
         "D": "Memory/Fact"
       }
     },
@@ -250,187 +250,187 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "Operating Systems",
-      "subtopic": "Priority Scheduling",
-      "concept": "Aging to prevent starvation",
+      "subtopic": "Kernel",
+      "concept": "microkernel idea",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "In priority scheduling, low-priority jobs may be blocked indefinitely. Which technique gradually raises their priority to prevent this?",
+      "sourceRef": "TRE 3.0 level: Kernel",
+      "question": "Which kernel design keeps only essential services in kernel space and runs the rest in user space?",
       "options": {
-        "A": "Context switching",
-        "B": "Time quantum",
-        "C": "Preemption",
-        "D": "Aging",
+        "A": "Layered kernel",
+        "B": "Monolithic kernel",
+        "C": "Microkernel",
+        "D": "Modular kernel",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "Starvation is the indefinite blocking of low-priority jobs. Aging increases the priority of waiting jobs over time so that they eventually get the CPU.",
+      "explanation": "A microkernel keeps minimal functions such as IPC and basic scheduling in the kernel. A monolithic kernel keeps all services there.",
       "distractorMistakeType": {
-        "A": "Conceptual",
+        "A": "Memory/Fact",
         "B": "Confusion Between Concepts",
-        "C": "Conceptual"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S01-Q11",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "E-commerce Metrics",
-      "concept": "Conversion rate calculation",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arrays",
+      "concept": "Default value of uninitialized array element",
       "source": "Generated",
       "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "An e-commerce site receives 2,000 visitors in a day and 50 of them make a purchase. What is its conversion rate?",
+      "question": "In C, for the declaration int arr[5] = {1, 2, 3}; what is the value of arr[3]?",
       "options": {
-        "A": "2.5%",
-        "B": "25%",
-        "C": "4%",
-        "D": "0.25%",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Conversion rate is the percentage of site visitors who actually buy: 50 / 2000 x 100 = 2.5%.",
-      "distractorMistakeType": {
-        "B": "Calculation",
-        "C": "Calculation",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "S01-Q12",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing",
-      "concept": "Gorilla testing",
-      "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "A tester repeatedly and manually tests one module to check its robustness. This testing type is known as:",
-      "options": {
-        "A": "Smoke testing",
-        "B": "Sanity testing",
-        "C": "Gorilla testing",
-        "D": "Ad-hoc testing",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Gorilla testing, also called frustrating testing, is repetitive manual testing of a module to test robustness. Smoke testing validates a new build, and ad-hoc testing is informal testing without documentation.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S01-Q13",
-      "type": "multiple",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Data Types",
-      "concept": "Boolean as subtype of int",
-      "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "Which of the following statements about Python's bool data type are correct? (Select all that apply)",
-      "options": {
-        "A": "bool is a subtype of the integer type",
-        "B": "Its two constants are True and False",
-        "C": "Its constants are written in lowercase as true and false",
-        "D": "False represents any non-zero value",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A",
-        "B"
-      ],
-      "explanation": "In Python, bool is a subtype of integer with two constants, True and False (capitalised). False is the value zero, while True is non-zero, non-null and non-empty.",
-      "distractorMistakeType": {
-        "C": "Memory/Fact",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S01-Q14",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Sorting",
-      "concept": "Bubble sort first pass result",
-      "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "Bubble sort (ascending) is applied to [8, 7, 13, 1, -9, 4]. After the first complete pass, which element is guaranteed to be in its final position?",
-      "options": {
-        "A": "-9 at the first position",
-        "B": "8 at the fifth position",
-        "C": "1 at the third position",
-        "D": "13 at the last position",
+        "A": "Garbage value",
+        "B": "3",
+        "C": "Compile-time error",
+        "D": "0",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "In ascending bubble sort, each pass moves the largest remaining element to its correct place at the end. After pass 1 the list is [7, 8, 1, -9, 4, 13], so 13 is fixed at the last position.",
+      "explanation": "When an array is partially initialized, the remaining elements are set to zero, so arr[3] is 0. The value 3 is at arr[2].",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Calculation",
-        "C": "Careless Error"
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "C": "Conceptual"
       }
     },
     {
-      "id": "S01-Q15",
+      "id": "S01-Q12",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Sensors",
-      "concept": "Accelerometer detects orientation",
+      "difficulty": "Easy",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Common HTML Tags",
+      "concept": "Marquee tag for scrolling text",
       "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "When a smartphone is turned sideways, its display switches from portrait to landscape. Which sensor detects this change in orientation?",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "Which HTML tag is used to create scrolling text?",
       "options": {
-        "A": "Gyroscope",
-        "B": "Accelerometer",
-        "C": "Proximity sensor",
-        "D": "Ambient light sensor",
+        "A": "<marquee>",
+        "B": "<move>",
+        "C": "<center>",
+        "D": "<scroll>",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Per the syllabus, the accelerometer detects the orientation of the mobile phone, enabling portrait/landscape switching. The gyroscope tracks rotation or twist of the hand.",
+      "explanation": "The <marquee> tag creates a scrolling effect; <center> only centres content.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Conceptual",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
         "D": "Conceptual"
       }
     },
     {
-      "id": "S01-Q16",
+      "id": "S01-Q13",
       "type": "single",
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "topic": "DBMS & SQL",
-      "subtopic": "File System Limitations",
-      "concept": "Data dependence",
+      "subtopic": "DBMS Architecture",
+      "concept": "Single-tier architecture needs no network",
       "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "In a file-based system, application programs must be rewritten whenever the structure of a data file changes. Which limitation does this illustrate?",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "In which DBMS architecture is the database directly available to the user on the local system, with no network connection required?",
       "options": {
-        "A": "Data redundancy",
-        "B": "Data isolation",
-        "C": "Data dependence",
-        "D": "Data inconsistency",
+        "A": "Two-tier architecture",
+        "B": "Client-server architecture",
+        "C": "Single-tier architecture",
+        "D": "Three-tier architecture",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Data dependence means application programs depend on the file structure, so structural changes force program changes. Isolation means files are not linked; redundancy means duplicated data.",
+      "explanation": "Single-tier architecture is a local database system used for local development and needs no network connection.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S01-Q14",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "IP Addressing",
+      "concept": "IPv6 address size",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: IP Addressing",
+      "question": "How many bits are there in an IPv6 address?",
+      "options": {
+        "A": "64",
+        "B": "128",
+        "C": "48",
+        "D": "32",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "An IPv6 address has 128 bits, an IPv4 address 32 bits and a MAC address 48 bits.",
       "distractorMistakeType": {
         "A": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S01-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "AVL Tree",
+      "concept": "avl definition",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: AVL Tree",
+      "question": "An AVL tree is a:",
+      "options": {
+        "A": "Multiway search tree of high order",
+        "B": "Binary tree with threaded links",
+        "C": "Complete binary tree with heap order",
+        "D": "Height-balanced binary search tree",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "An AVL tree is a BST in which subtree heights of each node differ by at most one.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S01-Q16",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Latches and Flip-Flops",
+      "concept": "bistable device",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Latches and Flip-Flops",
+      "question": "A flip-flop is also called which type of multivibrator?",
+      "options": {
+        "A": "Bistable",
+        "B": "Astable",
+        "C": "Monostable",
+        "D": "Unstable",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "It has two stable states. An astable multivibrator has none and is used to generate clock pulses.",
+      "distractorMistakeType": {
         "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
@@ -438,243 +438,243 @@
       "id": "S01-Q17",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Antivirus",
-      "concept": "Sandbox detection method",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "CPU Organisation",
+      "concept": "hardwired vs microprogrammed",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "An antivirus runs a suspicious file inside a virtual environment and observes its behaviour without exposing real system resources. Which detection method is this?",
+      "sourceRef": "TRE 3.0 level: CPU Organisation",
+      "question": "Compared with a microprogrammed control unit, a hardwired control unit is:",
       "options": {
-        "A": "Sandbox detection",
-        "B": "Signature-based detection",
-        "C": "Heuristics",
-        "D": "Real-time protection",
+        "A": "Faster but less flexible",
+        "B": "Slower but more flexible",
+        "C": "Faster and more flexible",
+        "D": "Slower and less flexible",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Sandbox detection executes a suspicious file in a virtual environment and observes its behaviour, so the file cannot access real system resources. Signature-based detection compares code against a signature database.",
+      "explanation": "Hardwired control uses logic circuits, so it is fast but difficult to modify.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Question Misread"
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S01-Q18",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Pointers and Arrays",
-      "concept": "Pointer dereference with array indexing",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Mealy Machine",
+      "concept": "Mealy machine output dependency",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "What is the output of the following C++ code?\n\nint a[] = {5, 6, 7, 8, 9};\nint *p = a;\ncout << *(p + 1) + a[3];",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "In a Mealy machine, the output depends on:",
       "options": {
-        "A": "13",
-        "B": "14",
-        "C": "15",
-        "D": "17",
+        "A": "Only the present state",
+        "B": "The current state and the current input",
+        "C": "Only whether a final state is reached",
+        "D": "Only the current input symbol",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "p points to a[0], so *(p + 1) dereferences the second element, 6. Array indexing starts at 0, so a[3] is 8. The output is 6 + 8 = 14.",
+      "explanation": "A Mealy machine's output depends on both the current state and the current input. In a Moore machine, output depends solely on the present state.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Careless Error",
-        "D": "Calculation"
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S01-Q19",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Node Identification",
-      "concept": "MAC address structure",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "end-around carry",
       "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "A MAC address is 48 bits long. What do its first 24 bits represent?",
+      "sourceRef": "TRE 3.0 level: Complements and Signed Numbers",
+      "question": "End-around carry is added to the result in which type of subtraction?",
       "options": {
-        "A": "Network ID of the LAN",
-        "B": "Serial number of the NIC",
-        "C": "Manufacturer ID",
-        "D": "Host part of the IP address",
+        "A": "Sign-magnitude",
+        "B": "1's complement",
+        "C": "2's complement",
+        "D": "10's complement",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "A MAC address is a 12-digit hexadecimal (48-bit) value engraved on the NIC. The first 24 bits are the manufacturer ID and the remaining 24 bits are the serial number.",
+      "explanation": "In 1's complement the final carry is added back to the result. In 2's complement the final carry is discarded.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S01-Q20",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Multimedia Imaging",
-      "concept": "Rasterization",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Interrupts",
+      "concept": "Exception as a software interrupt",
       "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "In multimedia, the process of converting vector images into bitmap images is called:",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "A program attempts to divide a value by zero. What kind of interrupt does this cause?",
       "options": {
-        "A": "Morphing",
-        "B": "Rasterization",
-        "C": "Compression",
-        "D": "Thumbnailing",
+        "A": "An exception (software interrupt)",
+        "B": "A non-maskable hardware interrupt",
+        "C": "A peripheral device interrupt",
+        "D": "A maskable hardware interrupt",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Rasterization converts vector images into bitmap (pixel-based) images. Morphing distorts shapes in an image, and compression reduces file size.",
+      "explanation": "Software interrupts include normal interrupts and exceptions; an exception is caused by unusual conditions such as division by zero.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Memory/Fact"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S01-Q21",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "Turing Machines",
-      "concept": "Turing machine tuple definition",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "negative logic",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "Per the syllabus, a Turing machine is formally defined as an n-tuple. What is the value of n?",
+      "sourceRef": "TRE 3.0 level: Logic Gates",
+      "question": "A positive logic AND gate behaves as which gate in negative logic?",
       "options": {
-        "A": "4",
-        "B": "5",
-        "C": "6",
-        "D": "7",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "The syllabus states that a Turing machine, when defined as an n-tuple, has n = 7. Its state set and tape symbol set are finite sets.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S01-Q22",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Units of Memory",
-      "concept": "Nibbles in a kilobyte calculation",
-      "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "How many nibbles are there in 2 KB of memory?",
-      "options": {
-        "A": "4096",
-        "B": "2048",
-        "C": "16384",
-        "D": "1024",
+        "A": "OR",
+        "B": "NAND",
+        "C": "NOR",
+        "D": "XOR",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "1 KB = 1024 bytes, so 2 KB = 2048 bytes. A byte is two nibbles (8 bits = 2 x 4 bits), giving 2048 x 2 = 4096 nibbles.",
+      "explanation": "Interchanging 0 and 1 in the AND truth table gives the OR truth table.",
       "distractorMistakeType": {
-        "B": "Calculation",
+        "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
-        "D": "Calculation"
+        "D": "Confusion Between Concepts"
       }
     },
     {
-      "id": "S01-Q23",
+      "id": "S01-Q22",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "CPU Scheduling",
-      "concept": "Round robin as preemptive FCFS",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "Relational Algebra",
+      "concept": "Selection sigma",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "Round robin scheduling is described as essentially the preemptive version of which algorithm?",
+      "sourceRef": "TRE 3.0 level: Relational Algebra",
+      "question": "Which relational algebra operation selects the rows that satisfy a given condition?",
       "options": {
-        "A": "Shortest Job First",
-        "B": "Priority scheduling",
-        "C": "FCFS",
-        "D": "Multilevel queue",
+        "A": "Rename (ρ)",
+        "B": "Union (∪)",
+        "C": "Selection (σ)",
+        "D": "Projection (π)",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Round robin is essentially the preemptive version of FIFO/FCFS: processes are served in arrival order but each gets only a fixed time quantum before being preempted.",
+      "explanation": "Selection picks tuples (rows). Projection picks attributes (columns).",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "A": "Memory/Fact",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S01-Q23",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Immersive Experiences",
+      "concept": "Key contrast between VR and AR",
+      "source": "Generated",
+      "sourceRef": "01_PDF_01_TO_05.md",
+      "question": "Which statement correctly distinguishes Augmented Reality (AR) from Virtual Reality (VR)?",
+      "options": {
+        "A": "AR and VR both replace the physical world entirely with a 3D scene",
+        "B": "AR augments the existing physical world, while VR creates a new simulated environment",
+        "C": "AR creates a new simulated world, while VR overlays data on real surroundings",
+        "D": "AR always requires a VR headset, while VR works only on smartphones",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Unlike VR, AR does not create something new; it superimposes computer-generated information over the underlying physical world. VR builds a computer-generated 3D environment.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
         "D": "Memory/Fact"
       }
     },
     {
       "id": "S01-Q24",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Software Engineering",
-      "subtopic": "Project Based Learning",
-      "concept": "Modular approach to projects",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Loops in C++",
+      "concept": "while loop trace with multiplication",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "In project based learning, dividing a project into manageable parts, each with a defined task, inputs and outputs, is called the:",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "What is the output of this C++ code?\n\nint i = 1, c = 0;\nwhile (i < 20) {\n    i *= 3;\n    c++;\n}\ncout << c << \" \" << i;",
       "options": {
-        "A": "Modular approach",
-        "B": "Waterfall approach",
-        "C": "Prototype approach",
-        "D": "Spiral approach",
+        "A": "3 27",
+        "B": "3 9",
+        "C": "2 9",
+        "D": "4 81",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "The modular approach divides a project into manageable modules, each with a defined task and its own inputs and outputs, which are then integrated.",
+      "explanation": "i goes 1 -> 3 -> 9 -> 27 with c incremented each time. After i becomes 27 the condition 27 < 20 fails, so c = 3 and i = 27.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "B": "Careless Error",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "S01-Q25",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Deque",
-      "concept": "Deque operations using a Python list",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "SDLC",
+      "concept": "Planning stage covers cost, resources, feasibility and risk",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "A deque is implemented with a Python list myDeque = [], where insertFront uses insert(0, x), insertRear uses append(x) and deletionRear uses pop(). After insertRear(1), insertRear(2), insertFront(3) and deletionRear(), what does myDeque contain?",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "In the six SDLC stages, cost estimation, resource identification, feasibility and risk analysis belong to which stage?",
       "options": {
-        "A": "[1, 2]",
-        "B": "[3, 2]",
-        "C": "[1, 3]",
-        "D": "[3, 1]",
+        "A": "Planning",
+        "B": "Maintenance",
+        "C": "Deployment",
+        "D": "Design",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "After the inserts the list is [3, 1, 2] (3 added at the front). deletionRear() calls pop(), removing the last element 2, leaving [3, 1].",
+      "explanation": "The Planning stage asks 'what do we want' and covers cost, resources, feasibility and risk analysis.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Careless Error",
-        "C": "Conceptual"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     }
   ]

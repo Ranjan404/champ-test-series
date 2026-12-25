@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Validates data/questions/set-XX.json against syllabus/TEST_RULES.md.
+// Validates data/questions/set-XX.json (the 60 exam-level practice sets; rules in the README).
 // Usage: node scripts/validate-questions.mjs [setNumber ...]
 // With no arguments every set file present is checked, plus cross-set duplicates.
 import fs from "node:fs";
@@ -8,22 +8,23 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const QDIR = path.join(ROOT, "data", "questions");
-const SYLLABUS = path.resolve(ROOT, "..", "syllabus");
 
-export const TOPICS = [
-  "Computer Fundamentals & Architecture",
-  "Python Programming",
-  "Data Structures & Algorithms",
-  "DBMS & SQL",
-  "Computer Networks",
-  "Cybersecurity & Cryptography",
-  "Operating Systems",
-  "Theory of Computation",
-  "AI, IoT & Emerging Tech",
-  "Web, Multimedia & E-commerce",
-  "Software Engineering",
-  "C++, Java & OOP",
-];
+// Questions per set, close to the topic weights of TRE 3.0. The last slot alternates between the two ALTERNATING topics.
+const MIX = {
+  "Data Structures & Algorithms": 5,
+  "Digital Logic & Number Systems": 4,
+  "Operating Systems": 3,
+  "DBMS & SQL": 2,
+  "Computer Networks": 2,
+  "C, C++, Java & OOP": 2,
+  "Computer Fundamentals & Architecture": 2,
+  "Software Engineering": 1,
+  "Web, Multimedia & E-commerce": 1,
+  "AI, IoT & Emerging Tech": 1,
+  "Theory of Computation": 1,
+};
+const ALTERNATING = ["Python Programming", "Cybersecurity & Cryptography"];
+export const TOPICS = [...Object.keys(MIX), ...ALTERNATING];
 export const MISTAKE_TYPES = [
   "Conceptual",
   "Calculation",
@@ -32,13 +33,8 @@ export const MISTAKE_TYPES = [
   "Question Misread",
   "Memory/Fact",
 ];
-const SOURCE_FILES = [
-  "01_PDF_01_TO_05.md", "02_PDF_06_TO_10.md", "03_PDF_11_TO_15.md", "04_PDF_16_TO_20.md",
-  "05_PDF_21_TO_25.md", "06_PDF_26_TO_30.md", "07_PDF_31_TO_35.md", "08_PDF_36_TO_40.md",
-  "09_PDF_41_TO_42.md", "10_PDF_43_TO_52.md", "11_PDF_53_TO_62.md", "12_PDF_63_TO_72.md",
-  "13_PDF_73_TO_82.md", "14_PDF_83_TO_92.md", "15_PDF_93_TO_102.md", "16_PDF_103_TO_114.md",
-];
-const DIFF_TARGET = { Easy: 5, Medium: 12, Hard: 8 };
+// Allowed number of questions per difficulty in a set.
+const DIFF_RANGE = { Easy: [8, 13], Medium: [8, 14], Hard: [2, 6] };
 const BANNED = /\b(all|none) of (the above|these|them)\b|\bboth (of )?(the above|these|[a-d]\b)|\bboth [a-d] and [a-d]\b|\bneither\b.*\bnor\b.*\babove\b/i;
 const LETTERS = ["A", "B", "C", "D"];
 
@@ -64,23 +60,21 @@ function validateSet(file) {
   const diffCount = { Easy: 0, Medium: 0, Hard: 0 };
   const letterCount = { A: 0, B: 0, C: 0, D: 0 };
   const concepts = new Set();
-  let multiple = 0;
 
   qs.forEach((q, i) => {
     const tag = `Q${i + 1}`;
     const pad = (x) => String(x).padStart(2, "0");
     if (q.id !== `S${pad(n)}-Q${pad(i + 1)}`) errors.push(`${tag}: id should be S${pad(n)}-Q${pad(i + 1)}, got ${q.id}`);
-    if (!["single", "multiple"].includes(q.type)) errors.push(`${tag}: bad type ${q.type}`);
-    if (!(q.difficulty in DIFF_TARGET)) errors.push(`${tag}: bad difficulty ${q.difficulty}`);
+    if (q.type !== "single") errors.push(`${tag}: practice questions are single-answer only`);
+    if (!(q.difficulty in DIFF_RANGE)) errors.push(`${tag}: bad difficulty ${q.difficulty}`);
     else diffCount[q.difficulty]++;
     if (!TOPICS.includes(q.topic)) errors.push(`${tag}: unknown topic "${q.topic}"`);
     topicCount[q.topic] = (topicCount[q.topic] || 0) + 1;
-    for (const f of ["subtopic", "concept", "question", "explanation"]) {
+    for (const f of ["subtopic", "concept", "question", "explanation", "sourceRef"]) {
       if (typeof q[f] !== "string" || q[f].trim().length < 3) errors.push(`${tag}: missing ${f}`);
     }
     if (q.source !== "Generated") errors.push(`${tag}: source must be "Generated"`);
-    if (!SOURCE_FILES.includes(q.sourceRef)) errors.push(`${tag}: bad sourceRef ${q.sourceRef}`);
-    else if (!fs.existsSync(path.join(SYLLABUS, q.sourceRef))) warn.push(`${tag}: sourceRef file not found on disk`);
+    if (/\bsyllabus\b/i.test(q.question)) errors.push(`${tag}: the question mentions the syllabus`);
 
     const c = norm(q.concept);
     if (concepts.has(c)) errors.push(`${tag}: concept repeated within set: ${q.concept}`);
@@ -99,13 +93,8 @@ function validateSet(file) {
     if (!Array.isArray(cor) || cor.some((x) => !LETTERS.includes(x))) errors.push(`${tag}: correct must be letters from A-D`);
     else {
       if ([...cor].sort().join() !== cor.join() || new Set(cor).size !== cor.length) errors.push(`${tag}: correct must be sorted & unique`);
-      if (q.type === "single") {
-        if (cor.length !== 1) errors.push(`${tag}: single must have exactly 1 correct`);
-        else letterCount[cor[0]]++;
-      } else if (q.type === "multiple") {
-        multiple++;
-        if (cor.length < 2 || cor.length > 4) errors.push(`${tag}: multiple must have 2-4 correct`);
-      }
+      if (cor.length !== 1) errors.push(`${tag}: must have exactly 1 correct answer`);
+      else letterCount[cor[0]]++;
       const wrong = LETTERS.filter((l) => !cor.includes(l));
       const dm = q.distractorMistakeType || {};
       const dk = Object.keys(dm).sort().join();
@@ -115,15 +104,11 @@ function validateSet(file) {
     if (i > 0 && qs[i - 1].topic === q.topic) errors.push(`${tag}: same topic as previous question (${q.topic})`);
   });
 
-  for (const [t, c] of Object.entries(topicCount)) if (c > 4) errors.push(`topic "${t}" has ${c} questions (max 4)`);
-  if (Object.keys(topicCount).length < 7) errors.push(`only ${Object.keys(topicCount).length} topics (min 7)`);
-  for (const [d, t] of Object.entries(DIFF_TARGET)) if (diffCount[d] !== t) errors.push(`difficulty ${d}: ${diffCount[d]} (want ${t})`);
-  if (multiple > 1) errors.push(`${multiple} multiple-select questions (max 1)`);
+  for (const [t, want] of Object.entries(MIX)) if ((topicCount[t] ?? 0) !== want) errors.push(`${topicCount[t] ?? 0} questions on ${t} (want ${want})`);
+  const alt = ALTERNATING.reduce((sum, t) => sum + (topicCount[t] ?? 0), 0);
+  if (alt !== 1) errors.push(`${alt} questions on ${ALTERNATING.join(" / ")} (want 1)`);
+  for (const [d, [min, max]] of Object.entries(DIFF_RANGE)) if (diffCount[d] < min || diffCount[d] > max) errors.push(`difficulty ${d}: ${diffCount[d]} (want ${min}-${max})`);
   for (const l of LETTERS) if (letterCount[l] < 3 || letterCount[l] > 9) errors.push(`correct letter ${l} used ${letterCount[l]} times (want 3-9)`);
-  if (multiple === 1) {
-    const pos = qs.findIndex((q) => q.type === "multiple");
-    if (pos === 0 || pos === qs.length - 1) warn.push(`multiple-select question at position ${pos + 1} (prefer middle)`);
-  }
   return { errors, warn, data };
 }
 

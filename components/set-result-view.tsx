@@ -241,7 +241,7 @@ export function SetResultView({
                 <p className="mt-3 flex items-start gap-2 text-sm">
                   <BookOpen className="mt-0.5 size-4 shrink-0 text-primary" />
                   <span>
-                    Revise: <span className="font-mono text-xs">{imp.revise.join(", ")}</span>
+                    Revise: <span className="font-mono text-xs [overflow-wrap:anywhere]">{imp.revise.join(", ")}</span>
                   </span>
                 </p>
                 <p className="mt-1.5 text-sm text-muted-foreground">{imp.tip}</p>
@@ -272,7 +272,7 @@ export function SetResultView({
                     </p>
                     <p className="text-muted-foreground">{p.concepts.join("; ")}</p>
                     <p className="mt-0.5 text-xs text-muted-foreground">
-                      {p.note} Source: <span className="font-mono">{p.refs.join(", ")}</span>
+                      {p.note} Source: <span className="font-mono [overflow-wrap:anywhere]">{p.refs.join(", ")}</span>
                     </p>
                   </div>
                 </li>
@@ -292,8 +292,7 @@ export function SetResultView({
           ) : (
             <p className="flex items-start gap-2 text-sm text-muted-foreground">
               <AlertTriangle className="mt-0.5 size-4 shrink-0" />
-              No PYQ-tagged questions in this set. The syllabus files don&apos;t attribute questions to a specific exam year, so every question is
-              tagged Generated.
+              No previous year questions in this set. Every question is an exam-level practice question, tagged Generated.
             </p>
           )}
         </Section>

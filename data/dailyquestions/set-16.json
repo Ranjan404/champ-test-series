@@ -5,240 +5,159 @@
     {
       "id": "D16-Q01",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Connectors",
-      "concept": "RJ-45 scenario",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "DCL & TCL",
+      "concept": "rollback after commit",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p15",
-      "question": "You want to connect a PC to a router using an Ethernet cable. Which connector will you use?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Table T has 3 rows and autocommit is off. These statements run in one session:\nINSERT 2 rows into T;\nCOMMIT;\nDELETE FROM T;\nROLLBACK;\nHow many rows does T have now?",
       "options": {
-        "A": "BNC connector",
-        "B": "RJ-45",
-        "C": "ST connector",
-        "D": "RJ-11",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "RJ-45 is the 8-pin connector used for Ethernet connections between network devices; RJ-11 is for telephones.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D16-Q02",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversal",
-      "concept": "Postorder numeric tree",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p34",
-      "question": "A tree has root 4 with left child 2 and right child 6. Node 2 has children 1 and 3; node 6 has children 5 and 7. What is the postorder traversal?",
-      "options": {
-        "A": "1 3 2 5 7 6 4",
-        "B": "1 2 3 4 5 6 7",
-        "C": "4 2 1 3 6 5 7",
-        "D": "2 1 3 6 5 7 4",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Postorder (Left, Right, Root): 1 3 2 for the left subtree, 5 7 6 for the right subtree, then root 4.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "D16-Q03",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Machine Learning",
-      "concept": "ML trained on large datasets",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q285",
-      "question": "Which type of AI involves training a computer program using a large dataset?",
-      "options": {
-        "A": "Expert systems",
-        "B": "Fuzzy logic",
-        "C": "Reinforcement learning",
-        "D": "Machine learning",
+        "A": "2",
+        "B": "0",
+        "C": "3",
+        "D": "5",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Machine learning builds models by learning patterns from large datasets. Expert systems use hand-written rules and reinforcement learning learns from rewards in an environment.",
+      "explanation": "COMMIT makes the two inserts permanent (5 rows). ROLLBACK then undoes only the uncommitted DELETE.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D16-Q02",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Registers and Counters",
+      "concept": "parallel to serial conversion",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which shift register is used to convert parallel data into serial data?",
+      "options": {
+        "A": "SISO",
+        "B": "PIPO",
+        "C": "SIPO",
+        "D": "PISO",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Parallel-in serial-out loads all the bits together and sends them out one at a time. SIPO does the reverse.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
         "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D16-Q03",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "B-Trees & B+ Trees",
+      "concept": "B-tree of order 3 insertion trace",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Keys 10, 20, 30, 40, 50 are inserted in this order into an empty B-tree of order 3 (at most 2 keys per node). The root node finally contains",
+      "options": {
+        "A": "30 only",
+        "B": "20 and 30",
+        "C": "20 and 40",
+        "D": "20 only",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Inserting 30 splits the node and moves 20 up. Inserting 50 makes the node 30, 40, 50, whose median 40 also moves up into the root.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D16-Q04",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Canonical Forms",
-      "concept": "Canonical SOP terms",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Operator overloading",
+      "concept": "arguments of binary operator member",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p7",
-      "question": "A canonical SOP expression is a sum of:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A binary operator such as + is overloaded (i) as a member function and (ii) as a friend function of a class. The number of explicit parameters needed is respectively:",
       "options": {
-        "A": "Maxterms",
-        "B": "Minterms",
-        "C": "Prime implicants only",
-        "D": "Sum terms",
+        "A": "0 and 1",
+        "B": "1 and 2",
+        "C": "2 and 2",
+        "D": "2 and 1",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Canonical SOP is the Sum of Minterms; canonical POS is the Product of Maxterms.",
+      "explanation": "In a member function the left operand is passed implicitly through this, so one parameter is enough. A friend has no this pointer and needs both operands.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D16-Q05",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Languages",
-      "concept": "DDL command identification",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "one pattern three readings",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p21",
-      "question": "Which of the following is NOT a DDL command?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The 8-bit pattern 10000001 is read as sign-magnitude, 1's complement and 2's complement. The three values, in that order, are",
       "options": {
-        "A": "UPDATE",
-        "B": "TRUNCATE",
-        "C": "ALTER",
-        "D": "RENAME",
+        "A": "-127, -126, -1",
+        "B": "-1, -127, -126",
+        "C": "-1, -126, -127",
+        "D": "-126, -1, -127",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "UPDATE is a DML command; TRUNCATE, RENAME and ALTER are DDL.",
+      "explanation": "Sign-magnitude: magnitude 1. 1's complement: invert to 01111110 = 126. 2's complement: 126 + 1 = 127.",
       "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D16-Q06",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Networks",
-      "concept": "Short-range IoT networks",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Unix/Linux",
+      "concept": "Symbolic form of chmod 640",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p17",
-      "question": "Which of the following is a low-power, short-range wireless network technology used in IoT (e.g. home automation)?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "After the command chmod 640 marks.txt, the permissions of the file are shown by ls -l as:",
       "options": {
-        "A": "LoRaWAN",
-        "B": "Zigbee",
-        "C": "Sigfox",
-        "D": "NB-IoT",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Zigbee (IEEE 802.15.4) is a low-power, short-range mesh network used for home automation and sensors. LoRaWAN, Sigfox and NB-IoT are long-range LPWAN (Low Power Wide Area Network) technologies.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D16-Q07",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Network Devices",
-      "concept": "Router layer",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p10",
-      "question": "A router works at which layer of the OSI model?",
-      "options": {
-        "A": "Data Link layer",
-        "B": "Physical layer",
-        "C": "Network layer",
-        "D": "Session layer",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "A router forwards packets between networks using logical (IP) addresses, which is a Network layer (Layer 3) function.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D16-Q08",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory",
-      "concept": "SDRAM full form",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q197",
-      "question": "What does SDRAM stand for?",
-      "options": {
-        "A": "Synchronous Dynamic RAM",
-        "B": "Serial Dynamic RAM",
-        "C": "Single Dynamic RAM",
-        "D": "Static Dynamic RAM",
+        "A": "-rw-r-----",
+        "B": "-rw-rw----",
+        "C": "-rwxr-----",
+        "D": "-rw-r--r--",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "SDRAM is Synchronous Dynamic RAM, which is synchronised with the system clock.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D16-Q09",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "HTML",
-      "concept": "h1 h2 difference",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p42",
-      "question": "What is the difference between the default font sizes of <h1> and <h3> (16px base)?",
-      "options": {
-        "A": "13.28px",
-        "B": "14.72px",
-        "C": "8px",
-        "D": "16px",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "h1 = 32px and h3 = 18.72px, so the difference is 32 - 18.72 = 13.28px.",
+      "explanation": "6 = rw-, 4 = r-- and 0 = ---, for owner, group and others. So the owner can read and write, the group can only read.",
       "distractorMistakeType": {
         "B": "Calculation",
         "C": "Calculation",
@@ -246,188 +165,215 @@
       }
     },
     {
-      "id": "D16-Q10",
+      "id": "D16-Q07",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Data Structure Operations",
-      "concept": "Basic operations",
+      "subtopic": "Queues, Deques & Priority Queues",
+      "concept": "Queue application matching",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q79",
-      "question": "Which of the following is NOT a basic operation performed on a data structure?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the structure with its typical use.\nP. Queue   Q. Priority queue   R. Stack\n1. Function call management\n2. Print jobs in order of arrival\n3. Selecting the next vertex in Dijkstra's algorithm",
       "options": {
-        "A": "Encryption",
-        "B": "Traversal",
-        "C": "Insertion",
-        "D": "Deletion",
+        "A": "P-2, Q-3, R-1",
+        "B": "P-1, Q-3, R-2",
+        "C": "P-2, Q-1, R-3",
+        "D": "P-3, Q-2, R-1",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Basic data structure operations include insertion, deletion, traversal, searching and sorting; encryption is a security operation, not a data structure operation.",
+      "explanation": "Print jobs are served first come first served, Dijkstra's algorithm needs the vertex of minimum distance, and function calls return in LIFO order.",
       "distractorMistakeType": {
-        "B": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D16-Q08",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "CPU Scheduling",
+      "concept": "Round Robin waiting with arrivals",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "P1, P2, P3 arrive at 0, 1 and 2 ms with bursts 5, 4 and 2 ms. Using Round Robin with a quantum of 2 ms (new arrivals join the ready queue before the preempted process), the average waiting time is:",
+      "options": {
+        "A": "5.33 ms",
+        "B": "4.33 ms",
+        "C": "3.67 ms",
+        "D": "8 ms",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Order: P1 0-2, P2 2-4, P3 4-6, P1 6-8, P2 8-10, P1 10-11. Waits are 6, 5 and 2, average 13/3 = 4.33. The value 8 is the average turnaround time.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D16-Q09",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Constructors and destructors",
+      "concept": "copy constructor count",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Sample has a user-defined copy constructor. How many times is it called by these statements?\nSample a;\nSample b(a);\nSample c = a;\nc = b;",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "b(a) and c = a both create new objects, so each uses the copy constructor. The last line assigns to an object that already exists, so the assignment operator is used.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D16-Q10",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "System Calls and Modes",
+      "concept": "Library function versus system call",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In C on UNIX, which of these is a library function and NOT a system call?",
+      "options": {
+        "A": "write()",
+        "B": "fork()",
+        "C": "printf()",
+        "D": "open()",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "printf() is a standard library function that formats the text and then uses the write() system call to output it.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "D16-Q11",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Minterm and Maxterm",
-      "concept": "Minterm number",
+      "topic": "Python Programming",
+      "subtopic": "Operators",
+      "concept": "modulus sign rule",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p8",
-      "question": "The minterm A'BC' corresponds to which minterm number?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of print(-7 % 3, 7 % -3) in Python?",
       "options": {
-        "A": "m5",
-        "B": "m3",
-        "C": "m2",
-        "D": "m6",
+        "A": "2 1",
+        "B": "1 -1",
+        "C": "-1 1",
+        "D": "2 -2",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "A'BC' means A=0, B=1, C=0, i.e., binary 010 = 2, so it is m2.",
+      "explanation": "In Python the remainder takes the sign of the divisor: -7 = 3 x (-3) + 2 and 7 = (-3) x (-3) - 2.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Calculation",
-        "D": "Calculation"
+        "A": "Calculation",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D16-Q12",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "Capitalised keyword",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Which of the following Python keywords begins with an uppercase letter?",
-      "options": {
-        "A": "lambda",
-        "B": "import",
-        "C": "while",
-        "D": "True",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "True, False and None are the only Python keywords that start with a capital letter.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D16-Q13",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Constraints",
-      "concept": "CREATE INDEX purpose",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p24",
-      "question": "What is the purpose of CREATE INDEX?",
-      "options": {
-        "A": "To set default values",
-        "B": "To prevent duplicate values in every column",
-        "C": "To link two tables",
-        "D": "To speed up data retrieval (reading)",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "An index speeds up the read process of queries.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D16-Q14",
-      "type": "single",
       "difficulty": "Easy",
-      "topic": "Theory of Computation",
-      "subtopic": "Chomsky Hierarchy",
-      "concept": "DFA full form",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Attacks and Malware",
+      "concept": "Botnet",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p46",
-      "question": "What is the full form of DFA in Theory of Computation?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A group of infected computers controlled remotely by an attacker and used for spam or DDoS attacks is called a",
       "options": {
-        "A": "Deterministic Finite Automata",
-        "B": "Deterministic Function Algorithm",
-        "C": "Dynamic Finite Automata",
-        "D": "Directed Flow Automata",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "DFA stands for Deterministic Finite Automata: for each state and input symbol there is exactly one next state.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D16-Q15",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Machine Learning",
-      "concept": "Deep learning neural networks",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p31",
-      "question": "Deep learning is the subset of machine learning that makes the computation of which of the following feasible?",
-      "options": {
-        "A": "Relational database queries",
-        "B": "Multi-layer neural networks",
-        "C": "Linear search",
-        "D": "Packet switching",
+        "A": "intranet",
+        "B": "botnet",
+        "C": "firewall",
+        "D": "honeypot",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Deep learning is characterized by multi-layer (deep) neural networks.",
+      "explanation": "Each infected machine is a bot (zombie) that obeys the attacker's commands. A honeypot is a decoy system set up by defenders.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Conceptual",
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
-      "id": "D16-Q16",
+      "id": "D16-Q13",
       "type": "single",
       "difficulty": "Medium",
       "topic": "DBMS & SQL",
-      "subtopic": "Database Architecture",
-      "concept": "Three tier architecture",
+      "subtopic": "Functional Dependencies",
+      "concept": "redundant dependency",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p20",
-      "question": "In which database architecture is an application server placed between the client and the database server?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the set F = {A → B, B → C, A → C, C → D}, which functional dependency is redundant?",
       "options": {
-        "A": "Single-tier architecture",
-        "B": "Two-tier architecture",
-        "C": "Three-tier architecture",
-        "D": "Peer-to-peer architecture",
+        "A": "C → D",
+        "B": "B → C",
+        "C": "A → B",
+        "D": "A → C",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A → C already follows from A → B and B → C by transitivity, so a minimal cover does not include it.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D16-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Software Design",
+      "concept": "Information spread by fan-out",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a structure chart, the fan-out of a module is the number of modules that:",
+      "options": {
+        "A": "directly call or control it",
+        "B": "share global data with it",
+        "C": "it directly calls or controls",
+        "D": "are at the same level as it",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Three-tier architecture has client, application/server layer and database as separate tiers.",
+      "explanation": "Fan-out counts the immediate subordinates. The number of modules that call a given module is its fan-in.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -435,191 +381,245 @@
       }
     },
     {
-      "id": "D16-Q17",
+      "id": "D16-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Application Layer",
+      "concept": "CNAME record",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which DNS record type is used to make one domain name an alias of another domain name?",
+      "options": {
+        "A": "NS",
+        "B": "PTR",
+        "C": "CNAME",
+        "D": "MX",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "CNAME points an alias to its canonical name. PTR maps an IP address back to a name, and NS names the authoritative servers.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D16-Q16",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Web Development",
-      "concept": "APIs",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks & Expressions",
+      "concept": "Equal precedence rule in conversion",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p42",
-      "question": "Developing APIs for third-party services is part of which area of web development?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "While converting A - B + C to postfix using a stack, what is done when + is read and - is on the top of the stack?",
       "options": {
-        "A": "Responsive design",
-        "B": "Back-end development",
-        "C": "Front-end development",
-        "D": "Web page styling",
+        "A": "- is popped and discarded, then + is pushed",
+        "B": "- is popped to the output, then + is pushed",
+        "C": "+ is sent to the output directly",
+        "D": "+ is pushed above - without any pop",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "APIs are server-side interfaces built by back-end developers.",
+      "explanation": "- and + have equal precedence and are left associative, so the operator on the stack must be output first, giving A B - C +.",
       "distractorMistakeType": {
         "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D16-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Routing",
+      "concept": "Match routing protocols",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the routing protocol with the method it uses.\nP. RIP\nQ. OSPF\nR. BGP\n1. Link state  2. Path vector  3. Distance vector",
+      "options": {
+        "A": "P-3, Q-1, R-2",
+        "B": "P-1, Q-3, R-2",
+        "C": "P-3, Q-2, R-1",
+        "D": "P-2, Q-1, R-3",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "RIP is distance vector (Bellman-Ford), OSPF is link state (Dijkstra) and BGP is path vector.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D16-Q18",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Keywords",
-      "concept": "C++ keyword count",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory and Storage",
+      "concept": "DRAM for main memory",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p27",
-      "question": "According to the standard count, how many of the C++ keywords are also present in C?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): Main memory is usually built from DRAM and not SRAM.\nReason (R): DRAM is faster than SRAM.",
       "options": {
-        "A": "30",
-        "B": "33",
-        "C": "32",
-        "D": "95",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Of the 95 C++ keywords, 32 come from C, 30 are not present in C and 33 are not essential.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Question Misread"
-      }
-    },
-    {
-      "id": "D16-Q19",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Hashing",
-      "concept": "Hashing is one-way",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q41",
-      "question": "Hashing is a process that is:",
-      "options": {
-        "A": "Multi-directional",
-        "B": "Bidirectional (reversible)",
-        "C": "Circular",
-        "D": "Unidirectional (one-way)",
+        "A": "A is false but R is true",
+        "B": "Both are true but R does not explain A",
+        "C": "Both are true and R explains A",
+        "D": "A is true but R is false",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "A hash function maps input to a fixed-size digest, and the original input cannot be recovered from the digest, so hashing is one-way, unlike encryption.",
+      "explanation": "DRAM is chosen because it is denser and cheaper per bit. It is in fact slower than SRAM, so R is false.",
       "distractorMistakeType": {
-        "A": "Conceptual",
+        "A": "Question Misread",
         "B": "Confusion Between Concepts",
         "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D16-Q19",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Network Devices",
+      "concept": "Inter-VLAN communication",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "PC1 is in VLAN 10 and PC2 is in VLAN 20 on the same physical switch. For PC1 to exchange data with PC2, the network needs",
+      "options": {
+        "A": "a device that performs layer-3 routing",
+        "B": "a hub placed between the two computers",
+        "C": "the same MAC address on both computers",
+        "D": "a longer cable between the two ports",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Each VLAN is a separate broadcast domain and IP subnet, so traffic between VLANs must be routed by a router or a layer-3 switch.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D16-Q20",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "def",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Cache Memory",
+      "concept": "Direct mapped line number",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Which keyword is used to define a function in Python?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a direct mapped cache with 16 lines, main memory block 45 is placed in line",
       "options": {
-        "A": "def",
-        "B": "define",
-        "C": "func",
-        "D": "function",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Functions are defined with the def keyword.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D16-Q21",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "Process States",
-      "concept": "Invalid transition",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p49",
-      "question": "Which state transition is NOT possible in the five-state process model?",
-      "options": {
-        "A": "Ready to Running",
-        "B": "Running to Terminated",
-        "C": "New to Ready",
-        "D": "Waiting to Running",
+        "A": "29",
+        "B": "45",
+        "C": "2",
+        "D": "13",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "A waiting process must first go to Ready after its event completes; it cannot go directly from Waiting to Running.",
+      "explanation": "Line = block number mod number of lines = 45 mod 16 = 13. The value 2 is the quotient, not the remainder.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Question Misread",
-        "C": "Question Misread"
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "D16-Q21",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Animation",
+      "concept": "frames in animation",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many frames are needed for a 15 second animation played at 24 frames per second?",
+      "options": {
+        "A": "39",
+        "B": "240",
+        "C": "1440",
+        "D": "360",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Number of frames = 24 x 15 = 360.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Calculation"
       }
     },
     {
       "id": "D16-Q22",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Port Numbers",
-      "concept": "FTP control port",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Multiplexers and Demultiplexers",
+      "concept": "mux as not gate",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "FTP uses two ports. Which port is used for the control channel?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 2-to-1 multiplexer gives I0 when S = 0 and I1 when S = 1. To make it work as a NOT gate with input A, connect",
       "options": {
-        "A": "20",
-        "B": "23",
-        "C": "21",
-        "D": "22",
+        "A": "S = A, I0 = 0, I1 = 1",
+        "B": "S = A, I0 = 1, I1 = 0",
+        "C": "S = 1, I0 = A, I1 = 0",
+        "D": "S = 0, I0 = A, I1 = 1",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "FTP port 21 carries control commands and port 20 carries the data.",
+      "explanation": "When A = 0 the output is I0 = 1, and when A = 1 it is I1 = 0. Reversing the data inputs gives a buffer.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Careless Error",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D16-Q23",
       "type": "single",
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversal",
-      "concept": "Postorder root last",
+      "subtopic": "Hashing",
+      "concept": "Load factor calculation",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p34",
-      "question": "In which traversal is the root node always the LAST node visited?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A hash table with 80 slots contains 60 keys. Its load factor is",
       "options": {
-        "A": "Level order",
-        "B": "Preorder",
-        "C": "Postorder",
-        "D": "Inorder",
+        "A": "0.75",
+        "B": "0.25",
+        "C": "1.33",
+        "D": "20",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "Postorder visits Left, Right and finally the Root, so the root always appears last. In preorder and level order it comes first.",
+      "explanation": "Load factor = number of keys / number of slots = 60 / 80 = 0.75.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "B": "Calculation",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
@@ -627,26 +627,26 @@
       "id": "D16-Q24",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Computer Generations",
-      "concept": "Second generation mnemonics",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Natural Language Processing and Robotics",
+      "concept": "Lemmatization",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p1",
-      "question": "Assembly language, which uses mnemonics, is associated with which generation of computers?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In text preprocessing, which step uses vocabulary to reduce 'better' to 'good' and 'went' to 'go'?",
       "options": {
-        "A": "First",
-        "B": "Second",
-        "C": "Fifth",
-        "D": "Third",
+        "A": "Stop word removal",
+        "B": "Tokenization",
+        "C": "Lemmatization",
+        "D": "Stemming",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "Second-generation computers introduced assembly language, which uses mnemonic codes such as ADD and MOV.",
+      "explanation": "Lemmatization returns the dictionary form of a word. Stemming only cuts off suffixes and cannot link 'went' with 'go'.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Confusion Between Concepts",
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
@@ -654,27 +654,27 @@
       "id": "D16-Q25",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Character Codes",
-      "concept": "ASCII full form",
+      "topic": "DBMS & SQL",
+      "subtopic": "DDL, DML & Constraints",
+      "concept": "insert with fewer columns",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q191",
-      "question": "What does ASCII stand for?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "STUDENT(RollNo, Name, City) has no DEFAULT values and City allows NULL. After INSERT INTO STUDENT (RollNo, Name) VALUES (5, 'Ria'); the City of the new row is:",
       "options": {
-        "A": "American Scientific Code for Information Interchange",
-        "B": "American Standard Code for Interchanging Information",
-        "C": "American Scientific Code for Interchanging Information",
-        "D": "American Standard Code for Information Interchange",
+        "A": "NULL",
+        "B": "The City of the previous row",
+        "C": "0",
+        "D": "An empty string",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "ASCII is the American Standard Code for Information Interchange, a 7-bit character encoding.",
+      "explanation": "A column left out of the column list gets its default value, and when no default is declared that is NULL.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Careless Error",
-        "C": "Memory/Fact"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     }
   ]

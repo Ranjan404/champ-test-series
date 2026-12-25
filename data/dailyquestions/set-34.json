@@ -6,53 +6,53 @@
       "id": "D34-Q01",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Combinational Circuits",
-      "concept": "Decoder outputs",
+      "topic": "Python Programming",
+      "subtopic": "Modules",
+      "concept": "floor and ceil of negative",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p8",
-      "question": "A decoder with 3 input lines can have at most how many output lines?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "After import math in Python, what are math.floor(-4.3) and math.ceil(-4.3) respectively?",
       "options": {
-        "A": "6",
-        "B": "8",
-        "C": "3",
-        "D": "9",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "A decoder with n inputs has 2^n outputs; 2^3 = 8.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "C": "Confusion Between Concepts",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "D34-Q02",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Sorting Algorithms",
-      "concept": "Which differs in worst case",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p36",
-      "question": "Among merge sort, heap sort, quick sort and selection sort, which one has an average case of O(n log n) but a worst case of O(n^2)?",
-      "options": {
-        "A": "Merge sort",
-        "B": "Heap sort",
-        "C": "Quick sort",
-        "D": "Selection sort",
+        "A": "-4 and -5",
+        "B": "-5 and -3",
+        "C": "-5 and -4",
+        "D": "-4 and -4",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Quick sort is O(n log n) on average but O(n^2) in the worst case. Merge and heap sort stay O(n log n); selection sort is O(n^2) in all cases.",
+      "explanation": "floor gives the greatest integer not above the number (-5), and ceil gives the smallest integer not below it (-4).",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "B": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D34-Q02",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Unix/Linux",
+      "concept": "Renaming a file",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which Linux command is used to rename a file?",
+      "options": {
+        "A": "rm",
+        "B": "mv",
+        "C": "ln",
+        "D": "cp",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "mv old new moves the file to the new name. cp would leave the original file in place and make a second copy.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
@@ -60,53 +60,53 @@
       "id": "D34-Q03",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "ROUND Function",
-      "concept": "ROUND positive decimals",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Knowledge Representation and Expert Systems",
+      "concept": "Modus tollens inference",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p22",
-      "question": "What is the result of SELECT ROUND(35.4458, 2);?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Given: 'If it rains, the ground is wet' and 'The ground is not wet'. The conclusion 'It did not rain' is obtained by",
       "options": {
-        "A": "35.45",
-        "B": "35.00",
-        "C": "35.44",
-        "D": "35.4458",
+        "A": "abduction",
+        "B": "modus ponens",
+        "C": "modus tollens",
+        "D": "resolution by cases",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "Rounding to 2 decimals looks at the third decimal (5), so 35.4458 becomes 35.45.",
+      "explanation": "From P → Q and not Q, modus tollens gives not P. Modus ponens needs P to be true and concludes Q.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Calculation",
-        "D": "Calculation"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D34-Q04",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Instruction Cycle",
-      "concept": "Fetch phase",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "AVL Trees",
+      "concept": "AVL root after three ascending keys",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p2",
-      "question": "In the CPU instruction cycle, during the fetch phase the instruction is:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Keys 10, 20 and 30 are inserted in this order into an empty AVL tree. The root of the resulting tree is",
       "options": {
-        "A": "Brought from main memory into the processor",
-        "B": "Executed by the ALU",
-        "C": "Decoded into control signals",
-        "D": "Written to secondary storage",
+        "A": "10",
+        "B": "15",
+        "C": "20",
+        "D": "30",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "In the fetch phase the instruction is fetched from main memory and stored in the processor (instruction register).",
+      "explanation": "Inserting 30 makes node 10 unbalanced (RR case), and a single left rotation makes 20 the root. A plain BST would keep 10 as the root.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "A": "Conceptual",
+        "B": "Careless Error",
         "D": "Conceptual"
       }
     },
@@ -114,50 +114,212 @@
       "id": "D34-Q05",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Port Numbers",
-      "concept": "Telnet port",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Attacks and Malware",
+      "concept": "Replay attack defence",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "Telnet uses which default port?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An attacker records a valid login message and sends it again later to gain access. Which measure is meant to defeat this attack?",
       "options": {
-        "A": "22",
-        "B": "25",
-        "C": "53",
-        "D": "23",
+        "A": "Using a longer username for each account",
+        "B": "Compressing the message before it is sent",
+        "C": "Sending the same message over two links",
+        "D": "Including a timestamp or nonce in each message",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Telnet uses port 23; SSH uses 22 and SMTP 25.",
+      "explanation": "A timestamp or one-time number (nonce) makes an old copy of the message invalid, even though it was genuine when first sent.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D34-Q06",
       "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Views",
+      "concept": "view storage statements",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements:\n1. An ordinary (non-materialized) view keeps its own copy of the data.\n2. Dropping a view also deletes the rows of its base table.\nWhich is/are correct?",
+      "options": {
+        "A": "Both 1 and 2",
+        "B": "Neither 1 nor 2",
+        "C": "1 only",
+        "D": "2 only",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A normal view stores only its query definition, so dropping it removes just that definition and leaves the base table unchanged.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D34-Q07",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "B-Trees & B+ Trees",
+      "concept": "Maximum keys in three-level B-tree",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A B-tree of order 4 (at most 4 children per node) has 3 levels, including the root level. What is the maximum number of keys it can hold?",
+      "options": {
+        "A": "48",
+        "B": "63",
+        "C": "64",
+        "D": "21",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "There can be 1 + 4 + 16 = 21 nodes with 3 keys each, giving 63 keys. The value 48 counts only the leaf level.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "C": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D34-Q08",
+      "type": "single",
       "difficulty": "Easy",
       "topic": "Digital Logic & Number Systems",
       "subtopic": "Flip-Flops",
-      "concept": "One-bit storage",
+      "concept": "t excitation",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q156",
-      "question": "A digital circuit that can store only one bit is a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A T flip-flop has Q = 1. To make the next state 0, the T input must be",
       "options": {
-        "A": "NOR gate",
-        "B": "Multiplexer",
-        "C": "Register",
-        "D": "Flip-flop",
+        "A": "0",
+        "B": "don't care",
+        "C": "equal to Q'",
+        "D": "1",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "A flip-flop is a bistable element storing one bit; a register is a group of flip-flops.",
+      "explanation": "A T flip-flop changes its state only when T = 1. Since Q' is 0 here, applying Q' would hold the state.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D34-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Exception handling",
+      "concept": "rethrow syntax",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Inside a catch block in C++, which statement passes the same exception on to an outer handler?",
+      "options": {
+        "A": "throw;",
+        "B": "rethrow;",
+        "C": "throws;",
+        "D": "return;",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "throw with no operand rethrows the exception being handled. C++ has no rethrow or throws statement; throws is a Java keyword.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D34-Q10",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "CSS",
+      "concept": "specificity order",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Given this CSS, what is the colour of <p id=\"x\" class=\"c\">Hi</p>?\n#x { color: red; }\n.c { color: green; }\np { color: blue; }",
+      "options": {
+        "A": "Green",
+        "B": "Black",
+        "C": "Blue",
+        "D": "Red",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "An id selector has higher specificity than a class selector, which is higher than a tag selector. Being written last matters only when specificity is equal.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D34-Q11",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Transport Layer",
+      "concept": "FIN flag",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which TCP control flag is set by a host that has finished sending data and wants to close the connection?",
+      "options": {
+        "A": "URG",
+        "B": "SYN",
+        "C": "FIN",
+        "D": "PSH",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "FIN starts the normal termination of a connection. SYN is used while opening the connection.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D34-Q12",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Generations and Classification",
+      "concept": "Hybrid computer in ICU",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An ICU system measures a patient's heart signals as continuous values, converts them into digits and then processes them. Which class of computer is this?",
+      "options": {
+        "A": "Mainframe computer",
+        "B": "Supercomputer",
+        "C": "Analog computer",
+        "D": "Hybrid computer",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "It combines analog measurement with digital processing, which is what a hybrid computer does.",
       "distractorMistakeType": {
         "A": "Conceptual",
         "B": "Conceptual",
@@ -165,272 +327,110 @@
       }
     },
     {
-      "id": "D34-Q07",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Architecture",
-      "concept": "IoT gateways",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q189",
-      "question": "Once data sensing is done in an IoT system, which components are required to facilitate the data transfer?",
-      "options": {
-        "A": "GPS",
-        "B": "Cloud devices",
-        "C": "Sensors",
-        "D": "Gateways",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Gateways sit between sensors and the network/cloud, aggregating and forwarding sensed data.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "D34-Q08",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Emerging Computers",
-      "concept": "Quantum computer",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q221",
-      "question": "Which type of computer uses qubits, which can exist in a superposition of 0 and 1, to perform computations?",
-      "options": {
-        "A": "Supercomputer",
-        "B": "PARAM 10000",
-        "C": "Quantum computer",
-        "D": "Mainframe computer",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Quantum computers use qubits whose superposition and entanglement allow certain problems to be solved far faster than classical machines. PARAM 10000 is a classical Indian supercomputer.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D34-Q09",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Image Effects",
-      "concept": "Morphing definition",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p28",
-      "question": "An animation in which one image changes slowly into another image (for example, one face gradually turning into another) is called:",
-      "options": {
-        "A": "Rasterization",
-        "B": "Warping",
-        "C": "Morphing",
-        "D": "Compression",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Morphing is an animation technique that smoothly transforms one image into a different image over a sequence of frames.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D34-Q10",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Linked Lists",
-      "concept": "Circular linked list pitfall",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q127",
-      "question": "What is a common drawback of a circular linked list?",
-      "options": {
-        "A": "It cannot be traversed starting from an arbitrary node",
-        "B": "It requires two pointers in every node",
-        "C": "It cannot be used to implement a queue",
-        "D": "A simple loop through the list may never end if not handled carefully",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Since the last node points back to the first, there is no NULL to stop at, so a naive traversal loop can run forever.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "D34-Q11",
+      "id": "D34-Q13",
       "type": "single",
       "difficulty": "Hard",
       "topic": "DBMS & SQL",
-      "subtopic": "Codd's Rules",
-      "concept": "Rule 12 non subversion",
+      "subtopic": "Transactions & Schedules",
+      "concept": "pick serializable schedule",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p24",
-      "question": "Codd's Rule 12 is the:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "R and W mean read and write, and the number is the transaction. Which schedule is conflict serializable?",
       "options": {
-        "A": "Distribution Independence Rule",
-        "B": "Integrity Independence Rule",
-        "C": "Non-Subversion Rule",
-        "D": "View Updating Rule",
+        "A": "R1(X), W2(X), W1(X)",
+        "B": "R1(X), R2(X), W1(X), W2(X)",
+        "C": "R2(X), W1(X), W2(X)",
+        "D": "R1(X), W1(X), R2(X), W2(X)",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Rule 12 (Non-Subversion) says low-level access must not bypass integrity rules; Rule 11 is Distribution Independence.",
+      "explanation": "In the correct schedule all conflicts go from T1 to T2. In each of the others there are conflicts in both directions, so the precedence graph has a cycle.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D34-Q12",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Port Numbers",
-      "concept": "DNS port",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "DNS (Domain Name System) uses which port number?",
-      "options": {
-        "A": "53",
-        "B": "80",
-        "C": "67",
-        "D": "443",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "DNS queries use port 53.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D34-Q13",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "OS Types",
-      "concept": "Not multi-user multitasking",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p48",
-      "question": "Which of the following is NOT an example of a multi-user, multi-tasking operating system?",
-      "options": {
-        "A": "Ubuntu",
-        "B": "MS-DOS",
-        "C": "Windows Server",
-        "D": "Unix",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "MS-DOS is single-user and single-task; Unix, Ubuntu and Windows Server are multi-user, multi-tasking.",
-      "distractorMistakeType": {
-        "A": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D34-Q14",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Networks",
-      "concept": "Wi-Fi standard",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Instruction Formats and Addressing Modes",
+      "concept": "Immediate field width",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p17",
-      "question": "Wi-Fi, one of the short-range IoT networks, corresponds to which IEEE standard?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A processor has 64 registers and 45 different instructions. A 32-bit instruction contains an opcode, two register operands and an immediate value. How many bits are left for the immediate value?",
       "options": {
-        "A": "IEEE 802.3",
-        "B": "IEEE 802.15.4",
-        "C": "IEEE 802.11",
-        "D": "IEEE 802.5",
+        "A": "14",
+        "B": "12",
+        "C": "15",
+        "D": "20",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "Wi-Fi is IEEE 802.11.",
+      "explanation": "The opcode needs 6 bits (45 <= 64) and each register needs 6 bits, so 32 - 6 - 12 = 14.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D34-Q15",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Digital Payment Terms",
-      "concept": "BHIM",
+      "topic": "DBMS & SQL",
+      "subtopic": "Aggregates & GROUP BY",
+      "concept": "sum of product",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "What is the full form of BHIM, the UPI app launched in India?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "ITEM(Name, Qty, Price) has the rows (Pen, 10, 5), (Book, 2, 50) and (Bag, 1, 400). What does SELECT SUM(Qty * Price) FROM ITEM; return?",
       "options": {
-        "A": "Bharat Interface for Money",
-        "B": "Banking Hub for Indian Money",
-        "C": "Bharat Internet for Money",
-        "D": "Bharat Integrated Mobile Money",
+        "A": "400",
+        "B": "455",
+        "C": "550",
+        "D": "5915",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "BHIM stands for Bharat Interface for Money, a UPI-based payment app developed by NPCI.",
+      "explanation": "The product is found for each row and then added: 50 + 100 + 400 = 550. SUM(Qty) * SUM(Price) would wrongly give 5915.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts",
+        "A": "Careless Error",
+        "B": "Calculation",
         "D": "Conceptual"
       }
     },
     {
       "id": "D34-Q16",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing",
-      "concept": "Boundary value testing",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Medium Access Control",
+      "concept": "Pure ALOHA maximum throughput",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "For an input field accepting values 1 to 100, testing with 0, 1, 100 and 101 is an example of:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A pure ALOHA system uses a channel of 100 kbps. The maximum useful throughput it can reach is about",
       "options": {
-        "A": "Gorilla testing",
-        "B": "Boundary value testing",
-        "C": "Ad-hoc testing",
-        "D": "Smoke testing",
+        "A": "18.4 kbps",
+        "B": "50 kbps",
+        "C": "81.6 kbps",
+        "D": "36.8 kbps",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Boundary value analysis tests values at and just beyond the edges of valid input ranges, where errors are most likely.",
+      "explanation": "Pure ALOHA has a maximum efficiency of 1/(2e), about 18.4%. The 36.8% figure (1/e) belongs to slotted ALOHA.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "B": "Calculation",
+        "C": "Calculation",
         "D": "Confusion Between Concepts"
       }
     },
@@ -438,158 +438,185 @@
       "id": "D34-Q17",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Data Types",
-      "concept": "short range",
+      "topic": "Operating Systems",
+      "subtopic": "CPU Scheduling",
+      "concept": "Fixed queue assignment",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q187",
-      "question": "In Java, which integer data type has a minimum value of -32,768 and a maximum value of 32,767?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A system permanently assigns system, interactive and batch processes to separate queues, and a lower queue runs only when all higher queues are empty. What is the main risk?",
       "options": {
-        "A": "long",
-        "B": "double",
-        "C": "float",
-        "D": "short",
+        "A": "Starvation of batch processes",
+        "B": "Belady's anomaly in the ready queues",
+        "C": "Circular wait among the queues",
+        "D": "Convoy effect in the highest queue",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "A 16-bit signed short (as in Java) ranges from -2^15 = -32,768 to 2^15 - 1 = 32,767. float and double store fractional values and long is 64-bit in Java.",
+      "explanation": "With fixed priority between queues, a steady flow of system and interactive work may never let the batch queue run.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Conceptual"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D34-Q18",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Algorithm Design Paradigms",
-      "concept": "Steps of divide and conquer",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Multiplexers and Demultiplexers",
+      "concept": "mux implementing xor",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q286",
-      "question": "Which of the following is NOT a step in the Divide and Conquer approach?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 4-to-1 multiplexer has select lines A, B and data inputs I0 = 0, I1 = 1, I2 = 1, I3 = 0. Its output is",
       "options": {
-        "A": "Backtrack",
-        "B": "Divide",
-        "C": "Combine",
-        "D": "Conquer",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Divide and Conquer has three steps: divide the problem, conquer the subproblems recursively, and combine their solutions. Backtracking is a separate paradigm.",
-      "distractorMistakeType": {
-        "B": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
-      }
-    },
-    {
-      "id": "D34-Q19",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "CPU Registers",
-      "concept": "MBR holds memory data",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q71",
-      "question": "Which register holds the data word that has just been read from memory, or is about to be written to memory?",
-      "options": {
-        "A": "MBR",
-        "B": "MAR",
-        "C": "IR",
-        "D": "PC",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The MBR (Memory Buffer Register, also called MDR) holds the data transferred to or from memory, while the MAR holds the address of that memory location.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D34-Q20",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "TCL",
-      "concept": "ROLLBACK undo",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p21",
-      "question": "Which SQL command undoes uncommitted changes made by a transaction?",
-      "options": {
-        "A": "REVOKE",
-        "B": "ROLLBACK",
-        "C": "COMMIT",
-        "D": "TRUNCATE",
+        "A": "A NAND B",
+        "B": "A XOR B",
+        "C": "A XNOR B",
+        "D": "A OR B",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "ROLLBACK undoes changes that have not been committed.",
+      "explanation": "The output is 1 only for select values 01 and 10, that is when A and B are different.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D34-Q19",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graphs",
+      "concept": "Total cost of MST on six vertices",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An undirected graph has weighted edges AB = 4, AC = 2, BC = 1, BD = 5, CD = 8, CE = 10, DE = 2, DF = 6, EF = 3. The weight of its minimum spanning tree is",
+      "options": {
+        "A": "13",
+        "B": "41",
+        "C": "15",
+        "D": "12",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The tree uses BC = 1, AC = 2, DE = 2, EF = 3 and BD = 5, which total 13. AB is rejected because it would form a cycle.",
+      "distractorMistakeType": {
+        "B": "Question Misread",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D34-Q20",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Virtual Memory",
+      "concept": "Algorithms free from Belady anomaly",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which pair of page replacement algorithms never shows Belady's anomaly?",
+      "options": {
+        "A": "FIFO and Optimal",
+        "B": "LRU and Optimal",
+        "C": "FIFO and LRU",
+        "D": "FIFO and Second Chance",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "LRU and Optimal are stack algorithms: the pages held with n frames are always a subset of those held with n + 1 frames. FIFO lacks this property, and Second Chance can behave like FIFO.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D34-Q21",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Automata Types",
-      "concept": "Example of regular pattern",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Complexity & Recurrences",
+      "concept": "Loop with doubling inner variable",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p45",
-      "question": "What is the weakest type of machine that is sufficient to check whether a string is a correctly formatted 10-digit phone number?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the time complexity of this code?\nfor (i = 1; i <= n; i++)\n  for (j = 1; j <= n; j = j * 2)\n    x++;",
       "options": {
-        "A": "Turing machine",
-        "B": "Pushdown automaton",
-        "C": "Linear bounded automaton",
-        "D": "Finite automaton",
+        "A": "O(n log n)",
+        "B": "O(log n)",
+        "C": "O(n)",
+        "D": "O(n^2)",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "A fixed-format digit pattern is a regular language, so a finite automaton (the weakest machine) is sufficient.",
+      "explanation": "The outer loop runs n times and the inner loop about log2 n times for each i, as j doubles every time.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "C": "Conceptual"
+        "B": "Careless Error",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D34-Q22",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Connectors",
-      "concept": "RJ-45 pins",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "References and scope",
+      "concept": "reference assignment output",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p15",
-      "question": "How many pins does an RJ-45 connector have?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C++ code?\nint a = 5, b = 8;\nint &r = a;\nr = b;\nb++;\ncout << a << \" \" << r << \" \" << b;",
       "options": {
-        "A": "10",
-        "B": "8",
-        "C": "6",
-        "D": "4",
+        "A": "5 5 9",
+        "B": "8 8 9",
+        "C": "5 8 9",
+        "D": "8 9 9",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "RJ-45 has 8 pins and is used for Ethernet; RJ-11 has 6 positions and is used for telephones.",
+      "explanation": "r = b; does not make r refer to b; it copies 8 into a, because a reference stays bound to its first variable. The later b++ affects only b.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D34-Q23",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Software Engineering",
+      "subtopic": "DFD and UML",
+      "concept": "DFD circle symbol",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a DFD drawn with the DeMarco/Yourdon notation, a circle (bubble) represents:",
+      "options": {
+        "A": "an external entity",
+        "B": "a process",
+        "C": "a data flow",
+        "D": "a data store",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A bubble transforms input data into output data. External entities are rectangles, data stores are parallel lines and data flows are arrows.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -597,57 +624,30 @@
       }
     },
     {
-      "id": "D34-Q23",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "Not a keyword switch",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Which of the following is NOT a Python keyword?",
-      "options": {
-        "A": "nonlocal",
-        "B": "switch",
-        "C": "yield",
-        "D": "assert",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Python has no switch keyword; nonlocal, yield and assert are all reserved words.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Conceptual"
-      }
-    },
-    {
       "id": "D34-Q24",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "File Systems",
-      "concept": "NTFS full form",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "IPv4 Addressing",
+      "concept": "Bits borrowed for five departments",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p49",
-      "question": "NTFS stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A Class C network has to be divided into at least 5 equal subnets. Using the fewest borrowed bits, how many usable hosts will each subnet have?",
       "options": {
-        "A": "Native Text File System",
-        "B": "New Table File Structure",
-        "C": "New Technology File System",
-        "D": "Network Transfer File System",
+        "A": "14",
+        "B": "32",
+        "C": "30",
+        "D": "62",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "NTFS stands for New Technology File System, introduced with Windows NT.",
+      "explanation": "Two bits give only 4 subnets, so 3 bits are borrowed (8 subnets). Five host bits remain: 2^5 - 2 = 30 hosts.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Calculation",
+        "B": "Careless Error",
+        "D": "Calculation"
       }
     },
     {
@@ -655,26 +655,26 @@
       "type": "single",
       "difficulty": "Hard",
       "topic": "Digital Logic & Number Systems",
-      "subtopic": "Binary to Octal",
-      "concept": "1010101100 to octal",
+      "subtopic": "Canonical Forms (SOP and POS)",
+      "concept": "standard pos of single variable",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p4",
-      "question": "Convert (1010101100)2 into octal.",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The canonical POS form of F(A, B) = A is",
       "options": {
-        "A": "1254",
-        "B": "1252",
-        "C": "1354",
-        "D": "2524",
+        "A": "(A' + B)(A' + B')",
+        "B": "(A + B)(A' + B)",
+        "C": "(A + B')(A' + B)",
+        "D": "(A + B)(A + B')",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Group into 3 bits from the right: 1 010 101 100 = 1 2 5 4, so the answer is (1254)8.",
+      "explanation": "F is 0 for inputs 00 and 01, whose maxterms are A + B and A + B'.",
       "distractorMistakeType": {
-        "B": "Calculation",
-        "C": "Calculation",
-        "D": "Careless Error"
+        "A": "Careless Error",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     }
   ]

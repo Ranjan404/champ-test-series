@@ -5,564 +5,51 @@
     {
       "id": "D39-Q01",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Physical Layer",
-      "concept": "Physical layer functions",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Transactions & Schedules",
+      "concept": "irrecoverable schedule",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p10",
-      "question": "Which of the following is a function of the Physical layer?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "T2 reads a value written by T1 and commits. After that, T1 fails and is rolled back. The schedule is:",
       "options": {
-        "A": "Routing of packets",
-        "B": "Bit synchronization and bit rate control",
-        "C": "Flow control of frames using MAC addresses",
-        "D": "Encryption and decryption",
+        "A": "Irrecoverable",
+        "B": "Cascadeless",
+        "C": "Serial",
+        "D": "Strict",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "The Physical layer maintains the physical connection and handles bit synchronization, bit rate control, topology and transmission modes.",
+      "explanation": "T2 has already committed using a value that no longer exists, and it cannot be undone. In a recoverable schedule T1 must commit before T2 does.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D39-Q02",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Data Mining",
-      "concept": "Data mining",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q242",
-      "question": "The process of deriving meaningful information from a large amount of data is called:",
-      "options": {
-        "A": "Extraction",
-        "B": "Data mining",
-        "C": "Data warehousing",
-        "D": "Abstraction",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Data mining discovers useful patterns and knowledge in large datasets; a data warehouse only stores integrated data for analysis.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D39-Q03",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Memory Allocation",
-      "concept": "Array static vs linked list dynamic",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q284",
-      "question": "In ____, memory is assigned at compile time, and in ____, memory is assigned at runtime.",
-      "options": {
-        "A": "Queue, Array",
-        "B": "Linked list, Array",
-        "C": "Array, Linked list",
-        "D": "Stack, Array",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "A static array's size is fixed when the program is compiled, while linked list nodes are allocated dynamically at runtime as needed.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Question Misread",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D39-Q04",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Boolean Functions",
-      "concept": "Neutral function",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q295",
-      "question": "A function in which the number of minterms equals the number of maxterms is called a:",
-      "options": {
-        "A": "Neutral function",
-        "B": "Universal function",
-        "C": "Boolean function",
-        "D": "Self-dual function",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "A function whose number of minterms equals its number of maxterms (each 2^(n-1) for n variables) is called a neutral function. Every self-dual function is neutral, but a neutral function need not be self-dual, so 'self-dual' does not define this property.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D39-Q05",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory",
-      "concept": "Mask ROM limitation",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q136",
-      "question": "A major disadvantage of mask ROM is that:",
-      "options": {
-        "A": "It loses its data when power is switched off",
-        "B": "It has an extremely short life and needs frequent replacement",
-        "C": "It cannot be reprogrammed if the stored data needs to be changed",
-        "D": "It can be erased only with ultraviolet light",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Mask ROM data is fixed during chip fabrication, so it cannot be reprogrammed; changes require manufacturing new chips.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D39-Q06",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Multimedia Basics",
-      "concept": "Definition of multimedia",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p28",
-      "question": "Multimedia is best defined as:",
-      "options": {
-        "A": "The integration of different types of media such as text, images, audio, video and animation",
-        "B": "A type of computer memory used for graphics",
-        "C": "A single medium used to store large files",
-        "D": "A network protocol used for streaming",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Multimedia is the integration of several media types such as text, drawings, still images, video, audio and animation.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D39-Q07",
-      "type": "single",
-      "difficulty": "Medium",
       "topic": "Computer Networks",
-      "subtopic": "Network Commands",
-      "concept": "nslookup",
+      "subtopic": "Switching Techniques",
+      "concept": "Virtual circuit versus datagram",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q149",
-      "question": "Which command is used to find the IP address corresponding to a domain name using DNS?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which feature is true of a virtual circuit network but not of a datagram network?",
       "options": {
-        "A": "lookup",
-        "B": "networklook",
-        "C": "nslookup",
-        "D": "arp",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "nslookup queries DNS servers to resolve domain names to IP addresses; arp maps IP to MAC addresses.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D39-Q08",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Microprocessors",
-      "concept": "Microcontroller",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q103",
-      "question": "A complete computer on a single chip is called a:",
-      "options": {
-        "A": "Compiler",
-        "B": "Assembler",
-        "C": "Microprocessor",
-        "D": "Microcontroller",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "A microcontroller integrates CPU, memory (RAM/ROM) and I/O on one chip; a microprocessor contains only the CPU.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D39-Q09",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Machine Learning",
-      "concept": "Definitions of AI ML DL",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p31",
-      "question": "Which statement is correct?",
-      "options": {
-        "A": "Deep learning is a technique that only mimics human behaviour without data",
-        "B": "AI is a subset of deep learning that uses neural networks",
-        "C": "Machine learning makes multi-layer neural networks feasible, and DL uses only statistics",
-        "D": "Machine learning uses statistical methods to enable machines to improve with experience",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "AI mimics human behaviour; ML is a subset of AI using statistical methods to improve with experience; DL is a subset of ML that makes multi-layer neural network computation feasible.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D39-Q10",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Sorting Algorithms",
-      "concept": "Bubble sort best",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p36",
-      "question": "What is the best-case time complexity of (optimized) bubble sort when the input is already sorted?",
-      "options": {
-        "A": "O(n log n)",
-        "B": "O(n)",
-        "C": "O(n^2)",
-        "D": "O(1)",
+        "A": "Each packet is routed independently",
+        "B": "All packets of a connection follow the same path",
+        "C": "Every packet carries the full destination address",
+        "D": "No connection setup phase is needed",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "With a swap flag, bubble sort finishes after one pass with no swaps on sorted input, giving O(n). Average and worst cases are O(n^2).",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "D39-Q11",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Multimedia Protocols",
-      "concept": "RTP full form",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p28",
-      "question": "What is the full form of RTP, the protocol used in video conferencing and live streaming?",
-      "options": {
-        "A": "Real-Time Transmission Packet",
-        "B": "Routing Table Protocol",
-        "C": "Real-Time Transport Protocol",
-        "D": "Remote Transfer Protocol",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "RTP stands for Real-Time Transport Protocol; it carries real-time audio and video, e.g. in Zoom and Skype calls.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D39-Q12",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Joins",
-      "concept": "Left outer join",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p24",
-      "question": "Which join returns all rows from the left table and only the matching rows from the right table?",
-      "options": {
-        "A": "Cross join",
-        "B": "Inner join",
-        "C": "Right outer join",
-        "D": "Left outer join",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "A left outer join keeps every row of the left table and fills NULL where the right table has no match.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D39-Q13",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "OS Types",
-      "concept": "Mainframes OS type",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p48",
-      "question": "Operating systems running on mainframe computers that serve hundreds of terminal users at once are of which type?",
-      "options": {
-        "A": "Single-user, multi-tasking",
-        "B": "Single-user, single-task",
-        "C": "Real-time embedded",
-        "D": "Multi-user, multi-tasking",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Mainframe OSes serve many users and many jobs simultaneously, making them multi-user, multi-tasking.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D39-Q14",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Boolean Algebra",
-      "concept": "Commutative law of OR",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q101",
-      "question": "Which Boolean law is expressed by A + B = B + A?",
-      "options": {
-        "A": "Absorption law",
-        "B": "Commutative law",
-        "C": "Distributive law",
-        "D": "Associative law",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "The commutative law states that the order of operands does not change the result: A + B = B + A.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D39-Q15",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing",
-      "concept": "Gorilla testing",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "Repeatedly and intensively testing one particular module over and over, which is tedious and frustrating, is called:",
-      "options": {
-        "A": "Gorilla testing",
-        "B": "Smoke testing",
-        "C": "Sanity testing",
-        "D": "Monkey testing",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Gorilla testing hammers a single module repetitively to check its robustness; monkey testing is random testing.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D39-Q16",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Boolean Laws",
-      "concept": "Annulment law",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q23",
-      "question": "According to Boolean algebra, A + 1 = ?",
-      "options": {
-        "A": "0",
-        "B": "A'",
-        "C": "1",
-        "D": "A",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "By the annulment (null) law of OR, anything ORed with 1 gives 1, so A + 1 = 1.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D39-Q17",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "Deadlock",
-      "concept": "Number of deadlock conditions",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p50",
-      "question": "How many necessary conditions must hold simultaneously for a deadlock to occur?",
-      "options": {
-        "A": "3",
-        "B": "5",
-        "C": "4",
-        "D": "2",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "The four Coffman conditions are mutual exclusion, hold and wait, no preemption and circular wait.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D39-Q18",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Types",
-      "concept": "Secondary memory identification",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p2",
-      "question": "Which of the following is an example of secondary (external) memory?",
-      "options": {
-        "A": "Blu-ray Disc",
-        "B": "Dynamic RAM",
-        "C": "Static RAM",
-        "D": "EEPROM",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Blu-ray Disc is external/secondary storage, like hard disks, CDs, DVDs, pen drives and memory cards; SRAM, DRAM and EEPROM are primary memory.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D39-Q19",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Constraints",
-      "concept": "UNION is not a constraint",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q282",
-      "question": "Which of the following is NOT a constraint in SQL?",
-      "options": {
-        "A": "UNION",
-        "B": "NOT NULL",
-        "C": "PRIMARY KEY",
-        "D": "CHECK",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "PRIMARY KEY, NOT NULL and CHECK are column/table constraints. UNION is a set operator that combines the results of two SELECT queries.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D39-Q20",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Sorting",
-      "concept": "Quick sort technique",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q119",
-      "question": "Which algorithm design technique is used in quick sort?",
-      "options": {
-        "A": "Greedy method",
-        "B": "Dynamic programming",
-        "C": "Backtracking",
-        "D": "Divide and conquer",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Quick sort partitions the array around a pivot and recursively sorts the sub-arrays, which is divide and conquer.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D39-Q21",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Loops",
-      "concept": "For loop known iterations",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p26",
-      "question": "When the number of iterations is known beforehand, which loop is most suitable?",
-      "options": {
-        "A": "do-while loop",
-        "B": "for loop",
-        "C": "while loop",
-        "D": "goto loop",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "A for loop is used when we know how many times the loop body needs to run.",
+      "explanation": "A virtual circuit fixes the route in the setup phase and packets carry a short circuit identifier. The other three features describe datagram networks.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -570,26 +57,296 @@
       }
     },
     {
-      "id": "D39-Q22",
+      "id": "D39-Q03",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "System Calls and Modes",
+      "concept": "Interrupt vector contents",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What does the interrupt vector table store?",
+      "options": {
+        "A": "Priorities of processes in the ready queue",
+        "B": "Names of the processes that were interrupted",
+        "C": "Addresses of interrupt service routines",
+        "D": "Data transferred by the interrupting device",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The interrupt number is used as an index into the table to find the starting address of the routine that must handle it.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D39-Q04",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Raster and Vector Graphics",
-      "concept": "Vector scaling",
+      "topic": "Theory of Computation",
+      "subtopic": "Regular Expressions and Languages",
+      "concept": "regex exactly two",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "A logo must look perfectly sharp whether printed on a visiting card or a large banner. Which graphics type is most suitable?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which regular expression represents all strings over {a, b} having exactly two a's?",
       "options": {
-        "A": "Vector graphics",
-        "B": "Bitmap graphics",
-        "C": "JPEG photographs",
-        "D": "Raster graphics",
+        "A": "(ab*ab*)*",
+        "B": "b*aab*",
+        "C": "(a + b)*aa(a + b)*",
+        "D": "b*ab*ab*",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Any number of b's may come before, between and after the two a's. b*aab* wrongly forces the a's to be adjacent.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D39-Q05",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Operator overloading",
+      "concept": "operators only as members",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which set of operators can be overloaded in C++ only as non-static member functions, not as friend functions?",
+      "options": {
+        "A": "++  --  +=  -=",
+        "B": "=  ()  []  ->",
+        "C": "<<  >>  ==  !=",
+        "D": "+  -  *  /",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Assignment, function call, subscript and arrow operators must be members so that the left operand is always an object of the class. << and >> are usually written as friends.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D39-Q06",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Heaps",
+      "concept": "Heap operation costs",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a binary heap of n elements, inserting an element takes in the worst case",
+      "options": {
+        "A": "O(n log n)",
+        "B": "O(n)",
+        "C": "O(log n)",
+        "D": "O(1)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The new element may move up from the last level to the root, and the height of the heap is about log2 n.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D39-Q07",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Constructors and destructors",
+      "concept": "ctor order multiple inheritance",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A class is declared as: class Z : public Y, public X { ... };\nWhen an object of Z is created, in which order are the constructors executed?",
+      "options": {
+        "A": "Z, Y, X",
+        "B": "Z, X, Y",
+        "C": "Y, X, Z",
+        "D": "X, Y, Z",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Base constructors run in the order in which the bases are listed after the colon (Y, then X), and the body of the derived constructor runs last. Alphabetical order has no role.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D39-Q08",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arrays",
+      "concept": "2-D column-major address",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 5 x 6 array A[0..4][0..5] is stored in column-major order from base address 500, with 2 bytes per element. What is the address of A[3][4]?",
+      "options": {
+        "A": "538",
+        "B": "556",
+        "C": "546",
+        "D": "544",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "In column-major order, address = 500 + 2 x (4 x 5 + 3) = 546. Using the row-major formula gives 544, which is the usual trap.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D39-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Concurrency Control",
+      "concept": "lock request on shared item",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "T1 holds a shared (S) lock on item X. T2 requests an S lock on X and T3 requests an exclusive (X) lock on X. Which request can be granted at once?",
+      "options": {
+        "A": "The request of neither T2 nor T3",
+        "B": "The requests of T2 and T3",
+        "C": "Only the request of T3",
+        "D": "Only the request of T2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Shared locks are compatible with each other, but an exclusive lock is not compatible with any other lock, so T3 must wait.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D39-Q10",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Python Programming",
+      "subtopic": "File handling",
+      "concept": "pickle dump argument order",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A list L is to be saved in a binary file opened as f using the pickle module. Which statement is correct?",
+      "options": {
+        "A": "pickle.load(L, f)",
+        "B": "pickle.dump(f, L)",
+        "C": "pickle.dump(L, f)",
+        "D": "f.dump(pickle, L)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "dump() takes the object first and the file object second. load() works in the reverse direction, reading an object from the file.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Careless Error",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D39-Q11",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "TLB and Access Time",
+      "concept": "Memory access without TLB",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The page table is in main memory, there is no TLB and one memory access takes 150 ns. How long does it take to read one word of data?",
+      "options": {
+        "A": "150 ns",
+        "B": "300 ns",
+        "C": "75 ns",
+        "D": "450 ns",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "One access reads the page table entry and a second reads the data: 2 x 150 = 300 ns (single-level page table).",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Careless Error",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D39-Q12",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "AI Search and Heuristics",
+      "concept": "Admissible heuristic values",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The true costs from nodes A, B and C to the goal are 6, 4 and 3. Which set of heuristic values (A, B, C) is admissible?",
+      "options": {
+        "A": "(6, 5, 1)",
+        "B": "(4, 3, 4)",
+        "C": "(7, 4, 3)",
+        "D": "(5, 4, 2)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "An admissible heuristic never overestimates the true cost. Each of the other sets has one value above the true cost: 7 > 6, 5 > 4 or 4 > 3.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D39-Q13",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Software Engineering",
+      "subtopic": "Requirements Engineering",
+      "concept": "Technical feasibility",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A company finds that the proposed system needs hardware and skills that are not available to it. The project fails the test of:",
+      "options": {
+        "A": "technical feasibility",
+        "B": "economic feasibility",
+        "C": "operational feasibility",
+        "D": "legal feasibility",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "No matter how much you zoom in on a vector image, its lines and curves remain smooth, so vectors are used for logos. Raster/bitmap images become pixelated when enlarged.",
+      "explanation": "Technical feasibility checks whether the needed technology and expertise exist. Economic feasibility compares cost with benefit.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -597,83 +354,326 @@
       }
     },
     {
-      "id": "D39-Q23",
+      "id": "D39-Q14",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Karnaugh Map",
+      "concept": "invalid group size",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which number of adjacent 1s can NOT form a single valid group in a K-map?",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "2",
+        "D": "4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The size of a group must be a power of 2, and 6 is not a power of 2.",
+      "distractorMistakeType": {
+        "B": "Question Misread",
+        "C": "Question Misread",
+        "D": "Question Misread"
+      }
+    },
+    {
+      "id": "D39-Q15",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks & Expressions",
+      "concept": "Prefix evaluation with power",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The value of the prefix expression + - * 2 3 5 / ^ 2 3 4 is (^ denotes power)",
+      "options": {
+        "A": "13",
+        "B": "-3",
+        "C": "2",
+        "D": "3",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "2 x 3 - 5 = 1 and 2 ^ 3 / 4 = 2, so the result is 1 + 2 = 3.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Conceptual",
+        "C": "Careless Error"
+      }
+    },
+    {
+      "id": "D39-Q16",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "Database Architecture",
+      "concept": "naive user",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A bank clerk who deposits cash through a ready-made form, without writing any query, is which type of database user?",
+      "options": {
+        "A": "Naive user",
+        "B": "Application programmer",
+        "C": "Database administrator",
+        "D": "Sophisticated user",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Naive (parametric) users work through ready-made application programs. Sophisticated users write their own queries.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D39-Q17",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "return",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "HTML",
+      "concept": "get vs post form",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Which keyword exits a function and sends a value back to the caller?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An HTML login form is submitted with method=\"GET\". What is the main problem with this?",
       "options": {
-        "A": "pass",
-        "B": "return",
-        "C": "yield",
-        "D": "break",
+        "A": "The form data never reaches the server",
+        "B": "The password appears in the URL of the page",
+        "C": "The browser can send only one input field",
+        "D": "The server must reply with an image only",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "return ends the function and returns a value to the caller.",
+      "explanation": "GET adds the form data to the URL, where it can be seen, saved in history and logged. POST sends it in the body of the request.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D39-Q18",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Medium Access Control",
+      "concept": "Vulnerable time in pure ALOHA",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Stations send 200-bit frames over a shared 200 kbps channel using pure ALOHA. What is the vulnerable time for a frame?",
+      "options": {
+        "A": "0.5 ms",
+        "B": "2 ms",
+        "C": "1 ms",
+        "D": "4 ms",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Frame time = 200 / 200,000 s = 1 ms, and in pure ALOHA the vulnerable time is 2 x frame time = 2 ms. In slotted ALOHA it would be 1 ms.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Confusion Between Concepts",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D39-Q19",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Codes",
+      "concept": "bcd addition result",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The BCD numbers 0111 0101 and 0100 1000 are added using BCD rules. The correct BCD result is",
+      "options": {
+        "A": "0001 0011 0011",
+        "B": "1011 1101",
+        "C": "0001 0010 0011",
+        "D": "0111 1011",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The operands are 75 and 48, so the sum is 123. Adding only in binary gives 1011 1101, which has invalid BCD digits and needs 0110 added to each group.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D39-Q20",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Error Detection and Correction",
+      "concept": "Failure of simple parity",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about a single even parity bit added to each byte.\n1. It detects every error in which an odd number of bits change.\n2. It detects an error in which exactly two bits change.\nWhich is/are correct?",
+      "options": {
+        "A": "1 only",
+        "B": "Both 1 and 2",
+        "C": "Neither 1 nor 2",
+        "D": "2 only",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Two changed bits leave the parity even, so the error goes unnoticed. Any odd number of changes makes the parity odd and is caught.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D39-Q21",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Virtual Memory",
+      "concept": "Working set size",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The page reference string so far is 1, 2, 3, 2, 4, 4, 2. With a working set window of the last 4 references, the working set now is:",
+      "options": {
+        "A": "{2, 3, 4}",
+        "B": "{1, 2, 3, 4}",
+        "C": "{4}",
+        "D": "{2, 4}",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The last four references are 2, 4, 4, 2. The working set contains the distinct pages among them, that is 2 and 4.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D39-Q22",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Registers, Buses and Instruction Cycle",
+      "concept": "Asynchronous bus handshaking",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Two units with different speeds and no common clock coordinate a data transfer through 'request' and 'acknowledge' signals. This method is called",
+      "options": {
+        "A": "cycle stealing",
+        "B": "pipelining",
+        "C": "interleaving",
+        "D": "handshaking",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Handshaking is used in asynchronous transfer, where each unit confirms the action of the other with control signals.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D39-Q23",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Hashing",
+      "concept": "Operation unsuited to hash table",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "For which task is a hash table less suitable than a balanced binary search tree?",
+      "options": {
+        "A": "Checking whether a key is present",
+        "B": "Listing all keys in sorted order",
+        "C": "Fetching the value of a given key",
+        "D": "Inserting a new key",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Hashing scatters the keys without regard to order, so sorted output needs extra sorting. A search tree gives it by an inorder traversal.",
       "distractorMistakeType": {
         "A": "Conceptual",
         "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "D": "Conceptual"
       }
     },
     {
       "id": "D39-Q24",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Computing",
-      "concept": "Service models",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "negative number in twos complement",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p41",
-      "question": "Which of the following is NOT a cloud service model?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The 8-bit 2's complement representation of -43 is",
       "options": {
-        "A": "Hybrid cloud",
-        "B": "SaaS",
-        "C": "IaaS",
-        "D": "PaaS",
+        "A": "11010100",
+        "B": "10101011",
+        "C": "11010101",
+        "D": "00101011",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "The service models are IaaS, PaaS and SaaS; hybrid cloud is a deployment model.",
+      "explanation": "+43 is 00101011. Inverting gives 11010100 (1's complement), and adding 1 gives 11010101.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D39-Q25",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Network Layer",
-      "concept": "Purpose of routing",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "RISC and CISC",
+      "concept": "Not a RISC feature",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q89",
-      "question": "What is the primary function of routing in the network layer?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following is NOT a characteristic of a RISC processor?",
       "options": {
-        "A": "Finding the best path for data",
-        "B": "Error correction",
-        "C": "Flow control",
-        "D": "Data framing",
+        "A": "A large number of addressing modes",
+        "B": "Hardwired control unit",
+        "C": "Mostly single-cycle execution",
+        "D": "A large set of registers",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Routing selects the best path for packets from source to destination across networks; framing is a data link function.",
+      "explanation": "RISC keeps addressing modes few and simple. Many complex addressing modes are typical of CISC.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "C": "Question Misread",
         "D": "Confusion Between Concepts"
       }
     }

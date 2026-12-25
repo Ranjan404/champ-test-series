@@ -1,0 +1,681 @@
+{
+  "setId": 41,
+  "title": "Daily Set 41",
+  "questions": [
+    {
+      "id": "D41-Q01",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Error Detection and Correction",
+      "concept": "Number of CRC bits",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If the generator polynomial of a CRC code has degree 4, how many redundant bits are added to each data word?",
+      "options": {
+        "A": "8",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The remainder has as many bits as the degree of the generator. The divisor itself has 5 bits, which is why 5 is a tempting wrong answer.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D41-Q02",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Booth's Algorithm",
+      "concept": "Booth bit pair 10",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In Booth's algorithm, what is done when the current multiplier bit and the bit to its right (Qn, Qn+1) are 1 and 0?",
+      "options": {
+        "A": "Only shift right, with no add or subtract",
+        "B": "Shift left, then add the multiplicand to AC",
+        "C": "Add the multiplicand to AC, then shift",
+        "D": "Subtract the multiplicand from AC, then shift",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The pair 10 marks the start of a run of 1s, so the multiplicand is subtracted. The pair 01 leads to addition, and 00 or 11 to a shift only.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D41-Q03",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "ARP, DHCP, ICMP and NAT",
+      "concept": "How traceroute works",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The traceroute utility finds each router on a path by sending packets with TTL values 1, 2, 3 and so on. Which ICMP message do the intermediate routers send back?",
+      "options": {
+        "A": "Source quench",
+        "B": "Time exceeded",
+        "C": "Echo request",
+        "D": "Redirect",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Each router that reduces the TTL to 0 drops the packet and returns an ICMP Time exceeded message, which reveals its address.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D41-Q04",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Codes",
+      "concept": "gray to binary",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The Gray code word 11011 represents the binary number",
+      "options": {
+        "A": "10110",
+        "B": "10010",
+        "C": "11010",
+        "D": "10011",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Keep the MSB, then XOR each new Gray bit with the previous binary bit: 1, 0, 0, 1, 0.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D41-Q05",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java basics",
+      "concept": "char size in Java",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The char data type in Java occupies 2 bytes because Java characters are based on:",
+      "options": {
+        "A": "EBCDIC",
+        "B": "Unicode",
+        "C": "BCD",
+        "D": "ASCII",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Java uses 16-bit Unicode (UTF-16) units to support the scripts of many languages. ASCII needs only 7 bits.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D41-Q06",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory and Storage",
+      "concept": "Word addressable memory",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 64 MB main memory is word-addressable with a word length of 32 bits. How many address bits are required?",
+      "options": {
+        "A": "32",
+        "B": "26",
+        "C": "22",
+        "D": "24",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "64 MB / 4 bytes = 16M words = 2^24, so 24 bits. The value 26 would be right only for byte addressing.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Calculation",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "D41-Q07",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Linked Lists",
+      "concept": "Finding middle in one pass",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A list has nodes 1, 2, 3, 4, 5, 6, 7. Pointers slow and fast both start at node 1; in each step slow moves one node and fast moves two nodes, and the process stops when fast reaches the last node. Which node is slow pointing to?",
+      "options": {
+        "A": "4",
+        "B": "7",
+        "C": "5",
+        "D": "3",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Fast goes 1, 3, 5, 7 in three steps, so slow goes 1, 2, 3, 4. This finds the middle node in a single pass.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Careless Error",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D41-Q08",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Conversion",
+      "concept": "ordering mixed bases",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Arrange in increasing order of value:\nP: (101101)2\nQ: (56)8\nR: (2C)16\nS: (47)10",
+      "options": {
+        "A": "R, Q, P, S",
+        "B": "P, R, Q, S",
+        "C": "R, P, Q, S",
+        "D": "S, P, Q, R",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "R = 44, P = 45, Q = 46 and S = 47.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Question Misread"
+      }
+    },
+    {
+      "id": "D41-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary Search Trees",
+      "concept": "Nodes examined in BST search",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Keys 45, 20, 60, 10, 30, 50, 70, 25 are inserted in this order into an empty BST. How many nodes are examined to find key 25?",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "8",
+        "D": "3",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The path is 45, 20, 30, 25, so 4 nodes are examined including the node that holds the key.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Confusion Between Concepts",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D41-Q10",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "OS Types and Functions",
+      "concept": "Microkernel design",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a microkernel operating system, services such as the file system usually run as:",
+      "options": {
+        "A": "part of the kernel address space",
+        "B": "user-mode server processes",
+        "C": "firmware stored in the ROM",
+        "D": "interrupt service routines",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A microkernel keeps only basic services such as IPC, scheduling and basic memory management in the kernel; other services run in user mode and communicate by messages.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D41-Q11",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "IPv4 Addressing",
+      "concept": "Network address with /20",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A host has the address 172.16.45.200/20. What is its network address?",
+      "options": {
+        "A": "172.16.45.0",
+        "B": "172.16.32.0",
+        "C": "172.16.40.0",
+        "D": "172.16.0.0",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A /20 mask is 255.255.240.0. In the third octet, 45 AND 240 = 32, so the network is 172.16.32.0.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D41-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Structures and unions",
+      "concept": "union size",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assume int takes 4 bytes and double takes 8 bytes. What is the size of union U { int a; double b; char c; }; ?",
+      "options": {
+        "A": "16 bytes",
+        "B": "4 bytes",
+        "C": "8 bytes",
+        "D": "13 bytes",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "All members of a union share the same memory, so its size is that of the largest member. A structure would need space for all three.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D41-Q13",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Python Programming",
+      "subtopic": "Lists",
+      "concept": "sorting mixed case strings",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of print(sorted(['bat', 'Cat', 'ant'])) in Python?",
+      "options": {
+        "A": "['bat', 'Cat', 'ant']",
+        "B": "['ant', 'bat', 'Cat']",
+        "C": "['Cat', 'bat', 'ant']",
+        "D": "['Cat', 'ant', 'bat']",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Strings are compared by character codes, and all capital letters (C is 67) come before small letters (a is 97).",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Question Misread"
+      }
+    },
+    {
+      "id": "D41-Q14",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Software Engineering",
+      "subtopic": "SDLC Models",
+      "concept": "Throwaway prototype",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A quick prototype is built only to understand unclear requirements and is then discarded. It is called:",
+      "options": {
+        "A": "final release",
+        "B": "evolutionary prototype",
+        "C": "incremental build",
+        "D": "throwaway prototype",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A throwaway prototype is not used in the final product. An evolutionary prototype is refined step by step until it becomes the product.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D41-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks & Expressions",
+      "concept": "Activation record contents",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "When a function is called, which of the following is stored in its stack frame (activation record)?",
+      "options": {
+        "A": "Memory allocated using malloc()",
+        "B": "All global variables of the program",
+        "C": "Source code of the called function",
+        "D": "Return address and local variables",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The frame holds the return address, parameters and local variables of that call. Global data and heap memory are kept elsewhere.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D41-Q16",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Unix/Linux",
+      "concept": "Print working directory",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which Linux command displays the full path of the current directory?",
+      "options": {
+        "A": "pwd",
+        "B": "path",
+        "C": "cd",
+        "D": "ls",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "pwd means print working directory. cd changes the directory and ls lists its contents.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D41-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Finite Automata",
+      "concept": "nfa power AR",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): Every NFA can be converted into an equivalent DFA.\nReason (R): An NFA can accept some languages that no DFA can accept.",
+      "options": {
+        "A": "A is false, R is true",
+        "B": "A and R are true, and R explains A",
+        "C": "A is true, R is false",
+        "D": "A and R are true, but R does not explain A",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Subset construction converts any NFA into a DFA, so the two models accept exactly the same class of languages.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D41-Q18",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Subqueries",
+      "concept": "second highest salary",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What does this query return?\nSELECT MAX(Sal) FROM EMP WHERE Sal < (SELECT MAX(Sal) FROM EMP);",
+      "options": {
+        "A": "The lowest salary of the table",
+        "B": "The highest salary of the table",
+        "C": "The second highest distinct salary",
+        "D": "The average of the two top salaries",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The inner query finds the highest salary and the outer query finds the maximum among the salaries below it.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "B": "Question Misread",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D41-Q19",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Machine Learning",
+      "concept": "Precision from confusion matrix",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A classifier gives TP = 40, FP = 10, FN = 20 and TN = 30. What is its precision?",
+      "options": {
+        "A": "0.80",
+        "B": "0.75",
+        "C": "0.70",
+        "D": "0.67",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Precision = TP / (TP + FP) = 40 / 50 = 0.80. Recall is 40 / 60 = 0.67, accuracy is 0.70 and specificity is 0.75.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D41-Q20",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Payment Systems & Security",
+      "concept": "SET dual signature",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the SET (Secure Electronic Transaction) protocol, the dual signature allows:",
+      "options": {
+        "A": "The merchant to see the order but not the card details",
+        "B": "The bank to see the order items but not the card details",
+        "C": "The merchant to see the card details but not the order",
+        "D": "The customer to pay without having any certificate",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "It links the order information and the payment information, while the merchant sees only the order and the bank sees only the payment part.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D41-Q21",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Disk Scheduling",
+      "concept": "Weakness of SSTF",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which is a weakness of Shortest Seek Time First disk scheduling?",
+      "options": {
+        "A": "It must visit both ends of the disk",
+        "B": "It can serve only one process",
+        "C": "Requests far from the head may starve",
+        "D": "It always moves more than FCFS",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "New requests near the head can keep coming and far requests keep waiting. It is similar to SJF in CPU scheduling.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D41-Q22",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Recursion",
+      "concept": "Multiplications in fast power",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many multiplications (*) are performed when power(2, 10) is called?\ndef power(x, n):\n    if n == 0:\n        return 1\n    h = power(x, n // 2)\n    if n % 2 == 0:\n        return h * h\n    return h * h * x",
+      "options": {
+        "A": "6",
+        "B": "5",
+        "C": "10",
+        "D": "4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The calls are for n = 10, 5, 2, 1 and 0. Even values use 1 multiplication and odd values use 2, so the count is 1 + 2 + 1 + 2 = 6.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Conceptual",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D41-Q23",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Normalization",
+      "concept": "transitive highest form",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "R(P, Q, R, S) has atomic values and the only dependencies PQ → R and R → S. The highest normal form satisfied by this relation is:",
+      "options": {
+        "A": "BCNF",
+        "B": "2NF",
+        "C": "1NF",
+        "D": "3NF",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The key is PQ. No attribute depends on a part of it, so it is in 2NF, but S depends on the key through the non-prime attribute R, so 3NF fails.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D41-Q24",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Boolean Algebra",
+      "concept": "law not valid in ordinary algebra",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which law is true in Boolean algebra but NOT in ordinary algebra of real numbers?",
+      "options": {
+        "A": "A(BC) = (AB)C",
+        "B": "A(B + C) = AB + AC",
+        "C": "A + B = B + A",
+        "D": "A + BC = (A + B)(A + C)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "OR distributes over AND only in Boolean algebra. The other three laws hold in both algebras.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "B": "Question Misread",
+        "C": "Question Misread"
+      }
+    },
+    {
+      "id": "D41-Q25",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "Distributed & NoSQL",
+      "concept": "MongoDB collection",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the document database MongoDB, the counterpart of a table of a relational database is a:",
+      "options": {
+        "A": "Collection",
+        "B": "Field",
+        "C": "Cluster",
+        "D": "Document",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A collection is a group of documents, just as a table is a group of rows. A document corresponds to a row.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
+      }
+    }
+  ]
+}

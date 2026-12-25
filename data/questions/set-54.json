@@ -1,0 +1,681 @@
+{
+  "setId": 54,
+  "title": "Set 54",
+  "questions": [
+    {
+      "id": "S54-Q01",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "ChatGPT",
+      "concept": "ChatGPT release year and developer",
+      "source": "Generated",
+      "sourceRef": "07_PDF_31_TO_35.md",
+      "question": "Which option correctly gives the initial release year and developer of ChatGPT?",
+      "options": {
+        "A": "2023, Microsoft",
+        "B": "2021, OpenAI",
+        "C": "2022, Google",
+        "D": "2022, OpenAI",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "ChatGPT was initially released in 2022 and developed by OpenAI. Google's chatbot is Bard/Gemini and Microsoft's is Copilot.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S54-Q02",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Flynn's Classification",
+      "concept": "SIMD example",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Flynn's Classification",
+      "question": "Under Flynn's classification, an array processor belongs to which category?",
+      "options": {
+        "A": "SISD",
+        "B": "SIMD",
+        "C": "MISD",
+        "D": "MIMD",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "In SIMD, one instruction works on many data items at the same time, as in array processors.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S54-Q03",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arithmetic Expression Notations",
+      "concept": "Reverse Polish notation is postfix",
+      "source": "Generated",
+      "sourceRef": "03_PDF_11_TO_15.md",
+      "question": "In the notations for arithmetic expressions, 'Reverse Polish' notation is another name for which form?",
+      "options": {
+        "A": "Parenthesized notation",
+        "B": "Prefix notation",
+        "C": "Infix notation",
+        "D": "Postfix notation",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Postfix is called Reverse Polish notation because operators come after their operands; prefix is the (forward) Polish notation.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S54-Q04",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Joins",
+      "concept": "Cross join row count",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Joins",
+      "question": "Table A has 4 rows and table B has 5 rows. How many rows does A CROSS JOIN B return?",
+      "options": {
+        "A": "20",
+        "B": "5",
+        "C": "9",
+        "D": "4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A cross join pairs every row of A with every row of B, giving 4 x 5 = 20 rows.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S54-Q05",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Systems",
+      "concept": "octal grouping",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Number Systems",
+      "question": "While converting binary to octal, bits are taken in groups of:",
+      "options": {
+        "A": "Two",
+        "B": "Four",
+        "C": "Three",
+        "D": "Eight",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "8 = 2^3, so three bits form one octal digit. Groups of four are used for hexadecimal.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S54-Q06",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Theory of Computation",
+      "subtopic": "Kleene Star and Kleene Plus",
+      "concept": "Kleene star symbol",
+      "source": "Generated",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "Which symbol is used to denote the Kleene star operation?",
+      "options": {
+        "A": "?",
+        "B": "*",
+        "C": "+",
+        "D": "|",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Kleene star is written as '*' and includes the null string; '+' is Kleene plus.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S54-Q07",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queue Implementation in Python",
+      "concept": "Python list method used for dequeue",
+      "source": "Generated",
+      "sourceRef": "03_PDF_11_TO_15.md",
+      "question": "When a queue is implemented using a Python list myQueue, which call removes an element from the front?",
+      "options": {
+        "A": "myQueue.insert(0)",
+        "B": "myQueue.pop()",
+        "C": "myQueue.pop(0)",
+        "D": "myQueue.remove()",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "append() acts at the rear and pop(0) removes the element at the beginning, which acts as the front. pop() would remove from the rear like a stack.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S54-Q08",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java Data Types",
+      "concept": "Smallest Java type to store 40000",
+      "source": "Generated",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "Which is the smallest Java integer data type that can store the value 40000?",
+      "options": {
+        "A": "byte",
+        "B": "int",
+        "C": "short",
+        "D": "long",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "byte holds -128 to 127 and short holds -32,768 to 32,767, so 40000 does not fit. int (up to 2,147,483,647) is the smallest that fits; long also fits but is larger.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S54-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Key Exchange",
+      "concept": "Diffie-Hellman session key",
+      "source": "Generated",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "Which technique provides a one-time session key that two parties can use for secure communication?",
+      "options": {
+        "A": "Digital certificate",
+        "B": "Diffie-Hellman key exchange",
+        "C": "DES round function",
+        "D": "Steganography",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Diffie-Hellman securely exchanges keys and provides a one-time session key for two parties. Steganography hides data inside media such as images rather than exchanging keys.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S54-Q10",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Boolean Algebra",
+      "concept": "idempotent law",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Boolean Algebra",
+      "question": "Which Boolean law is expressed by A + A = A?",
+      "options": {
+        "A": "Commutative law",
+        "B": "Identity law",
+        "C": "Idempotent law",
+        "D": "Complement law",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A variable ORed with itself stays the same. The identity law is A + 0 = A.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S54-Q11",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Infix to Postfix Conversion",
+      "concept": "Converting (x + y)/(z*8) from infix to postfix",
+      "source": "Generated",
+      "sourceRef": "03_PDF_11_TO_15.md",
+      "question": "Using a stack, what is the postfix form of the infix expression (x + y)/(z*8)?",
+      "options": {
+        "A": "/+xy*z8",
+        "B": "xy+/z8*",
+        "C": "xy+z8*/",
+        "D": "xyz8+*/",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Each parenthesised part becomes postfix first: (x + y) gives xy+ and (z*8) gives z8*. The division operator comes last, giving xy+z8*/.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Careless Error",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "S54-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Processes",
+      "concept": "degree of multiprogramming",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Processes",
+      "question": "The degree of multiprogramming refers to the number of:",
+      "options": {
+        "A": "CPUs in the system",
+        "B": "Processes present in main memory",
+        "C": "Threads in one process",
+        "D": "Users logged in at a time",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "It is the count of processes kept in memory at one time. The long-term scheduler controls it.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S54-Q13",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Wired Transmission Media",
+      "concept": "Coaxial cable vs twisted pair",
+      "source": "Generated",
+      "sourceRef": "05_PDF_21_TO_25.md",
+      "question": "Compared with twisted pair cable, coaxial cable:",
+      "options": {
+        "A": "Has more bandwidth and is better shielded",
+        "B": "Carries data as light through a glass core",
+        "C": "Is cheaper and more common in telephone lines",
+        "D": "Consists of two insulated copper wires twisted together",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Coaxial cable has more bandwidth than twisted pair and is better shielded; the other options describe twisted pair or fiber.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S54-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arrays",
+      "concept": "1D address calculation",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Arrays",
+      "question": "An integer array starts at address 1000 and each element takes 4 bytes. What is the address of A[5], with indexing from 0?",
+      "options": {
+        "A": "1020",
+        "B": "1005",
+        "C": "1016",
+        "D": "1024",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Address = 1000 + 5 x 4 = 1020.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Careless Error",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S54-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Character Codes",
+      "concept": "ASCII of a",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Character Codes",
+      "question": "What is the decimal ASCII code of the lowercase letter 'a'?",
+      "options": {
+        "A": "90",
+        "B": "65",
+        "C": "97",
+        "D": "48",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "'a' is 97, 'A' is 65 and the digit '0' is 48.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S54-Q16",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Hyperlinks",
+      "concept": "vlink attribute meaning",
+      "source": "Generated",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "In HTML, which attribute refers to the colour state of a visited link?",
+      "options": {
+        "A": "vlink",
+        "B": "href",
+        "C": "link",
+        "D": "alink",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The vlink attribute refers to a visited link. The active link is represented separately from visited links.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Careless Error",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S54-Q17",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL Query Order",
+      "concept": "Clause following WHERE in SQL query order",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "In the SQL query order, which clause comes immediately after the WHERE clause?",
+      "options": {
+        "A": "FROM",
+        "B": "HAVING",
+        "C": "GROUP BY",
+        "D": "ORDER BY",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The SQL query order is SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY. HAVING comes after GROUP BY because it applies conditions on aggregate fields.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S54-Q18",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Networking Cables and Media",
+      "concept": "RJ-45 is the 8-pin Ethernet connector",
+      "source": "Generated",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "Which connector used with twisted pair cable has 8 pins and is meant for Ethernet devices?",
+      "options": {
+        "A": "RJ-45",
+        "B": "SC (Subscriber Connector)",
+        "C": "RJ-11",
+        "D": "ST (Straight Tip)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "RJ-45 is an 8-pin connector for Ethernet devices, whereas RJ-11 is a 6-pin connector for telephones. ST and SC are fibre optic cable connectors.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S54-Q19",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Software Testing Types",
+      "concept": "Back-end testing is database testing",
+      "source": "Generated",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "Which testing type is also called database testing, in which the GUI is not involved?",
+      "options": {
+        "A": "Back-end testing",
+        "B": "Browser compatibility testing",
+        "C": "Interface testing",
+        "D": "Sanity testing",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Back-end testing is database testing and does not involve the GUI; interface testing is GUI testing.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S54-Q20",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Paging Address Calculation",
+      "concept": "Number of pages for 24-bit logical address and 1K page",
+      "source": "Generated",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "A system has a 24-bit logical address, a 16-bit physical address and a page size of 1 KB. How many pages are in the logical address space?",
+      "options": {
+        "A": "1024",
+        "B": "4096",
+        "C": "64",
+        "D": "16384",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Offset = 10 bits, so page bits = 24 - 10 = 14 and pages = 2^14 = 16384. 64 is the number of frames (2^6).",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Calculation",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S54-Q21",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Expressions",
+      "concept": "what stack holds in postfix evaluation",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Expressions",
+      "question": "During evaluation of a postfix expression, the stack stores:",
+      "options": {
+        "A": "Precedence values",
+        "B": "Parentheses",
+        "C": "Operators",
+        "D": "Operands",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Operands are pushed, and two are popped whenever an operator is read.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S54-Q22",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory",
+      "concept": "optical storage",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Memory",
+      "question": "Which of the following is an optical storage device?",
+      "options": {
+        "A": "Floppy disk",
+        "B": "Hard disk",
+        "C": "Pen drive",
+        "D": "DVD",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A DVD is read using a laser beam. Hard and floppy disks are magnetic, and a pen drive is semiconductor memory.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S54-Q23",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Constructors",
+      "concept": "Copy constructor",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Constructors",
+      "question": "Which constructor initialises an object using another object of the same class?",
+      "options": {
+        "A": "Default constructor",
+        "B": "Copy constructor",
+        "C": "Static constructor",
+        "D": "Dynamic constructor",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A copy constructor takes a reference to an existing object of the same class and copies its data.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S54-Q24",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "Other names of NOT gate",
+      "source": "Generated",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "The NOT gate is known by several other names. Which of the following is NOT one of them?",
+      "options": {
+        "A": "Inverter",
+        "B": "Negation",
+        "C": "Complement",
+        "D": "Buffer",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The NOT gate is also called complement, negation or inverter. A buffer passes its input unchanged.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "B": "Question Misread",
+        "C": "Question Misread"
+      }
+    },
+    {
+      "id": "S54-Q25",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Windows Versions",
+      "concept": "First Windows version",
+      "source": "Generated",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "Which was the first version of Microsoft Windows?",
+      "options": {
+        "A": "Windows NT",
+        "B": "Windows 1.0",
+        "C": "Windows 3.0",
+        "D": "Windows 95",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The Windows version sequence begins with Windows 1.0, after MS-DOS.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    }
+  ]
+}

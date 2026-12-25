@@ -5,28 +5,28 @@
     {
       "id": "D30-Q01",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Network Utilities",
-      "concept": "Ping tests connectivity",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Searching",
+      "concept": "Sentinel in linear search",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q289",
-      "question": "What is the ping command primarily used for?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In linear search, a copy of the key is sometimes placed just after the last element as a sentinel. Its advantage is that",
       "options": {
-        "A": "Assigning IP addresses to hosts",
-        "B": "Testing network connectivity to a host",
-        "C": "Encrypting network traffic",
-        "D": "Transferring files between computers",
+        "A": "the loop need not test for the end of the list each time",
+        "B": "the list need not be stored in main memory",
+        "C": "the list becomes sorted after the search",
+        "D": "the worst-case time becomes O(log n)",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "ping sends ICMP Echo Request packets and waits for Echo Replies to check if a host is reachable and to measure round-trip time.",
+      "explanation": "The loop is sure to stop at the sentinel, so one of the two tests per step is saved. The time complexity remains O(n).",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
@@ -34,53 +34,53 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Input/Output Devices",
-      "concept": "Output device NOT",
+      "subtopic": "Generations and Classification",
+      "concept": "Von Neumann bottleneck",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p2",
-      "question": "Which of the following is NOT an output device?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The 'von Neumann bottleneck' arises because",
       "options": {
-        "A": "Barcode reader",
-        "B": "Monitor",
-        "C": "Plotter",
-        "D": "Headphones",
+        "A": "registers are fewer than memory locations",
+        "B": "secondary storage is slower than main memory",
+        "C": "instructions and data share the same path to memory",
+        "D": "the ALU can perform only one type of operation",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "A barcode reader reads codes into the computer, so it is an input device; plotters, headphones and monitors are output devices.",
+      "explanation": "One shared path between CPU and memory limits the rate at which instructions and data can be fetched. Harvard architecture eases this with separate paths.",
       "distractorMistakeType": {
-        "B": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D30-Q03",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "topic": "DBMS & SQL",
-      "subtopic": "Relational Model",
-      "concept": "Column is attribute",
+      "subtopic": "ER Model",
+      "concept": "multivalued attribute mapping",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p20",
-      "question": "In an RDBMS, a column of a table is known as a(n):",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An entity STUDENT has the attributes RollNo (key), Name, DOB and a multivalued attribute PhoneNo. How many tables are needed to store it in 1NF without repeating Name and DOB?",
       "options": {
-        "A": "Cardinality",
-        "B": "Tuple",
-        "C": "Instance",
-        "D": "Attribute",
+        "A": "1",
+        "B": "4",
+        "C": "3",
+        "D": "2",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Columns are attributes or fields; rows are tuples.",
+      "explanation": "One table holds the single-valued attributes and a second table (RollNo, PhoneNo) holds the phone numbers.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "C": "Conceptual"
       }
     },
     {
@@ -88,22 +88,319 @@
       "type": "single",
       "difficulty": "Hard",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Algorithm Design",
-      "concept": "Backtracking",
+      "subtopic": "Stacks & Expressions",
+      "concept": "Stack contents during evaluation",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q116",
-      "question": "Backtracking uses ____ node generation ____ bounding functions.",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The postfix expression 8 2 3 ^ / 2 3 * + 5 1 * - is evaluated using a stack (^ denotes power). Just after the first * is evaluated, the top two elements of the stack, top first, are",
       "options": {
-        "A": "Breadth-first, with",
-        "B": "Depth-first, with",
-        "C": "Breadth-first, without",
-        "D": "Depth-first, without",
+        "A": "1, 6",
+        "B": "6, 1",
+        "C": "5, 7",
+        "D": "3, 2",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Backtracking explores the state space tree depth-first and uses bounding functions to prune nodes; branch and bound typically uses BFS.",
+      "explanation": "8 / 2^3 = 1 is on the stack, then 2 x 3 = 6 is pushed above it. So the top is 6 and the element below it is 1.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "C": "Confusion Between Concepts",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D30-Q05",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Disk Scheduling",
+      "concept": "SSTF total movement",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The disk head is at cylinder 50. Pending requests are 82, 170, 43, 140, 24, 16, 190. The total head movement under SSTF is:",
+      "options": {
+        "A": "314 cylinders",
+        "B": "174 cylinders",
+        "C": "208 cylinders",
+        "D": "341 cylinders",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Order is 43, 24, 16, 82, 140, 170, 190. Movement is 50 - 16 = 34 and then 190 - 16 = 174, total 208.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Calculation",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D30-Q06",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "Sorting a linked list",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which sorting method is most suitable for a long singly linked list, as it uses sequential access and needs no shifting of data?",
+      "options": {
+        "A": "Heap sort",
+        "B": "Shell sort",
+        "C": "Quick sort with random pivot",
+        "D": "Merge sort",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Merging only follows and changes links, and takes O(n log n) time. Heap sort and Shell sort need direct access to distant elements.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D30-Q07",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java basics",
+      "concept": "thread start method",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "t is an object of a class that extends Thread. Which call begins execution of its run() method in a new thread?",
+      "options": {
+        "A": "t.execute()",
+        "B": "t.init()",
+        "C": "t.run()",
+        "D": "t.start()",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "start() creates a new thread, which then calls run(). Calling t.run() directly only executes it like an ordinary method in the current thread.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D30-Q08",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary, Octal and Hex Arithmetic",
+      "concept": "octal addition",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The sum of the octal numbers 567 and 243 is",
+      "options": {
+        "A": "(1032)8",
+        "B": "(1022)8",
+        "C": "(732)8",
+        "D": "(810)8",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "7+3 = 12 octal, 6+4+1 = 13 octal, 5+2+1 = 10 octal, giving 1032. The value 810 is the decimal style sum and even uses the invalid digit 8.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Careless Error",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D30-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "XML",
+      "concept": "well-formed XML snippet",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of these is a well-formed XML element?",
+      "options": {
+        "A": "<note><to>Ravi</note>",
+        "B": "<note><to>Ravi</note></to>",
+        "C": "<note to=Ravi></note>",
+        "D": "<note><to>Ravi</to></note>",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "XML needs proper nesting, an end tag for every start tag, and quoted attribute values. Each wrong choice breaks one of these rules.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D30-Q10",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Python Programming",
+      "subtopic": "File handling",
+      "concept": "r plus versus w plus",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about Python file modes:\n1. 'w+' erases the contents of an existing file.\n2. 'r+' creates the file if it does not exist.\nWhich is/are correct?",
+      "options": {
+        "A": "Neither 1 nor 2",
+        "B": "1 only",
+        "C": "2 only",
+        "D": "Both 1 and 2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Both modes permit reading and writing, but 'r+' needs an existing file and otherwise raises FileNotFoundError.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D30-Q11",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Switching Techniques",
+      "concept": "Circuit switching suits steady traffic",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): Circuit switching wastes capacity when used for bursty computer data.\nReason (R): The capacity reserved for a circuit stays idle whenever the two parties are not sending.",
+      "options": {
+        "A": "A and R are true, and R explains A",
+        "B": "A and R are true, but R does not explain A",
+        "C": "A is false, but R is true",
+        "D": "A is true, but R is false",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The reserved path cannot be used by others during silent periods, which is exactly why it is wasteful for bursty traffic.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D30-Q12",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Templates",
+      "concept": "template type conflict",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "For template <class T> T big(T a, T b);, what happens on the call big(3, 7.5)?",
+      "options": {
+        "A": "It returns 7.5 with T taken as double",
+        "B": "Compile-time error, as T is both int and double",
+        "C": "It returns 7 with T taken as int",
+        "D": "Run-time error, as the types do not match",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "T is deduced as int from 3 and as double from 7.5, and no conversion is tried during deduction. Writing big<double>(3, 7.5) would work.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D30-Q13",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Public Key Cryptography",
+      "concept": "Symmetric keys for a group",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Ten people want to communicate so that every pair has its own secret key. How many symmetric keys are needed in all?",
+      "options": {
+        "A": "90",
+        "B": "10",
+        "C": "45",
+        "D": "20",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Each pair needs one key: 10 x 9 / 2 = 45. With public key cryptography, 10 key pairs (20 keys) would be enough.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D30-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Processes",
+      "concept": "Processes after three forks",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A C program calls fork() three times one after another, unconditionally, and every call succeeds. Counting the original process, how many processes exist in total?",
+      "options": {
+        "A": "8",
+        "B": "6",
+        "C": "3",
+        "D": "7",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Each fork() doubles the number of processes, so there are 2 x 2 x 2 = 8. The number of new child processes is 7.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Conceptual",
+        "D": "Question Misread"
+      }
+    },
+    {
+      "id": "D30-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Neural Networks",
+      "concept": "ReLU outputs",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The ReLU activation function is applied to the values -3 and 4. The outputs are",
+      "options": {
+        "A": "0 and 1",
+        "B": "0 and 4",
+        "C": "3 and 4",
+        "D": "-3 and 4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "ReLU(x) = max(0, x), so a negative value becomes 0 and a positive value is unchanged. Outputs 0 and 1 come from a step function.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -111,379 +408,82 @@
       }
     },
     {
-      "id": "D30-Q05",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Boolean Laws",
-      "concept": "OR law A+1",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p7",
-      "question": "According to the OR laws, A + 1 equals:",
-      "options": {
-        "A": "A",
-        "B": "0",
-        "C": "A'",
-        "D": "1",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Any variable ORed with 1 gives 1, since 1 + anything = 1.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D30-Q06",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "OS Types",
-      "concept": "Unix multi-user",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p48",
-      "question": "Unix and Linux are examples of which type of operating system?",
-      "options": {
-        "A": "Multi-user, multi-tasking",
-        "B": "Single-user, multi-tasking",
-        "C": "Batch-only OS",
-        "D": "Single-user, single-task",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Unix and Linux let several users log in and run many processes simultaneously: multi-user, multi-tasking.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D30-Q07",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Hierarchy",
-      "concept": "Registers are fastest memory access",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q251",
-      "question": "Which of the following is the fastest means of memory access for the CPU?",
-      "options": {
-        "A": "Cache",
-        "B": "Stack",
-        "C": "Main memory",
-        "D": "Registers",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Registers are inside the CPU itself and are accessed within a clock cycle, faster than cache, main memory or a stack held in RAM.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "D30-Q08",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Adders",
-      "concept": "Full adder output",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p9",
-      "question": "For a full adder with A = 1, B = 1 and Cin = 1, the outputs are:",
-      "options": {
-        "A": "Sum = 1, Cout = 0",
-        "B": "Sum = 1, Cout = 1",
-        "C": "Sum = 0, Cout = 0",
-        "D": "Sum = 0, Cout = 1",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "1 + 1 + 1 = 3 = (11)2, so Sum = 1 and Cout = 1.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "C": "Calculation",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "D30-Q09",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Transport Layer",
-      "concept": "TLS full form",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p11",
-      "question": "TLS, the successor of SSL, stands for:",
-      "options": {
-        "A": "Transfer Link Service",
-        "B": "Trusted Layer Socket",
-        "C": "Transport Layer Security",
-        "D": "Transmission Line Security",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "TLS is Transport Layer Security; SSL is Secure Sockets Layer. Both secure communication and are commonly listed under the Transport layer in OSI protocol lists.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D30-Q10",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Machine Learning",
-      "concept": "Reinforcement learning applications",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q288",
-      "question": "Real-time decisions, game AI, skill acquisition and robot navigation are typical applications of:",
-      "options": {
-        "A": "Unsupervised learning",
-        "B": "Reinforcement learning",
-        "C": "Supervised learning",
-        "D": "Association rule mining",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "In these tasks an agent learns by acting and receiving rewards or penalties from an environment, which is reinforcement learning.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D30-Q11",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "File Formats and Extensions",
-      "concept": "PSD and AI extensions",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "Match the extensions: .PSD and .AI are native file formats of which software respectively?",
-      "options": {
-        "A": "Adobe Premiere and Adobe InDesign",
-        "B": "Paint Shop and Artificial Intelligence",
-        "C": "Adobe Photoshop and Adobe Illustrator",
-        "D": "Adobe Illustrator and Adobe Photoshop",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "PSD is the Photoshop Document format and AI is the Adobe Illustrator format.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "D": "Careless Error"
-      }
-    },
-    {
-      "id": "D30-Q12",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Expression Notation",
-      "concept": "Infix to postfix brackets",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p32",
-      "question": "What is the postfix form of (A + B) * C?",
-      "options": {
-        "A": "A B C + *",
-        "B": "* + A B C",
-        "C": "A B C * +",
-        "D": "A B + C *",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Brackets are evaluated first: (A+B) becomes AB+, then multiply by C: A B + C *.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Confusion Between Concepts",
-        "C": "Calculation"
-      }
-    },
-    {
-      "id": "D30-Q13",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Joins",
-      "concept": "Cross join cartesian",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p24",
-      "question": "Which join returns the Cartesian product of two tables?",
-      "options": {
-        "A": "Full outer join",
-        "B": "Left outer join",
-        "C": "Inner join",
-        "D": "Cross join",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "A cross join pairs every row of A with every row of B (A x B).",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D30-Q14",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "IP Addressing",
-      "concept": "IPv4 address classes",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q85",
-      "question": "The IP address 20.100.200.15 belongs to which class?",
-      "options": {
-        "A": "Class B",
-        "B": "Class A",
-        "C": "Class D",
-        "D": "Class C",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "The first octet is 20, which lies in the Class A range 1-126 (first bit 0).",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D30-Q15",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "C++ Basics",
-      "concept": "C++ language level",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p25",
-      "question": "C++ is classified as a:",
-      "options": {
-        "A": "Machine language",
-        "B": "Markup language",
-        "C": "Low-level assembly language",
-        "D": "High-level, general-purpose language",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "C++ is a high-level, general-purpose programming language.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
       "id": "D30-Q16",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gates",
-      "concept": "NOT gate other names",
+      "topic": "Operating Systems",
+      "subtopic": "Deadlock",
+      "concept": "Drawback of requesting all resources at once",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p5",
-      "question": "The NOT gate is also known as:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Hold and wait can be prevented by making each process request all its resources before it starts. The main disadvantage is:",
       "options": {
-        "A": "Inverter",
-        "B": "Latch",
-        "C": "Adder",
-        "D": "Buffer",
+        "A": "loss of mutual exclusion",
+        "B": "formation of circular wait",
+        "C": "higher page fault rate",
+        "D": "low resource utilisation",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "The NOT gate produces the complement (negation) of its input, so it is also called an inverter.",
+      "explanation": "Resources are held from the start even if they are used only near the end, so they stay idle for long periods.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D30-Q17",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing",
-      "concept": "Beta testing",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Conversion",
+      "concept": "largest three digit hex",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "Testing of a near-final product by real customers in their own environment is called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The largest decimal number that can be written with three hexadecimal digits is",
       "options": {
-        "A": "White box testing",
-        "B": "Beta testing",
-        "C": "Unit testing",
-        "D": "Alpha testing",
+        "A": "999",
+        "B": "255",
+        "C": "4096",
+        "D": "4095",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "Beta testing is done by real users/customers at their site before final release.",
+      "explanation": "The largest is FFF = 16^3 - 1 = 4095.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Calculation",
+        "C": "Careless Error"
       }
     },
     {
       "id": "D30-Q18",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Generative AI",
-      "concept": "Technology behind ChatGPT",
+      "topic": "Computer Networks",
+      "subtopic": "Routing",
+      "concept": "Default route",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q216",
-      "question": "What is the main technology behind ChatGPT?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a routing table, the entry 0.0.0.0/0 represents the",
       "options": {
-        "A": "Machine learning",
-        "B": "Virtual reality",
-        "C": "Robotics",
-        "D": "Augmented reality",
+        "A": "loopback address",
+        "B": "default route",
+        "C": "local network",
+        "D": "broadcast route",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "ChatGPT is a large language model trained with machine learning (deep learning on transformer neural networks).",
+      "explanation": "It matches every destination with the shortest possible prefix, so it is used only when no other entry matches.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
+        "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
@@ -491,190 +491,190 @@
     {
       "id": "D30-Q19",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Units",
-      "concept": "Unit order",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "Traversal pair that is not sufficient",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p2",
-      "question": "Which of the following shows memory units in correct INCREASING order of size?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which pair of traversals does NOT, in general, determine a binary tree uniquely?",
       "options": {
-        "A": "PB, ZB, EB, YB",
-        "B": "EB, PB, ZB, YB",
-        "C": "PB, EB, ZB, YB",
-        "D": "PB, EB, YB, ZB",
+        "A": "Preorder and postorder",
+        "B": "Inorder and level order",
+        "C": "Inorder and postorder",
+        "D": "Inorder and preorder",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "Each unit is 1024 times the previous: Petabyte < Exabyte < Zettabyte < Yottabyte.",
+      "explanation": "Without the inorder sequence, a node with a single child may have it on the left or on the right, so different trees can give the same preorder and postorder.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Careless Error"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D30-Q20",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Expression Notation",
-      "concept": "Infix notation",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Booth's Algorithm",
+      "concept": "Booth worst case multiplier",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p32",
-      "question": "In which notation is the operator written between the two operands, as in A+B?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "For which 8-bit multiplier does Booth's algorithm need the largest number of additions and subtractions?",
       "options": {
-        "A": "Polish",
-        "B": "Postfix",
-        "C": "Infix",
-        "D": "Prefix",
+        "A": "11111111",
+        "B": "00111100",
+        "C": "01010101",
+        "D": "00001111",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Infix notation is operand operator operand, e.g. A+B.",
+      "explanation": "An operation is needed at each change between adjacent bits (with a 0 added on the right). Alternating bits give 8 operations, while the others give 1, 2 and 2.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D30-Q21",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "Newest keywords",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Normalization",
+      "concept": "lossless join condition",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Which two Python keywords were the most recent additions to the list of reserved (hard) keywords?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "R is decomposed into R1 and R2. The decomposition is certainly lossless if the common attributes of R1 and R2:",
       "options": {
-        "A": "lambda and with",
-        "B": "nonlocal and yield",
-        "C": "async and await",
-        "D": "assert and global",
+        "A": "Do not exist at all",
+        "B": "Form a key of R1 or of R2",
+        "C": "Are non-prime in R1 and R2",
+        "D": "Have only NULL values",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "async and await became reserved keywords in Python 3.7, bringing the total to 35. (Later additions such as match, case and type are only soft keywords.)",
+      "explanation": "If the common attributes functionally determine all of R1 or all of R2, joining them back produces no extra (spurious) tuples.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
+        "A": "Conceptual",
+        "C": "Conceptual",
         "D": "Conceptual"
       }
     },
     {
       "id": "D30-Q22",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Deadlock",
-      "concept": "Not a deadlock condition",
+      "difficulty": "Easy",
+      "topic": "Software Engineering",
+      "subtopic": "Requirements Engineering",
+      "concept": "Conflicting requirements in SRS",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p50",
-      "question": "Which of the following is NOT a necessary condition for deadlock?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "One part of an SRS says reports are weekly, and another part says the same reports are monthly. The SRS is not:",
       "options": {
-        "A": "Preemption",
-        "B": "Circular wait",
-        "C": "Hold and wait",
-        "D": "Mutual exclusion",
+        "A": "complete",
+        "B": "ranked",
+        "C": "consistent",
+        "D": "traceable",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "The condition is NO preemption (resources cannot be forcibly taken away). Preemption itself prevents deadlock.",
+      "explanation": "Consistency means that no two requirements contradict each other. Completeness is about missing requirements.",
       "distractorMistakeType": {
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "C": "Question Misread",
-        "D": "Question Misread"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D30-Q23",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "E-commerce Models",
-      "concept": "Not B2B",
+      "topic": "Computer Networks",
+      "subtopic": "Transport Layer",
+      "concept": "Decoding a UDP header",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "Which of the following companies is classified under the B2C model rather than B2B?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The hexadecimal UDP header is CB84 000D 001C 001C. How many bytes of user data does the datagram carry?",
       "options": {
-        "A": "Oracle",
-        "B": "General Electric",
-        "C": "Zomato",
-        "D": "Adobe",
+        "A": "20",
+        "B": "8",
+        "C": "28",
+        "D": "13",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "Swiggy/Zomato sell food delivery services directly to consumers (B2C); Oracle, Adobe and General Electric are listed as B2B examples.",
+      "explanation": "The third field is the total length: 001C = 28 bytes. Subtracting the 8-byte header leaves 20 bytes. 000D (13) is the destination port.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "D": "Memory/Fact"
+        "B": "Confusion Between Concepts",
+        "C": "Question Misread",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D30-Q24",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Automata Types",
-      "concept": "LBA definition",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Canonical Forms (SOP and POS)",
+      "concept": "minterm count of expression",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p45",
-      "question": "A Linear Bounded Automaton is best described as:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many minterms are there in the canonical SOP form of F(A, B, C) = A + B'C?",
       "options": {
-        "A": "A Turing machine whose tape is limited to a portion proportional to the input length",
-        "B": "A finite automaton with two stacks",
-        "C": "A pushdown automaton with no stack",
-        "D": "A Turing machine with an infinite number of tapes",
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "An LBA is a restricted (non-deterministic) Turing machine that may use only a limited amount of tape (memory) bounded by the input length.",
+      "explanation": "A alone covers 4 minterms (4 to 7). B'C covers 1 and 5, but 5 is already counted, so the total is 5.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Conceptual",
+        "B": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D30-Q25",
       "type": "single",
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "topic": "DBMS & SQL",
-      "subtopic": "Codd's Rules",
-      "concept": "Codd rule matching",
+      "subtopic": "DCL & TCL",
+      "concept": "grant to revoke from",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p24",
-      "question": "Which pairing of Codd's rule number and name is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which pair of statements correctly gives a permission to a user and takes it back?",
       "options": {
-        "A": "Rule 2: Guaranteed Access Rule",
-        "B": "Rule 6: Information Rule",
-        "C": "Rule 8: Logical Data Independence",
-        "D": "Rule 4: View Updating Rule",
+        "A": "GRANT ravi SELECT ON EMP; REVOKE ravi SELECT ON EMP;",
+        "B": "GRANT SELECT ON EMP TO ravi; REVOKE SELECT ON EMP FROM ravi;",
+        "C": "GRANT SELECT TO EMP ON ravi; REVOKE SELECT FROM EMP ON ravi;",
+        "D": "GRANT SELECT ON EMP FROM ravi; REVOKE SELECT ON EMP TO ravi;",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Rule 2 is Guaranteed Access; Rule 8 is Physical Data Independence, Rule 6 is View Updating and Rule 4 is the active online catalog.",
+      "explanation": "A privilege is granted ON an object TO a user, and revoked ON the object FROM the user.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "C": "Careless Error",
+        "D": "Careless Error"
       }
     }
   ]

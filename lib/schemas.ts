@@ -148,3 +148,22 @@ export const fullLengthSaveSchema = z.object({
 export const fullLengthSubmitSchema = z.object({
   answers: fullLengthAnswers,
 });
+
+/** TRE4 Full Length Tests use T<set>-Q<nnn> ids so they can never collide with the other sections' ids. */
+const tre4QuestionId = z.string().regex(/^T\d{2}-Q\d{3}$/);
+
+export const tre4SetSchema = fullLengthSetSchema.extend({
+  questions: z.array(baseQuestionSchema.extend({ id: tre4QuestionId })).length(150),
+});
+
+const tre4Answers = z.record(tre4QuestionId, z.array(z.enum(["A", "B", "C", "D", "E"])).max(4));
+
+export const tre4SaveSchema = z.object({
+  answers: tre4Answers,
+  marked: z.array(tre4QuestionId).max(150).default([]),
+  current: z.number().int().min(0).max(149).default(0),
+});
+
+export const tre4SubmitSchema = z.object({
+  answers: tre4Answers,
+});

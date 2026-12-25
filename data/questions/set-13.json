@@ -5,194 +5,248 @@
     {
       "id": "S13-Q01",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Parity Check",
-      "concept": "Even parity bit for odd count of 1s",
+      "difficulty": "Easy",
+      "topic": "Software Engineering",
+      "subtopic": "Software Quality",
+      "concept": "Debugging definition",
       "source": "Generated",
       "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "In an even parity transmission system, which 7-bit data word needs a parity bit of 1?",
+      "question": "The process of finding and correcting errors in program code is called:",
       "options": {
-        "A": "1100110",
-        "B": "1010101",
-        "C": "0110010",
-        "D": "0001111",
+        "A": "Prototyping",
+        "B": "Debugging",
+        "C": "Deploying",
+        "D": "Compiling",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Even parity makes the total number of 1s even, so the parity bit is 1 only when the data has an odd count of 1s. 0110010 has three 1s; the others have four.",
+      "explanation": "Software debugging is the process of locating and fixing errors (bugs) in program code.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Calculation",
-        "D": "Calculation"
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S13-Q02",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Errors in Programming",
-      "concept": "Logic errors are also called semantic errors",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Paging",
+      "concept": "TLB purpose",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "Among the four types of programming errors listed for C++, logic errors are also known as:",
+      "sourceRef": "TRE 3.0 level: Paging",
+      "question": "What is the main purpose of a TLB?",
       "options": {
-        "A": "Compile-time errors",
-        "B": "Run-time errors",
-        "C": "Semantic errors",
-        "D": "Interface errors",
+        "A": "To increase disk capacity",
+        "B": "To detect deadlocks",
+        "C": "To speed up address translation",
+        "D": "To store deleted pages",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "The four error types are syntax (compile-time) errors, logic (semantic) errors, run-time errors (exceptions) and interface errors. Logic errors are therefore also called semantic errors.",
+      "explanation": "The TLB caches recent page table entries, which avoids an extra memory access for translation.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "A": "Conceptual",
+        "B": "Memory/Fact",
         "D": "Memory/Fact"
       }
     },
     {
       "id": "S13-Q03",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AI Evolution",
-      "concept": "Order of AI evolution stages",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary Heap",
+      "concept": "Root of max heap",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Which sequence correctly shows the evolution of AI as given in the syllabus?",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "In a Max Heap, the root node always contains:",
       "options": {
-        "A": "Birth of AI, Machine Learning, Neural Network, Deep Learning",
-        "B": "Neural Network, Birth of AI, Machine Learning, Deep Learning",
-        "C": "Birth of AI, Neural Network, Deep Learning, Machine Learning",
-        "D": "Birth of AI, Neural Network, Machine Learning, Deep Learning",
+        "A": "The minimum element",
+        "B": "The median element",
+        "C": "The maximum element",
+        "D": "The most recently inserted element",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "The AI evolution sequence is Birth of AI, then Neural Network, then Machine Learning, and finally Deep Learning.",
+      "explanation": "In a Max Heap the root is always the maximum element; in a Min Heap it is the minimum.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts"
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S13-Q04",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Networking Commands",
-      "concept": "Tracert route and hop limit",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C++ Features",
+      "concept": "Automatic garbage collection not supported in C++",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which command displays the possible routes of packets and measures their transit delays, up to a maximum of 30 hops?",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Which of the following is NOT supported in C++?",
       "options": {
-        "A": "tracert",
-        "B": "ping",
-        "C": "netstat",
-        "D": "nslookup",
+        "A": "Virtual destructors",
+        "B": "Multiple inheritance",
+        "C": "Smart pointers",
+        "D": "Automatic garbage collection",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Tracert (traceroute) shows the path and transit delays of packets, with a maximum of 30 hops, and uses ICMP. Ping only tests reachability of a destination.",
+      "explanation": "C++ supports multiple inheritance, smart pointers and virtual destructors, but it has no automatic garbage collection; memory from new must be released with delete.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
       }
     },
     {
       "id": "S13-Q05",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Types of AI",
-      "concept": "Types of AI vs branches of AI",
+      "difficulty": "Easy",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "HTML Unpaired Tags",
+      "concept": "Singleton tag identification",
       "source": "Generated",
       "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Which of the following is one of the four types of AI (rather than a branch of AI)?",
+      "question": "Which of the following HTML tags is an unpaired (singleton) tag with no closing tag?",
       "options": {
-        "A": "Natural Language Processing",
-        "B": "Expert Systems",
-        "C": "Robotics",
-        "D": "Theory of Mind AI",
+        "A": "<table>",
+        "B": "<img>",
+        "C": "<ol>",
+        "D": "<p>",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "The four types of AI are Reactive Machines, Limited Memory, Theory of Mind and Self-aware AI. NLP, Expert Systems and Robotics are branches of AI.",
+      "explanation": "Unpaired tags include <img>, <br>, <hr>, <input>, <link> and <meta>. Tags like <p>, <table> and <ol> need closing tags.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Careless Error",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S13-Q06",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Software Engineering",
-      "subtopic": "Teamwork",
-      "concept": "Share with others component",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "AVL Tree",
+      "concept": "avl minimum nodes",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "In teamwork, exchanging ideas, images and tools among members belongs to which component?",
+      "sourceRef": "TRE 3.0 level: AVL Tree",
+      "question": "What is the minimum number of nodes in an AVL tree of height 3, if a single node has height 0?",
       "options": {
-        "A": "Communicate with others",
-        "B": "Respect for others",
-        "C": "Participate",
-        "D": "Share with others",
+        "A": "8",
+        "B": "15",
+        "C": "4",
+        "D": "7",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "'Share with others' means exchanging ideas, images and tools. Communicating refers to email, phone or meetings, and participating means taking an active part.",
+      "explanation": "N(h) = N(h - 1) + N(h - 2) + 1 gives 1, 2, 4, 7 for heights 0 to 3. The maximum is 15.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Memory/Fact",
+        "C": "Calculation"
       }
     },
     {
       "id": "S13-Q07",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Chomsky Hierarchy",
-      "concept": "Type 1 grammar language class",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Latches and Flip-Flops",
+      "concept": "setup time",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "In the Chomsky hierarchy, a Type 1 grammar generates which class of languages?",
+      "sourceRef": "TRE 3.0 level: Latches and Flip-Flops",
+      "question": "The time for which data must be stable before the clock edge is called:",
       "options": {
-        "A": "Regular languages",
-        "B": "Context-free languages",
-        "C": "Recursively enumerable languages",
-        "D": "Context-sensitive languages",
+        "A": "Propagation delay",
+        "B": "Setup time",
+        "C": "Clock period",
+        "D": "Hold time",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "Type 0 is recursively enumerable, Type 1 is context-sensitive, Type 2 is context-free and Type 3 is regular.",
+      "explanation": "Setup time is before the clock edge and hold time is after it.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S13-Q08",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "ROM Types",
+      "concept": "PROM no editing possible",
+      "source": "Generated",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "Which type of ROM can be programmed once but allows no editing afterwards?",
+      "options": {
+        "A": "EEPROM",
+        "B": "PROM",
+        "C": "Flash memory",
+        "D": "EPROM",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "PROM (Programmable ROM) allows no editing once written; EPROM and EEPROM can be erased and rewritten.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S13-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Network Topologies",
+      "concept": "Bus topology bidirectional data flow",
+      "source": "Generated",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "How is data passed along the shared medium in a bus topology?",
+      "options": {
+        "A": "Over a dedicated link between every pair of nodes",
+        "B": "In one direction only around a closed loop",
+        "C": "In both directions, and any node on the bus can receive it",
+        "D": "Only through a central hub to the destination",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "In bus topology, data travels along the bus in both directions and every connected node can receive it.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S13-Q10",
       "type": "single",
       "difficulty": "Medium",
       "topic": "Python Programming",
@@ -202,10 +256,10 @@
       "sourceRef": "03_PDF_11_TO_15.md",
       "question": "In Python's file_object.seek(offset, reference_point), what does reference_point = 2 denote?",
       "options": {
-        "A": "Beginning of the file",
+        "A": "An offset counted in steps of 2 bytes",
         "B": "End of the file",
-        "C": "Current position of the file object",
-        "D": "An offset counted in steps of 2 bytes",
+        "C": "Beginning of the file",
+        "D": "Current position of the file object",
         "E": "Not Attempted"
       },
       "correct": [
@@ -213,466 +267,412 @@
       ],
       "explanation": "For seek(), reference_point 0 means the beginning (the default), 1 means the current position and 2 means the end of the file.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
+        "A": "Question Misread",
         "C": "Memory/Fact",
-        "D": "Question Misread"
-      }
-    },
-    {
-      "id": "S13-Q09",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Flip-Flops",
-      "concept": "T flip-flop as toggle switch",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Which flip-flop is used as a toggle switch and gives an output frequency equal to half of the input frequency?",
-      "options": {
-        "A": "T flip-flop",
-        "B": "D flip-flop",
-        "C": "S-R flip-flop",
-        "D": "J-K flip-flop",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The T flip-flop is used as a toggle switch, and its output frequency is one half of the input frequency. The D flip-flop is used as a delay switch.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
         "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S13-Q10",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "Exception Handling",
-      "concept": "try-except-else-finally execution flow",
-      "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "What is the output of the following Python code?\n\ntry:\n    x = 10 / 0\nexcept ZeroDivisionError:\n    print(\"A\", end=\"\")\nelse:\n    print(\"B\", end=\"\")\nfinally:\n    print(\"C\", end=\"\")",
-      "options": {
-        "A": "ABC",
-        "B": "AC",
-        "C": "BC",
-        "D": "A",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Division by zero raises ZeroDivisionError, so the matching except block prints A. The else block runs only when no exception occurs, and finally always runs, printing C.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
       }
     },
     {
       "id": "S13-Q11",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "DDL Commands",
-      "concept": "TRUNCATE keeps table structure",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queue Applications",
+      "concept": "Shared printer requests as queue application",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which SQL command removes all rows of a table without using a WHERE clause, while keeping the table structure?",
+      "sourceRef": "03_PDF_11_TO_15.md",
+      "question": "Which of the following is an application of a queue rather than a stack?",
       "options": {
-        "A": "DELETE",
-        "B": "DROP",
-        "C": "ALTER",
-        "D": "TRUNCATE",
+        "A": "Undo/redo in a text editor",
+        "B": "Matching nested parentheses in an expression",
+        "C": "Handling requests sent to a shared printer",
+        "D": "Reversing a string",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Shared printer requests are served first come first served, which is FIFO queue behaviour. Undo/redo, parenthesis matching and string reversal are stack applications.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S13-Q12",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Codd's Rules",
+      "concept": "Correct Codd rule number and name pair",
+      "source": "Generated",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "Which pairing of a Codd's rule number with its name is correct?",
+      "options": {
+        "A": "Rule 6: Non-Subversion Rule",
+        "B": "Rule 8: Logical Data Independence",
+        "C": "Rule 11: Integrity Independence",
+        "D": "Rule 9: Logical Data Independence",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "TRUNCATE deletes all rows faster and does not use a WHERE clause, but the table structure remains. DELETE removes selected rows with WHERE, and DROP removes the whole table.",
+      "explanation": "Rule 8 is Physical Data Independence and Rule 9 is Logical Data Independence; Rule 10 is Integrity Independence and Rule 12 is Non-Subversion.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Memory/Fact",
         "B": "Confusion Between Concepts",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S13-Q12",
-      "type": "multiple",
-      "difficulty": "Hard",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Malware",
-      "concept": "Characteristics of malware types",
-      "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "Which of the following statements about malware are correct? (Select all that apply)",
-      "options": {
-        "A": "A worm is standalone malware that does not need a host program.",
-        "B": "A Trojan spreads by replicating itself into other files.",
-        "C": "The term computer virus was coined by Fred Cohen in 1985.",
-        "D": "Adware is mainly designed to record the user's keystrokes.",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A",
-        "C"
-      ],
-      "explanation": "Worms are standalone and replicate on their own, and Fred Cohen coined the term computer virus in 1985. A Trojan does not self-replicate, and recording keystrokes is the job of a keylogger, not adware.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S13-Q13",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "De Morgan's Theorem",
-      "concept": "Complement of A'B + CD'",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "IoT Development",
+      "concept": "Prototyping IoT hardware",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Using De Morgan's theorem, what is the complement of (NOT A)·B + C·(NOT D)?",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Building IoT hardware enhanced with smart sensors and embedded systems using off-the-shelf components such as sensors, circuits and microcontrollers is called:",
       "options": {
-        "A": "(NOT A + B)·(C + NOT D)",
-        "B": "(A + B)·(C + D)",
-        "C": "(A + NOT B)·(NOT C + D)",
-        "D": "(NOT A)·(NOT B) + C·D",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Complementing a sum gives the product of complements, and complementing each product term gives a sum of complemented literals: (A'B)' = A + B' and (CD')' = C' + D, so the result is (A + B')(C' + D).",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Careless Error",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S13-Q14",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Floyd-Warshall Algorithm",
-      "concept": "Floyd-Warshall time complexity",
-      "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "What is the time complexity of the Floyd-Warshall shortest path algorithm, where V is the number of vertices and E the number of edges?",
-      "options": {
-        "A": "O(V³)",
-        "B": "O(V × E)",
-        "C": "O(E log V)",
-        "D": "O(V²)",
+        "A": "Prototyping",
+        "B": "Casting",
+        "C": "Protocasting",
+        "D": "Protocol typing",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Floyd-Warshall uses dynamic programming and runs in O(V³). O(V × E) is Bellman-Ford and O(E log V) is Dijkstra.",
+      "explanation": "This process of building IoT devices from shelf components is called prototyping.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Careless Error",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S13-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Query Languages",
+      "concept": "QBE first graphical query language",
+      "source": "Generated",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "Which was the first graphical query language?",
+      "options": {
+        "A": "QBE",
+        "B": "DDL",
+        "C": "PL/SQL",
+        "D": "SQL",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "QBE (Query by Example) was the first graphical query language. It is a user interface that makes SQL procedures simpler.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Calculation"
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S13-Q15",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "Starvation and Aging",
-      "concept": "Aging prevents starvation",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Computer Generations",
+      "concept": "third generation component",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "What is the purpose of aging in priority scheduling?",
+      "sourceRef": "TRE 3.0 level: Computer Generations",
+      "question": "Which technology is the main feature of third generation computers?",
       "options": {
-        "A": "To gradually raise the priority of long-waiting jobs",
-        "B": "To lower the priority of jobs that have used the CPU for long",
-        "C": "To free the memory held by processes after they terminate",
-        "D": "To shorten the round robin time quantum of waiting jobs",
+        "A": "Vacuum tubes",
+        "B": "Transistors",
+        "C": "Microprocessors",
+        "D": "Integrated circuits",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Aging increases the priority of jobs over time so that low-priority jobs are not blocked indefinitely, which solves starvation in priority scheduling.",
+      "explanation": "Third generation computers used ICs. Microprocessors based on VLSI came in the fourth generation.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S13-Q16",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "HTML History",
-      "concept": "HTML is based on SGML",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Character Codes",
+      "concept": "unicode purpose",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "HTML is based on which markup language?",
+      "sourceRef": "TRE 3.0 level: Character Codes",
+      "question": "What is the main purpose of Unicode?",
       "options": {
-        "A": "XML",
-        "B": "XHTML",
-        "C": "SGML",
-        "D": "DHTML",
+        "A": "To compress large text files",
+        "B": "To detect errors in transmitted text",
+        "C": "To represent characters of all languages",
+        "D": "To encrypt text messages",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "HTML is based on SGML (Standard Generalized Markup Language) and is described as a subset of SGML.",
+      "explanation": "Unicode gives a unique code to the characters of almost all world scripts. ASCII covers mainly English.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S13-Q17",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "Turing Machine Definition",
-      "concept": "Turing machine n-tuple value",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graph Traversal",
+      "concept": "BFS preferred when target is near source",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "A Turing machine is formally defined as an n-tuple. According to the syllabus, what is the value of n?",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "When the target vertex is expected to be close to the source vertex, which traversal is generally better?",
       "options": {
-        "A": "7",
-        "B": "5",
-        "C": "6",
-        "D": "8",
+        "A": "DFS, because it uses a queue",
+        "B": "BFS, because it explores level by level using a queue",
+        "C": "BFS, because it uses a stack",
+        "D": "DFS, because it uses recursion",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "The syllabus gives the Turing machine as a 7-tuple, made of finite sets of states and tape symbols plus the transition function and related components.",
+      "explanation": "BFS uses a queue and is better when the target is close to the source; DFS (stack/recursion) is better when the target is far.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S13-Q18",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "IP Addressing",
-      "concept": "IANA private IPv4 ranges",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Systems",
+      "concept": "octal 57 to decimal",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which of the following IPv4 addresses lies within a private IP range reserved by IANA?",
+      "sourceRef": "TRE 3.0 level: Number Systems",
+      "question": "What is the decimal value of the octal number 57?",
       "options": {
-        "A": "172.32.1.1",
-        "B": "192.169.0.5",
-        "C": "11.0.0.1",
-        "D": "172.20.15.4",
+        "A": "47",
+        "B": "43",
+        "C": "61",
+        "D": "57",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "The private ranges are 10.0.0.0-10.255.255.255, 172.16.0.0-172.31.255.255 and 192.168.0.0-192.168.255.255 (plus 100.64.0.0-100.127.255.255). 172.20.15.4 lies in the 172.16-172.31 block.",
+      "explanation": "5 x 8 + 7 = 47.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Careless Error",
-        "C": "Calculation"
+        "B": "Calculation",
+        "C": "Question Misread",
+        "D": "Calculation"
       }
     },
     {
       "id": "S13-Q19",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "PostgreSQL",
-      "concept": "PostgreSQL implementation language",
+      "topic": "Theory of Computation",
+      "subtopic": "Key Figures",
+      "concept": "Father of theoretical computer science",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "PostgreSQL, the free and open-source RDBMS, is written in which programming language?",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "Who is called the father of theoretical computer science?",
       "options": {
-        "A": "Java",
-        "B": "C++",
-        "C": "C",
-        "D": "Python",
+        "A": "Alonzo Church",
+        "B": "Charles Babbage",
+        "C": "Alan Turing",
+        "D": "Noam Chomsky",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "PostgreSQL (also called Postgres) is written in the C language.",
+      "explanation": "Alan Turing, inventor of the Turing machine, is called the father of theoretical computer science.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
+        "A": "Confusion Between Concepts",
         "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S13-Q20",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Spoofing, Sniffing and Spooling",
-      "concept": "Full form of spooling",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "leaf from degree two",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Spooling, the technique commonly used with printers, stands for:",
+      "sourceRef": "TRE 3.0 level: Trees",
+      "question": "A binary tree has 6 nodes with two children. How many leaf nodes does it have?",
       "options": {
-        "A": "Shared Peripheral Output Online",
-        "B": "Sequential Process Operations Offline",
-        "C": "Simultaneous Peripheral Operations Online",
-        "D": "Simultaneous Printer Output Offline",
+        "A": "7",
+        "B": "12",
+        "C": "6",
+        "D": "5",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "Spooling stands for Simultaneous Peripheral Operations Online and is used in printers. It differs from spoofing (faking identity) and sniffing (capturing packets).",
+      "explanation": "In any binary tree, leaf nodes = nodes with two children + 1 = 7.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Careless Error"
+        "B": "Careless Error",
+        "C": "Conceptual",
+        "D": "Calculation"
       }
     },
     {
       "id": "S13-Q21",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Pointers",
-      "concept": "Dynamic memory allocation operator",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Networking Modes",
+      "concept": "Classifying devices by transmission mode",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Which C++ operator is used for dynamic memory allocation?",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "Classify these in order: video conferencing, fire alarm system, walkie-talkie.",
       "options": {
-        "A": "& (address-of operator)",
-        "B": "new",
-        "C": "* (dereference operator)",
-        "D": "-> (member access operator)",
+        "A": "Full duplex, Simplex, Half duplex",
+        "B": "Simplex, Full duplex, Half duplex",
+        "C": "Half duplex, Simplex, Full duplex",
+        "D": "Full duplex, Half duplex, Simplex",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "new is the dynamic memory allocation operator in C++. & returns a variable's address and * declares or dereferences a pointer.",
+      "explanation": "Video conferencing is full duplex, a fire alarm system is simplex and a walkie-talkie is half duplex.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S13-Q22",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Project Based Learning",
-      "concept": "Sequence of project steps",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java History",
+      "concept": "Java developer and companies",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "In project based learning, which step comes immediately after 'defining a plan'?",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "Java was developed by James Gosling at ____ and later acquired by ____.",
       "options": {
-        "A": "Identification of a project",
-        "B": "Fixing time frame and processing",
-        "C": "Providing guidance and monitoring",
-        "D": "Outcome of the project",
+        "A": "Sun Microsystems, Oracle Corporation",
+        "B": "Oracle Corporation, Sun Microsystems",
+        "C": "Sun Microsystems, Microsoft",
+        "D": "Bell Laboratories, Oracle Corporation",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "The project steps are identification of a project, defining a plan, fixing time frame and processing, providing guidance and monitoring, and outcome of the project.",
+      "explanation": "Java was developed at Sun Microsystems by James Gosling; Sun was later acquired by Oracle Corporation.",
       "distractorMistakeType": {
-        "A": "Careless Error",
-        "C": "Conceptual",
-        "D": "Conceptual"
+        "B": "Careless Error",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S13-Q23",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Queue Conditions",
-      "concept": "Front = Rear = 0 means one element",
+      "topic": "Operating Systems",
+      "subtopic": "Process State Transitions",
+      "concept": "Running to Ready on interrupt",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "In the array implementation of a queue, what does the condition Front = Rear = 0 indicate?",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "When a running process is interrupted, which process state transition takes place?",
       "options": {
-        "A": "The queue is empty",
-        "B": "The queue has exactly one element",
-        "C": "The queue is full",
-        "D": "The queue has overflowed",
+        "A": "Running to Wait/Block",
+        "B": "Running to Terminated",
+        "C": "Running to Suspend",
+        "D": "Running to Ready",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "Front = Rear = 0 is the condition for one element in the queue. An empty queue is indicated by Front > Rear, Front < 0 or Front = Null.",
+      "explanation": "An interrupt moves a process from Running back to Ready. Running to Wait/Block happens on an I/O or event wait, and Running to Terminated happens on exit.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Conceptual"
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S13-Q24",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "CPU Scheduling",
-      "concept": "SJF tie-breaking rule",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Registers and Counters",
+      "concept": "ripple counter",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "In Shortest Job First (SJF) scheduling, if two processes have equal next CPU bursts, which rule is used to break the tie?",
+      "sourceRef": "TRE 3.0 level: Registers and Counters",
+      "question": "An asynchronous counter is also called a:",
       "options": {
-        "A": "Round Robin",
-        "B": "FCFS",
-        "C": "Priority scheduling",
-        "D": "Aging",
+        "A": "Ring counter",
+        "B": "Parallel counter",
+        "C": "Johnson counter",
+        "D": "Ripple counter",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "When two CPU bursts are equal in SJF, the tie is broken using First-Come, First-Served (FCFS).",
+      "explanation": "The clock effect ripples from one flip-flop to the next. A synchronous counter is called a parallel counter.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S13-Q25",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "E-Marketplace",
-      "concept": "Vertical marketplace",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "OS Types",
+      "concept": "time sharing OS",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "An e-marketplace that caters to one particular industry or niche, such as Airbnb for accommodation rentals, is called a:",
+      "sourceRef": "TRE 3.0 level: OS Types",
+      "question": "Which operating system divides CPU time into small slices among many interactive users?",
       "options": {
-        "A": "Vertical marketplace",
-        "B": "Horizontal marketplace",
-        "C": "Global marketplace",
-        "D": "C2C marketplace",
+        "A": "Time-sharing",
+        "B": "Embedded",
+        "C": "Batch",
+        "D": "Single-user",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Vertical marketplaces serve a particular industry or niche (Etsy, Airbnb, Upwork, Uber). Horizontal marketplaces such as Amazon and Flipkart cover many industries.",
+      "explanation": "A time-sharing OS switches the CPU quickly between users, so each gets a small time slice.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
+        "B": "Memory/Fact",
         "C": "Confusion Between Concepts",
         "D": "Conceptual"
       }

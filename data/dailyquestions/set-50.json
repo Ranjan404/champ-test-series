@@ -1,0 +1,681 @@
+{
+  "setId": 50,
+  "title": "Daily Set 50",
+  "questions": [
+    {
+      "id": "D50-Q01",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Flip-Flops",
+      "concept": "latch versus flip flop",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The basic difference between a latch and a flip-flop is that a latch is",
+      "options": {
+        "A": "able to store 2 bits, a flip-flop only 1 bit",
+        "B": "edge triggered, a flip-flop is level sensitive",
+        "C": "combinational, a flip-flop is sequential",
+        "D": "level sensitive, a flip-flop is edge triggered",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A latch follows its input while enabled, whereas a flip-flop changes only at a clock edge. Both store one bit.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D50-Q02",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Memory Management",
+      "concept": "Runtime address mapping unit",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which hardware unit converts logical addresses to physical addresses while a program is running?",
+      "options": {
+        "A": "Direct Memory Access controller",
+        "B": "Control Unit",
+        "C": "Arithmetic Logic Unit",
+        "D": "Memory Management Unit",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The MMU does the mapping on every memory reference. The DMA controller moves data between devices and memory.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D50-Q03",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Animation",
+      "concept": "tweening",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In computer animation, the automatic creation of the in-between frames from two given key frames is called:",
+      "options": {
+        "A": "Rendering",
+        "B": "Morphing",
+        "C": "Tweening",
+        "D": "Masking",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The animator draws the key frames and the software fills in the frames between them. Morphing is the special effect of one shape changing into another.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "D50-Q04",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C operators",
+      "concept": "octal constant value",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C code?\nprintf(\"%d\", 010 + 10);",
+      "options": {
+        "A": "18",
+        "B": "22",
+        "C": "10",
+        "D": "20",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A constant that begins with 0 is octal, so 010 is 8 in decimal and 8 + 10 = 18.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D50-Q05",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Normalization",
+      "concept": "single attribute keys and 2NF",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A relation is in 1NF and each of its candidate keys has a single attribute. Such a relation is certainly in:",
+      "options": {
+        "A": "3NF",
+        "B": "BCNF",
+        "C": "2NF",
+        "D": "4NF",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Partial dependency is possible only when a key has two or more attributes, so 2NF holds. A transitive dependency may still exist.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D50-Q06",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Application Layer",
+      "concept": "Port number in a URL",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the URL http://www.example.org:8080/docs/index.html, the number 8080 is the",
+      "options": {
+        "A": "host address",
+        "B": "protocol version",
+        "C": "file size",
+        "D": "port number",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The number written after the host name and a colon is the port on which the server listens. If it is omitted, HTTP uses port 80.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D50-Q07",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Concurrency Control",
+      "concept": "strict two-phase locking",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In strict two-phase locking, a transaction must hold all its exclusive locks until it:",
+      "options": {
+        "A": "Commits or aborts",
+        "B": "Finishes its last read",
+        "C": "Obtains its last lock",
+        "D": "Completes its first write",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Holding exclusive locks to the end stops others from reading uncommitted data, so cascading rollback is avoided. Basic 2PL may release locks after the last lock is obtained.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D50-Q08",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Registers, Buses and Instruction Cycle",
+      "concept": "Bus bandwidth",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 32-bit data bus runs at 100 MHz and completes one transfer in every clock cycle. What is its bandwidth?",
+      "options": {
+        "A": "800 MB/s",
+        "B": "400 MB/s",
+        "C": "100 MB/s",
+        "D": "3200 MB/s",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Each transfer carries 4 bytes, so 4 x 100 million = 400 MB/s. The value 3200 is in megabits per second.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D50-Q09",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Python Programming",
+      "subtopic": "Loops",
+      "concept": "negative step range",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of print(list(range(10, 0, -3))) in Python?",
+      "options": {
+        "A": "[10, 7, 4, 1]",
+        "B": "[10, 7, 4]",
+        "C": "[]",
+        "D": "[10, 7, 4, 1, -2]",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The values go down by 3 and stop before reaching 0, so 1 is included and -2 is not.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Conceptual",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D50-Q10",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Hashing",
+      "concept": "Folding method result",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the folding method, the key 345678 is divided into the parts 345 and 678, and the parts are added. The sum modulo 100 is the hash address, which is",
+      "options": {
+        "A": "1023",
+        "B": "23",
+        "C": "10",
+        "D": "78",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "345 + 678 = 1023, and 1023 mod 100 = 23. The remainder with 100 is the last two digits of the sum.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "C": "Careless Error",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D50-Q11",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Error Detection and Correction",
+      "concept": "Two-dimensional parity",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What can two-dimensional (row and column) parity do that a simple parity bit cannot?",
+      "options": {
+        "A": "Locate and correct a single-bit error",
+        "B": "Correct any number of bit errors",
+        "C": "Work without adding redundant bits",
+        "D": "Detect a single-bit error in a block",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The failing row and the failing column cross at the wrong bit, so it can be corrected. Simple parity can already detect a single-bit error but cannot locate it.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D50-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Algorithm Design Paradigms",
+      "concept": "Branch and bound versus backtracking",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Branch and bound differs from simple backtracking mainly because it",
+      "options": {
+        "A": "does not build a state space tree",
+        "B": "uses bounds on the objective function to discard branches",
+        "C": "is used only for sorting problems",
+        "D": "never explores more than one branch",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Branch and bound is meant for optimisation: a node whose bound is no better than the best solution found is not explored. Both methods use a state space tree.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D50-Q13",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Unix/Linux",
+      "concept": "head and tail pipeline",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A file has 10 lines containing the numbers 1 to 10 in order. The command head -n 7 file | tail -n 2 shows:",
+      "options": {
+        "A": "1 and 2",
+        "B": "9 and 10",
+        "C": "7 and 8",
+        "D": "6 and 7",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "head passes on lines 1 to 7, and tail then shows the last two of these, 6 and 7.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "D50-Q14",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "OSI and TCP/IP Models",
+      "concept": "Error control at two layers",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): The transport layer performs error checking even though the data link layer already checks every link.\nReason (R): Data may get corrupted inside a router while it is moving from one link to the next.",
+      "options": {
+        "A": "A and R are true, but R does not explain A",
+        "B": "A is true, but R is false",
+        "C": "A and R are true, and R explains A",
+        "D": "A is false, but R is true",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Link-level checks protect data only while it crosses a link. Errors introduced inside routers are caught only by an end-to-end check, so R explains A.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D50-Q15",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graphs",
+      "concept": "Bipartite graph test",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A graph is bipartite if and only if it contains no",
+      "options": {
+        "A": "pendant vertex",
+        "B": "cycle of odd length",
+        "C": "cycle of even length",
+        "D": "vertex of odd degree",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Going round a cycle alternates between the two vertex sets, so it can close only after an even number of edges.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D50-Q16",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Disk Scheduling",
+      "concept": "Benefit of C-SCAN",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Compared with SCAN, the main benefit of C-SCAN is:",
+      "options": {
+        "A": "shorter rotational delay",
+        "B": "no need to know the head position",
+        "C": "more uniform waiting time",
+        "D": "no seek time at all",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "C-SCAN serves requests in one direction only and then returns, so cylinders at the ends do not wait much longer than those in the middle.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D50-Q17",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "ER Model",
+      "concept": "min tables with 1:N and M:N",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Two strong entity sets E1 and E2 have only simple attributes. They are linked by two relationships: R1 (one-to-many) and R2 (many-to-many), neither having its own attributes. What is the minimum number of tables needed?",
+      "options": {
+        "A": "5",
+        "B": "3",
+        "C": "4",
+        "D": "2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "E1 and E2 take one table each, R1 is stored as a foreign key on the many side, and R2 needs its own table: 3 in all.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D50-Q18",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Machine Learning",
+      "concept": "Five fold cross validation",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A data set of 200 records is used in 5-fold cross validation. How many records are used for training in each round?",
+      "options": {
+        "A": "40",
+        "B": "200",
+        "C": "160",
+        "D": "100",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The data is split into 5 folds of 40 records. One fold is used for testing and the other four, 160 records, for training.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D50-Q19",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "ones complement range",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The range of integers that can be stored in n bits using 1's complement is",
+      "options": {
+        "A": "-2^(n-1) to +(2^(n-1) - 1)",
+        "B": "-2^(n-1) to +2^(n-1)",
+        "C": "0 to (2^n - 1)",
+        "D": "-(2^(n-1) - 1) to +(2^(n-1) - 1)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "1's complement has two zeros, so its range is symmetric. The range starting at -2^(n-1) belongs to 2's complement.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D50-Q20",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Authentication and Access Control",
+      "concept": "Two-factor pair",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which login method is a true example of two-factor authentication?",
+      "options": {
+        "A": "Fingerprint and a face scan",
+        "B": "PIN and a password",
+        "C": "Password and a security question",
+        "D": "Password and an OTP sent to a phone",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Two-factor authentication combines different kinds of proof: something known (password) and something possessed (phone). A password with a PIN or security question uses the same kind twice.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D50-Q21",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Adders and Subtractors",
+      "concept": "ripple adder delay",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In an 8-bit ripple carry adder each full adder takes 10 ns to produce its carry and 15 ns to produce its sum after its inputs are ready. The most significant sum bit is ready after",
+      "options": {
+        "A": "95 ns",
+        "B": "120 ns",
+        "C": "85 ns",
+        "D": "80 ns",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The carry passes through 7 stages (70 ns), and then the last stage takes 15 ns for its sum: 70 + 15 = 85 ns.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D50-Q22",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "References and scope",
+      "concept": "reference versus pointer",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which statement correctly compares a reference and a pointer in C++?",
+      "options": {
+        "A": "A pointer must be initialised when declared; a reference need not be",
+        "B": "A reference must be initialised when declared; a pointer need not be",
+        "C": "A reference can be null in a valid program; a pointer cannot",
+        "D": "A reference can be made to refer to another variable; a pointer cannot",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A reference is an alias that is bound once at declaration. A pointer can be declared first, given an address later, changed, or set to null.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D50-Q23",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Input and Output Devices",
+      "concept": "Print dots calculation",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A printer has a resolution of 300 x 300 dpi. How many dots can it print in an area of 2 inches by 3 inches?",
+      "options": {
+        "A": "540000",
+        "B": "90000",
+        "C": "1800",
+        "D": "180000",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Each square inch holds 300 x 300 = 90000 dots, and the area is 6 square inches, giving 540000 dots.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D50-Q24",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Software Engineering",
+      "subtopic": "Software Testing",
+      "concept": "Statement versus branch coverage",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the code:\nif (x > 0)\n  y = 1;\nz = y + 2;\nThe minimum number of test cases for full statement coverage and full branch coverage are respectively:",
+      "options": {
+        "A": "1 and 2",
+        "B": "2 and 2",
+        "C": "1 and 1",
+        "D": "2 and 1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "One test with x > 0 executes every statement. Branch coverage also needs a test in which the condition is false.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D50-Q25",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "Partition with last element pivot",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the array 9, 3, 7, 1, 8, 5 after one call of this partition code with low = 0 and high = 5?\npivot = A[high]; i = low;\nfor (j = low; j < high; j++)\n  if (A[j] <= pivot) { swap(A[i], A[j]); i++; }\nswap(A[i], A[high]);",
+      "options": {
+        "A": "3, 1, 5, 7, 8, 9",
+        "B": "3, 1, 5, 9, 8, 7",
+        "C": "5, 3, 1, 7, 8, 9",
+        "D": "1, 3, 5, 9, 7, 8",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "3 is exchanged with 9, then 1 with 9, giving 3, 1, 7, 9, 8, 5. Finally the pivot 5 is exchanged with 7.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "C": "Careless Error",
+        "D": "Conceptual"
+      }
+    }
+  ]
+}

@@ -7,7 +7,7 @@ const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono-face", 
 
 export const metadata: Metadata = {
   title: { default: "Champ Test Series", template: "%s · Champ Test Series" },
-  description: "CSE practice tests: 50 sets of 25 syllabus-based questions with detailed reports.",
+  description: "CSE practice tests: 60 sets of 25 exam-level questions with detailed reports.",
   robots: { index: false, follow: false },
 };
 

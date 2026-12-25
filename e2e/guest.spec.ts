@@ -4,7 +4,7 @@ import { expect, test } from "@playwright/test";
 // (and back) for anything else. The free attempt lives in a cookie only.
 
 test("guest browses lists and is sent to login for locked sets", async ({ page }) => {
-  for (const path of ["/practice", "/pyq", "/gk", "/full-length", "/daily"]) {
+  for (const path of ["/practice", "/pyq", "/gk", "/full-length", "/tre4", "/daily"]) {
     await page.goto(path);
     await expect(page, path).toHaveURL(new RegExp(`${path}$`));
     await expect(page.getByText("You're browsing as a guest.")).toBeVisible();
@@ -13,7 +13,7 @@ test("guest browses lists and is sent to login for locked sets", async ({ page }
   // The dashboard and every non-free test stay private, with a return link to where the visitor was going.
   await page.goto("/dashboard");
   await expect(page).toHaveURL(/\/login\?next=%2Fdashboard$/);
-  for (const path of ["/pyq/2", "/gk/2", "/practice/1", "/full-length/1", "/daily/test", "/pyq/2/result"]) {
+  for (const path of ["/pyq/2", "/gk/2", "/practice/1", "/full-length/1", "/tre4/1", "/daily/test", "/pyq/2/result"]) {
     await page.goto(path);
     await expect(page, path).toHaveURL(/\/login\?next=/);
   }

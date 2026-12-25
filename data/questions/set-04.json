@@ -6,23 +6,23 @@
       "id": "S04-Q01",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Schedulers",
-      "concept": "Medium-term scheduler swapping",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "SOP, POS and K-Map",
+      "concept": "essential prime implicant",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which scheduler performs swap-in and swap-out of processes between RAM and secondary memory?",
+      "sourceRef": "TRE 3.0 level: SOP, POS and K-Map",
+      "question": "A prime implicant that alone covers at least one minterm is called:",
       "options": {
-        "A": "Long-term scheduler",
-        "B": "Medium-term scheduler",
-        "C": "Short-term scheduler",
-        "D": "Dispatcher",
+        "A": "Don't care term",
+        "B": "Essential prime implicant",
+        "C": "Canonical maxterm",
+        "D": "Redundant prime implicant",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "The medium-term scheduler swaps processes in and out between RAM and secondary memory. The long-term scheduler brings processes from disk to RAM.",
+      "explanation": "Since no other prime implicant covers that minterm, it must appear in the minimal expression.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -33,134 +33,134 @@
       "id": "S04-Q02",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "HTML Editors",
-      "concept": "WYSIWYG HTML editor example",
+      "topic": "Theory of Computation",
+      "subtopic": "Automata Basics",
+      "concept": "Symbol defined as a character",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which of the following is a WYSIWYG HTML editor that does not require deep HTML knowledge?",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "In automata basics, a symbol is defined as a:",
       "options": {
-        "A": "Notepad++",
-        "B": "VSCode",
-        "C": "Sublime Text",
-        "D": "Adobe Dreamweaver",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "WYSIWYG editors such as Adobe Dreamweaver, Amaya and BlueGriffon do not require hardcore HTML knowledge. Notepad++, VSCode and Sublime Text are textual editors.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S04-Q03",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Error Detection",
-      "concept": "Even parity bit determination",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "In an even parity transmission system, which data word needs a parity bit of 1?",
-      "options": {
-        "A": "0110010",
-        "B": "1011010",
-        "C": "1100110",
-        "D": "1111000",
+        "A": "Character",
+        "B": "Finite set of alphabets",
+        "C": "Set of states",
+        "D": "Finite set of words",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Even parity needs a parity bit of 1 when the data has an odd number of 1s. 0110010 has three 1s, while the others each have four.",
+      "explanation": "A symbol is a character; an alphabet is a finite set of symbols, a word a finite set of alphabets and a language a finite set of words.",
       "distractorMistakeType": {
-        "B": "Calculation",
-        "C": "Calculation",
-        "D": "Calculation"
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
-      "id": "S04-Q04",
+      "id": "S04-Q03",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "File Handling",
-      "concept": "write() vs writelines() return value",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "twos complement range",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "Which statement about Python's write() and writelines() file methods is correct?",
+      "sourceRef": "TRE 3.0 level: Complements and Signed Numbers",
+      "question": "What is the range of 8-bit signed numbers in 2's complement form?",
       "options": {
-        "A": "writelines() returns the number of characters written; write() does not",
-        "B": "Both write() and writelines() return the number of lines written",
-        "C": "write() returns the number of characters written; writelines() does not",
-        "D": "write() accepts a list of strings; writelines() accepts only one string",
+        "A": "-127 to +128",
+        "B": "0 to +255",
+        "C": "-128 to +127",
+        "D": "-127 to +127",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "write() writes a single string and returns the number of characters written. writelines() accepts an iterable of strings and does not return a count.",
+      "explanation": "The range is -2^7 to 2^7 - 1. The range -127 to +127 belongs to the 1's complement and sign-magnitude forms.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S04-Q04",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Paging Address Calculation",
+      "concept": "Frame number bits for 64 KB physical memory",
+      "source": "Generated",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "Physical memory is 64 KB and the frame size is 1 KB. How many bits does the physical address use for the frame number?",
+      "options": {
+        "A": "10",
+        "B": "6",
+        "C": "16",
+        "D": "64",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "64 KB = 2^16, so the physical address is 16 bits. The offset for 1 KB is 10 bits, leaving 16 - 10 = 6 bits for the frame number (64 frames).",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts",
+        "D": "Calculation"
       }
     },
     {
       "id": "S04-Q05",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Theory of Computation",
-      "subtopic": "Pushdown Automata",
-      "concept": "PDA extra memory structure",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arrays",
+      "concept": "array access complexity",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "A pushdown automaton is a finite automaton with extra memory in the form of a:",
+      "sourceRef": "TRE 3.0 level: Arrays",
+      "question": "What is the time complexity of accessing an array element by its index?",
       "options": {
-        "A": "Queue",
-        "B": "Tape",
-        "C": "Stack",
-        "D": "Register",
+        "A": "O(n)",
+        "B": "O(1)",
+        "C": "O(log n)",
+        "D": "O(n log n)",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "A PDA is a finite automaton with an extra stack that uses Last-In-First-Out memory management. It recognizes context-free (Type 2) languages.",
+      "explanation": "The address is computed directly from the base address and index, so access takes constant time.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
         "D": "Memory/Fact"
       }
     },
     {
       "id": "S04-Q06",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Subnetting",
-      "concept": "Usable hosts for /28 mask",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Ready Queue",
+      "concept": "Ready queue as selection pool when CPU is idle",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "How many hosts can be configured using the subnet mask 255.255.255.240?",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "When the CPU becomes idle, from which queue does the operating system select the next process to execute?",
       "options": {
-        "A": "14",
-        "B": "16",
-        "C": "30",
-        "D": "126",
+        "A": "Ready queue",
+        "B": "Device queue",
+        "C": "Waiting queue",
+        "D": "Blocked queue",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "255.255.255.240 leaves 4 host bits, giving 2^4 = 16 addresses, minus 2 reserved addresses, so 14 usable hosts.",
+      "explanation": "The CPU scheduler picks the next process from the ready queue, which holds processes waiting to be executed by the CPU.",
       "distractorMistakeType": {
-        "B": "Calculation",
-        "C": "Calculation",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
@@ -168,25 +168,25 @@
       "id": "S04-Q07",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Structures and Classes",
-      "concept": "Default access of struct vs class",
+      "topic": "DBMS & SQL",
+      "subtopic": "Relational Algebra",
+      "concept": "Non-basic operator",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "In C++, what is the default access of members of a struct and of a class?",
+      "sourceRef": "TRE 3.0 level: Relational Algebra",
+      "question": "Which of the following is NOT a fundamental operation of relational algebra?",
       "options": {
-        "A": "struct: private, class: public",
-        "B": "Both are private by default",
-        "C": "Both are public by default",
-        "D": "struct: public, class: private",
+        "A": "Set difference",
+        "B": "Projection",
+        "C": "Cartesian product",
+        "D": "Natural join",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Structure members are public by default, while class members are private by default.",
+      "explanation": "Natural join can be derived from Cartesian product, selection and projection, so it is not fundamental.",
       "distractorMistakeType": {
-        "A": "Careless Error",
+        "A": "Memory/Fact",
         "B": "Conceptual",
         "C": "Conceptual"
       }
@@ -194,486 +194,486 @@
     {
       "id": "S04-Q08",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "DBMS History",
-      "concept": "First DBMS creator",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Buses",
+      "concept": "USB full form",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "The first DBMS, known as Integrated Data Store (IDS), was created by:",
+      "sourceRef": "TRE 3.0 level: Buses",
+      "question": "USB stands for:",
       "options": {
-        "A": "E. F. Codd",
-        "B": "Charles Bachman",
-        "C": "James Gosling",
-        "D": "Ray Tomlinson",
+        "A": "Universal Service Bus",
+        "B": "Universal System Bus",
+        "C": "United Serial Bus",
+        "D": "Universal Serial Bus",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "Charles Bachman created the first DBMS, Integrated Data Store (IDS). E. F. Codd is known as the father of the relational database.",
+      "explanation": "USB is a standard serial interface for connecting peripheral devices.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
       }
     },
     {
       "id": "S04-Q09",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Attack Methods",
-      "concept": "Card skimming",
+      "topic": "DBMS & SQL",
+      "subtopic": "ER Model",
+      "concept": "One-to-one cardinality",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Copying credit or debit card data during an otherwise legitimate transaction is called:",
+      "sourceRef": "TRE 3.0 level: ER Model",
+      "question": "A country has one capital, and that city is the capital of only one country. This relationship is:",
       "options": {
-        "A": "Skimming",
-        "B": "Smishing",
-        "C": "Spoofing",
-        "D": "Sniffing",
+        "A": "One-to-One",
+        "B": "One-to-Many",
+        "C": "Many-to-One",
+        "D": "Many-to-Many",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Skimming copies card data during legitimate transactions. Smishing is phishing via SMS, and sniffing captures packets on a network.",
+      "explanation": "Each entity on either side is related to exactly one on the other side, so it is one-to-one.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Question Misread",
+        "C": "Question Misread",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S04-Q10",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Postfix Expressions",
-      "concept": "Postfix form evaluation with stack",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Paging",
+      "concept": "valid invalid bit",
       "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "The postfix form of A*B+C/D is AB*CD/+. Using a stack to evaluate it with A = 2, B = 3, C = 8 and D = 4, what is the result?",
+      "sourceRef": "TRE 3.0 level: Paging",
+      "question": "Which bit in a page table entry shows whether the page is present in main memory?",
       "options": {
-        "A": "5",
-        "B": "10",
-        "C": "4",
-        "D": "8",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Postfix evaluation uses a stack: A B * gives 6, C D / gives 2, and + gives 6 + 2 = 8.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Calculation",
-        "C": "Careless Error"
-      }
-    },
-    {
-      "id": "S04-Q11",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Machine Learning Types",
-      "concept": "Supervised learning example",
-      "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "Classifying Netflix reviews as positive, negative or neutral using labelled training data is an example of:",
-      "options": {
-        "A": "Unsupervised learning",
-        "B": "Supervised learning",
-        "C": "Reinforcement learning",
-        "D": "Fuzzy logic",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Supervised learning uses labelled training data, and classifying Netflix reviews is the source's example. Reinforcement learning relies on rewards and penalties.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S04-Q12",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Software Engineering",
-      "subtopic": "Process Model Selection",
-      "concept": "Spiral model chosen when team has less experience; includes risk analysis",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Which software process model is selected when the team has less experience on similar projects, and also includes risk analysis?",
-      "options": {
-        "A": "Waterfall model",
-        "B": "Build & Fix model",
-        "C": "Spiral model",
-        "D": "Prototyping model",
+        "A": "Dirty bit",
+        "B": "Parity bit",
+        "C": "Valid-invalid bit",
+        "D": "Reference bit",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "The spiral model is selected when the team has less experience on similar projects and it includes risk analysis. Prototyping is chosen when users are involved in all phases of SDLC.",
+      "explanation": "The valid-invalid bit tells whether the page is in memory. The dirty bit tells whether it was modified.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "B": "Memory/Fact",
         "D": "Confusion Between Concepts"
       }
     },
     {
-      "id": "S04-Q13",
-      "type": "multiple",
+      "id": "S04-Q11",
+      "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "File Modes",
-      "concept": "File modes with offset at end of file",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary Search Tree",
+      "concept": "bst root of insertion",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "Which Python file access modes place the file offset at the end of the file when it is opened? (Select all that apply)",
+      "sourceRef": "TRE 3.0 level: Binary Search Tree",
+      "question": "Keys 45, 20, 60, 10, 30 are inserted into an empty BST in this order. Which key is the root?",
       "options": {
-        "A": "'r+' (read and write)",
-        "B": "'a' (append)",
-        "C": "'w' (write)",
-        "D": "'a+' (append and read)",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B",
-        "D"
-      ],
-      "explanation": "Append modes 'a' and 'a+' open the file with the offset at the end and create the file if absent. 'r+' and 'w' start at the beginning, and 'w' overwrites existing contents.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "S04-Q14",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Flip-Flops",
-      "concept": "T flip-flop frequency division",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "A T flip-flop used as a toggle switch receives a 10 kHz clock input. What is its output frequency?",
-      "options": {
-        "A": "5 kHz",
-        "B": "10 kHz",
-        "C": "20 kHz",
-        "D": "2.5 kHz",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The output frequency of a T flip-flop is half of its input frequency, so 10 kHz becomes 5 kHz.",
-      "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Conceptual",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "S04-Q15",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "Process State Transitions",
-      "concept": "Running to Ready transition cause",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which event moves a process from the Running state back to the Ready state?",
-      "options": {
-        "A": "An I/O request",
-        "B": "Process exit",
-        "C": "Scheduler dispatch",
-        "D": "An interrupt",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Running to Ready happens on an interrupt. An I/O request moves it to Wait/Block, exit moves it to Terminated, and dispatch moves Ready to Running.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Question Misread"
-      }
-    },
-    {
-      "id": "S04-Q16",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "Database Concepts",
-      "concept": "Metadata is data about data stored in catalog/dictionary",
-      "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "In a DBMS, the data about the data, such as schema and constraints, is called metadata. Where is it stored?",
-      "options": {
-        "A": "In the transaction log",
-        "B": "In a catalog or dictionary",
-        "C": "In the primary key index",
-        "D": "In the query buffer",
+        "A": "60",
+        "B": "45",
+        "C": "10",
+        "D": "30",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Metadata is data about the data and is stored in a catalog or dictionary. The DBMS stores schema and constraints as metadata.",
+      "explanation": "The first key inserted into an empty BST becomes the root. No rotation is done in a simple BST.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Conceptual",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S04-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "CPU Cycle",
+      "concept": "Second step of CPU cycle is decode",
+      "source": "Generated",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "In the CPU (machine) cycle, which step comes immediately after fetching an instruction?",
+      "options": {
+        "A": "Store",
+        "B": "Execute",
+        "C": "Decode",
+        "D": "Interrupt",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The CPU cycle is Fetch, Decode, Execute; decode comes second.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S04-Q13",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Complexity",
+      "concept": "space complexity meaning",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Complexity",
+      "question": "The space complexity of an algorithm refers to the:",
+      "options": {
+        "A": "Number of users running it",
+        "B": "Number of lines in its code",
+        "C": "Time needed for its execution",
+        "D": "Memory needed for its execution",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "It measures how memory use grows with input size.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S04-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Network Devices",
+      "concept": "Gateway as single entry and exit point",
+      "source": "Generated",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "Which statement about a gateway in an organisation's network is correct?",
+      "options": {
+        "A": "It can be implemented only as a hardware device",
+        "B": "It is an analog device that regenerates weak signals",
+        "C": "It is an eight-pin connector at the end of a network cable",
+        "D": "All data entering or leaving the network passes through it",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A gateway is the key access point between the organisation's network and the Internet; it can be software, hardware or both.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S04-Q15",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "SDLC",
+      "concept": "Design stage involves algorithm and flowchart",
+      "source": "Generated",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "In the SDLC stages, preparing the algorithm and flowchart for the solution is done during:",
+      "options": {
+        "A": "Development",
+        "B": "Deployment",
+        "C": "Requirement Analysis",
+        "D": "Design",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The Design stage involves the algorithm and flowchart; coding is done in Development.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S04-Q16",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stack",
+      "concept": "Stack overflow condition",
+      "source": "Generated",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "What is the condition called when an attempt is made to push an element into a stack that is already full?",
+      "options": {
+        "A": "Overflow",
+        "B": "Underflow",
+        "C": "Push",
+        "D": "Pop",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Overflow occurs when trying to push an element into a full stack. Underflow occurs when trying to remove an element from an empty stack.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S04-Q17",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Loops in C++",
-      "concept": "do-while executes at least once",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java Data Types",
+      "concept": "Sum of truncated casts in Java",
       "source": "Generated",
       "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "How many times is \"Good morning\" printed by this C++ code?\nint i = 2;\ndo {\n    cout << \"Good morning\\n\";\n    i++;\n} while (i < 1);",
+      "question": "What is the value of x after this Java statement?\n\nint x = (int) 9.99 + (int) 2.5;",
       "options": {
-        "A": "0",
-        "B": "2",
-        "C": "1",
-        "D": "Infinitely",
+        "A": "11",
+        "B": "13",
+        "C": "10",
+        "D": "12",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "do-while is exit-controlled, so the body runs once before the condition is checked. After i becomes 3, i < 1 is false and the loop ends.",
+      "explanation": "Each cast truncates its own value: (int) 9.99 is 9 and (int) 2.5 is 2, so x = 11. Truncation discards the fraction; it does not round to 10 + 3 = 13.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Calculation",
-        "D": "Careless Error"
+        "B": "Conceptual",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "S04-Q18",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Network Protocols",
-      "concept": "RARP purpose",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks",
+      "concept": "stack end used",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "Which protocol is used to find an IP address when only the MAC address is known?",
+      "sourceRef": "TRE 3.0 level: Stacks",
+      "question": "Insertion and deletion in a stack take place at:",
       "options": {
-        "A": "ARP",
-        "B": "DNS",
-        "C": "RARP",
-        "D": "DHCP",
+        "A": "Any position",
+        "B": "The top only",
+        "C": "The bottom only",
+        "D": "Opposite ends",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "RARP finds the IP address when only the MAC address is known. ARP does the reverse, finding a MAC address from a known IP address.",
+      "explanation": "Both push and pop act on the top of the stack.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "A": "Memory/Fact",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S04-Q19",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Chomsky Hierarchy",
-      "concept": "LBA and context-sensitive grammar",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Data Link Layer",
+      "concept": "Contention-based MAC protocol usage",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Linear Bounded Automata accept languages generated by which grammar type in the Chomsky hierarchy?",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Contention-based MAC protocols are commonly used in which type of network?",
       "options": {
-        "A": "Type 1 (context-sensitive)",
-        "B": "Type 2 (context-free)",
-        "C": "Type 3 (regular)",
-        "D": "Type 0 (unrestricted grammar)",
+        "A": "ATM networks",
+        "B": "Point-to-point networks",
+        "C": "Ethernet networks",
+        "D": "Token Ring networks",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "Type 1 context-sensitive languages are accepted by Linear Bounded Automata. Type 0 goes with Turing machines, Type 2 with PDA and Type 3 with finite automata.",
+      "explanation": "Ethernet nodes contend for the shared medium; Token Ring uses token passing instead of contention.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S04-Q20",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Web Development Tools",
-      "concept": "DHTML for dynamic webpages",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which of the following is used to create dynamic webpages?",
-      "options": {
-        "A": "HTML",
-        "B": "CSS",
-        "C": "XML",
-        "D": "DHTML",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "DHTML (Dynamic Hypertext Markup Language) is used to create dynamic webpages, while HTML is used to create static webpages.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "S04-Q21",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Malware Types",
-      "concept": "Polymorphic virus",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "De Morgan's Theorem",
+      "concept": "Complement of A'B + CD'",
       "source": "Generated",
       "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "A virus that keeps changing its type and signature is called a:",
+      "question": "Using De Morgan's theorem, what is the complement of (NOT A)·B + C·(NOT D)?",
       "options": {
-        "A": "Resident virus",
-        "B": "Polymorphic virus",
-        "C": "Boot sector virus",
-        "D": "Macro virus",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Polymorphic viruses keep changing their type and signature. Resident viruses stay in RAM, and boot sector viruses infect boot sectors.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S04-Q22",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Arrays",
-      "concept": "Element count of a 3-D array",
-      "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "How many elements are stored in the array declared as int arr[4][5][8]?",
-      "options": {
-        "A": "17",
-        "B": "40",
-        "C": "160",
-        "D": "32",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "The number of elements is the product of the dimensions: 4 x 5 x 8 = 160.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Careless Error",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "S04-Q23",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AI History",
-      "concept": "First AI chatbot ELIZA",
-      "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "Which was the first AI chatbot, introduced in 1961?",
-      "options": {
-        "A": "ELIZA",
-        "B": "ChatGPT",
-        "C": "Alexa",
-        "D": "Siri",
+        "A": "(A + NOT B)·(NOT C + D)",
+        "B": "(A + B)·(C + D)",
+        "C": "(NOT A)·(NOT B) + C·D",
+        "D": "(NOT A + B)·(C + NOT D)",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "ELIZA was the first AI chatbot, introduced in 1961. ChatGPT was released by OpenAI in 2022.",
+      "explanation": "Complementing a sum gives the product of complements, and complementing each product term gives a sum of complemented literals: (A'B)' = A + B' and (CD')' = C' + D, so the result is (A + B')(C' + D).",
       "distractorMistakeType": {
+        "B": "Careless Error",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S04-Q21",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Big Data",
+      "concept": "Veracity characteristic of big data",
+      "source": "Generated",
+      "sourceRef": "01_PDF_01_TO_05.md",
+      "question": "Which characteristic of Big Data refers to data that may be inconsistent, biased, noisy or abnormal?",
+      "options": {
+        "A": "Value",
+        "B": "Variety",
+        "C": "Velocity",
+        "D": "Veracity",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Veracity concerns the trustworthiness of data, which may be inconsistent, biased, noisy or abnormal. Velocity is the rate of generation, Variety the forms of data, and Value the hidden useful knowledge.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S04-Q22",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Character Codes",
+      "concept": "ASCII full form",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Character Codes",
+      "question": "What is the full form of ASCII?",
+      "options": {
+        "A": "Automatic Standard Code for Information Interchange",
+        "B": "American Scientific Code for International Interchange",
+        "C": "American Standard Code for Information Interchange",
+        "D": "American Standard Code for Internet Information",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "ASCII stands for American Standard Code for Information Interchange.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
         "B": "Memory/Fact",
-        "C": "Memory/Fact",
         "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S04-Q23",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Common HTML Tags",
+      "concept": "Link tag for external style sheets",
+      "source": "Generated",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "Which HTML tag is used to link an external style sheet to a page?",
+      "options": {
+        "A": "<meta>",
+        "B": "<href>",
+        "C": "<a>",
+        "D": "<link>",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The <link> tag connects external resources such as style sheets; <a> creates hyperlinks on the page.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S04-Q24",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing Types",
-      "concept": "White box testing alternate name",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Cryptography Basics",
+      "concept": "Role of a cryptanalyst",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "White box testing, where the internal structure and code are visible to the tester, is also known as:",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "A person who attempts to break ciphertext in order to obtain the original plaintext is called a:",
       "options": {
-        "A": "Closed box testing",
-        "B": "Functional testing",
-        "C": "Boundary value testing",
-        "D": "Glass box testing",
+        "A": "Steganographer",
+        "B": "Cryptographer",
+        "C": "Cryptanalyst",
+        "D": "Key distributor",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "White box testing is also called Open, Glass or Transparent Box Testing because the code is visible. Black box testing is based on requirements with code hidden.",
+      "explanation": "A cryptanalyst attempts to break ciphertext to recover the original plaintext.",
       "distractorMistakeType": {
-        "A": "Conceptual",
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     },
     {
       "id": "S04-Q25",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
       "subtopic": "Exception Handling",
-      "concept": "finally with unhandled exception",
+      "concept": "Exceptions handled at run time but errors not",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "What happens when this code runs?\ntry:\n    print(1/0)\nexcept ValueError:\n    print(\"V\")\nfinally:\n    print(\"F\")",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Which statement correctly describes the difference between an error and an exception?",
       "options": {
-        "A": "V is printed, then F is printed",
-        "B": "F is printed, then ZeroDivisionError is re-raised",
-        "C": "Only V is printed and the program ends normally",
-        "D": "ZeroDivisionError stops the program before F prints",
+        "A": "Both are identical and handled the same way",
+        "B": "Exceptions can be handled at run time, but errors cannot",
+        "C": "Errors can be handled at run time, but exceptions cannot",
+        "D": "Neither can be handled once the program starts",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "1/0 raises ZeroDivisionError, which the ValueError handler does not match. The finally block always runs, and the unhandled exception is re-raised after it finishes.",
+      "explanation": "Exceptions are run-time problems that a program can catch and handle (for example with try-catch), whereas errors cannot be handled at run time.",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "C": "Conceptual",
+        "C": "Confusion Between Concepts",
         "D": "Conceptual"
       }
     }

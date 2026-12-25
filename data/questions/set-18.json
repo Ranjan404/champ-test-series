@@ -5,136 +5,136 @@
     {
       "id": "S18-Q01",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "CPU Scheduling",
-      "concept": "Starvation and preemption in scheduling algorithms",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Expressions",
+      "concept": "infix meaning",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "Which statement about CPU scheduling algorithms is correct?",
+      "sourceRef": "TRE 3.0 level: Expressions",
+      "question": "In which notation is the operator written between its operands?",
       "options": {
-        "A": "FCFS is a preemptive scheduling algorithm",
-        "B": "SJF is a preemptive scheduling algorithm",
-        "C": "Round Robin avoids starvation using a fixed time quantum",
-        "D": "Priority scheduling exists only in a non-preemptive version",
+        "A": "Suffix",
+        "B": "Prefix",
+        "C": "Infix",
+        "D": "Postfix",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Round Robin is preemptive and gives every process a fixed time quantum, so there is no starvation. FCFS and SJF are non-preemptive, and Priority has both versions.",
+      "explanation": "A + B is infix. In postfix (suffix) notation the operator comes after the operands.",
       "distractorMistakeType": {
-        "A": "Conceptual",
+        "A": "Memory/Fact",
         "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "D": "Conceptual"
       }
     },
     {
       "id": "S18-Q02",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Introduction to Multimedia",
-      "concept": "Term multimedia coined by Bob Goldstein",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Boolean Algebra",
+      "concept": "A plus one",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Who coined the term \"multimedia\"?",
+      "sourceRef": "TRE 3.0 level: Boolean Algebra",
+      "question": "In Boolean algebra, A + 1 is equal to:",
       "options": {
-        "A": "Bob Goldstein",
-        "B": "Bob Bemer",
-        "C": "Noam Chomsky",
-        "D": "Watts S. Humphrey",
+        "A": "A",
+        "B": "0",
+        "C": "A'",
+        "D": "1",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "The term multimedia was coined by Bob Goldstein. Bob Bemer proposed ASCII, Noam Chomsky gave the grammar hierarchy and Watts S. Humphrey is called the father of software engineering.",
+      "explanation": "ORing anything with 1 gives 1. The result A comes from A + 0.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
       "id": "S18-Q03",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Generations of Languages",
-      "concept": "Fourth generation languages",
+      "difficulty": "Easy",
+      "topic": "Software Engineering",
+      "subtopic": "Process Models",
+      "concept": "Agile model supports iterative development",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "In the generations of programming languages, SQL, Python and Perl belong to which generation?",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "Which process model supports iterative development and is commonly used by teams that deliver work in short iterations?",
       "options": {
-        "A": "Second generation",
-        "B": "Third generation",
-        "C": "Fourth generation",
-        "D": "Fifth generation",
+        "A": "Waterfall model",
+        "B": "Agile model",
+        "C": "Build and Fix model",
+        "D": "Linear sequential model",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Fourth generation languages are database/scripting languages such as Perl, Python, Ruby, SQL and MatLab. Third generation covers C, C++, Java and FORTRAN.",
+      "explanation": "The agile model supports iterative development; waterfall and the linear sequential model are non-iterative, and Build and Fix has no planned iterations.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S18-Q04",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "RDBMS Concepts",
-      "concept": "Cardinality is the number of tuples in a relation",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "OR from NAND",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "In an RDBMS table, the number of tuples (rows) is called the table's:",
+      "sourceRef": "TRE 3.0 level: Logic Gates",
+      "question": "How many two-input NAND gates are required to build a two-input OR gate?",
       "options": {
-        "A": "Degree",
-        "B": "Cardinality",
-        "C": "Schema",
-        "D": "Field",
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "Cardinality is the number of tuples (rows) in a relation, while degree is the number of attributes (columns). Schema is the structure of the database.",
+      "explanation": "Two NAND gates invert A and B, and the third gives (A'B')' = A + B.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Memory/Fact"
+        "B": "Confusion Between Concepts",
+        "D": "Calculation"
       }
     },
     {
       "id": "S18-Q05",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Introduction to Python",
-      "concept": "Origin of Python's name",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Transactions",
+      "concept": "Two-phase locking growing phase",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "The name of the Python language is derived from:",
+      "sourceRef": "TRE 3.0 level: Transactions",
+      "question": "In two-phase locking, what can a transaction do during the growing phase?",
       "options": {
-        "A": "A species of large snake",
-        "B": "An earlier language named ABC",
-        "C": "A Greek mythological serpent",
-        "D": "Monty Python's Flying Circus",
+        "A": "Release locks but not acquire any",
+        "B": "Neither acquire nor release locks",
+        "C": "Acquire locks but not release any",
+        "D": "Acquire and release locks freely",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "Guido van Rossum named Python after the television series \"Monty Python's Flying Circus\".",
+      "explanation": "In the growing phase locks are only acquired. In the shrinking phase they are only released.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
@@ -142,238 +142,103 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "Computer Networks",
-      "subtopic": "Networking Cables and Media",
-      "concept": "RJ-45 is the 8-pin Ethernet connector",
+      "subtopic": "Network Topologies",
+      "concept": "Mesh topology wire count",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which connector used with twisted pair cable has 8 pins and is meant for Ethernet devices?",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "A fully connected mesh topology has 6 nodes. How many wires are required to connect them?",
       "options": {
-        "A": "RJ-45",
-        "B": "RJ-11",
-        "C": "ST (Straight Tip)",
-        "D": "SC (Subscriber Connector)",
+        "A": "15",
+        "B": "12",
+        "C": "30",
+        "D": "36",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "RJ-45 is an 8-pin connector for Ethernet devices, whereas RJ-11 is a 6-pin connector for telephones. ST and SC are fibre optic cable connectors.",
+      "explanation": "A fully connected mesh with n nodes needs n(n-1)/2 wires. For n = 6: 6 x 5 / 2 = 15.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "B": "Conceptual",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "S18-Q07",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Search by Hashing",
-      "concept": "Hash collision with remainder method",
+      "difficulty": "Hard",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Types of AI",
+      "concept": "AI types vs AI branches",
       "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "A hash table of size 10 uses the remainder method h(element) = element % 10. Which pair of elements causes a collision?",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "Which of the following is NOT one of the four types of AI?",
       "options": {
-        "A": "21 and 32",
-        "B": "15 and 51",
-        "C": "40 and 14",
-        "D": "34 and 54",
+        "A": "Reactive Machines",
+        "B": "Theory of Mind",
+        "C": "Expert Systems",
+        "D": "Limited Memory",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "34 % 10 = 4 and 54 % 10 = 4, so both map to index 4 and collide. The other pairs give different remainders.",
+      "explanation": "The four types of AI are Reactive Machines, Limited Memory, Theory of Mind and Self-aware AI. Expert Systems is a branch of AI, not a type.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Careless Error",
-        "C": "Calculation"
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S18-Q08",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Pushdown Automata",
-      "concept": "Pushdown automata associated with Joel Moses (1960)",
+      "topic": "Operating Systems",
+      "subtopic": "Deadlock",
+      "concept": "cycle with single instances",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Which machine model of the Theory of Computation is associated with Joel Moses and the year 1960?",
+      "sourceRef": "TRE 3.0 level: Deadlock",
+      "question": "In a resource allocation graph where each resource has one instance, a cycle means that there is:",
       "options": {
-        "A": "Finite automata",
-        "B": "Pushdown automata",
-        "C": "Linear bounded automata",
-        "D": "Turing machine",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Pushdown automata are associated with Joel Moses (1960) and accept Type 2 context-free languages. Finite automata trace back to McCulloch and Pitts (1943) and the Turing machine to Alan Turing (1936).",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S18-Q09",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Cyber Laws and Cybercrime",
-      "concept": "Cyber laundering definition",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "The electronic transfer of illegally obtained money with the goal of hiding its source and destination is called:",
-      "options": {
-        "A": "Cyber stalking",
-        "B": "Cyber forensics",
-        "C": "Cyber laundering",
-        "D": "Cyber contraband",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Cyber laundering is the electronic transfer of illegally obtained money to hide its source and destination. Cyber forensics collects and analyses digital evidence, and cyber stalking is online harassment.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S18-Q10",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Number System Complements",
-      "concept": "16's complement of a hexadecimal number",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "What is the 16's complement of (1BA)16?",
-      "options": {
-        "A": "(E45)16",
-        "B": "(E46)16",
-        "C": "(F46)16",
-        "D": "(E56)16",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "The 15's complement is FFF - 1BA = E45. Adding 1 gives the 16's complement, (E46)16.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Calculation",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "S18-Q11",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Project Based Learning",
-      "concept": "Unique bill identification in restaurant project",
-      "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "In the restaurant order-processing project, how is every bill uniquely identified?",
-      "options": {
-        "A": "By date and order number",
-        "B": "By item code and quantity",
-        "C": "By customer name and kiosk",
-        "D": "By the manager's login ID",
+        "A": "A deadlock",
+        "B": "A page fault",
+        "C": "A safe state",
+        "D": "A free resource",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Every bill is uniquely identified using the date and order number, and the order number starts from 1 every day. Item code and quantity are used to place orders.",
+      "explanation": "With single-instance resources, a cycle is both necessary and sufficient for deadlock.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
-      "id": "S18-Q12",
+      "id": "S18-Q09",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Deep Learning",
-      "concept": "Deep learning associated with Geoffrey Hinton",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "BCD, Gray and Excess-3 Codes",
+      "concept": "weighted code",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Deep learning is associated with which computer scientist?",
+      "sourceRef": "TRE 3.0 level: BCD, Gray and Excess-3 Codes",
+      "question": "Which of the following is a weighted code?",
       "options": {
-        "A": "John McCarthy",
-        "B": "Arthur Samuel",
-        "C": "Alan Turing",
-        "D": "Geoffrey Hinton",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Deep learning, a subset of machine learning built on multi-layer neural networks, is associated with Geoffrey Everest Hinton. John McCarthy coined Artificial Intelligence and Arthur Samuel coined Machine Learning.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S18-Q13",
-      "type": "multiple",
-      "difficulty": "Hard",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Cryptography Basics",
-      "concept": "Key usage and cipher facts",
-      "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "Which of the following statements about cryptography are correct? (Select all that apply)",
-      "options": {
-        "A": "In asymmetric encryption, the receiver uses its private key",
-        "B": "DES (Data Encryption Standard) was designed by IBM",
-        "C": "Steganography converts plaintext into ciphertext",
-        "D": "Symmetric encryption uses a public and private key pair",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A",
-        "B"
-      ],
-      "explanation": "In asymmetric encryption the sender uses the public key and the receiver uses the private key, and DES was designed by IBM. Steganography hides data inside media rather than transforming it, and symmetric encryption uses one secret key.",
-      "distractorMistakeType": {
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S18-Q14",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Compiler, Assembler and Interpreter",
-      "concept": "Interpreter translates line by line and stops at an error",
-      "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "Which language translator converts high-level code into machine language line by line and stops execution at the line where an error is found?",
-      "options": {
-        "A": "Compiler",
-        "B": "Assembler",
-        "C": "Interpreter",
-        "D": "Loader",
+        "A": "Gray",
+        "B": "Excess-3",
+        "C": "8421 BCD",
+        "D": "ASCII",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "An interpreter translates high-level code line by line and halts at the line containing an error. A compiler translates the whole program at once, and an assembler converts assembly language into machine language.",
+      "explanation": "In 8421 BCD each bit position has a fixed weight. Excess-3 and Gray are unweighted codes.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -381,61 +246,412 @@
       }
     },
     {
-      "id": "S18-Q15",
+      "id": "S18-Q10",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Network Topology",
-      "concept": "Links in a full mesh network",
+      "difficulty": "Easy",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Computer Virus",
+      "concept": "VIRUS acronym full form",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "How many links are required to connect 12 devices in a fully connected mesh network?",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "What does VIRUS stand for in cyber security?",
       "options": {
-        "A": "132",
-        "B": "66",
-        "C": "12",
-        "D": "144",
+        "A": "Vital Information Resource Under Seize",
+        "B": "Vital Internet Resource Using Software",
+        "C": "Very Important Resource Under Siege",
+        "D": "Virtual Information Routine Under Security",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "VIRUS stands for Vital Information Resource Under Seize. A computer virus copies itself and infects a computer without the owner's permission or knowledge.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S18-Q11",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "RISC and CISC",
+      "concept": "RISC full form",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: RISC and CISC",
+      "question": "RISC stands for:",
+      "options": {
+        "A": "Reduced Instruction System Computer",
+        "B": "Reduced Instruction Set Computer",
+        "C": "Rapid Instruction Set Computer",
+        "D": "Random Instruction Set Computer",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "A full mesh of n devices needs n(n-1)/2 links: 12 x 11 / 2 = 66.",
+      "explanation": "RISC processors use a small set of simple instructions.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "C": "Conceptual",
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S18-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Prim's Algorithm",
+      "concept": "Prim's algorithm starts from any vertex",
+      "source": "Generated",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "Which minimum spanning tree algorithm starts with any vertex and repeatedly chooses the minimum weight edge from the already connected vertices?",
+      "options": {
+        "A": "Floyd-Warshall algorithm",
+        "B": "Dijkstra's algorithm",
+        "C": "Prim's algorithm",
+        "D": "Kruskal's algorithm",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Prim's algorithm is greedy, starts with any vertex and picks the minimum weight edge from connected vertices. Kruskal's algorithm instead starts with the least weighted edge in the whole graph.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S18-Q13",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "ASCII",
+      "concept": "7-bit ASCII binary of a character",
+      "source": "Generated",
+      "sourceRef": "01_PDF_01_TO_05.md",
+      "question": "The ASCII value of 'T' is 84. What is its 7-bit binary code?",
+      "options": {
+        "A": "1010100",
+        "B": "1001010",
+        "C": "1100100",
+        "D": "1010010",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "84 = 64 + 16 + 4, which is 1010100 in 7-bit binary. This matches the ASCII table used to encode the word DATA.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Calculation",
         "D": "Calculation"
+      }
+    },
+    {
+      "id": "S18-Q14",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Exception Handling",
+      "concept": "Divide by zero is an exception",
+      "source": "Generated",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Which of the following is an example of an exception in C++?",
+      "options": {
+        "A": "An expression written with wrong syntax",
+        "B": "Using a variable that was never declared",
+        "C": "A missing semicolon at the end of a statement",
+        "D": "Division of a number by zero at run time",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Divide by zero is a problem that arises during execution, which makes it an exception. The other three are compile-time (syntax) problems.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S18-Q15",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Instruction Cycle",
+      "concept": "PC during fetch",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Instruction Cycle",
+      "question": "During an instruction fetch, the contents of the program counter are first transferred to the:",
+      "options": {
+        "A": "MBR",
+        "B": "MAR",
+        "C": "ALU",
+        "D": "Accumulator",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The address in the PC goes to the MAR to select the memory location. The fetched instruction then arrives in the MBR.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S18-Q16",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "Capitalised Python keywords",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C++ Tools",
+      "concept": "GCC full form",
+      "source": "Generated",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "Among compilers used for C++, GCC stands for:",
+      "options": {
+        "A": "GNU C Code",
+        "B": "General C Compiler",
+        "C": "Global Compiler Chain",
+        "D": "GNU Compiler Collection",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "GCC is the GNU Compiler Collection, listed with Turbo C++, Dev C++, Borland C++ and Microsoft Visual C++.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S18-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Payment Systems",
+      "concept": "RTGS full form",
       "source": "Generated",
       "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which group contains only Python keywords that begin with an uppercase letter?",
+      "question": "In e-commerce payment systems, RTGS stands for:",
       "options": {
-        "A": "True, False, None",
-        "B": "Null, True, False",
-        "C": "Yield, Lambda, Pass",
-        "D": "None, Nonlocal, Global",
+        "A": "Real Time Gateway Settlement",
+        "B": "Rapid Transfer Gateway System",
+        "C": "Remote Transaction Gross Service",
+        "D": "Real Time Gross Settlement",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "RTGS stands for Real Time Gross Settlement, one of the electronic fund transfer systems listed with NEFT, IMPS and UPI.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S18-Q18",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary Search",
+      "concept": "Precondition for binary search",
+      "source": "Generated",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "Which condition must the list satisfy before binary search can be applied?",
+      "options": {
+        "A": "It must be sorted",
+        "B": "It must have an odd number of elements",
+        "C": "It must contain only positive numbers",
+        "D": "It must have no duplicate elements",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "True, False and None are the capitalised keywords; all other Python keywords, such as yield, lambda, nonlocal and global, are lowercase.",
+      "explanation": "Binary search relies on the ordering of elements, so the list must be sorted (ascending, descending or alphabetical).",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
+        "B": "Conceptual",
         "C": "Conceptual",
-        "D": "Careless Error"
+        "D": "Conceptual"
       }
     },
     {
-      "id": "S18-Q17",
+      "id": "S18-Q19",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Chomsky Hierarchy",
+      "concept": "Noam Chomsky described as a linguist",
+      "source": "Generated",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "The hierarchy that organizes grammars and languages into four classes is credited to a person described as a linguist and computer scientist. Who is it?",
+      "options": {
+        "A": "Alonzo Church",
+        "B": "Noam Chomsky",
+        "C": "John Myhill",
+        "D": "Alan Turing",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Noam Chomsky, a linguist and computer scientist, organized languages into the four-level Chomsky hierarchy.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S18-Q20",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Hashing",
+      "concept": "chaining structure",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Hashing",
+      "question": "In separate chaining, the keys with the same hash address are stored in a:",
+      "options": {
+        "A": "Two-dimensional array",
+        "B": "Linked list",
+        "C": "Stack",
+        "D": "Circular queue",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Each table slot points to a linked list of the colliding keys.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S18-Q21",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "OS Basics",
+      "concept": "android kernel base",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: OS Basics",
+      "question": "The Android operating system is based on the kernel of which operating system?",
+      "options": {
+        "A": "Windows",
+        "B": "Linux",
+        "C": "macOS",
+        "D": "MS-DOS",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Android is built on a modified Linux kernel.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S18-Q22",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "nearly sorted best",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Sorting",
+      "question": "Which sorting algorithm is most suitable for a nearly sorted list?",
+      "options": {
+        "A": "Selection sort",
+        "B": "Merge sort",
+        "C": "Heap sort",
+        "D": "Insertion sort",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Insertion sort makes very few shifts on nearly sorted data and runs in almost linear time.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S18-Q23",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Network Types by Access",
+      "concept": "Intranet for employees only",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "A network accessible only to the employees of an organisation is called:",
+      "options": {
+        "A": "Internet",
+        "B": "Intranet",
+        "C": "MAN",
+        "D": "Extranet",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Internet is open to all, Intranet is only for employees and Extranet is shared between two companies.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S18-Q24",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Database Administrator",
+      "concept": "Role of DBA",
+      "source": "Generated",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "Who is responsible for maintaining, securing and operating databases and ensuring data is correctly stored and retrieved?",
+      "options": {
+        "A": "Network administrator",
+        "B": "Application tester",
+        "C": "End user",
+        "D": "Database Administrator (DBA)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The DBA maintains, secures and operates databases and works with developers to design new features.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S18-Q25",
       "type": "single",
       "difficulty": "Hard",
       "topic": "Operating Systems",
@@ -445,236 +661,20 @@
       "sourceRef": "15_PDF_93_TO_102.md",
       "question": "In segmentation, what does the segment limit field of a segment table entry store?",
       "options": {
-        "A": "The starting address of the segment in physical memory",
-        "B": "The frame number into which the segment is loaded",
-        "C": "The number of offset bits in the logical address",
-        "D": "The size of the segment",
+        "A": "The size of the segment",
+        "B": "The number of offset bits in the logical address",
+        "C": "The starting address of the segment in physical memory",
+        "D": "The frame number into which the segment is loaded",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
       "explanation": "Each segment table entry holds a segment base (the starting address in physical memory) and a segment limit (the size of the segment). Frame numbers and offset bits belong to paging address translation.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "S18-Q18",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Types of Graph",
-      "concept": "Bipartite graph definition",
-      "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "A graph whose vertices are divided into two sets such that no edge joins two vertices of the same set is called a:",
-      "options": {
-        "A": "Complete graph",
-        "B": "Connected graph",
-        "C": "Bipartite graph",
-        "D": "Acyclic graph",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "In a bipartite graph the vertices are divided into two sets with no edges within the same set. A complete graph connects every vertex to every other vertex, and an acyclic graph contains no cycles.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S18-Q19",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Buffer Memory",
-      "concept": "Buffer memory holds data in RAM during transfer between devices",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which memory is a temporary storage area located in RAM that holds data while it is being transferred between devices?",
-      "options": {
-        "A": "Buffer memory",
-        "B": "Cache memory",
-        "C": "Virtual memory",
-        "D": "Register memory",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Buffer memory is temporary storage in RAM used while transferring data between devices. Virtual memory borrows secondary storage to give the illusion of a larger RAM, and registers reside inside the CPU.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S18-Q20",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Bots and Virtual Assistants",
-      "concept": "Samsung's virtual assistant is Bixby",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Which virtual assistant belongs to Samsung?",
-      "options": {
-        "A": "Cortana",
-        "B": "Bixby",
-        "C": "Siri",
-        "D": "Alexa",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Bixby is Samsung's virtual assistant. Cortana is from Microsoft, Siri from Apple and Alexa from Amazon.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S18-Q21",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "Pumping Lemma",
-      "concept": "Pumping lemma proves languages are not regular or not context-free",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "What is the pumping lemma mainly used for in automata theory?",
-      "options": {
-        "A": "Minimizing the number of states in a DFA",
-        "B": "Deciding whether a Turing machine halts on an input",
-        "C": "Converting an NFA into an equivalent DFA",
-        "D": "Proving that certain languages are not regular or not context-free",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "The pumping lemma exists for regular and context-free languages and is used to prove that certain languages are not regular or not context-free. DFA state minimization uses the Myhill-Nerode theorem, and the halting problem is undecidable.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "S18-Q22",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Multimedia Project Development",
-      "concept": "Order of the five stages of multimedia project development",
-      "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Which is the correct order of the five stages of multimedia project development?",
-      "options": {
-        "A": "Planning, Developing, Designing, Testing, Deploying",
-        "B": "Planning, Designing, Developing, Testing, Deploying",
-        "C": "Designing, Planning, Developing, Deploying, Testing",
-        "D": "Planning, Designing, Testing, Developing, Deploying",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "A multimedia project moves through five stages in this order: Planning, Designing, Developing, Testing and Deploying.",
-      "distractorMistakeType": {
-        "A": "Careless Error",
-        "C": "Conceptual",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S18-Q23",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Database History",
-      "concept": "First DBMS and its creator",
-      "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Which of the following pairings is correct?",
-      "options": {
-        "A": "First DBMS: Integrated Data Store, by Charles Bachman",
-        "B": "First graphical query language: SQL",
-        "C": "Father of relational database: Charles Bachman",
-        "D": "First DBMS: Query by Example (QBE), created by E. F. Codd",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The first DBMS, Integrated Data Store (IDS), was created by Charles Bachman. QBE was the first graphical query language, and E. F. Codd is the father of the relational database.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
+        "B": "Conceptual",
         "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S18-Q24",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Software Engineering",
-      "subtopic": "Process Models",
-      "concept": "Waterfall was the first process model",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Which software process model was the first process model?",
-      "options": {
-        "A": "Spiral model",
-        "B": "Prototyping model",
-        "C": "Waterfall model",
-        "D": "Agile model",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "The Waterfall model was the first software process model. It is not suitable for accommodating changes or complex projects.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S18-Q25",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Bitwise Operators",
-      "concept": "Left shift assignment followed by right shift",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "What is the output of this C++ code?\n\nint a = 5;\na <<= 2;\na = a >> 1;\ncout << a;",
-      "options": {
-        "A": "20",
-        "B": "5",
-        "C": "40",
-        "D": "10",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "a <<= 2 shifts 5 (binary 101) left by two bits, giving 20 (binary 10100). a >> 1 then shifts it right by one bit, giving 10.",
-      "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
       }
     }
   ]

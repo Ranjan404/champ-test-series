@@ -1,9 +1,9 @@
 import { describe, expect, it } from "vitest";
 import { applyReset, isUnlocked, startPractice, submitPractice } from "@/lib/progress";
-import { emptyProgress } from "@/lib/store";
+import { emptyProgress, upgradeProgress } from "@/lib/store";
 import { buildSetList, buildSetReport } from "@/lib/report";
 import { getAllGkSets, getGkSet, parseGkSetId, gkSetCount, gkTrack } from "@/lib/gk";
-import type { OptionKey } from "@/lib/types";
+import { GK_VERSION, type OptionKey, type Progress } from "@/lib/types";
 
 describe("GK/GS sets", () => {
   it("every set file loads with 25 Hindi single-answer questions", async () => {
@@ -72,5 +72,34 @@ describe("GK/GS sets", () => {
     expect(out.nextUnlocked).toBeNull();
     expect(track.unlockedUpTo).toBe(total);
     expect(buildSetReport(last, track, [last], total).hasNextSet).toBe(false);
+  });
+
+  it("archives results made on the old GK/GS questions once and keeps unlocked sets", () => {
+    const history = [{ setId: 1, attemptNo: 1, score: 18, correct: 18, incorrect: 0, notAttempted: 7, wrong: [], date: "2026-11-05T00:00:00Z" }];
+    const old = {
+      practiceVersion: 2,
+      unlockedUpTo: 4,
+      sets: { "2": { status: "completed" } },
+      history: [],
+      gk: { unlockedUpTo: 9, sets: { "1": { status: "completed", answers: { "G01-Q01": ["A"] } } }, history },
+    } as unknown as Progress;
+    const p = upgradeProgress(old);
+    expect(p.gk).toEqual({ unlockedUpTo: 9, sets: {}, history: [] });
+    expect(p.gkVersion).toBe(GK_VERSION);
+    expect(p.gkArchive).toHaveLength(1);
+    expect(p.gkArchive![0]).toMatchObject({ version: 1, history: [{ score: 18 }] });
+    expect(p.sets).toHaveProperty("2"); // current practice results are untouched
+    upgradeProgress(p);
+    expect(p.gkArchive).toHaveLength(1);
+  });
+
+  it("has 50 sets in the TRE mix, without maths", async () => {
+    const sets = await getAllGkSets();
+    expect(sets).toHaveLength(50);
+    for (const s of sets) {
+      const n: Record<string, number> = {};
+      for (const q of s.questions) n[q.topic] = (n[q.topic] ?? 0) + 1;
+      expect(n).toEqual({ "सामान्य विज्ञान": 6, "समसामयिकी एवं सामान्य जागरूकता": 7, "भूगोल एवं पर्यावरण": 6, "आधुनिक भारत का इतिहास": 6 });
+    }
   });
 });

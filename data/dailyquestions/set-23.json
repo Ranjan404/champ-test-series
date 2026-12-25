@@ -6,107 +6,107 @@
       "id": "D23-Q01",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Transactions",
-      "concept": "Isolation",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Decoders, Encoders and Comparators",
+      "concept": "decoder as demultiplexer",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p20",
-      "question": "Which ACID property ensures that concurrently executing transactions do not affect each other?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A decoder can be used as a demultiplexer by applying the data to its",
       "options": {
-        "A": "Isolation",
-        "B": "Consistency",
-        "C": "Atomicity",
-        "D": "Durability",
+        "A": "output lines",
+        "B": "most significant input",
+        "C": "enable input",
+        "D": "least significant input",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "Isolation keeps concurrent transactions from interfering with each other.",
+      "explanation": "The select code goes to the normal decoder inputs, and the selected output then follows the data on the enable input.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D23-Q02",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gates",
-      "concept": "Derived gates",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "CPU Scheduling",
+      "concept": "Preemptive priority completion",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p5",
-      "question": "XOR and XNOR gates fall under which category?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "P1 (arrival 0, burst 5, priority 2), P2 (arrival 1, burst 3, priority 1) and P3 (arrival 2, burst 4, priority 3) are scheduled by preemptive priority; smaller number means higher priority. When does P1 complete?",
       "options": {
-        "A": "Derived gates",
-        "B": "Basic gates",
-        "C": "Sequential gates",
-        "D": "Universal gates",
+        "A": "5 ms",
+        "B": "12 ms",
+        "C": "8 ms",
+        "D": "9 ms",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "Logic gates are classified as basic (AND, OR, NOT), universal (NAND, NOR) and derived (XOR, XNOR).",
+      "explanation": "P1 runs 0-1, P2 preempts it and runs 1-4, then P1 runs its remaining 4 ms from 4 to 8. P3 runs last, from 8 to 12.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Question Misread",
+        "D": "Calculation"
       }
     },
     {
       "id": "D23-Q03",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Stacks",
-      "concept": "Stack definition",
+      "topic": "Python Programming",
+      "subtopic": "Modules",
+      "concept": "randint inclusive range",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q82",
-      "question": "Which of the following best describes a stack?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which Python call can return any integer from 1 to 6, including 6, like the roll of a die?",
       "options": {
-        "A": "An ordered collection of items in which insertion and deletion take place only at one end (the top)",
-        "B": "A hierarchical collection of nodes",
-        "C": "An unordered collection of items accessed by keys",
-        "D": "An ordered collection in which insertion happens at the rear and deletion at the front",
+        "A": "random.randrange(6)",
+        "B": "random.randint(1, 6)",
+        "C": "random.randrange(1, 6)",
+        "D": "random.random(1, 6)",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "A stack is an ordered LIFO collection where push and pop occur only at the top; rear-insert/front-delete describes a queue.",
+      "explanation": "randint(a, b) includes both ends. randrange(1, 6) stops at 5, randrange(6) gives 0 to 5, and random() takes no arguments.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
+        "A": "Conceptual",
         "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     },
     {
       "id": "D23-Q04",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "OSI Protocols",
-      "concept": "NCP ambiguity",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Process Synchronisation",
+      "concept": "Readers-writers access rules",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p11",
-      "question": "In layer-wise OSI protocol lists, the acronym 'NCP' appears at two different layers with two different expansions. Which matching is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the readers-writers problem, consider the statements:\n1. Two or more readers may read the shared data at the same time.\n2. One writer and one reader may access the shared data at the same time.\nWhich is/are correct?",
       "options": {
-        "A": "Data Link layer: NetWare Core Protocol; Presentation layer: Network Control Protocol",
-        "B": "Transport layer: Network Core Protocol; Application layer: Network Control Program",
-        "C": "Data Link layer: Network Control Protocol; Presentation layer: NetWare Core Protocol",
-        "D": "Network layer: Network Control Protocol; Session layer: NetWare Core Protocol",
+        "A": "1 only",
+        "B": "Both 1 and 2",
+        "C": "2 only",
+        "D": "Neither 1 nor 2",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "Network Control Protocol (part of PPP) is a Data Link layer protocol, while NetWare Core Protocol (Novell) is listed under the Presentation layer.",
+      "explanation": "Reading does not change the data, so many readers are safe together. A writer needs exclusive access, with no other reader or writer.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
+        "B": "Conceptual",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
@@ -115,80 +115,80 @@
       "type": "single",
       "difficulty": "Easy",
       "topic": "DBMS & SQL",
-      "subtopic": "DBMS Basics",
-      "concept": "First DBMS creator",
+      "subtopic": "Normalization",
+      "concept": "transitive dependency example",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p18",
-      "question": "Who created the first DBMS?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In EMP(EmpID, EName, DeptID, DeptName), EmpID is the key and DeptID → DeptName. The dependency of DeptName on EmpID is:",
       "options": {
-        "A": "Charles Babbage",
-        "B": "E. F. Codd",
-        "C": "Charles Bachman",
-        "D": "Dennis Ritchie",
+        "A": "Trivial",
+        "B": "Transitive",
+        "C": "Partial",
+        "D": "Multivalued",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Charles Bachman developed the first DBMS, the Integrated Data Store (IDS), in the 1960s; E. F. Codd later proposed the relational model.",
+      "explanation": "EmpID → DeptID and DeptID → DeptName, so DeptName depends on the key through a non-key attribute. A partial dependency needs a composite key.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D23-Q06",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Hashing",
-      "concept": "Hash table efficiency",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Ethernet",
+      "concept": "Ethernet padding",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q24",
-      "question": "Which data structure supports efficient searching, insertion and deletion of elements, taking O(1) time on average?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The minimum payload of an Ethernet frame is 46 bytes. If the network layer hands over a 20-byte packet, how many bytes of padding are added?",
       "options": {
-        "A": "Queue",
-        "B": "Linked list",
-        "C": "Stack",
-        "D": "Hash table",
+        "A": "26",
+        "B": "18",
+        "C": "28",
+        "D": "44",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "A hash table computes the location of a key with a hash function, giving average O(1) search, insert and delete; stacks, queues and linked lists need O(n) to search.",
+      "explanation": "Padding = 46 - 20 = 26 bytes, which brings the frame up to the 64-byte minimum including 18 bytes of header and FCS.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "C": "Conceptual"
+        "B": "Confusion Between Concepts",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D23-Q07",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Machine Learning",
-      "concept": "Supervised learning",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "ER Model",
+      "concept": "overlapping specialization",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q134",
-      "question": "In which type of learning is labelled training data used?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "PERSON is specialised into STUDENT and EMPLOYEE, and one person may belong to both at the same time. This specialisation is:",
       "options": {
-        "A": "Unsupervised learning",
-        "B": "Reinforcement learning",
-        "C": "Clustering",
-        "D": "Supervised learning",
+        "A": "Disjoint",
+        "B": "Overlapping",
+        "C": "Recursive",
+        "D": "Total",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "Supervised learning trains a model on input-output pairs (labelled data); unsupervised learning uses unlabelled data.",
+      "explanation": "If an entity can be in more than one subclass, the specialisation is overlapping. Total only says that every entity must be in some subclass.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
       }
     },
     {
@@ -196,376 +196,376 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "Computer Networks",
-      "subtopic": "Transmission Modes",
-      "concept": "Full duplex example",
+      "subtopic": "Signals and Encoding",
+      "concept": "Bit rate of 16-QAM",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p15",
-      "question": "Which of the following is an example of full duplex communication?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A modem uses 16-QAM and sends 1200 signal elements per second. Its bit rate is",
       "options": {
-        "A": "Keyboard to CPU",
-        "B": "Mobile phone call",
-        "C": "Television broadcast",
-        "D": "Walkie-talkie",
+        "A": "19,200 bps",
+        "B": "300 bps",
+        "C": "1200 bps",
+        "D": "4800 bps",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "In full duplex both sides can send and receive simultaneously, as in mobile calls and video conferencing.",
+      "explanation": "16-QAM carries log2(16) = 4 bits per signal element, so bit rate = 1200 x 4 = 4800 bps.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D23-Q09",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Identifiers",
-      "concept": "Special symbol invalid",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "AVL Trees",
+      "concept": "Maximum height of AVL with seven nodes",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p40",
-      "question": "Which of the following identifiers is invalid because of the characters it uses?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the greatest possible height, counted in edges, of an AVL tree containing 7 nodes?",
       "options": {
-        "A": "total@marks",
-        "B": "TOTAL",
-        "C": "totalMarks",
-        "D": "total_marks",
+        "A": "4",
+        "B": "2",
+        "C": "6",
+        "D": "3",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Special symbols such as !, @, # and $ are not allowed in identifiers.",
+      "explanation": "The minimum number of nodes for height 3 is 7 and for height 4 is 12, so 7 nodes can reach height 3 but not 4. Height 2 is the least possible height.",
       "distractorMistakeType": {
+        "A": "Calculation",
         "B": "Conceptual",
-        "C": "Question Misread",
-        "D": "Question Misread"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D23-Q10",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Minterms and Maxterms",
-      "concept": "Maxterm for given inputs",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Quality and Maintenance",
+      "concept": "Software does not wear out",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q163",
-      "question": "Which maxterm corresponds to the input combination A = 0, B = 1?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): Software does not wear out with use in the way hardware does.\nReason (R): Software is never changed after it has been delivered.\nChoose the correct answer.",
       "options": {
-        "A": "A' + B",
-        "B": "A + B'",
-        "C": "A' + B'",
-        "D": "A + B",
+        "A": "A and R are true, and R is the correct explanation of A",
+        "B": "A and R are true, but R is not the correct explanation of A",
+        "C": "A is false but R is true",
+        "D": "A is true but R is false",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "In a maxterm a variable is uncomplemented when it is 0 and complemented when it is 1, giving A + B'.",
+      "explanation": "Software has no physical parts to wear out, so A is true. R is false because software is changed often during maintenance, and such changes may even add new faults.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Careless Error",
-        "D": "Careless Error"
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D23-Q11",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory",
-      "concept": "Cache memory technology",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Indexing",
+      "concept": "binary search block access",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q161",
-      "question": "Cache memory is made up of:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A single-level sorted index occupies 512 blocks. Using binary search on the index and then reading the data block, the number of block accesses needed to fetch a record is about:",
       "options": {
-        "A": "SRAM",
-        "B": "DRAM",
-        "C": "ROM",
-        "D": "Registers",
+        "A": "10",
+        "B": "513",
+        "C": "256",
+        "D": "9",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Cache uses fast static RAM (SRAM), which needs no refresh; main memory uses DRAM.",
+      "explanation": "Binary search needs log2(512) = 9 block accesses on the index, and one more access reads the data block: 10.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
+        "B": "Conceptual",
         "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "D": "Careless Error"
       }
     },
     {
       "id": "D23-Q12",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Java Comments",
-      "concept": "Documentation comment",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Recursion",
+      "concept": "Printing before and after recursive call",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p46",
-      "question": "Which Java comment type is also known as a 'doc comment' and begins with /** ?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is printed by f(3)?\nvoid f(int n) {\n  if (n == 0) return;\n  printf(\"%d \", n);\n  f(n - 1);\n  printf(\"%d \", n);\n}",
       "options": {
-        "A": "Single-line comment",
-        "B": "Documentation comment",
-        "C": "Multi-line comment",
-        "D": "Block annotation",
+        "A": "3 2 1 3 2 1",
+        "B": "3 2 1 1 2 3",
+        "C": "3 3 2 2 1 1",
+        "D": "1 2 3 3 2 1",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Documentation comments start with /** and end with */; the javadoc tool uses them to generate API documentation.",
+      "explanation": "The first printf runs while calls are being made (3 2 1) and the second one runs while they return in reverse order (1 2 3).",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "A": "Conceptual",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D23-Q13",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Aggregate Functions",
-      "concept": "COUNT(*)",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Conversion",
+      "concept": "bits to hex digits",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q111",
-      "question": "Which SQL function call counts the number of rows returned by a query?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many hexadecimal digits are needed to write a 14-bit binary number?",
       "options": {
-        "A": "SUM()",
-        "B": "TOTAL()",
-        "C": "COUNT(*)",
-        "D": "NUMBER()",
+        "A": "7",
+        "B": "4",
+        "C": "5",
+        "D": "3",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "COUNT(*) returns the number of rows, including rows with NULLs; SUM adds numeric values.",
+      "explanation": "Each hex digit covers 4 bits, so 14 bits need 14/4 rounded up = 4 digits.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D23-Q14",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Digital Payment Terms",
-      "concept": "Incorrect expansion",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "Which abbreviation-expansion pair is INCORRECT?",
-      "options": {
-        "A": "EFT: Electronic Fund Transfer",
-        "B": "IMPS: Immediate Payment Service",
-        "C": "RTGS: Real Time Gross Settlement",
-        "D": "NEFT: National Electronic Fast Transfer",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "NEFT is National Electronic Funds Transfer, not Fast Transfer; the other three pairs are correct.",
-      "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Question Misread",
-        "C": "Question Misread"
-      }
-    },
-    {
-      "id": "D23-Q15",
-      "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Networks",
-      "concept": "LPWAN count",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Algorithm Design Paradigms",
+      "concept": "Activity selection trace",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p18",
-      "question": "A commonly cited list of LPWAN network types is: 4G LTE IoT, 5G IoT, Cat-0, Cat-1, LoRaWAN, NB-IoT/Cat-M2 and Sigfox. How many LPWAN types does this list contain?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Activities have (start, finish) times (1, 4), (3, 5), (0, 6), (5, 7), (6, 10) and (8, 11). What is the maximum number of non-overlapping activities one person can perform?",
       "options": {
-        "A": "6",
-        "B": "4",
-        "C": "7",
+        "A": "4",
+        "B": "2",
+        "C": "3",
         "D": "5",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "The list contains seven LPWAN types: 4G LTE IoT, 5G IoT, Cat-0, Cat-1, LoRaWAN, NB-IoT/Cat-M2 and Sigfox.",
+      "explanation": "Choosing by earliest finishing time gives (1, 4), (5, 7) and (8, 11), which are 3 activities.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Careless Error",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D23-Q15",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Codes",
+      "concept": "gray in shaft encoder",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Gray code is preferred over straight binary in a rotating shaft position encoder because",
+      "options": {
+        "A": "only one bit changes between adjacent positions",
+        "B": "each bit position has a fixed weight",
+        "C": "it can correct errors in the reading",
+        "D": "it needs fewer bits for each position",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "With a single bit change, a reading taken during a transition is wrong by at most one position. Gray code uses the same number of bits as binary.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D23-Q16",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Network Layer",
-      "concept": "ARP purpose",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Operator overloading",
+      "concept": "overloaded minus chaining",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p11",
-      "question": "ARP (Address Resolution Protocol) is used to find the:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C++ code?\nclass Num { public: int v; Num(int x) { v = x; }\n  Num operator-(Num n) { return Num(v - n.v); } };\nint main() { Num a(12), b(4), c(3); Num d = a - b - c; cout << d.v; }",
       "options": {
-        "A": "Port number of a service",
-        "B": "Domain name of a host",
-        "C": "MAC address from a known IP address",
-        "D": "IP address from a known MAC address",
+        "A": "9",
+        "B": "5",
+        "C": "11",
+        "D": "15",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "ARP resolves a known IP address to the corresponding MAC (physical) address on the local network.",
+      "explanation": "a - b - c is evaluated from left to right as (a - b) - c = (12 - 4) - 3 = 5. Grouping from the right would wrongly give 11.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "C": "Conceptual",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D23-Q17",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Java Data Types",
-      "concept": "byte range",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Registers, Buses and Instruction Cycle",
+      "concept": "Multiplexers for common bus",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p46",
-      "question": "What is the range of the Java byte data type?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A common bus for 16 registers of 32 bits each is to be built with multiplexers. What is required?",
       "options": {
-        "A": "-127 to 128",
-        "B": "0 to 255",
-        "C": "-32,768 to 32,767",
-        "D": "-128 to 127",
+        "A": "32 multiplexers of size 16 x 1",
+        "B": "32 multiplexers of size 32 x 1",
+        "C": "16 multiplexers of size 32 x 1",
+        "D": "16 multiplexers of size 16 x 1",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "byte is an 8-bit signed type, so its range is -2^7 to 2^7 - 1, i.e. -128 to 127.",
+      "explanation": "One multiplexer is needed for each bit of the word (32), and each one chooses among 16 registers, so its size is 16 x 1.",
       "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Confusion Between Concepts",
-        "C": "Calculation"
+        "B": "Calculation",
+        "C": "Confusion Between Concepts",
+        "D": "Calculation"
       }
     },
     {
       "id": "D23-Q18",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Boot Process",
-      "concept": "Bootstrap loader in ROM",
+      "difficulty": "Hard",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Machine Learning",
+      "concept": "F1 score numerical",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q262",
-      "question": "ROM is needed for storing an initial program called the:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A model has a precision of 0.6 and a recall of 0.3. What is its F1-score?",
       "options": {
-        "A": "Bootstrap loader",
-        "B": "Kernel",
-        "C": "Computer startup loader",
-        "D": "OS version",
+        "A": "0.45",
+        "B": "0.18",
+        "C": "0.40",
+        "D": "0.90",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "The bootstrap loader stored in ROM runs at power-on and loads the operating system from secondary storage into memory.",
+      "explanation": "F1 = 2 x 0.6 x 0.3 / (0.6 + 0.3) = 0.36 / 0.9 = 0.40. The value 0.45 is the arithmetic mean, but F1 uses the harmonic mean.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "A": "Confusion Between Concepts",
+        "B": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D23-Q19",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Languages",
-      "concept": "Match SQL categories",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "OS Types and Functions",
+      "concept": "Batch OS job grouping",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p21",
-      "question": "Which matching of SQL command to language category is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Why did early batch operating systems group jobs with similar requirements together?",
       "options": {
-        "A": "INSERT: DML, REVOKE: DCL, ROLLBACK: TCL",
-        "B": "INSERT: DDL, REVOKE: TCL, ROLLBACK: DCL",
-        "C": "INSERT: DCL, REVOKE: DML, ROLLBACK: TCL",
-        "D": "INSERT: DML, REVOKE: TCL, ROLLBACK: DCL",
+        "A": "To let users interact with running jobs",
+        "B": "To give each user a fixed time slice",
+        "C": "To reduce set-up time between jobs",
+        "D": "To run each job on a separate CPU",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "INSERT manipulates data (DML), REVOKE controls permissions (DCL) and ROLLBACK controls transactions (TCL).",
+      "explanation": "Jobs needing the same compiler or tapes ran one after another, so set-up time was saved. Time slices and interaction belong to time-sharing systems.",
       "distractorMistakeType": {
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D23-Q20",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Expression Notation",
-      "concept": "Exponent associativity",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "IPv6",
+      "concept": "IPv6 header features",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p32",
-      "question": "According to the rules of expression evaluation, the exponent operator (^) is evaluated in which direction?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about the IPv6 base header.\n1. It has a fixed length of 40 bytes.\n2. It contains a header checksum field that is updated by every router.\nWhich is/are correct?",
       "options": {
-        "A": "Left to right",
-        "B": "Any order",
-        "C": "Top to bottom",
-        "D": "Right to left",
+        "A": "Both 1 and 2",
+        "B": "Neither 1 nor 2",
+        "C": "1 only",
+        "D": "2 only",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "^ is right-associative, so A^B^C means A^(B^C). Brackets, * /, and + - are evaluated left to right.",
+      "explanation": "The checksum was removed in IPv6 to speed up processing at routers. The base header is always 40 bytes and options go into extension headers.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Conceptual",
-        "C": "Conceptual"
+        "D": "Conceptual"
       }
     },
     {
       "id": "D23-Q21",
       "type": "single",
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Raster and Vector Graphics",
-      "concept": "Vectorization",
+      "subtopic": "Images & Graphics",
+      "concept": "CMYK for printing",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "Converting a raster (pixel-based) image into a vector (curve-based) image is known as:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which colour model is used by colour printers, which work by putting inks on paper?",
       "options": {
-        "A": "Rasterization",
-        "B": "Warping",
-        "C": "Rendering",
-        "D": "Vectorization",
+        "A": "YUV",
+        "B": "HSV",
+        "C": "RGB",
+        "D": "CMYK",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Vectorization converts raster image to vector image, i.e. pixels into curves/paths.",
+      "explanation": "Cyan, magenta, yellow and black inks subtract light from white paper. RGB is additive and is used in screens.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
         "C": "Confusion Between Concepts"
       }
     },
@@ -573,52 +573,52 @@
       "id": "D23-Q22",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "elif",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java basics",
+      "concept": "order of package import class",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Which keyword does Python use for an 'else if' condition?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a Java source file, what is the correct order of these parts?",
       "options": {
-        "A": "else if",
-        "B": "elsif",
-        "C": "elif",
-        "D": "elseif",
+        "A": "package, class, import",
+        "B": "class, package, import",
+        "C": "import, package, class",
+        "D": "package, import, class",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Python uses elif for else-if branches.",
+      "explanation": "The package statement, if present, must be the first statement. Import statements follow it, and class definitions come after them.",
       "distractorMistakeType": {
         "A": "Careless Error",
-        "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "B": "Conceptual",
+        "C": "Memory/Fact"
       }
     },
     {
       "id": "D23-Q23",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "File Systems",
-      "concept": "iOS file system",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Interrupts, DMA and I/O",
+      "concept": "Isolated I/O",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p48",
-      "question": "Which file system is used by Apple's iOS?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about isolated (I/O mapped) I/O:\n1. It uses separate instructions such as IN and OUT.\n2. It reduces the address space available to memory.\nWhich is/are correct?",
       "options": {
-        "A": "FAT12",
-        "B": "APFS",
-        "C": "NTFS",
-        "D": "EXT4",
+        "A": "1 only",
+        "B": "Both 1 and 2",
+        "C": "2 only",
+        "D": "Neither 1 nor 2",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Apple File System (APFS) is used by iOS (and newer macOS).",
+      "explanation": "Isolated I/O has its own address space and instructions, so the memory space is not reduced. The reduction occurs in memory-mapped I/O.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
+        "B": "Conceptual",
         "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
@@ -626,55 +626,55 @@
     {
       "id": "D23-Q24",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Boolean Algebra",
-      "concept": "Number of Boolean functions of n variables",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks & Expressions",
+      "concept": "Leftover symbols in bracket matching",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q170",
-      "question": "How many distinct Boolean functions (expressions) can be formed with four Boolean variables?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In bracket checking with a stack, the whole expression has been read without any mismatch, but the stack is not empty. This means the expression has",
       "options": {
-        "A": "16",
-        "B": "65536",
-        "C": "256",
-        "D": "4",
+        "A": "a closing bracket without an opening bracket",
+        "B": "brackets of all types correctly matched",
+        "C": "an opening bracket without a closing bracket",
+        "D": "an operator without enough operands",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "With n variables there are 2^n input combinations, each mapped to 0 or 1, giving 2^(2^n) functions; for n = 4 that is 2^16 = 65536.",
+      "explanation": "Only opening brackets are pushed, so symbols left at the end are unmatched opening brackets. An extra closing bracket would be found earlier as a pop on an empty stack.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "C": "Calculation",
-        "D": "Question Misread"
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D23-Q25",
       "type": "single",
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "topic": "Theory of Computation",
-      "subtopic": "Chomsky Hierarchy",
-      "concept": "Ordering by power",
+      "subtopic": "Decidability",
+      "concept": "undecidable cfg problem",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p45",
-      "question": "Arrange the machines in increasing order of computational power.",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of these problems is undecidable?",
       "options": {
-        "A": "TM < LBA < PDA < FA",
-        "B": "FA < PDA < LBA < TM",
-        "C": "FA < LBA < PDA < TM",
-        "D": "PDA < FA < LBA < TM",
+        "A": "Whether a DFA accepts a given string",
+        "B": "Whether two given DFAs are equivalent",
+        "C": "Whether a given CFG generates no string",
+        "D": "Whether a given CFG is ambiguous",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "Power increases from finite automata (Type 3) to PDA (Type 2), LBA (Type 1) and Turing machines (Type 0).",
+      "explanation": "No algorithm can test ambiguity for every CFG. Emptiness of a CFG and the listed DFA problems all have algorithms.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
       }
     }
   ]

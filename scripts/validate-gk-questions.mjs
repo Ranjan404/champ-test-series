@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Validates data/gk_questions/set-XX.json (Hindi GK/GS questions for BPSC TRE 4.0, 25 per set).
 // Usage: node scripts/validate-gk-questions.mjs [setNumber ...]
-// Every set has the exam-style topic mix in MIX, 5 Easy / 12 Medium / 8 Hard, single-answer questions only.
+// Every set has the topic mix of the real TRE papers in MIX (no maths), 3-5 Bihar questions, and mostly Easy/Medium questions.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -9,26 +9,19 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DIR = path.join(ROOT, "data", "gk_questions");
 
-const LUCENT = /^LUCENT_GK_2024#p\d{1,3}$/;
-/** Topic mix per set: topic -> [questions per set, allowed sourceRef pattern], and sub-splits inside a topic
- * (subtopic prefix -> count per set). */
+const BOOK = /^(LUCENT_GK_2024#p\d{1,3}|EXPERT#[A-Z][a-z]+)$/;
+const BOOK_OR_WEB = /^(LUCENT_GK_2024#p\d{1,3}|EXPERT#[A-Z][a-z]+|WEB#20\d\d-\d\d https?:\/\/\S+)$/;
+/** Topic mix per set: topic -> [questions per set, allowed sourceRef pattern]. */
 const MIX = {
-  topics: {
-    "इतिहास": [5, LUCENT],
-    "भूगोल एवं पर्यावरण": [5, LUCENT],
-    "भारतीय राजव्यवस्था": [3, LUCENT],
-    "भारतीय अर्थव्यवस्था": [1, LUCENT],
-    "सामान्य विज्ञान": [6, LUCENT],
-    "विविध": [2, LUCENT],
-    "बिहार सामान्य ज्ञान": [3, /^EXPERT#Bihar$/],
-  },
-  subs: {
-    "इतिहास": { "प्राचीन भारत": 1, "मध्यकालीन भारत": 1, "आधुनिक भारत": 3 },
-    "भूगोल एवं पर्यावरण": { "विश्व भूगोल": 2, "भारत का भूगोल": 3 },
-    "सामान्य विज्ञान": { "भौतिकी": 2, "रसायन": 2, "जीव विज्ञान": 2 },
-  },
+  "सामान्य विज्ञान": [6, BOOK],
+  "समसामयिकी एवं सामान्य जागरूकता": [7, BOOK_OR_WEB],
+  "भूगोल एवं पर्यावरण": [6, BOOK],
+  "आधुनिक भारत का इतिहास": [6, BOOK],
 };
-const DIFFICULTY = { Easy: 5, Medium: 12, Hard: 8 };
+/** Allowed range per set of: Bihar questions (subtopic "बिहार: ..."), dated current affairs (sourceRef WEB#), each difficulty. */
+const BIHAR_RANGE = [3, 6];
+const RECENT_RANGE = [4, 7];
+const DIFFICULTY = { Easy: [8, 14], Medium: [8, 14], Hard: [1, 5] };
 const MISTAKE_TYPES = ["Conceptual", "Calculation", "Confusion Between Concepts", "Careless Error", "Question Misread", "Memory/Fact"];
 const LETTERS = ["A", "B", "C", "D"];
 const BANNED_OPTIONS = /(उपर्युक्त|उपरोक्त|इनमें से|ऊपर के|all of the above|none of the above|सभी सही|सभी गलत|कोई नहीं)/i;
@@ -52,9 +45,9 @@ function validateSet(file) {
   if (!Array.isArray(qs)) return { errors: [...errors, "questions is not an array"], data };
   if (qs.length !== 25) errors.push(`expected 25 questions, got ${qs.length}`);
 
-  const { topics: TOPIC_MIX, subs: SUB_MIX } = MIX;
   const topicCount = {};
-  const subCount = {};
+  let bihar = 0;
+  let recent = 0;
   const diffCount = {};
   const letterCount = {};
   qs.forEach((q, i) => {
@@ -63,18 +56,14 @@ function validateSet(file) {
     if (q.type !== "single") errors.push(`${tag}: GK/GS questions are single-answer only`);
     if (!(q.difficulty in DIFFICULTY)) errors.push(`${tag}: bad difficulty ${q.difficulty}`);
     diffCount[q.difficulty] = (diffCount[q.difficulty] ?? 0) + 1;
-    const mix = TOPIC_MIX[q.topic];
+    const mix = MIX[q.topic];
     if (!mix) errors.push(`${tag}: unknown topic "${q.topic}"`);
     else {
       topicCount[q.topic] = (topicCount[q.topic] ?? 0) + 1;
       if (!mix[1].test(String(q.sourceRef))) errors.push(`${tag}: sourceRef "${q.sourceRef}" does not fit topic ${q.topic}`);
     }
-    const subs = SUB_MIX[q.topic];
-    if (subs) {
-      const prefix = Object.keys(subs).find((s) => String(q.subtopic).startsWith(s));
-      if (!prefix) errors.push(`${tag}: subtopic of ${q.topic} must start with one of ${Object.keys(subs).join(" / ")}`);
-      else subCount[prefix] = (subCount[prefix] ?? 0) + 1;
-    }
+    if (String(q.subtopic).startsWith("बिहार")) bihar++;
+    if (String(q.sourceRef).startsWith("WEB#")) recent++;
     for (const f of ["subtopic", "concept", "question", "explanation", "sourceRef"]) {
       if (typeof q[f] !== "string" || q[f].trim().length < 2) errors.push(`${tag}: missing ${f}`);
     }
@@ -103,17 +92,15 @@ function validateSet(file) {
     if (JSON.stringify(q).includes("\u2014")) errors.push(`${tag}: contains an em dash`);
   });
 
-  for (const [t, [want]] of Object.entries(TOPIC_MIX)) {
+  for (const [t, [want]] of Object.entries(MIX)) {
     if ((topicCount[t] ?? 0) !== want) errors.push(`topic ${t}: expected ${want} questions, got ${topicCount[t] ?? 0}`);
   }
-  for (const subs of Object.values(SUB_MIX)) {
-    for (const [s, want] of Object.entries(subs)) {
-      if ((subCount[s] ?? 0) !== want) errors.push(`subtopic ${s}: expected ${want} questions, got ${subCount[s] ?? 0}`);
-    }
-  }
-  for (const [d, want] of Object.entries(DIFFICULTY)) {
-    if ((diffCount[d] ?? 0) !== want) errors.push(`difficulty ${d}: expected ${want}, got ${diffCount[d] ?? 0}`);
-  }
+  const inRange = (what, n, [min, max]) => {
+    if (n < min || n > max) errors.push(`${what}: ${n} questions, expected ${min}-${max}`);
+  };
+  inRange("Bihar", bihar, BIHAR_RANGE);
+  inRange("dated current affairs", recent, RECENT_RANGE);
+  for (const [d, range] of Object.entries(DIFFICULTY)) inRange(`difficulty ${d}`, diffCount[d] ?? 0, range);
   for (const l of LETTERS) {
     const c = letterCount[l] ?? 0;
     if (c < 4 || c > 8) errors.push(`answer ${l} is correct ${c} times (keep each letter between 4 and 8)`);

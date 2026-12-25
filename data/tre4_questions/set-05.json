@@ -1,0 +1,4076 @@
+{
+  "setId": 5,
+  "title": "TRE4 Full Length Test 5",
+  "sections": [
+    {
+      "name": "Language (English & Hindi)",
+      "from": 1,
+      "to": 30,
+      "count": 30
+    },
+    {
+      "name": "GK, GS & Mathematics",
+      "from": 31,
+      "to": 70,
+      "count": 40
+    },
+    {
+      "name": "Computer Science",
+      "from": 71,
+      "to": 150,
+      "count": 80
+    }
+  ],
+  "questions": [
+    {
+      "id": "T05-Q001",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "English Language",
+      "subtopic": "Synonyms",
+      "concept": "Synonym of annual",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Choose the synonym of \"ANNUAL\".",
+      "options": {
+        "A": "Yearly",
+        "B": "Monthly",
+        "C": "Weekly",
+        "D": "Daily",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "\"Annual\" means happening once a year.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q002",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "English Language",
+      "subtopic": "Prepositions",
+      "concept": "Prefer to",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Fill in the blank: I prefer tea ______ coffee.",
+      "options": {
+        "A": "with",
+        "B": "from",
+        "C": "than",
+        "D": "to",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "\"Prefer\" takes the preposition \"to\", not \"than\".",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q003",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "English Language",
+      "subtopic": "Spelling and Grammar",
+      "concept": "Comparative degree",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The comparative degree of \"good\" is",
+      "options": {
+        "A": "gooder",
+        "B": "best",
+        "C": "more good",
+        "D": "better",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The degrees are good, better, best.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q004",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "English Language",
+      "subtopic": "Voice and Narration",
+      "concept": "Imperative passive",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Choose the passive voice of: \"Open the door.\"",
+      "options": {
+        "A": "Let the door be opened.",
+        "B": "The door was opened.",
+        "C": "The door is opened.",
+        "D": "Let the door open.",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "An order becomes \"Let + object + be + past participle\".",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q005",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "English Language",
+      "subtopic": "Articles",
+      "concept": "Article before abbreviation",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Fill in the blank: My uncle is ______ MLA.",
+      "options": {
+        "A": "a",
+        "B": "the",
+        "C": "an",
+        "D": "no article",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "MLA is pronounced \"em-el-ay\", which begins with a vowel sound.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q006",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "English Language",
+      "subtopic": "One Word Substitution",
+      "concept": "Place for books",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Choose one word for: \"A place where books are kept for reading\".",
+      "options": {
+        "A": "Library",
+        "B": "Laboratory",
+        "C": "Museum",
+        "D": "Auditorium",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A library is a place where books are kept for reading and borrowing.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q007",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "English Language",
+      "subtopic": "Antonyms",
+      "concept": "Antonym of ancient",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Choose the antonym of \"ANCIENT\".",
+      "options": {
+        "A": "Antique",
+        "B": "Old",
+        "C": "Modern",
+        "D": "Historic",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "\"Ancient\" means very old; its opposite is modern.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q008",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "English Language",
+      "subtopic": "Verbs and Tenses",
+      "concept": "Universal truth",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Fill in the blank: The teacher said that the earth ______ round the sun.",
+      "options": {
+        "A": "had moved",
+        "B": "moved",
+        "C": "is moved",
+        "D": "moves",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A universal truth stays in the simple present even after a past reporting verb.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q009",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "English Language",
+      "subtopic": "Idioms",
+      "concept": "Idiom apple of eye",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What does \"the apple of one's eye\" mean?",
+      "options": {
+        "A": "A person with an eye disease",
+        "B": "A person who is very dear",
+        "C": "A favourite fruit",
+        "D": "A jealous person",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "It refers to someone who is loved very much.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q010",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Hindi Language",
+      "subtopic": "वाक्यांश के लिए एक शब्द",
+      "concept": "जानने की इच्छा",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "'जानने की इच्छा' के लिए एक शब्द क्या है?",
+      "options": {
+        "A": "मुमुक्षा",
+        "B": "पिपासा",
+        "C": "जिज्ञासा",
+        "D": "बुभुक्षा",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "जानने की इच्छा जिज्ञासा कहलाती है।",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q011",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Hindi Language",
+      "subtopic": "समास",
+      "concept": "माता-पिता में समास",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "'माता-पिता' में कौन-सा समास है?",
+      "options": {
+        "A": "तत्पुरुष",
+        "B": "बहुव्रीहि",
+        "C": "कर्मधारय",
+        "D": "द्वन्द्व",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "माता और पिता: दोनों पद प्रधान हैं।",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q012",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Hindi Language",
+      "subtopic": "शुद्ध वर्तनी",
+      "concept": "अन्त्याक्षरी की वर्तनी",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "शुद्ध वर्तनी वाला शब्द चुनिए।",
+      "options": {
+        "A": "अन्त्यक्षरी",
+        "B": "अन्त्याक्षरी",
+        "C": "अन्त्याछरी",
+        "D": "अन्तयाक्षरी",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "अन्त्य + अक्षरी = अन्त्याक्षरी।",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q013",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Hindi Language",
+      "subtopic": "तत्सम और तद्भव",
+      "concept": "आग का तत्सम",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "'आग' का तत्सम रूप क्या है?",
+      "options": {
+        "A": "अनल",
+        "B": "अग्नि",
+        "C": "ज्वाला",
+        "D": "पावक",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "आग तद्भव है और उसका तत्सम रूप अग्नि है।",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q014",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Hindi Language",
+      "subtopic": "लोकोक्तियाँ",
+      "concept": "जिसकी लाठी उसकी भैंस",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "'जिसकी लाठी उसकी भैंस' लोकोक्ति का अर्थ क्या है?",
+      "options": {
+        "A": "लाठी उपयोगी वस्तु है",
+        "B": "पशु पालना कठिन है",
+        "C": "शक्तिशाली की ही विजय होती है",
+        "D": "न्याय सबको मिलता है",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "बलवान की ही चलती है।",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q015",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Hindi Language",
+      "subtopic": "प्रत्यय",
+      "concept": "सामाजिक में प्रत्यय",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "'सामाजिक' शब्द में कौन-सा प्रत्यय है?",
+      "options": {
+        "A": "ईय",
+        "B": "अक",
+        "C": "इक",
+        "D": "क",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "समाज + इक = सामाजिक।",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q016",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Hindi Language",
+      "subtopic": "हिन्दी साहित्य: कृतियाँ",
+      "concept": "कामायनी के रचयिता",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "'कामायनी' के रचयिता कौन हैं?",
+      "options": {
+        "A": "सूर्यकांत त्रिपाठी निराला",
+        "B": "जयशंकर प्रसाद",
+        "C": "महादेवी वर्मा",
+        "D": "सुमित्रानंदन पंत",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "कामायनी जयशंकर प्रसाद का महाकाव्य है।",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q017",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Hindi Language",
+      "subtopic": "विलोम शब्द",
+      "concept": "उत्कर्ष का विलोम",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "'उत्कर्ष' का विलोम शब्द क्या है?",
+      "options": {
+        "A": "आकर्ष",
+        "B": "विकर्ष",
+        "C": "अपकर्ष",
+        "D": "निष्कर्ष",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "उत्कर्ष उन्नति है और अपकर्ष अवनति।",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q018",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Hindi Language",
+      "subtopic": "रस, छन्द और अलंकार",
+      "concept": "वीर रस का स्थायी भाव",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "वीर रस का स्थायी भाव क्या है?",
+      "options": {
+        "A": "विस्मय",
+        "B": "शोक",
+        "C": "क्रोध",
+        "D": "उत्साह",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "वीर रस का स्थायी भाव उत्साह है।",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q019",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Hindi Language",
+      "subtopic": "लिंग और वचन",
+      "concept": "विद्वान का स्त्रीलिंग",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "'विद्वान' का स्त्रीलिंग रूप क्या है?",
+      "options": {
+        "A": "विद्वानी",
+        "B": "विद्वती",
+        "C": "विद्यावान",
+        "D": "विदुषी",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "विद्वान का स्त्रीलिंग विदुषी है।",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q020",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Hindi Language",
+      "subtopic": "संधि",
+      "concept": "विद्यालय का संधि विच्छेद",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "'विद्यालय' का सही संधि-विच्छेद क्या है?",
+      "options": {
+        "A": "विद्य + आलय",
+        "B": "विद्या + लय",
+        "C": "विद्या + आलय",
+        "D": "विद + आलय",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "आ + आ = आ, यह दीर्घ संधि है।",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q021",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Hindi Language",
+      "subtopic": "अनेकार्थी और भाषा ज्ञान",
+      "concept": "आठवीं अनुसूची में बिहार की भाषा",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "बिहार की कौन-सी भाषा संविधान की आठवीं अनुसूची में शामिल है?",
+      "options": {
+        "A": "मगही",
+        "B": "मैथिली",
+        "C": "अंगिका",
+        "D": "भोजपुरी",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "मैथिली को 92वें संविधान संशोधन (2003) से जोड़ा गया।",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q022",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Hindi Language",
+      "subtopic": "उपसर्ग",
+      "concept": "अत्यधिक में उपसर्ग",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "'अत्यधिक' शब्द में कौन-सा उपसर्ग है?",
+      "options": {
+        "A": "अत्य",
+        "B": "अधि",
+        "C": "अत",
+        "D": "अति",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "अति + अधिक = अत्यधिक।",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q023",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Hindi Language",
+      "subtopic": "संज्ञा और सर्वनाम",
+      "concept": "निजवाचक सर्वनाम",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "'मैं अपना काम आप कर लूँगा।' में 'आप' कौन-सा सर्वनाम है?",
+      "options": {
+        "A": "संबंधवाचक",
+        "B": "निश्चयवाचक",
+        "C": "मध्यम पुरुषवाचक",
+        "D": "निजवाचक",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "यहाँ 'आप' का अर्थ स्वयं है।",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q024",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Hindi Language",
+      "subtopic": "पर्यायवाची शब्द",
+      "concept": "सूर्य का पर्यायवाची",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "निम्न में से कौन 'सूर्य' का पर्यायवाची है?",
+      "options": {
+        "A": "रजनीश",
+        "B": "सुधाकर",
+        "C": "दिनकर",
+        "D": "निशाकर",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "दिनकर का अर्थ सूर्य है; अन्य चन्द्रमा के पर्याय हैं।",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q025",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Hindi Language",
+      "subtopic": "हिन्दी साहित्य: कवि और उपनाम",
+      "concept": "प्रेमचंद का मूल नाम",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "प्रेमचंद का वास्तविक नाम क्या था?",
+      "options": {
+        "A": "नवाब सिंह",
+        "B": "दयानारायण निगम",
+        "C": "वैद्यनाथ मिश्र",
+        "D": "धनपत राय",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "वे पहले उर्दू में नवाब राय नाम से लिखते थे।",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q026",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Hindi Language",
+      "subtopic": "वाक्य और काल",
+      "concept": "शुद्ध वाक्य",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "निम्न में से शुद्ध वाक्य कौन-सा है?",
+      "options": {
+        "A": "मेरे को भोजन करना है।",
+        "B": "मैंने भोजन कर लिया है।",
+        "C": "मैंने भोजन किया हूँ।",
+        "D": "मैं भोजन कर लिया हूँ।",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "सकर्मक क्रिया के भूतकाल में कर्ता के साथ 'ने' आता है।",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q027",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Hindi Language",
+      "subtopic": "कारक",
+      "concept": "संबंध कारक का चिह्न",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "संबंध कारक के विभक्ति चिह्न कौन-से हैं?",
+      "options": {
+        "A": "का, के, की",
+        "B": "से, के द्वारा",
+        "C": "के लिए",
+        "D": "में, पर",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "का, के, की संबंध कारक के चिह्न हैं।",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q028",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Hindi Language",
+      "subtopic": "विशेषण, क्रिया और अव्यय",
+      "concept": "क्रिया विशेषण",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "'वह धीरे-धीरे चलता है।' में 'धीरे-धीरे' क्या है?",
+      "options": {
+        "A": "विशेषण",
+        "B": "संज्ञा",
+        "C": "सर्वनाम",
+        "D": "क्रियाविशेषण",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "यह चलने की रीति बताता है।",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q029",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Hindi Language",
+      "subtopic": "मुहावरे",
+      "concept": "लोहा मानना",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "'लोहा मानना' मुहावरे का अर्थ क्या है?",
+      "options": {
+        "A": "श्रेष्ठता स्वीकार करना",
+        "B": "युद्ध करना",
+        "C": "कठोर होना",
+        "D": "विरोध करना",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "इसका अर्थ है दूसरे की श्रेष्ठता मान लेना।",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q030",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Hindi Language",
+      "subtopic": "वर्ण विचार",
+      "concept": "अन्तःस्थ व्यंजन",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "अन्तःस्थ व्यंजनों का सही समूह कौन-सा है?",
+      "options": {
+        "A": "प, फ, ब, भ",
+        "B": "श, ष, स, ह",
+        "C": "य, र, ल, व",
+        "D": "क, ख, ग, घ",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "य, र, ल, व अन्तःस्थ हैं; श, ष, स, ह ऊष्म व्यंजन हैं।",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q031",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Mathematics",
+      "subtopic": "Ratio and Average",
+      "concept": "Compound ratio",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If A : B = 2 : 3 and B : C = 4 : 5, then A : C is",
+      "options": {
+        "A": "2 : 5",
+        "B": "6 : 20",
+        "C": "8 : 15",
+        "D": "12 : 15",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A/C = (2/3)(4/5) = 8/15.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "T05-Q032",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Mathematics",
+      "subtopic": "Geometry and Mensuration",
+      "concept": "Carpet for room",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The perimeter of a square field is 80 m. Its area is",
+      "options": {
+        "A": "200 sq m",
+        "B": "400 sq m",
+        "C": "320 sq m",
+        "D": "1600 sq m",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Side = 80/4 = 20 m, and the area is 400 sq m.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "T05-Q033",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Mathematics",
+      "subtopic": "Number System",
+      "concept": "Telescoping product",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The value of (1 - 1/2)(1 - 1/3)(1 - 1/4)...(1 - 1/10) is",
+      "options": {
+        "A": "1/9",
+        "B": "9/10",
+        "C": "1/2",
+        "D": "1/10",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The product is (1/2)(2/3)...(9/10) = 1/10.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "T05-Q034",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Mathematics",
+      "subtopic": "Percentage and Profit",
+      "concept": "Profit percent",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An article bought for Rs 400 is sold for Rs 500. The profit percentage is",
+      "options": {
+        "A": "25%",
+        "B": "15%",
+        "C": "20%",
+        "D": "30%",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Profit = 100, and 100/400 x 100 = 25%.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "T05-Q035",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Mathematics",
+      "subtopic": "Time, Work and Speed",
+      "concept": "Work alone",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A and B together finish a work in 15 days and A alone in 20 days. B alone will finish it in",
+      "options": {
+        "A": "45 days",
+        "B": "35 days",
+        "C": "30 days",
+        "D": "60 days",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "1/15 - 1/20 = 1/60, so 60 days.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "T05-Q036",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Mathematics",
+      "subtopic": "Algebra",
+      "concept": "Arithmetic progression term",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The 10th term of the AP 3, 7, 11, ... is",
+      "options": {
+        "A": "39",
+        "B": "40",
+        "C": "43",
+        "D": "36",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "a + 9d = 3 + 36 = 39.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "T05-Q037",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "General Science",
+      "subtopic": "Plants and Reproduction",
+      "concept": "Water transport tissue",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In plants, water is transported from roots to leaves by",
+      "options": {
+        "A": "xylem",
+        "B": "cortex",
+        "C": "cambium",
+        "D": "phloem",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Xylem carries water and minerals; phloem carries food.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q038",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "General Science",
+      "subtopic": "Diseases and Nutrition",
+      "concept": "Waterborne disease",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following is a waterborne disease?",
+      "options": {
+        "A": "Tuberculosis",
+        "B": "Cholera",
+        "C": "Malaria",
+        "D": "Measles",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Cholera spreads through contaminated water.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q039",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "General Science",
+      "subtopic": "Everyday Science",
+      "concept": "Main greenhouse gas",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following is a greenhouse gas?",
+      "options": {
+        "A": "Methane",
+        "B": "Argon",
+        "C": "Nitrogen",
+        "D": "Oxygen",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Methane, carbon dioxide and water vapour trap heat.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q040",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "General Science",
+      "subtopic": "Acids, Salts and Reactions",
+      "concept": "pH of neutral solution",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The pH of a neutral solution is",
+      "options": {
+        "A": "0",
+        "B": "7",
+        "C": "14",
+        "D": "1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Below 7 is acidic and above 7 is basic.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q041",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "General Science",
+      "subtopic": "Electricity and Mechanics",
+      "concept": "Hydraulic brake",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Hydraulic brakes work on",
+      "options": {
+        "A": "Boyle's law",
+        "B": "Archimedes' principle",
+        "C": "Pascal's law",
+        "D": "Bernoulli's principle",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Pressure applied to an enclosed liquid is transmitted equally in all directions.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q042",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "General Science",
+      "subtopic": "Light and Sound",
+      "concept": "Myopia correction",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which lens is used to correct short-sightedness (myopia)?",
+      "options": {
+        "A": "Bifocal lens",
+        "B": "Convex lens",
+        "C": "Concave lens",
+        "D": "Cylindrical lens",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A concave lens diverges rays so that the image falls on the retina.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q043",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "General Science",
+      "subtopic": "Human Body",
+      "concept": "Blood clotting",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which blood cells help in clotting of blood?",
+      "options": {
+        "A": "Platelets",
+        "B": "Lymphocytes",
+        "C": "Red blood cells",
+        "D": "White blood cells",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Platelets release factors that start clotting.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q044",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "General Science",
+      "subtopic": "Atoms and Elements",
+      "concept": "Father of periodic law",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The modern periodic table is arranged in increasing order of",
+      "options": {
+        "A": "number of neutrons",
+        "B": "atomic number",
+        "C": "atomic mass",
+        "D": "density",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Moseley showed that atomic number is the correct basis.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q045",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Current Affairs & General Awareness",
+      "subtopic": "Bihar Current Affairs",
+      "concept": "Bihar budget 2026-27",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The total outlay of the Bihar Budget 2026-27 was about",
+      "options": {
+        "A": "Rs 4.50 lakh crore",
+        "B": "Rs 2.78 lakh crore",
+        "C": "Rs 2.61 lakh crore",
+        "D": "Rs 3.47 lakh crore",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The outlay was Rs 3,47,589.76 crore, the largest in the state's history.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q046",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Current Affairs & General Awareness",
+      "subtopic": "Sports 2026",
+      "concept": "FIFA World Cup 2026 winner",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which country won the FIFA World Cup 2026?",
+      "options": {
+        "A": "France",
+        "B": "Spain",
+        "C": "Brazil",
+        "D": "Argentina",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Spain beat Argentina in the final and won its second title.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q047",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Current Affairs & General Awareness",
+      "subtopic": "National Affairs 2025-26",
+      "concept": "Vice President of India",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Who became the Vice President of India in September 2025?",
+      "options": {
+        "A": "Jagdeep Dhankhar",
+        "B": "Harivansh Narayan Singh",
+        "C": "Om Birla",
+        "D": "C. P. Radhakrishnan",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "C. P. Radhakrishnan took office on 12 September 2025.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q048",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Current Affairs & General Awareness",
+      "subtopic": "International Organisations and Environment",
+      "concept": "UN headquarters",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The headquarters of the United Nations is in",
+      "options": {
+        "A": "New York",
+        "B": "Geneva",
+        "C": "Paris",
+        "D": "The Hague",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Geneva hosts a UN office, but the headquarters is in New York.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q049",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Current Affairs & General Awareness",
+      "subtopic": "Awards 2025-26",
+      "concept": "Nobel Physics 2026",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Francis Halzen received the Nobel Prize in Physics 2026 for work connected with",
+      "options": {
+        "A": "artificial neural networks",
+        "B": "the IceCube Neutrino Observatory",
+        "C": "gravitational waves",
+        "D": "quantum tunnelling in circuits",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Halzen led the IceCube project, which detects high-energy cosmic neutrinos in Antarctic ice.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q050",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Current Affairs & General Awareness",
+      "subtopic": "Books, Institutions and Science Policy",
+      "concept": "National Education Policy structure",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The school structure proposed by the National Education Policy 2020 is",
+      "options": {
+        "A": "5+3+3+4",
+        "B": "10+2",
+        "C": "5+3+2+2",
+        "D": "8+4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "It replaces 10+2 with four stages from age 3 to 18.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q051",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Current Affairs & General Awareness",
+      "subtopic": "Important Days",
+      "concept": "Teachers' Day",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Teachers' Day in India marks the birth anniversary of",
+      "options": {
+        "A": "Sarvepalli Radhakrishnan",
+        "B": "Savitribai Phule",
+        "C": "Rabindranath Tagore",
+        "D": "Maulana Azad",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "It is celebrated on 5 September.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q052",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Current Affairs & General Awareness",
+      "subtopic": "Bihar General Awareness",
+      "concept": "Madhubani painting",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Madhubani painting belongs to which region of Bihar?",
+      "options": {
+        "A": "Mithila",
+        "B": "Bhojpur",
+        "C": "Magadh",
+        "D": "Ang",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "It is also called Mithila painting.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q053",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Current Affairs & General Awareness",
+      "subtopic": "Constitution and Polity",
+      "concept": "First interim President of Assembly",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Who was the temporary President of the Constituent Assembly at its first meeting?",
+      "options": {
+        "A": "Rajendra Prasad",
+        "B": "B. R. Ambedkar",
+        "C": "Sachchidananda Sinha",
+        "D": "H. C. Mookerjee",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Sachchidananda Sinha of Bihar presided over the first meeting on 9 December 1946.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q054",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Geography",
+      "subtopic": "Geography of Bihar",
+      "concept": "Rice bowl of Bihar",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which district is known as the \"rice bowl\" of Bihar?",
+      "options": {
+        "A": "Rohtas",
+        "B": "Jamui",
+        "C": "Kishanganj",
+        "D": "Purnia",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Rohtas and the Shahabad region are irrigated by the Son canals.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q055",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Geography",
+      "subtopic": "Physical Geography",
+      "concept": "Sedimentary rock and coal",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Coal and petroleum are found in which type of rock?",
+      "options": {
+        "A": "Metamorphic",
+        "B": "Sedimentary",
+        "C": "Igneous",
+        "D": "Volcanic",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Fossil fuels form in layered sedimentary rocks.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q056",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Geography",
+      "subtopic": "World Geography",
+      "concept": "Largest ocean",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The largest ocean of the world is the",
+      "options": {
+        "A": "Pacific Ocean",
+        "B": "Indian Ocean",
+        "C": "Arctic Ocean",
+        "D": "Atlantic Ocean",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The Pacific covers about one-third of the Earth's surface.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q057",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Geography",
+      "subtopic": "Minerals, Industry and Transport",
+      "concept": "Kolar mine",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Kolar in Karnataka was famous for the mining of",
+      "options": {
+        "A": "diamond",
+        "B": "uranium",
+        "C": "gold",
+        "D": "iron",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The Kolar Gold Fields closed in 2001.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q058",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Geography",
+      "subtopic": "Indian Physiography",
+      "concept": "Malnad region",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The Malnad region is part of the",
+      "options": {
+        "A": "Maharashtra Plateau",
+        "B": "Telangana Plateau",
+        "C": "Karnataka Plateau",
+        "D": "Chota Nagpur Plateau",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Malnad is the hilly part of the Karnataka Plateau.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q059",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Geography",
+      "subtopic": "Agriculture and Soil",
+      "concept": "Father of Green Revolution in India",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Who is called the father of the Green Revolution in India?",
+      "options": {
+        "A": "C. Subramaniam",
+        "B": "Norman Borlaug",
+        "C": "Verghese Kurien",
+        "D": "M. S. Swaminathan",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Norman Borlaug led it at the world level.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q060",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Geography",
+      "subtopic": "Rivers and Water",
+      "concept": "Bhakra Nangal river",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The Bhakra Nangal dam is built on the river",
+      "options": {
+        "A": "Sutlej",
+        "B": "Ravi",
+        "C": "Chenab",
+        "D": "Beas",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Bhakra dam in Himachal Pradesh is on the Sutlej.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q061",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Geography",
+      "subtopic": "Climate",
+      "concept": "Western disturbances",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Winter rain in north-west India is caused by",
+      "options": {
+        "A": "trade winds",
+        "B": "tropical cyclones of the Bay",
+        "C": "south-west monsoon",
+        "D": "western disturbances",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "They originate over the Mediterranean region.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q062",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Indian History & National Movement",
+      "subtopic": "Civil Disobedience and After",
+      "concept": "Frontier Gandhi group",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The \"Khudai Khidmatgar\" were popularly known as",
+      "options": {
+        "A": "Green Shirts",
+        "B": "Black Shirts",
+        "C": "Red Shirts",
+        "D": "White Caps",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Khan Abdul Ghaffar Khan founded the group.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q063",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Indian History & National Movement",
+      "subtopic": "Revolt of 1857 and Early Uprisings",
+      "concept": "Anandamath revolt",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which revolt forms the background of Bankim Chandra's \"Anandamath\"?",
+      "options": {
+        "A": "Kol Revolt",
+        "B": "Indigo Revolt",
+        "C": "Sannyasi Revolt",
+        "D": "Santhal Revolt",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "\"Vande Mataram\" is from this novel.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q064",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Indian History & National Movement",
+      "subtopic": "Quit India and Independence",
+      "concept": "Azad Dasta",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "\"Azad Dasta\" was organised during the Quit India Movement by",
+      "options": {
+        "A": "Rajendra Prasad",
+        "B": "Sri Krishna Sinha",
+        "C": "Swami Sahajanand",
+        "D": "Jayaprakash Narayan",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "He formed it in Nepal after escaping from Hazaribagh jail.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q065",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Indian History & National Movement",
+      "subtopic": "Ancient and Medieval India",
+      "concept": "Sher Shah tomb",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The tomb of Sher Shah Suri is at",
+      "options": {
+        "A": "Biharsharif",
+        "B": "Maner",
+        "C": "Sasaram",
+        "D": "Delhi",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "It stands in the middle of an artificial lake.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q066",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Indian History & National Movement",
+      "subtopic": "Bihar in the National Movement",
+      "concept": "Bihar Socialist Party",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The Bihar Socialist Party was formed in 1931 by",
+      "options": {
+        "A": "Raj Kumar Shukla and Brajkishore Prasad",
+        "B": "Phulan Prasad Varma and Jayaprakash Narayan",
+        "C": "Swami Sahajanand and Karyanand Sharma",
+        "D": "Rajendra Prasad and Sri Krishna Sinha",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "It was formed before the Congress Socialist Party of 1934.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q067",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Indian History & National Movement",
+      "subtopic": "Swadeshi and Extremists",
+      "concept": "Surat split",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The Congress split into Moderates and Extremists in 1907 at",
+      "options": {
+        "A": "Lucknow",
+        "B": "Nagpur",
+        "C": "Calcutta",
+        "D": "Surat",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "They reunited at Lucknow in 1916.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q068",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Indian History & National Movement",
+      "subtopic": "Early Congress",
+      "concept": "Drain theory book",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "\"Poverty and Un-British Rule in India\" was written by",
+      "options": {
+        "A": "R. C. Dutt",
+        "B": "Dadabhai Naoroji",
+        "C": "Lala Lajpat Rai",
+        "D": "M. G. Ranade",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The book explained the drain of wealth.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q069",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Indian History & National Movement",
+      "subtopic": "Gandhian Movements 1917-1922",
+      "concept": "Not part of Champaran",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Who among the following was not associated with the Champaran Satyagraha?",
+      "options": {
+        "A": "Anugrah Narayan Sinha",
+        "B": "Rajendra Prasad",
+        "C": "Jayaprakash Narayan",
+        "D": "J. B. Kripalani",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Jayaprakash Narayan was a schoolboy in 1917.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q070",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Indian History & National Movement",
+      "subtopic": "Revolutionaries and INA",
+      "concept": "Founder of Ghadar Party place",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The Ghadar Party was founded in",
+      "options": {
+        "A": "Britain",
+        "B": "the United States of America",
+        "C": "Germany",
+        "D": "Japan",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "It was founded in 1913 in the USA; Lala Hardayal was a leader.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "T05-Q071",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Registers and counters",
+      "concept": "Shift register multiply",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Shifting a binary number one place to the left, with no overflow, is the same as",
+      "options": {
+        "A": "adding 2",
+        "B": "multiplying by 2",
+        "C": "multiplying by 10 in decimal",
+        "D": "dividing by 2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Each place in binary has weight 2.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q072",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and signed numbers",
+      "concept": "Negative number value",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The 8-bit 2's complement number 11111011 represents",
+      "options": {
+        "A": "251 in signed form",
+        "B": "-6",
+        "C": "-5",
+        "D": "-4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Its 2's complement is 00000101 = 5, so the value is -5.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q073",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Canonical forms and K-map",
+      "concept": "K-map cells",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The number of cells in a K-map of 4 variables is",
+      "options": {
+        "A": "32",
+        "B": "16",
+        "C": "8",
+        "D": "4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "2^4 = 16.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q074",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic gates",
+      "concept": "Equality gate",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which gate gives output 1 when both inputs are the same?",
+      "options": {
+        "A": "NAND",
+        "B": "NOR",
+        "C": "XNOR",
+        "D": "XOR",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "XNOR is also called the equivalence gate.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q075",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Combinational circuits",
+      "concept": "Multiplexer",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A circuit that selects one of many inputs and sends it to a single output is a",
+      "options": {
+        "A": "multiplexer",
+        "B": "encoder",
+        "C": "demultiplexer",
+        "D": "decoder",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A multiplexer is also called a data selector.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q076",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Codes and binary arithmetic",
+      "concept": "Binary subtraction",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The result of binary 11010 - 1101 is",
+      "options": {
+        "A": "1110",
+        "B": "1101",
+        "C": "1001",
+        "D": "1011",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "26 - 13 = 13 = 1101.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q077",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Flip-flops",
+      "concept": "D flip-flop",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which flip-flop is mainly used to give a delay or to store data?",
+      "options": {
+        "A": "JK flip-flop",
+        "B": "SR flip-flop",
+        "C": "D flip-flop",
+        "D": "T flip-flop",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Its output takes the value of D at the clock edge.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q078",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number conversion",
+      "concept": "Binary to hexadecimal",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The hexadecimal equivalent of binary 11011010 is",
+      "options": {
+        "A": "AD",
+        "B": "CA",
+        "C": "D9",
+        "D": "DA",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "1101 = D and 1010 = A.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q079",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Boolean algebra",
+      "concept": "Idempotent law",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In Boolean algebra, A + A is equal to",
+      "options": {
+        "A": "0",
+        "B": "2A",
+        "C": "1",
+        "D": "A",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "This is the idempotent law.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q080",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory hierarchy",
+      "concept": "Fastest memory",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following memories is the fastest?",
+      "options": {
+        "A": "Hard disk",
+        "B": "CPU register",
+        "C": "Main memory",
+        "D": "Cache memory",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Registers are inside the processor.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q081",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Parallelism and microprocessors",
+      "concept": "Associative memory",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Memory that is accessed by its content and not by address is called",
+      "options": {
+        "A": "sequential memory",
+        "B": "associative memory",
+        "C": "flash memory",
+        "D": "virtual memory",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "It is also called content addressable memory.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q082",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Buses and input/output",
+      "concept": "DMA",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which method transfers data directly between I/O and memory, without passing it through the CPU?",
+      "options": {
+        "A": "DMA",
+        "B": "Programmed I/O",
+        "C": "Polling",
+        "D": "Interrupt-driven I/O with byte transfer",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The DMA controller takes over the bus.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q083",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Units, software and devices",
+      "concept": "Firmware",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Software stored permanently in ROM, such as BIOS, is called",
+      "options": {
+        "A": "shareware",
+        "B": "freeware",
+        "C": "middleware",
+        "D": "firmware",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Firmware controls the hardware at start.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q084",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Generations and pioneers",
+      "concept": "First Indian supercomputer",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "India's first supercomputer PARAM 8000 was developed by",
+      "options": {
+        "A": "DRDO",
+        "B": "C-DAC",
+        "C": "ISRO",
+        "D": "NIC",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "C-DAC, Pune developed it in 1991.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q085",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "CPU and registers",
+      "concept": "ALU function",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Arithmetic and logical operations are carried out by the",
+      "options": {
+        "A": "memory unit",
+        "B": "control unit",
+        "C": "program counter",
+        "D": "ALU",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "ALU stands for Arithmetic Logic Unit.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q086",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Instructions, addressing and pipelining",
+      "concept": "Zero address instruction",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Zero-address instructions are used in",
+      "options": {
+        "A": "stack organisation",
+        "B": "accumulator organisation",
+        "C": "general register organisation",
+        "D": "index register organisation",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Operands are taken from the top of the stack.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q087",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queue",
+      "concept": "Queue insertion end",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a queue, new elements are inserted at the",
+      "options": {
+        "A": "top",
+        "B": "middle",
+        "C": "rear",
+        "D": "front",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Deletion takes place at the front.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q088",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Tree traversals and search trees",
+      "concept": "BST inorder",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which traversal of a binary search tree gives the keys in ascending order?",
+      "options": {
+        "A": "Preorder",
+        "B": "Level order",
+        "C": "Inorder",
+        "D": "Postorder",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Inorder visits left, root, right.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q089",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary trees",
+      "concept": "Number of binary trees",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The number of different binary trees with 3 unlabelled nodes is",
+      "options": {
+        "A": "3",
+        "B": "8",
+        "C": "5",
+        "D": "6",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "It is the Catalan number C3 = 5.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q090",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arrays and linked lists",
+      "concept": "Array access",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The time needed to access an element of an array by index is",
+      "options": {
+        "A": "O(1)",
+        "B": "O(n)",
+        "C": "O(n^2)",
+        "D": "O(log n)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The address is computed directly.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q091",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Spanning tree and shortest path",
+      "concept": "Dijkstra limitation",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Dijkstra's algorithm may fail when the graph has",
+      "options": {
+        "A": "cycles",
+        "B": "directed edges",
+        "C": "more than 10 vertices",
+        "D": "negative edge weights",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Bellman-Ford handles negative weights.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q092",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Basics and complexity",
+      "concept": "Merge recurrence",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The solution of T(n) = 2T(n/2) + n is",
+      "options": {
+        "A": "O(n^2)",
+        "B": "O(n log n)",
+        "C": "O(log n)",
+        "D": "O(n)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "This is the recurrence of merge sort.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q093",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Heaps and graphs",
+      "concept": "Sum of degrees",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The sum of degrees of all vertices in an undirected graph with e edges is",
+      "options": {
+        "A": "e + 1",
+        "B": "e",
+        "C": "2e",
+        "D": "e^2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Each edge is counted at both ends.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q094",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stack",
+      "concept": "Stack underflow",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Deleting an element from an empty stack causes",
+      "options": {
+        "A": "overflow",
+        "B": "underflow",
+        "C": "collision",
+        "D": "garbage collection",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Pushing on a full stack causes overflow.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q095",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Searching and hashing",
+      "concept": "Collision",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "When two keys are mapped to the same location in a hash table, it is called",
+      "options": {
+        "A": "overflow",
+        "B": "underflow",
+        "C": "clustering",
+        "D": "collision",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Chaining and probing resolve it.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q096",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Expression notations",
+      "concept": "Prefix form",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The prefix form of (A + B) * C is",
+      "options": {
+        "A": "A B + C *",
+        "B": "* A + B C",
+        "C": "+ * A B C",
+        "D": "* + A B C",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The last operation comes first in prefix.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q097",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Recursion and program tracing",
+      "concept": "Recursive power",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What does p(2, 5) return in Python?\n\ndef p(x, n):\n    if n == 0:\n        return 1\n    return x * p(x, n - 1)",
+      "options": {
+        "A": "25",
+        "B": "10",
+        "C": "16",
+        "D": "32",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "2^5 = 32.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q098",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Algorithm design techniques",
+      "concept": "Dynamic programming property",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Dynamic programming is used when a problem has",
+      "options": {
+        "A": "random input",
+        "B": "overlapping subproblems",
+        "C": "only one input",
+        "D": "no subproblems",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "It stores the results of subproblems.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q099",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "Stable sort",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following is a stable sorting algorithm?",
+      "options": {
+        "A": "Quick sort",
+        "B": "Selection sort",
+        "C": "Merge sort",
+        "D": "Heap sort",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "It keeps the order of equal keys.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q100",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Process states and PCB",
+      "concept": "Fork system call",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In UNIX, a new process is created by the system call",
+      "options": {
+        "A": "fork()",
+        "B": "wait()",
+        "C": "exit()",
+        "D": "exec()",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "exec() loads a new program in a process.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q101",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Disk and files",
+      "concept": "File allocation with index",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The file allocation method that keeps all block pointers in one block is",
+      "options": {
+        "A": "contiguous allocation",
+        "B": "indexed allocation",
+        "C": "linked allocation",
+        "D": "hashed allocation",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "It supports direct access without external fragmentation.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q102",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Virtual memory",
+      "concept": "Optimal replacement",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The optimal page replacement algorithm replaces the page that",
+      "options": {
+        "A": "was loaded first",
+        "B": "has the smallest number",
+        "C": "was used most recently",
+        "D": "will not be used for the longest time",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "It needs knowledge of future references.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q103",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Deadlock",
+      "concept": "Banker's algorithm",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Banker's algorithm is used for",
+      "options": {
+        "A": "deadlock detection only",
+        "B": "deadlock prevention",
+        "C": "deadlock avoidance",
+        "D": "page replacement",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "It keeps the system in a safe state.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q104",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Unix, Linux and commands",
+      "concept": "Language of UNIX",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "UNIX was rewritten in 1973 mainly in the language",
+      "options": {
+        "A": "COBOL",
+        "B": "Pascal",
+        "C": "C",
+        "D": "Java",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "This made it easy to move to other machines.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q105",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "OS basics and types",
+      "concept": "System call",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A user program requests a service of the operating system through a",
+      "options": {
+        "A": "system call",
+        "B": "subroutine library only",
+        "C": "page fault",
+        "D": "context switch",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "System calls are the interface to the kernel.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q106",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Memory management",
+      "concept": "Number of pages",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A process of 64 KB with page size 4 KB has how many pages?",
+      "options": {
+        "A": "64",
+        "B": "16",
+        "C": "8",
+        "D": "32",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "64/4 = 16.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q107",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "CPU scheduling",
+      "concept": "Convoy effect",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The convoy effect is seen in which scheduling algorithm?",
+      "options": {
+        "A": "SJF",
+        "B": "Multilevel feedback",
+        "C": "Round Robin",
+        "D": "FCFS",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Short processes wait behind a long one.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q108",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Synchronisation",
+      "concept": "Semaphore wait",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If the wait (P) operation is performed on a counting semaphore with a positive value, its value",
+      "options": {
+        "A": "does not change",
+        "B": "increases by 1",
+        "C": "becomes 0 always",
+        "D": "decreases by 1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The signal (V) operation increases it by 1.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q109",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Transactions",
+      "concept": "Durability",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The property that committed changes remain even after a system failure is",
+      "options": {
+        "A": "isolation",
+        "B": "consistency",
+        "C": "atomicity",
+        "D": "durability",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Logs help in recovery.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q110",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Keys and constraints",
+      "concept": "Alternate key",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Candidate keys that are not chosen as the primary key are called",
+      "options": {
+        "A": "composite keys",
+        "B": "weak keys",
+        "C": "alternate keys",
+        "D": "foreign keys",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A table may have several candidate keys.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q111",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL functions and joins",
+      "concept": "Aggregate function",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following is an aggregate function in SQL?",
+      "options": {
+        "A": "SUM()",
+        "B": "LENGTH()",
+        "C": "ROUND()",
+        "D": "UPPER()",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "It gives one result for many rows.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q112",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Normalisation",
+      "concept": "Fourth normal form",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Fourth normal form is related to",
+      "options": {
+        "A": "partial dependency",
+        "B": "multivalued dependency",
+        "C": "atomicity",
+        "D": "transitive dependency",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Fifth normal form deals with join dependency.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q113",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL clauses and queries",
+      "concept": "Between operator",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The condition Marks BETWEEN 50 AND 60 selects marks",
+      "options": {
+        "A": "from 50 to 60, both included",
+        "B": "below 50 or above 60",
+        "C": "50 and 60 only",
+        "D": "above 50 and below 60 only",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "BETWEEN includes both limits.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q114",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "ER model",
+      "concept": "Weak entity",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An entity that has no key attribute of its own is called a",
+      "options": {
+        "A": "composite entity",
+        "B": "derived entity",
+        "C": "weak entity",
+        "D": "strong entity",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "It is shown by a double rectangle.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q115",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Relational algebra and indexing",
+      "concept": "B+ tree data",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a B+ tree, the data pointers are stored",
+      "options": {
+        "A": "only in the root",
+        "B": "only at odd levels",
+        "C": "only in leaf nodes",
+        "D": "in all internal nodes",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Leaves are linked for range search.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q116",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL commands and types",
+      "concept": "TCL command",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which command makes the changes of a transaction permanent?",
+      "options": {
+        "A": "GRANT",
+        "B": "SAVEPOINT",
+        "C": "ROLLBACK",
+        "D": "COMMIT",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "ROLLBACK cancels the changes.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q117",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "Database basics",
+      "concept": "DBMS advantage",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following is an advantage of a DBMS over a file system?",
+      "options": {
+        "A": "No need for security",
+        "B": "Reduced data redundancy",
+        "C": "No need for backup",
+        "D": "More duplicate data",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A DBMS also gives consistency and sharing.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q118",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Architecture and users",
+      "concept": "Three levels",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following is not a level of the three-level DBMS architecture?",
+      "options": {
+        "A": "Transaction level",
+        "B": "Conceptual level",
+        "C": "External level",
+        "D": "Internal level",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The levels are internal, conceptual and external.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q119",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Protocols and ports",
+      "concept": "HTTP port",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The default port number of HTTP is",
+      "options": {
+        "A": "80",
+        "B": "21",
+        "C": "25",
+        "D": "443",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "HTTPS uses 443.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q120",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Topologies and types",
+      "concept": "LAN technology",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The most widely used wired LAN technology is",
+      "options": {
+        "A": "Bluetooth",
+        "B": "WiMAX",
+        "C": "Ethernet",
+        "D": "Satellite link",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "It is defined by IEEE 802.3.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q121",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Network devices",
+      "concept": "Modem",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A modem is used to",
+      "options": {
+        "A": "convert digital signals to analog and back",
+        "B": "store web pages",
+        "C": "filter viruses",
+        "D": "connect two LANs of the same type",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The name is from modulator and demodulator.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q122",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "OSI model",
+      "concept": "Framing layer",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Framing is a function of the",
+      "options": {
+        "A": "data link layer",
+        "B": "network layer",
+        "C": "transport layer",
+        "D": "physical layer",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "It divides the bit stream into frames.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q123",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Media and data transmission",
+      "concept": "Half duplex example",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A walkie-talkie is an example of",
+      "options": {
+        "A": "simplex",
+        "B": "half duplex",
+        "C": "full duplex",
+        "D": "broadcast only",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Only one side can speak at a time.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q124",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "IP addressing",
+      "concept": "Subnet from prefix",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The subnet mask for the prefix /26 is",
+      "options": {
+        "A": "255.255.255.192",
+        "B": "255.255.255.224",
+        "C": "255.255.255.240",
+        "D": "255.255.255.128",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Two bits of the last octet: 128 + 64 = 192.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q125",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Transport layer",
+      "concept": "TCP handshake",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A TCP connection is set up by a",
+      "options": {
+        "A": "single request",
+        "B": "four-way handshake",
+        "C": "two-way handshake",
+        "D": "three-way handshake",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The steps are SYN, SYN-ACK and ACK.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q126",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Data link and error control",
+      "concept": "CRC purpose",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "CRC is used for",
+      "options": {
+        "A": "compression",
+        "B": "error detection",
+        "C": "routing",
+        "D": "encryption",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The sender adds the remainder of a division.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q127",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Internet, wireless and expansions",
+      "concept": "Web browser",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following is a web browser?",
+      "options": {
+        "A": "Mozilla Firefox",
+        "B": "Apache",
+        "C": "MySQL",
+        "D": "Google Search",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Google is a search engine.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q128",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Cryptography and protection",
+      "concept": "Hash function security",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following is a hash algorithm?",
+      "options": {
+        "A": "DES",
+        "B": "SHA-256",
+        "C": "RSA",
+        "D": "AES",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A hash cannot be reversed to get the message.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q129",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Malware and threats",
+      "concept": "DoS attack",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An attack that floods a server with requests so that it cannot serve users is",
+      "options": {
+        "A": "eavesdropping",
+        "B": "plagiarism",
+        "C": "phishing",
+        "D": "denial of service",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "When many machines attack it is DDoS.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q130",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Cyber law and ethics",
+      "concept": "IT Act year",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The Information Technology Act of India was passed in the year",
+      "options": {
+        "A": "2005",
+        "B": "2010",
+        "C": "1998",
+        "D": "2000",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "It was amended in 2008.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q131",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Metrics and estimation",
+      "concept": "Function points",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Function point analysis measures the size of software by",
+      "options": {
+        "A": "its functions given to the user",
+        "B": "number of programmers",
+        "C": "number of code lines",
+        "D": "size of the disk",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "It does not depend on the language.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q132",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Testing",
+      "concept": "Regression testing",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Testing done again after a change to make sure nothing else is broken is",
+      "options": {
+        "A": "regression testing",
+        "B": "stress testing",
+        "C": "alpha testing",
+        "D": "unit testing",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Old test cases are run again.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q133",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Requirements and design",
+      "concept": "Good design",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A good software design should have",
+      "options": {
+        "A": "low cohesion and low coupling",
+        "B": "high cohesion and high coupling",
+        "C": "low cohesion and high coupling",
+        "D": "high cohesion and low coupling",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Modules become independent.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q134",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Process models",
+      "concept": "Spiral model",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The spiral model gives special importance to",
+      "options": {
+        "A": "documentation only",
+        "B": "risk analysis",
+        "C": "user training",
+        "D": "coding speed",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Barry Boehm proposed it.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q135",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Maintenance and quality",
+      "concept": "First CMM level",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The first level of the Capability Maturity Model is",
+      "options": {
+        "A": "Defined",
+        "B": "Repeatable",
+        "C": "Managed",
+        "D": "Initial",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Processes at this level are ad hoc.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q136",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C++, Java & OOP",
+      "subtopic": "C++ classes",
+      "concept": "Constructor name",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In C++, a constructor has",
+      "options": {
+        "A": "the name main",
+        "B": "the same name as the class",
+        "C": "a void return type",
+        "D": "any name",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "It has no return type.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q137",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C++, Java & OOP",
+      "subtopic": "C language",
+      "concept": "do while loop",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which loop in C runs at least once?",
+      "options": {
+        "A": "do-while",
+        "B": "for",
+        "C": "nested for",
+        "D": "while",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The condition is checked at the end.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q138",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C++, Java & OOP",
+      "subtopic": "Java",
+      "concept": "Final class",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In Java, a class declared final",
+      "options": {
+        "A": "must be abstract",
+        "B": "cannot have objects",
+        "C": "cannot be inherited",
+        "D": "cannot have methods",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "String is a final class.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q139",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C++, Java & OOP",
+      "subtopic": "OOP concepts",
+      "concept": "First OOP language",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which language is regarded as the first to introduce classes and objects?",
+      "options": {
+        "A": "FORTRAN",
+        "B": "Simula",
+        "C": "C",
+        "D": "COBOL",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Simula 67 introduced them.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q140",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C++, Java & OOP",
+      "subtopic": "Inheritance and polymorphism",
+      "concept": "Multiple inheritance",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A class derived from two or more base classes shows",
+      "options": {
+        "A": "single inheritance",
+        "B": "multiple inheritance",
+        "C": "multilevel inheritance",
+        "D": "hierarchical inheritance",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Java does not allow it with classes.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q141",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Python Programming",
+      "subtopic": "Python strings and lists",
+      "concept": "List aliasing",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of this Python code?\n\na = [1, 2, 3]\nb = a\nb[0] = 9\nprint(a[0])",
+      "options": {
+        "A": "1",
+        "B": "9",
+        "C": "2",
+        "D": "Error",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Both names refer to the same list.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q142",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Python Programming",
+      "subtopic": "Python loops, functions and dictionaries",
+      "concept": "Global statement",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In Python, which keyword allows a function to change a variable defined outside all functions?",
+      "options": {
+        "A": "static",
+        "B": "extern",
+        "C": "global",
+        "D": "public",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Without it, a new local variable is made.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q143",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Python Programming",
+      "subtopic": "Python files, exceptions and modules",
+      "concept": "File append mode",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In Python, which mode opens a file to add data at its end?",
+      "options": {
+        "A": "'x'",
+        "B": "'r'",
+        "C": "'a'",
+        "D": "'w'",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "'w' erases the old content.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q144",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Python Programming",
+      "subtopic": "Python basics",
+      "concept": "Operator precedence",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In Python, the value of 10 - 4 * 2 + 1 is",
+      "options": {
+        "A": "3",
+        "B": "13",
+        "C": "1",
+        "D": "-2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "10 - 8 + 1 = 3.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q145",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "E-commerce, XML and multimedia",
+      "concept": "XML tags",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In XML, the tags are",
+      "options": {
+        "A": "not allowed",
+        "B": "defined by the user",
+        "C": "only for tables",
+        "D": "predefined",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "XML is used to store and carry data.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q146",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "HTML, CSS and scripting",
+      "concept": "Table row tag",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which HTML tag creates a row in a table?",
+      "options": {
+        "A": "<td>",
+        "B": "<table>",
+        "C": "<th>",
+        "D": "<tr>",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "<td> creates a cell.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q147",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Cloud, IoT, big data and blockchain",
+      "concept": "Blockchain",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Blockchain is best described as a",
+      "options": {
+        "A": "programming language",
+        "B": "central database of one bank",
+        "C": "decentralised shared ledger",
+        "D": "type of antivirus",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Each block is linked to the one before it.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q148",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "AI and machine learning",
+      "concept": "NLP",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The field that enables computers to understand human language is",
+      "options": {
+        "A": "Natural Language Processing",
+        "B": "Robotics",
+        "C": "Computer Graphics",
+        "D": "Data Warehousing",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Chatbots and translation use it.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q149",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Regular expressions and machines",
+      "concept": "String matching regex",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which string belongs to the language of (ab)*?",
+      "options": {
+        "A": "ba",
+        "B": "aabb",
+        "C": "abab",
+        "D": "aba",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Only repeated copies of ab are allowed.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "T05-Q150",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Languages and automata",
+      "concept": "Type 2 grammar",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Context-free grammar is which type in the Chomsky hierarchy?",
+      "options": {
+        "A": "Type 2",
+        "B": "Type 0",
+        "C": "Type 3",
+        "D": "Type 1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "It is accepted by a pushdown automaton.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    }
+  ]
+}

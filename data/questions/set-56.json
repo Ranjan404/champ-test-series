@@ -1,0 +1,681 @@
+{
+  "setId": 56,
+  "title": "Set 56",
+  "questions": [
+    {
+      "id": "S56-Q01",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Process Models",
+      "concept": "Build and Fix not suitable for large complex work",
+      "source": "Generated",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "A team proposes to build a large, highly complex hospital management system using the Build and Fix model. What is the main objection to this choice?",
+      "options": {
+        "A": "It is not suitable for large or highly complex work",
+        "B": "It needs users to be involved in every phase",
+        "C": "It requires a formal risk analysis in every cycle",
+        "D": "It forces a separate test phase for every development phase",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Build and Fix suits only small programs and is not suitable for large or highly complex work. The other options describe the V-model, spiral model and prototyping respectively.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S56-Q02",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stack",
+      "concept": "Stack underflow",
+      "source": "Generated",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "Trying to remove an element from an empty stack results in:",
+      "options": {
+        "A": "Push",
+        "B": "Deadlock",
+        "C": "Overflow",
+        "D": "Underflow",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Underflow happens when you try to pop from an empty stack. Overflow happens when you try to push onto a full stack.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S56-Q03",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Classes and Objects",
+      "concept": "this pointer",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Classes and Objects",
+      "question": "In C++, which pointer holds the address of the current object?",
+      "options": {
+        "A": "super",
+        "B": "void",
+        "C": "self",
+        "D": "this",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The this pointer is available inside non-static member functions and points to the calling object.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S56-Q04",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Software Types",
+      "concept": "device driver",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Software Types",
+      "question": "Which software enables the operating system to communicate with a hardware device?",
+      "options": {
+        "A": "Device driver",
+        "B": "Text editor",
+        "C": "Compiler",
+        "D": "Web browser",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A device driver translates OS requests into commands that the hardware device understands.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S56-Q05",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Polymorphism in Java",
+      "concept": "Identifying overriding and overloading in subclass",
+      "source": "Generated",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "Class A has a method void show(int x). Class B extends A and defines void show(int x) and void show(String s). Relative to A's show(int x), B's two methods are respectively examples of:",
+      "options": {
+        "A": "Overriding and overriding",
+        "B": "Overriding and overloading",
+        "C": "Overloading and overriding",
+        "D": "Overloading and overloading",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "show(int x) in B has the same name and signature as the parent method, so it overrides it. show(String s) has the same name but a different signature, so it overloads it.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S56-Q06",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "comparison sort lower bound",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Sorting",
+      "question": "The minimum worst-case time complexity possible for a comparison based sorting algorithm is:",
+      "options": {
+        "A": "O(log n)",
+        "B": "O(n log n)",
+        "C": "O(n²)",
+        "D": "O(n)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Sorting n items by comparisons needs at least about log(n!) comparisons, which is of order n log n.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S56-Q07",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Latches and Flip-Flops",
+      "concept": "preset input",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Latches and Flip-Flops",
+      "question": "Which flip-flop input forces the output Q high irrespective of the clock?",
+      "options": {
+        "A": "Preset",
+        "B": "Data",
+        "C": "Clear",
+        "D": "Toggle",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Preset is an asynchronous input that sets Q high, while Clear makes Q low.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S56-Q08",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Malware Types",
+      "concept": "Key logger is a type of spyware",
+      "source": "Generated",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "A key logger, which secretly records the keys pressed by a user, is a type of:",
+      "options": {
+        "A": "Ransomware",
+        "B": "Worm",
+        "C": "Spyware",
+        "D": "Boot sector virus",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A key logger is a type of spyware. Ransomware restricts access and demands ransom, while a worm self-replicates across a network.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S56-Q09",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "SOP, POS and K-Map",
+      "concept": "minterm meaning",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: SOP, POS and K-Map",
+      "question": "A product term that contains every variable of the function is called a:",
+      "options": {
+        "A": "Minterm",
+        "B": "Prime implicant",
+        "C": "Maxterm",
+        "D": "Literal",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A minterm is an AND term with all variables. A maxterm is the corresponding OR term.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S56-Q10",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Tree Traversal",
+      "concept": "preorder of small tree",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Tree Traversal",
+      "question": "Root A has children B and C, and B has children D and E. What is the preorder traversal?",
+      "options": {
+        "A": "A B C D E",
+        "B": "D E B C A",
+        "C": "A B D E C",
+        "D": "D B E A C",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Preorder visits root, left subtree (B D E) and then C. A B C D E is the level order.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S56-Q11",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Theory of Computation",
+      "subtopic": "Halting Problem",
+      "concept": "Undecidability of the halting problem",
+      "source": "Generated",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "Which statement about the halting problem is correct?",
+      "options": {
+        "A": "A sufficiently powerful Turing machine can always decide it",
+        "B": "Linear bounded automata can decide it but pushdown automata cannot",
+        "C": "Alonzo Church proved it decidable using lambda calculus",
+        "D": "Turing proved in 1936 that it is undecidable for Turing machines",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The halting problem asks whether a program will finish or run forever. In 1936 Alan Turing proved it undecidable: no Turing machine can decide it correctly for all program/input pairs.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S56-Q12",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "OS Basics",
+      "concept": "open source OS",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: OS Basics",
+      "question": "Which of the following is an open source operating system?",
+      "options": {
+        "A": "iOS",
+        "B": "macOS",
+        "C": "Ubuntu",
+        "D": "Windows",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Ubuntu is a Linux distribution with openly available source code. The others are proprietary products.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S56-Q13",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "BCD, Gray and Excess-3 Codes",
+      "concept": "excess-3 of 5",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: BCD, Gray and Excess-3 Codes",
+      "question": "What is the Excess-3 code for the decimal digit 5?",
+      "options": {
+        "A": "1000",
+        "B": "1001",
+        "C": "0101",
+        "D": "0111",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "5 + 3 = 8, which is 1000. The code 0101 is plain BCD.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Confusion Between Concepts",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "S56-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Processes",
+      "concept": "fork return in child",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Processes",
+      "question": "What value does fork() return to the child process?",
+      "options": {
+        "A": "-1",
+        "B": "Process ID of the parent",
+        "C": "1",
+        "D": "0",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "fork() returns 0 to the child and the child's process ID to the parent. It returns -1 on failure.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S56-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "Joins",
+      "concept": "INNER JOIN",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Joins",
+      "question": "Which join returns only the rows that have matching values in both tables?",
+      "options": {
+        "A": "Cross join",
+        "B": "Full outer join",
+        "C": "Left outer join",
+        "D": "Inner join",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "An inner join drops unmatched rows. Outer joins also keep unmatched rows and fill them with NULL.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S56-Q16",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Flip-Flops",
+      "concept": "T flip-flop as toggle switch",
+      "source": "Generated",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "Which flip-flop is used as a toggle switch and gives an output frequency equal to half of the input frequency?",
+      "options": {
+        "A": "S-R flip-flop",
+        "B": "D flip-flop",
+        "C": "J-K flip-flop",
+        "D": "T flip-flop",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The T flip-flop is used as a toggle switch, and its output frequency is one half of the input frequency. The D flip-flop is used as a delay switch.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S56-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "CPU Registers",
+      "concept": "MBR holds accessed memory word",
+      "source": "Generated",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Which register holds the content of the memory word that has just been accessed?",
+      "options": {
+        "A": "Memory Address Register (MAR)",
+        "B": "Instruction Register (IR)",
+        "C": "Memory Buffer Register (MBR)",
+        "D": "Program Counter (PC)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The MBR holds the data/content of the accessed memory word, while the MAR holds the address being accessed.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S56-Q18",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Linear Search",
+      "concept": "Alternate names of linear search",
+      "source": "Generated",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "Linear search is also known as:",
+      "options": {
+        "A": "Indexed search",
+        "B": "Hash search",
+        "C": "Binary or interval search",
+        "D": "Sequential or serial search",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Linear search compares elements one by one, so it is also called sequential search or serial search.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S56-Q19",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Contiguous Memory Allocation",
+      "concept": "Best fit hole selection",
+      "source": "Generated",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "Free memory holes are 100 KB, 500 KB, 200 KB, 300 KB and 600 KB (in that order). Using Best Fit, which hole is allocated to a 212 KB process?",
+      "options": {
+        "A": "600 KB",
+        "B": "300 KB",
+        "C": "500 KB",
+        "D": "200 KB",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Best Fit chooses the smallest free partition that can fit the process. The smallest hole of at least 212 KB is 300 KB. First Fit would pick 500 KB and Worst Fit 600 KB.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S56-Q20",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "ChatGPT",
+      "concept": "Full form of GPT",
+      "source": "Generated",
+      "sourceRef": "07_PDF_31_TO_35.md",
+      "question": "In ChatGPT, what does GPT stand for?",
+      "options": {
+        "A": "Generative Programmed Translator",
+        "B": "General Purpose Transformer",
+        "C": "Generative Pre-trained Transformer",
+        "D": "Graphical Pre-trained Technology",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "GPT stands for Generative Pre-trained Transformer.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S56-Q21",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Web Standards",
+      "concept": "W3C maintains web standards",
+      "source": "Generated",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "Web standards, including HTML, are created by which organisation?",
+      "options": {
+        "A": "American National Standards Institute (ANSI)",
+        "B": "World Wide Web Consortium (W3C)",
+        "C": "Internet Engineering Task Force (IETF)",
+        "D": "International Telecommunication Union (ITU)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Web standards are created by the World Wide Web Consortium (W3C).",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S56-Q22",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Network Devices",
+      "concept": "Hub behaviour on simultaneous transmissions",
+      "source": "Generated",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "What happens in an Ethernet hub when two connected devices send data at exactly the same time?",
+      "options": {
+        "A": "The hub queues one frame and forwards it later",
+        "B": "A collision occurs",
+        "C": "The data is delivered only to the intended device",
+        "D": "The hub repacks the data into smaller packets",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A hub sends data arriving on one line out on all others, so simultaneous transmissions collide.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S56-Q23",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL Queries",
+      "concept": "COUNT ignores NULL",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: SQL Queries",
+      "question": "A column Marks has values 10, NULL, 20, NULL, 30. What does COUNT(Marks) return?",
+      "options": {
+        "A": "60",
+        "B": "3",
+        "C": "5",
+        "D": "2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "COUNT(column) counts only non-NULL values, which are 10, 20 and 30. COUNT(*) would return 5.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S56-Q24",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Switching",
+      "concept": "Telephone circuit switching",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Switching",
+      "question": "Which switching technique is used in the traditional telephone network?",
+      "options": {
+        "A": "Label switching",
+        "B": "Message switching",
+        "C": "Circuit switching",
+        "D": "Packet switching",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A dedicated circuit is set up for the whole call in the traditional telephone network.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S56-Q25",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arrays",
+      "concept": "lower triangular count",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Arrays",
+      "question": "How many elements lie on or below the main diagonal of a 4 x 4 matrix?",
+      "options": {
+        "A": "10",
+        "B": "16",
+        "C": "8",
+        "D": "6",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The count is n(n + 1)/2 = 4 x 5/2 = 10.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Careless Error",
+        "D": "Calculation"
+      }
+    }
+  ]
+}

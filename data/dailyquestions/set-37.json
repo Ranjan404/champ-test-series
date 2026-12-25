@@ -5,105 +5,105 @@
     {
       "id": "D37-Q01",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Types",
-      "concept": "Types of RAM",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Inheritance",
+      "concept": "default inheritance mode",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p2",
-      "question": "The two main types of RAM are:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In C++, if the inheritance mode is omitted, as in class Dog : Animal { }; and struct Cat : Animal { };, the modes taken are respectively:",
       "options": {
-        "A": "MROM and EEPROM",
-        "B": "Cache and Virtual",
-        "C": "PROM and EPROM",
-        "D": "Static RAM and Dynamic RAM",
+        "A": "private and public",
+        "B": "private and private",
+        "C": "public and private",
+        "D": "public and public",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "RAM is classified into Static RAM (SRAM) and Dynamic RAM (DRAM).",
+      "explanation": "The default mode follows the keyword of the derived type: private for class and public for struct.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
         "B": "Conceptual",
-        "C": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D37-Q02",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "De Morgan's Theorem",
-      "concept": "Complement of a sum",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Generations and Classification",
+      "concept": "History ordering",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q229",
-      "question": "Which of the following correctly states De Morgan's theorem?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Arrange these machines in the order in which they were developed:\n1. ENIAC\n2. Pascaline\n3. Analytical Engine\n4. Hollerith's Tabulating Machine",
       "options": {
-        "A": "(AB)' = A' · B'",
-        "B": "(A + B)' = A' · B",
-        "C": "A' + B' = AB'",
-        "D": "(A + B)' = A' · B'",
+        "A": "3, 2, 4, 1",
+        "B": "2, 3, 4, 1",
+        "C": "4, 2, 3, 1",
+        "D": "2, 4, 3, 1",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "De Morgan's theorems are (A + B)' = A'B' and (AB)' = A' + B'. Only option D matches one of them.",
+      "explanation": "Pascaline (1642), Analytical Engine (1830s), Tabulating Machine (1880s) and ENIAC (1946) is the correct order.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Careless Error",
-        "C": "Conceptual"
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D37-Q03",
       "type": "single",
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "CSS",
-      "concept": "Cell spacing",
+      "subtopic": "HTTP & Web Servers",
+      "concept": "match status code classes",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p43",
-      "question": "The space between two adjacent table cells is known as:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the classes of HTTP status codes with their meanings:\nP. 2xx  Q. 3xx  R. 4xx  S. 5xx\n1. Client error  2. Server error  3. Success  4. Redirection",
       "options": {
-        "A": "Text indent",
-        "B": "Line height",
-        "C": "Cell spacing",
-        "D": "Cell padding",
+        "A": "P-3, Q-4, R-2, S-1",
+        "B": "P-4, Q-3, R-1, S-2",
+        "C": "P-3, Q-1, R-4, S-2",
+        "D": "P-3, Q-4, R-1, S-2",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Cell spacing defines the distance between neighbouring cells.",
+      "explanation": "The first digit gives the class: for example 200 OK, 301 Moved Permanently, 404 Not Found and 500 Internal Server Error.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D37-Q04",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Keys",
-      "concept": "Alternate key",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Cloud and Grid Computing",
+      "concept": "Grid computing",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p23",
-      "question": "Candidate keys that are not chosen as the primary key are called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Combining the unused power of many geographically distributed and different computers to solve one large problem is called",
       "options": {
-        "A": "Foreign keys",
-        "B": "Composite keys",
-        "C": "Super keys",
-        "D": "Alternate keys",
+        "A": "cluster computing",
+        "B": "time sharing",
+        "C": "edge computing",
+        "D": "grid computing",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Of all candidate keys, one becomes the primary key; the remaining ones are alternate keys.",
+      "explanation": "A grid joins loosely coupled, heterogeneous machines at different places. A cluster usually has similar machines on one local network.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -114,23 +114,23 @@
       "id": "D37-Q05",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Trees",
-      "concept": "Tree has no cycle",
+      "topic": "Theory of Computation",
+      "subtopic": "Regular Expressions and Languages",
+      "concept": "regex equivalence star",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p33",
-      "question": "Which statement about trees is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which regular expression generates exactly the same set of strings as (a + b)*?",
       "options": {
-        "A": "A tree can have multiple root nodes",
-        "B": "Every node in a tree must have exactly two children",
-        "C": "A tree does not contain any closed loop (cycle)",
-        "D": "A tree must contain at least one cycle",
+        "A": "a* + b*",
+        "B": "(ab)*",
+        "C": "(a*b*)*",
+        "D": "a*b*",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "A tree is a hierarchical structure without closed loops; it has exactly one root, and nodes may have any number of children.",
+      "explanation": "Repeating a*b* can produce a's and b's in any order. A single a*b* cannot produce ba.",
       "distractorMistakeType": {
         "A": "Conceptual",
         "B": "Confusion Between Concepts",
@@ -140,186 +140,321 @@
     {
       "id": "D37-Q06",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Network Topology",
-      "concept": "Ring uses token",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "sign magnitude representation",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "Token passing and FDDI are associated with which topology?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The 8-bit sign-magnitude representation of -19 is",
       "options": {
-        "A": "Tree",
-        "B": "Ring",
-        "C": "Star",
-        "D": "Bus",
+        "A": "00010011",
+        "B": "11101101",
+        "C": "10010011",
+        "D": "11101100",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "Ring topology circulates a token so that only the holder can transmit; FDDI uses a (dual) ring.",
+      "explanation": "Sign-magnitude keeps the magnitude 0010011 and sets the sign bit to 1. The pattern 11101101 is the 2's complement form.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "A": "Careless Error",
+        "B": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D37-Q07",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Binary to Decimal",
-      "concept": "Place value",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Software Design",
+      "concept": "Sequential cohesion",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p3",
-      "question": "In the binary number (101101)2, what is the place value of the leftmost 1?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a module, the output of the first part is used as the input of the second part, and so on. Which type of cohesion is this?",
       "options": {
-        "A": "16",
-        "B": "32",
-        "C": "2",
-        "D": "64",
+        "A": "Temporal",
+        "B": "Procedural",
+        "C": "Coincidental",
+        "D": "Sequential",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "The leftmost digit is at position 5 (counting from 0 on the right), so its value is 2^5 = 32.",
+      "explanation": "Passing data from one part to the next is sequential cohesion. In procedural cohesion the parts only follow a fixed order of execution.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "C": "Question Misread",
-        "D": "Calculation"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D37-Q08",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Architecture",
-      "concept": "Gateway role in smart grid",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Transactions & Schedules",
+      "concept": "precedence graph test",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q219",
-      "question": "Which of the following is NOT a role of the gateway in the smart grid architecture of IoT?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A schedule is conflict serializable if and only if its precedence graph:",
       "options": {
-        "A": "Managing and forwarding data to the cloud",
-        "B": "Collecting data from smart meters and sensors",
-        "C": "Generating electrical power for the grid",
-        "D": "Providing security for data transfer",
+        "A": "Has no edges",
+        "B": "Has at least one cycle",
+        "C": "Has no cycle",
+        "D": "Is a complete graph",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "A smart grid gateway collects, manages, stores/forwards and secures data between field devices and the cloud; it does not generate electricity.",
+      "explanation": "An acyclic graph can be topologically sorted to get an equivalent serial order. Edges may exist, as long as they do not form a cycle.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Question Misread",
-        "D": "Question Misread"
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D37-Q09",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "HTML",
-      "concept": "h2 size",
+      "difficulty": "Hard",
+      "topic": "Python Programming",
+      "subtopic": "Exceptions",
+      "concept": "match exception causes",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p42",
-      "question": "With a 16px base font, the default size of an <h2> heading is:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the Python statement with the exception it raises:\nP. '5' + 5\nQ. [1, 2][5]\nR. {'a': 1}['b']\n1. KeyError  2. TypeError  3. IndexError",
       "options": {
-        "A": "24px",
-        "B": "32px",
-        "C": "18.72px",
-        "D": "20px",
+        "A": "P-3, Q-2, R-1",
+        "B": "P-2, Q-3, R-1",
+        "C": "P-1, Q-3, R-2",
+        "D": "P-2, Q-1, R-3",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "<h2> is 1.5em, which is 24px with a 16px base.",
+      "explanation": "Adding str and int is a TypeError, a list position out of range is an IndexError, and a missing dictionary key is a KeyError.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Calculation"
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D37-Q10",
       "type": "single",
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "topic": "DBMS & SQL",
-      "subtopic": "TCL",
-      "concept": "SAVEPOINT purpose",
+      "subtopic": "Aggregates & GROUP BY",
+      "concept": "non-aggregated column error",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p21",
-      "question": "What does SAVEPOINT do in SQL?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "According to standard SQL, which query on EMP(Name, Dept, Sal) is invalid?",
       "options": {
-        "A": "Creates a point within a transaction to which a later ROLLBACK can return",
-        "B": "Undoes the entire transaction immediately",
-        "C": "Permanently saves all changes to the database",
-        "D": "Creates a backup copy of the whole database",
+        "A": "SELECT Name, MAX(Sal) FROM EMP GROUP BY Dept;",
+        "B": "SELECT MAX(Sal) FROM EMP GROUP BY Dept;",
+        "C": "SELECT Dept, MAX(Sal) FROM EMP GROUP BY Dept;",
+        "D": "SELECT MAX(Sal), MIN(Sal) FROM EMP;",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "SAVEPOINT marks a point inside a transaction so you can roll back partially to it.",
+      "explanation": "A selected column that is not inside an aggregate function must appear in GROUP BY. Name does not, so one value per group cannot be decided.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual",
         "D": "Conceptual"
       }
     },
     {
       "id": "D37-Q11",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "Banker's Algorithm",
-      "concept": "Banker's developer",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Error Detection and Correction",
+      "concept": "Checksum with 4-bit words",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p50",
-      "question": "Who developed the Banker's algorithm?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The 4-bit words 5, 9, 12 and 3 are sent with a checksum computed by one's complement arithmetic. The checksum value is",
       "options": {
-        "A": "Ken Thompson",
-        "B": "Dennis Ritchie",
-        "C": "Alan Turing",
-        "D": "Edsger Dijkstra",
+        "A": "1",
+        "B": "14",
+        "C": "13",
+        "D": "2",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "The Banker's algorithm was developed by Edsger W. Dijkstra.",
+      "explanation": "Sum = 29 = 11101 in binary. Wrapping the carry gives 1101 + 1 = 1110 (14), and its one's complement is 0001 = 1.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
+        "B": "Question Misread",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D37-Q12",
       "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Disk Scheduling",
+      "concept": "C-LOOK total movement",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The disk head is at cylinder 90 and is moving towards higher cylinders. Requests are 120, 30, 150, 60. Counting the return jump, the total head movement under C-LOOK is:",
+      "options": {
+        "A": "180 cylinders",
+        "B": "120 cylinders",
+        "C": "210 cylinders",
+        "D": "90 cylinders",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "90 to 150 is 60, the jump from 150 to 30 is 120 and 30 to 60 is 30, total 210. Reversing to serve 60 and then 30 would be LOOK, which gives 180.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D37-Q13",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Joins",
+      "concept": "inner join with duplicates",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A(id) has the values 1, 1, 2, 3 and NULL. B(id) has the values 1, 1, 2 and NULL. How many rows does this query return?\nSELECT * FROM A INNER JOIN B ON A.id = B.id;",
+      "options": {
+        "A": "6",
+        "B": "5",
+        "C": "3",
+        "D": "4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Value 1 gives 2 x 2 = 4 rows and value 2 gives 1 row. NULL = NULL is not TRUE, so the NULL rows do not join.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Careless Error",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D37-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arrays",
+      "concept": "3-D array row-major offset",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In C, for the declaration int X[3][4][5], how many elements are stored before X[1][2][3]?",
+      "options": {
+        "A": "33",
+        "B": "27",
+        "C": "38",
+        "D": "34",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The elements before it are 1 x 4 x 5 + 2 x 5 + 3 = 33; in C storage is row-major and indices start from 0.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D37-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Application Layer",
+      "concept": "POST for login data",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Why should a web login form send its data with the HTTP POST method rather than GET?",
+      "options": {
+        "A": "GET places the form data in the URL",
+        "B": "POST always encrypts the form data",
+        "C": "POST works without a TCP connection",
+        "D": "GET cannot send any data to a server",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "With GET, the password would appear in the address bar, history and server logs. POST puts data in the request body, but encryption still needs HTTPS.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D37-Q16",
+      "type": "single",
       "difficulty": "Easy",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Binary Search Trees",
-      "concept": "BST average search",
+      "subtopic": "Graphs",
+      "concept": "Strongly connected graph",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q34",
-      "question": "In a binary search tree, what is the average-case time complexity of searching for an element?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which condition is both necessary and sufficient for a directed graph to be strongly connected?",
       "options": {
-        "A": "O(1)",
-        "B": "O(n log n)",
-        "C": "O(n)",
-        "D": "O(log n)",
+        "A": "The graph has no directed cycle",
+        "B": "There is a directed path from every vertex to every other vertex",
+        "C": "The graph is connected when the directions are ignored",
+        "D": "There is a directed edge from every vertex to every other vertex",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Every vertex must be reachable from every other vertex along directed edges. If it is connected only when directions are ignored, it is weakly connected.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D37-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "OS Types and Functions",
+      "concept": "Asymmetric multiprocessing",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In asymmetric multiprocessing:",
+      "options": {
+        "A": "only one processor is ever powered on",
+        "B": "each processor has its own copy of the OS",
+        "C": "all processors run the OS as equals",
+        "D": "one master processor assigns work to the others",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "On average a BST has height proportional to log n, and each comparison discards one subtree, so search takes O(log n). O(n) is the worst case for a skewed tree.",
+      "explanation": "The master-slave arrangement is asymmetric. In symmetric multiprocessing all processors are peers and any of them can run operating system code.",
       "distractorMistakeType": {
         "A": "Conceptual",
         "B": "Confusion Between Concepts",
@@ -327,354 +462,219 @@
       }
     },
     {
-      "id": "D37-Q13",
+      "id": "D37-Q18",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Network Devices",
-      "concept": "Gateway layers",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "Array storage of skewed tree",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p10",
-      "question": "According to the OSI device mapping, a gateway can operate at which of the following layers?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A right-skewed binary tree with 5 nodes is stored in an array with the root at index 1 and the children of node i at 2i and 2i + 1. What is the largest index used?",
       "options": {
-        "A": "Only the Network layer",
-        "B": "Only the Data Link layer",
-        "C": "Only the Physical layer",
-        "D": "Transport layer through Application layer",
+        "A": "5",
+        "B": "15",
+        "C": "16",
+        "D": "31",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "A gateway works at the upper layers (Layer 4 to Layer 7) because it may need to translate between different protocols.",
+      "explanation": "The nodes occupy indices 1, 3, 7, 15 and 31. This shows how array storage wastes space for skewed trees.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "D37-Q14",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Computer Generations",
-      "concept": "Third generation SSI MSI",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p1",
-      "question": "Integrated circuits with SSI (Small Scale Integration) and MSI (Medium Scale Integration) are features of which generation?",
-      "options": {
-        "A": "Second",
-        "B": "Third",
-        "C": "Fifth",
-        "D": "Fourth",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Third-generation computers (around 1964-77) used ICs built with SSI and MSI technology.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D37-Q15",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Boolean Laws",
-      "concept": "Identity law",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p6",
-      "question": "According to the identity law, A + 0 equals:",
-      "options": {
-        "A": "A'",
-        "B": "A",
-        "C": "0",
-        "D": "1",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Identity law: A + 0 = A and A.1 = A.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D37-Q16",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Loops",
-      "concept": "Do while output",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p26",
-      "question": "How many times is \"Hi\" printed by: int i = 5; do { cout << \"Hi\"; } while (i < 3);",
-      "options": {
-        "A": "0",
-        "B": "5",
-        "C": "1",
-        "D": "3",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "The body of a do-while loop runs once before the condition (5 < 3, false) is checked.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Calculation",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "D37-Q17",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Branches of AI",
-      "concept": "Branches of AI",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p31",
-      "question": "Which of the following is NOT a branch of AI?",
-      "options": {
-        "A": "Robotics",
-        "B": "Spreadsheet Processing",
-        "C": "Fuzzy Logic",
-        "D": "Natural Language Processing",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "The branches of AI are Machine Learning, Deep Learning, NLP, Robotics, Expert Systems and Fuzzy Logic.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D37-Q18",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Transmission Media",
-      "concept": "Guided media",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p15",
-      "question": "Networking cables such as twisted pair, coaxial and fibre optic are classified as:",
-      "options": {
-        "A": "Wireless media",
-        "B": "Unguided media",
-        "C": "Guided media",
-        "D": "Broadcast media",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Cables provide a physical path for signals and are called guided (wired) media.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D37-Q19",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing",
-      "concept": "Smoke testing",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Processes",
+      "concept": "Item not in PCB",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "A quick check performed on a new build to verify its critical functions work before deeper testing is called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of these is NOT kept in the Process Control Block of a process?",
       "options": {
-        "A": "Smoke testing (build verification testing)",
-        "B": "Boundary value testing",
-        "C": "Gorilla testing",
-        "D": "Beta testing",
+        "A": "Program counter value",
+        "B": "Source code of the program",
+        "C": "CPU scheduling information",
+        "D": "Process state",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Smoke testing, also called build verification testing, checks that the main functions of a new build work.",
+      "explanation": "The PCB stores information the OS needs to manage and resume a process. The source code is just a file and is not needed to run it.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "D37-Q20",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Linked Lists",
-      "concept": "Circular linked list application",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory and Storage",
+      "concept": "Disk capacity",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q271",
-      "question": "Which of the following applications makes use of a circular linked list?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A disk has 8 recording surfaces, 1024 tracks per surface, 64 sectors per track and 512 bytes per sector. What is its capacity?",
       "options": {
-        "A": "Round-robin allocation of the CPU to processes",
-        "B": "Recursive function calls",
-        "C": "Implementing hash tables",
-        "D": "Undo operation in a text editor",
+        "A": "256 MB",
+        "B": "512 MB",
+        "C": "2 GB",
+        "D": "32 MB",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Round-robin CPU scheduling cycles through processes repeatedly, which maps naturally to a circular linked list. Undo and recursion use stacks.",
+      "explanation": "8 x 1024 x 64 x 512 = 2^28 bytes = 256 MB.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D37-Q21",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Types",
-      "concept": "EEPROM full form",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Complexity & Recurrences",
+      "concept": "False asymptotic statement",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p2",
-      "question": "What does EEPROM stand for?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following statements is NOT true?",
       "options": {
-        "A": "Electrically Erasable Programmable Read Only Memory",
-        "B": "Extended Erasable Programmable Read Only Memory",
-        "C": "Electrically Encoded Programmable Random Operating Memory",
-        "D": "Erasable Electronic Programmable Read Only Memory",
+        "A": "2^(2n) is O(2^n)",
+        "B": "log(n^2) is O(log n)",
+        "C": "2^(n + 1) is O(2^n)",
+        "D": "n^2 is O(n^3)",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "EEPROM is Electrically Erasable Programmable Read Only Memory; it can be erased and reprogrammed electrically.",
+      "explanation": "2^(2n) = 4^n, which is 2^n times larger than 2^n, so no constant can bound the ratio. 2^(n + 1) is only twice 2^n, and log(n^2) = 2 log n.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Careless Error"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D37-Q22",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "File Systems",
-      "concept": "Android file systems",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java basics",
+      "concept": "root class Object",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p49",
-      "question": "Android devices commonly use which combination of file systems?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which class is the superclass, directly or indirectly, of every other class in Java?",
       "options": {
-        "A": "APFS and HFS",
-        "B": "FAT12 and NTFS",
-        "C": "FAT32, EXT3 and EXT4",
-        "D": "NTFS and HFS+",
+        "A": "System",
+        "B": "Class",
+        "C": "Object",
+        "D": "Main",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Android, being Linux-based, uses EXT3/EXT4 internally and FAT32 for removable storage.",
+      "explanation": "A class without an extends clause automatically extends java.lang.Object, so methods such as toString() and equals() are available everywhere.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Memory/Fact",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     },
     {
       "id": "D37-Q23",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Functions",
-      "concept": "UCASE function",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Multiplexers and Demultiplexers",
+      "concept": "mux tree 8 from 2",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p22",
-      "question": "Which SQL scalar function converts a field to upper case?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The number of 2-to-1 multiplexers needed to build an 8-to-1 multiplexer is",
       "options": {
-        "A": "UCASE()",
-        "B": "LCASE()",
-        "C": "MID()",
-        "D": "FORMAT()",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "UCASE() converts to upper case; LCASE() converts to lower case.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D37-Q24",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "File Formats and Extensions",
-      "concept": "GIF full form",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "What is the full form of GIF?",
-      "options": {
-        "A": "Graphical Image File",
-        "B": "Graphics Interchange Format",
-        "C": "General Image Format",
-        "D": "Graphics Integrated Format",
+        "A": "4",
+        "B": "7",
+        "C": "3",
+        "D": "8",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "GIF stands for Graphics Interchange Format, a raster format that also supports simple animation.",
+      "explanation": "The tree has 4 + 2 + 1 = 7 multiplexers. The value 3 is the number of levels.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D37-Q24",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Network Topologies",
+      "concept": "Nodes from mesh link count",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A fully connected mesh network uses exactly 45 point-to-point links. How many nodes does it have?",
+      "options": {
+        "A": "45",
+        "B": "9",
+        "C": "10",
+        "D": "15",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "n(n - 1)/2 = 45 gives n(n - 1) = 90, so n = 10. The value 9 is the number of ports needed on each node.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D37-Q25",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Basics",
-      "concept": "PVM",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Registers and Counters",
+      "concept": "sequential circuit AR",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p38",
-      "question": "Which component actually executes Python byte code?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): A counter is a sequential circuit.\nReason (R): The next state of a counter depends on its present state.",
       "options": {
-        "A": "Python Virtual Machine (PVM)",
-        "B": "Linker",
-        "C": "Java Virtual Machine (JVM)",
-        "D": "Assembler",
+        "A": "A is false, R is true",
+        "B": "A and R are true, but R does not explain A",
+        "C": "A is true, R is false",
+        "D": "A and R are true, and R explains A",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Python byte code is run by the Python Virtual Machine, the runtime engine of the interpreter.",
+      "explanation": "A circuit whose behaviour depends on a stored state is sequential, and a counter goes from its present count to the next.",
       "distractorMistakeType": {
+        "A": "Conceptual",
         "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "C": "Conceptual"
       }
     }
   ]

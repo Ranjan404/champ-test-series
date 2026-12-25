@@ -5,27 +5,27 @@
     {
       "id": "S49-Q01",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "RDBMS Concepts",
-      "concept": "Column called attribute in RDBMS",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Deadlock",
+      "concept": "No pre-emption condition",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "In RDBMS terminology, what is a column of a table called?",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "Which deadlock condition states that a resource cannot be forcefully taken from a process and can only be released voluntarily by it?",
       "options": {
-        "A": "Attribute",
-        "B": "Tuple",
-        "C": "Schema",
-        "D": "Cardinality",
+        "A": "Hold and Wait",
+        "B": "Circular Wait",
+        "C": "No Pre-emption",
+        "D": "Mutual Exclusion",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "In a relational table, rows are tuples and columns are attributes or fields.",
+      "explanation": "No Pre-emption means no process can forcibly take another process's resources; release happens only voluntarily.",
       "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
@@ -33,162 +33,162 @@
       "id": "S49-Q02",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "Page Fault",
-      "concept": "Definition of page fault",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL Queries",
+      "concept": "ORDER BY default order",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "What is a page fault?",
+      "sourceRef": "TRE 3.0 level: SQL Queries",
+      "question": "What is the default sorting order of the ORDER BY clause in SQL?",
       "options": {
-        "A": "An event when the CPU accesses data that is not currently in RAM",
-        "B": "Wasted space inside an allocated partition",
-        "C": "A situation where two processes wait on each other",
-        "D": "A hardware failure in a RAM module",
+        "A": "Descending",
+        "B": "Ascending",
+        "C": "Random",
+        "D": "Order of insertion",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "A page fault occurs when the referenced page is not in main memory, so it must be brought in from secondary memory.",
+      "explanation": "ORDER BY sorts in ascending order unless DESC is written.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "A": "Memory/Fact",
+        "C": "Conceptual",
         "D": "Conceptual"
       }
     },
     {
       "id": "S49-Q03",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "Arguments and Parameters",
-      "concept": "Rebinding an integer parameter does not change the argument",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Turing Machine Architecture",
+      "concept": "Transition function describes state movement and symbol changes",
       "source": "Generated",
-      "sourceRef": "02_PDF_06_TO_10.md",
-      "question": "What is the output of the following code?\ndef increment(n):\n    n = n + 5\n    return n\nnum = 10\nincrement(num)\nprint(num)",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "Which element of a Turing machine describes state-to-state movement and the changes made to tape symbols?",
       "options": {
-        "A": "10",
-        "B": "None",
-        "C": "15",
-        "D": "5",
+        "A": "Transition function",
+        "B": "Initial state",
+        "C": "Blank symbol",
+        "D": "Input alphabet",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Inside the function, n = n + 5 binds n to a new object (its id changes). The returned value is discarded and num still refers to 10.",
+      "explanation": "The transition function (delta) defines how the machine moves between states and changes symbols.",
       "distractorMistakeType": {
-        "B": "Conceptual",
+        "B": "Confusion Between Concepts",
         "C": "Conceptual",
-        "D": "Calculation"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S49-Q04",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Switching Techniques",
-      "concept": "Circuit switching dedicated path",
+      "topic": "Python Programming",
+      "subtopic": "Tuples",
+      "concept": "Single-element tuple trailing comma",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "Which statement correctly describes circuit switching?",
+      "sourceRef": "02_PDF_06_TO_10.md",
+      "question": "Which assignment creates a tuple containing the single element 20?",
       "options": {
-        "A": "Data is broken into packets that may take different routes",
-        "B": "Each packet is routed independently using its header",
-        "C": "A dedicated path is identified before communication starts and all data follows it",
-        "D": "The channel is occupied only while a packet is being transmitted",
+        "A": "t = (20)",
+        "B": "t = [20]",
+        "C": "t = {20}",
+        "D": "t = (20,)",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "In circuit switching (e.g. a telephone call) a dedicated path is set up first; the other statements describe packet switching.",
+      "explanation": "A single-element tuple must include a trailing comma, as in (20,). Without the comma, (20) is just the integer 20; square brackets create a list.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S49-Q05",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Operators",
-      "concept": "Compound assignment sequence",
+      "difficulty": "Easy",
+      "topic": "Software Engineering",
+      "subtopic": "Life Cycle",
+      "concept": "coding phase input",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "What is the output of this C++ code?\n\nint x = 17;\nx %= 5;\nx *= 3;\nx -= 1;\ncout << x;",
+      "sourceRef": "TRE 3.0 level: Life Cycle",
+      "question": "Which phase of the software life cycle converts the design into a working program?",
       "options": {
-        "A": "10",
-        "B": "50",
-        "C": "5",
-        "D": "2",
+        "A": "Requirement analysis",
+        "B": "Maintenance",
+        "C": "Testing",
+        "D": "Coding",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "17 % 5 = 2, then 2 * 3 = 6, then 6 - 1 = 5.",
+      "explanation": "In the coding (implementation) phase, programmers write source code based on the design.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Calculation",
-        "D": "Careless Error"
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S49-Q06",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Built-in Exceptions",
-      "concept": "ImportError when module not found",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL History",
+      "concept": "SQL developed at IBM by Chamberlin and Boyce",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "Which built-in exception is raised when the requested module definition is not found?",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "SQL was initially developed at IBM by which two people?",
       "options": {
-        "A": "IndexError",
-        "B": "ImportError",
-        "C": "IOError",
-        "D": "NameError",
+        "A": "Charles Bachman and Donald D. Chamberlin",
+        "B": "Donald D. Chamberlin and Raymond F. Boyce",
+        "C": "Raymond F. Boyce and E. F. Codd",
+        "D": "E. F. Codd and Charles Bachman",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "ImportError is raised when a requested module cannot be found. NameError is for undefined variables.",
+      "explanation": "SQL was developed at IBM by Donald D. Chamberlin and Raymond F. Boyce; Codd proposed the relational model and Bachman built IDS.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "A": "Careless Error",
+        "C": "Careless Error",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S49-Q07",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Sensors",
-      "concept": "Sensor resolution definition",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms",
+      "concept": "Kruskal classified as MST algorithm",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "The smallest change in a measured quantity that a sensor can detect is called its:",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "Graph algorithms are divided into shortest path and minimum spanning tree categories. Which of these is a minimum spanning tree algorithm?",
       "options": {
-        "A": "Resolution",
-        "B": "Scale",
-        "C": "Accuracy",
-        "D": "Precision",
+        "A": "Floyd-Warshall algorithm",
+        "B": "Dijkstra's algorithm",
+        "C": "Bellman-Ford algorithm",
+        "D": "Kruskal's algorithm",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Resolution is the smallest difference a sensor can detect. Accuracy is closeness to the true value and precision is repeatability.",
+      "explanation": "Kruskal's and Prim's are MST algorithms; Dijkstra, Bellman-Ford and Floyd-Warshall are shortest path algorithms.",
       "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts"
       }
     },
     {
@@ -196,295 +196,295 @@
       "type": "single",
       "difficulty": "Hard",
       "topic": "Computer Networks",
-      "subtopic": "Data Transfer Rate",
-      "concept": "Transmission time calculation using 1 Kbps = 1024 bps",
+      "subtopic": "OSI Model",
+      "concept": "Layer and device from frame and MAC",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "A message of 4096 characters (8 bits per character) is sent over a 4 Kbps link. Taking 1 Kbps = 1024 bps, how long does the transfer take?",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "A device handles data in the form of frames and forwards it using MAC addresses. Which OSI layer and device does this describe?",
       "options": {
-        "A": "1 second",
-        "B": "8.192 seconds",
-        "C": "64 seconds",
-        "D": "8 seconds",
+        "A": "Network layer, router",
+        "B": "Transport layer, gateway",
+        "C": "Data Link layer, switch or bridge",
+        "D": "Physical layer, hub or repeater",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "4096 x 8 = 32768 bits; 4 Kbps = 4096 bps; 32768 / 4096 = 8 s. Using 1000 bps per Kbps gives 8.192 s.",
+      "explanation": "Frames and MAC/physical addresses belong to the Data Link layer, where switches and bridges operate.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Calculation",
-        "C": "Calculation"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S49-Q09",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Pumping Lemma",
-      "concept": "Meaning of the word lemma",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Registers and Counters",
+      "concept": "decade counter flip-flops",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "In the term 'pumping lemma', what does 'lemma' mean?",
+      "sourceRef": "TRE 3.0 level: Registers and Counters",
+      "question": "How many flip-flops are needed for a decade counter?",
       "options": {
-        "A": "A final state of an automaton",
-        "B": "An intermediate theorem in a proof",
-        "C": "A machine that pushes symbols on a stack",
-        "D": "A grammar rule that generates strings",
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "10",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "A lemma is an intermediate theorem in a proof; 'pumping' refers to generating many strings by repeating a part.",
+      "explanation": "Three flip-flops give only 8 states, so 4 are required for 10 states.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Confusion Between Concepts",
+        "A": "Calculation",
+        "C": "Calculation",
         "D": "Conceptual"
       }
     },
     {
       "id": "S49-Q10",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "Nested Lists",
-      "concept": "Indexing into a string inside a nested list",
-      "source": "Generated",
-      "sourceRef": "02_PDF_06_TO_10.md",
-      "question": "What is the output of the following code?\nlist4 = [['Physics', 101], ['Chemistry', 202], ['Maths', 303]]\nprint(list4[1][0][2])",
-      "options": {
-        "A": "Chemistry",
-        "B": "h",
-        "C": "e",
-        "D": "202",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "list4[1] is ['Chemistry', 202], [0] picks 'Chemistry', and [2] picks the character at index 2, which is 'e'.",
-      "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Calculation",
-        "D": "Question Misread"
-      }
-    },
-    {
-      "id": "S49-Q11",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Array Address Calculation",
-      "concept": "Address of 6th element with 4-byte elements",
-      "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "A one-dimensional array of 4-byte elements starts at base address 2000. What is the address of its 6th cell?",
-      "options": {
-        "A": "2024",
-        "B": "2006",
-        "C": "2016",
-        "D": "2020",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "The 6th cell is 5 elements after the first, so its address is 2000 + 5 x 4 = 2020. Using 6 x 4 gives the wrong 2024.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Conceptual",
-        "C": "Calculation"
-      }
-    },
-    {
-      "id": "S49-Q12",
-      "type": "single",
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "topic": "Computer Networks",
-      "subtopic": "Network Devices",
-      "concept": "Distance after which signals need a repeater",
+      "subtopic": "Types of Networks",
+      "concept": "USB phone-to-laptop link as PAN",
       "source": "Generated",
       "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "A repeater is used because signals travelling on a cable lose strength after about what distance?",
+      "question": "Connecting a mobile phone to a laptop with a USB cable to transfer photos forms which type of network?",
       "options": {
-        "A": "100 m",
-        "B": "40 km",
-        "C": "1 km",
-        "D": "10 m",
+        "A": "PAN",
+        "B": "MAN",
+        "C": "CAN",
+        "D": "LAN",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Signals lose strength after roughly 100 m, so a repeater regenerates them to let them travel further.",
+      "explanation": "A PAN connects a few personal devices within about 10 m and may be wired (USB) or wireless.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
+        "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S49-Q11",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "low power family",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Logic Gates",
+      "question": "Which logic family is known for very low power consumption?",
+      "options": {
+        "A": "TTL",
+        "B": "CMOS",
+        "C": "ECL",
+        "D": "RTL",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "CMOS draws almost no static power. ECL is fast but consumes high power.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S49-Q12",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "User Interfaces",
+      "concept": "CLI example MS-DOS",
+      "source": "Generated",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "Which operating system is a typical example of a Command Line (Character User) Interface?",
+      "options": {
+        "A": "MS-DOS",
+        "B": "Windows 11",
+        "C": "Android",
+        "D": "macOS",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "In a CLI the user types keyboard commands; MS-DOS is the standard example, while Windows is the GUI example.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S49-Q13",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Queue Implementation in Python",
-      "concept": "Python list method used for dequeue",
-      "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "When a queue is implemented using a Python list myQueue, which call removes an element from the front?",
-      "options": {
-        "A": "myQueue.remove()",
-        "B": "myQueue.pop()",
-        "C": "myQueue.pop(0)",
-        "D": "myQueue.insert(0)",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "append() acts at the rear and pop(0) removes the element at the beginning, which acts as the front. pop() would remove from the rear like a stack.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S49-Q14",
-      "type": "single",
-      "difficulty": "Medium",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Interrupts",
-      "concept": "Non-maskable interrupt example",
+      "subtopic": "I/O Organisation",
+      "concept": "DMA function",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "Which of the following is an example of a non-maskable hardware interrupt that the CPU cannot ignore?",
+      "sourceRef": "TRE 3.0 level: I/O Organisation",
+      "question": "DMA allows data transfer directly between:",
       "options": {
-        "A": "Power failure",
-        "B": "Peripheral device interrupt",
-        "C": "Normal software instruction interrupt",
-        "D": "Divide by zero exception",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Non-maskable interrupts such as power failure or a smoke detector signal cannot be disabled. Peripheral interrupts are maskable, and divide by zero is a software exception.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S49-Q15",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "Three-Level Schema Architecture",
-      "concept": "Mapping three-tier levels to alternate names",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Which mapping of the three-tier DBMS levels to their alternate names is correct?",
-      "options": {
-        "A": "External = physical, conceptual = logical, internal = view",
-        "B": "External = logical, conceptual = view, internal = physical",
-        "C": "External = view, conceptual = physical, internal = logical",
-        "D": "External = view, conceptual = logical, internal = physical",
+        "A": "ALU and registers",
+        "B": "CPU and control unit",
+        "C": "CPU and cache memory",
+        "D": "I/O device and main memory",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "The three levels are external (view), conceptual (logical) and internal (physical).",
+      "explanation": "The DMA controller moves blocks of data without the continuous involvement of the CPU.",
       "distractorMistakeType": {
         "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S49-Q14",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Complexity",
+      "concept": "merge sort recurrence",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Complexity",
+      "question": "The recurrence T(n) = 2T(n/2) + n represents the running time of:",
+      "options": {
+        "A": "Linear search",
+        "B": "Bubble sort",
+        "C": "Merge sort",
+        "D": "Binary search",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Merge sort solves two halves and merges them in linear time. Binary search has T(n) = T(n/2) + 1.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S49-Q15",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "SOP, POS and K-Map",
+      "concept": "POS from SOP",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: SOP, POS and K-Map",
+      "question": "If F(A, B, C) = Σm(0, 2, 5, 7), its maxterm list is:",
+      "options": {
+        "A": "ΠM(1, 3, 4, 6)",
+        "B": "ΠM(0, 2, 5, 7)",
+        "C": "ΠM(1, 3, 5, 7)",
+        "D": "ΠM(0, 2, 4, 6)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Maxterms are the numbers from 0 to 7 that are missing from the minterm list.",
+      "distractorMistakeType": {
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S49-Q16",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Loops in C++",
-      "concept": "for and while are entry-controlled loops",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "RISC and CISC",
+      "concept": "CISC feature",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Which two C++ loops are entry-controlled (condition checked before the body runs)?",
+      "sourceRef": "TRE 3.0 level: RISC and CISC",
+      "question": "Which of the following is a feature of CISC architecture?",
       "options": {
-        "A": "for and do-while",
-        "B": "do-while and goto",
-        "C": "for and while",
-        "D": "while and do-while",
+        "A": "Large number of complex instructions",
+        "B": "Fixed-length instruction format",
+        "C": "Single-cycle execution of all instructions",
+        "D": "Only load/store memory access",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "for and while verify the condition before entering the loop body. do-while is exit-controlled, checking the condition after the body executes.",
+      "explanation": "CISC has many complex instructions with variable formats. The other three describe RISC.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S49-Q17",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Software Engineering",
-      "subtopic": "Software Quality",
-      "concept": "SQA full form",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "In software engineering, the abbreviation SQA stands for:",
-      "options": {
-        "A": "Software Quality Assurance",
-        "B": "Standard Quality Assurance",
-        "C": "System Quality Audit",
-        "D": "Software Quality Analysis",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "SQA stands for Software Quality Assurance, the activity of ensuring the software process and product meet quality standards.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S49-Q18",
-      "type": "single",
       "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "Codd's Rules",
-      "concept": "Correct Codd rule number and name pair",
+      "topic": "Operating Systems",
+      "subtopic": "FCFS Scheduling",
+      "concept": "FCFS average waiting time calculation",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "Which pairing of a Codd's rule number with its name is correct?",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "Processes P1, P2 and P3 arrive at time 0 in that order with CPU bursts of 24 ms, 3 ms and 3 ms. What is the average waiting time under FCFS?",
       "options": {
-        "A": "Rule 11: Integrity Independence",
-        "B": "Rule 9: Logical Data Independence",
-        "C": "Rule 8: Logical Data Independence",
-        "D": "Rule 6: Non-Subversion Rule",
+        "A": "10 ms",
+        "B": "17 ms",
+        "C": "3 ms",
+        "D": "27 ms",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Rule 8 is Physical Data Independence and Rule 9 is Logical Data Independence; Rule 10 is Integrity Independence and Rule 12 is Non-Subversion.",
+      "explanation": "Under FCFS the waiting times are P1 = 0, P2 = 24 and P3 = 27, so the average is 51 / 3 = 17 ms. 3 ms would be the SJF result.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Confusion Between Concepts",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S49-Q18",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Multimedia History",
+      "concept": "Shockwave format developer",
+      "source": "Generated",
+      "sourceRef": "07_PDF_31_TO_35.md",
+      "question": "The Shockwave multimedia format was developed by which company?",
+      "options": {
+        "A": "Apple",
+        "B": "Macromedia",
+        "C": "Microsoft",
+        "D": "Corel",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Shockwave was developed by Macromedia, the same company behind Flash and Director before Adobe acquired them.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "C": "Memory/Fact",
         "D": "Memory/Fact"
       }
     },
@@ -492,104 +492,104 @@
       "id": "S49-Q19",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Interrupts",
-      "concept": "Exception as a software interrupt",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "OOPS History",
+      "concept": "Founder of OOPS is Alan Kay",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "A program attempts to divide a value by zero. What kind of interrupt does this cause?",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "Who is regarded as the founder of Object-Oriented Programming (OOPS) in the 1960s?",
       "options": {
-        "A": "A non-maskable hardware interrupt",
-        "B": "An exception (software interrupt)",
-        "C": "A peripheral device interrupt",
-        "D": "A maskable hardware interrupt",
+        "A": "Alan Kay",
+        "B": "Dennis Ritchie",
+        "C": "James Gosling",
+        "D": "Bjarne Stroustrup",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Software interrupts include normal interrupts and exceptions; an exception is caused by unusual conditions such as division by zero.",
+      "explanation": "Alan Kay is credited as the founder of OOPS in the 1960s. Simula (1967) was the first OOP language and Smalltalk the first pure object-oriented language.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S49-Q20",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Errors in Programming",
-      "concept": "Interface errors as fourth error type",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queues",
+      "concept": "rear update formula",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "Besides syntax errors, logic errors and run-time errors, which is the fourth type of programming error listed in the syllabus?",
+      "sourceRef": "TRE 3.0 level: Queues",
+      "question": "In a circular queue of size N, the rear is advanced using:",
       "options": {
-        "A": "Linker errors",
-        "B": "Interface errors",
-        "C": "Encoding errors",
-        "D": "Hardware errors",
+        "A": "rear + N",
+        "B": "rear % (N + 1)",
+        "C": "(rear - 1) % N",
+        "D": "(rear + 1) % N",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "The four error types are syntax (compile-time), logic (semantic), run-time (exceptions) and interface errors.",
+      "explanation": "The modulus makes the rear return to index 0 after index N - 1.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "B": "Careless Error",
+        "C": "Conceptual"
       }
     },
     {
       "id": "S49-Q21",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Document Object Model",
-      "concept": "DOM definition",
+      "difficulty": "Easy",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Data Analytics",
+      "concept": "Pandas library for data analysis",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "The convention that represents an HTML document as an object hierarchy and defines how those objects interact is the:",
+      "sourceRef": "01_PDF_01_TO_05.md",
+      "question": "Which Python library is given as an example of a tool used to simplify data analysis?",
       "options": {
-        "A": "Document Type Declaration",
-        "B": "Standard Generalized Markup Language (SGML)",
-        "C": "Cascading Style Sheet",
-        "D": "Document Object Model (DOM)",
+        "A": "Turtle",
+        "B": "Tkinter",
+        "C": "Pandas",
+        "D": "Pygame",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "The DOM represents the HTML document as a hierarchy of objects and defines how they interact; SGML is the parent markup language of HTML.",
+      "explanation": "Pandas is a Python library used to simplify data analysis.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S49-Q22",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Computer Virus History",
-      "concept": "Brain first boot sector virus",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Generations of Languages",
+      "concept": "Prolog and LISP as 5th generation languages",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Which was the first boot sector virus?",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "In the generations of programming languages, Prolog and LISP belong to which generation?",
       "options": {
-        "A": "Creeper",
-        "B": "ILOVEYOU",
-        "C": "Stuxnet",
-        "D": "Brain",
+        "A": "4th generation",
+        "B": "2nd generation",
+        "C": "3rd generation",
+        "D": "5th generation",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Brain was the first boot sector virus, while Creeper is cited as the first computer virus/worm.",
+      "explanation": "5th generation languages are AI/robot languages such as Mercury, OPS5, LISP and Prolog. 4th generation includes Perl, Python, SQL; 3rd includes C, C++, Java.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Memory/Fact",
@@ -599,54 +599,54 @@
     {
       "id": "S49-Q23",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Karnaugh Map",
-      "concept": "K-map simplification of Σm(0,2,4,6)",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Heap",
+      "concept": "heap storage",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "Using a 3-variable K-map, what is the simplified form of F(A, B, C) = Σm(0, 2, 4, 6)?",
+      "sourceRef": "TRE 3.0 level: Heap",
+      "question": "Which structure is commonly used to store a binary heap in memory?",
       "options": {
-        "A": "A'·C'",
-        "B": "A'",
-        "C": "B'·C'",
-        "D": "C'",
+        "A": "Array",
+        "B": "Queue",
+        "C": "Hash table",
+        "D": "Adjacency matrix",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "Minterms 000, 010, 100 and 110 all have C = 0 while A and B take every value, so the quad of four cells reduces to C'.",
+      "explanation": "A heap is a complete binary tree, so it fits in an array without gaps.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Careless Error",
-        "C": "Calculation"
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S49-Q24",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Scheduling Criteria",
-      "concept": "Definition of waiting time",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Character Codes",
+      "concept": "UTF-8 length",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "In CPU scheduling, what does the waiting time of a process measure?",
+      "sourceRef": "TRE 3.0 level: Character Codes",
+      "question": "A character in UTF-8 can take how many bytes?",
       "options": {
-        "A": "Time spent waiting only for I/O completion",
-        "B": "Total time the process spends in the ready queue",
-        "C": "Total time the process spends executing on the CPU",
-        "D": "Time from submission until the first response is produced",
+        "A": "Always 1",
+        "B": "Always 4",
+        "C": "1 to 4",
+        "D": "Always 2",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "Waiting time is defined as the total time a process spends waiting in the ready queue, not its CPU burst or I/O time.",
+      "explanation": "UTF-8 is a variable length encoding of 1 to 4 bytes. UTF-32 always takes 4 bytes.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Confusion Between Concepts",
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
@@ -654,26 +654,26 @@
       "id": "S49-Q25",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Checksum and CRC",
-      "concept": "CRC advantages",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Recursion",
+      "concept": "sum recursion value",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Which statement best describes CRC compared with other error detection techniques?",
+      "sourceRef": "TRE 3.0 level: Recursion",
+      "question": "If f(n) = n + f(n - 1) and f(0) = 0, what is the value of f(5)?",
       "options": {
-        "A": "It corrects all single and double bit errors",
-        "B": "It needs more overhead than a simple checksum and detects fewer errors",
-        "C": "It offers higher detection capability with lower computational overhead",
-        "D": "It has lower detection capability than a single parity bit",
+        "A": "10",
+        "B": "20",
+        "C": "15",
+        "D": "120",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "CRC gives higher error detection capability with lower computational overhead and is used for detection, not correction.",
+      "explanation": "f(5) = 5 + 4 + 3 + 2 + 1 + 0 = 15. The value 120 is 5 factorial.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
+        "A": "Calculation",
+        "B": "Careless Error",
         "D": "Conceptual"
       }
     }

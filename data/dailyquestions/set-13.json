@@ -5,26 +5,26 @@
     {
       "id": "D13-Q01",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Branches of AI",
-      "concept": "Fuzzy logic",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Registers, Buses and Instruction Cycle",
+      "concept": "Control bus signals",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p31",
-      "question": "Which AI branch deals with degrees of truth (values between 0 and 1) rather than strict true/false, and is used in washing machines and ACs?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following is carried by the control bus?",
       "options": {
-        "A": "Expert Systems",
-        "B": "Fuzzy Logic",
-        "C": "Robotics",
-        "D": "Deep Learning",
+        "A": "Memory read signal",
+        "B": "Operand value",
+        "C": "Instruction opcode",
+        "D": "Address of the operand",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Fuzzy logic allows partial truth values between 0 and 1, making it useful for control systems like washing machines.",
+      "explanation": "Read and write signals travel on the control bus. Operands and opcodes use the data bus, and addresses use the address bus.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
@@ -34,26 +34,26 @@
       "type": "single",
       "difficulty": "Easy",
       "topic": "DBMS & SQL",
-      "subtopic": "DBMS Software",
-      "concept": "Firebase developer",
+      "subtopic": "Keys & Constraints",
+      "concept": "self-referencing foreign key",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p19",
-      "question": "Firebase, a cloud database platform, is offered by:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In EMPLOYEE(EmpID, Name, ManagerID), ManagerID holds the EmpID of another employee of the same table. ManagerID is a:",
       "options": {
-        "A": "Amazon",
-        "B": "Google",
-        "C": "Microsoft",
-        "D": "Oracle",
+        "A": "Composite primary key",
+        "B": "Partial key of the table",
+        "C": "Self-referencing foreign key",
+        "D": "Alternate key of the table",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "Firebase is a Google platform; Amazon offers DynamoDB.",
+      "explanation": "A foreign key may refer to the primary key of its own table, which is how a manager hierarchy is stored.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Memory/Fact",
+        "D": "Confusion Between Concepts"
       }
     },
     {
@@ -61,52 +61,52 @@
       "type": "single",
       "difficulty": "Easy",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Graph Algorithms",
-      "concept": "Dijkstra's algorithm",
+      "subtopic": "Algorithm Design Paradigms",
+      "concept": "Number of 4-queens solutions",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q92",
-      "question": "Dijkstra's algorithm provides a solution for which problem?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In how many ways can 4 queens be placed on a 4 x 4 chessboard so that no two attack each other?",
       "options": {
-        "A": "Single source shortest path",
-        "B": "Network flow",
-        "C": "Sorting",
-        "D": "All pairs shortest path",
+        "A": "2",
+        "B": "4",
+        "C": "8",
+        "D": "1",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Dijkstra's greedy algorithm finds shortest paths from one source vertex to all other vertices (with non-negative weights).",
+      "explanation": "Only two arrangements exist, with columns (2, 4, 1, 3) and (3, 1, 4, 2) for rows 1 to 4, and each is the mirror image of the other.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Calculation",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "D13-Q04",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gates",
-      "concept": "AND gate output",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "DDL, DML & Constraints",
+      "concept": "drop primary key mysql",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p5",
-      "question": "An AND gate gives output 1 only when:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which MySQL statement removes the primary key constraint of table STUDENT while keeping its columns and data?",
       "options": {
-        "A": "Inputs are different",
-        "B": "All inputs are 0",
-        "C": "All inputs are 1",
-        "D": "Any one input is 1",
+        "A": "DROP PRIMARY KEY FROM STUDENT;",
+        "B": "UPDATE STUDENT DROP PRIMARY KEY;",
+        "C": "ALTER TABLE STUDENT DROP PRIMARY KEY;",
+        "D": "DELETE PRIMARY KEY FROM STUDENT;",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "AND (Q = A.B) is 1 only when every input is 1.",
+      "explanation": "A constraint is part of the table definition, so it is removed with ALTER TABLE.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "A": "Conceptual",
+        "B": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
@@ -114,509 +114,50 @@
       "id": "D13-Q05",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Internet Connections",
-      "concept": "Dial-up uses modem",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Blockchain and Immersive Technology",
+      "concept": "Smart contract",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p13",
-      "question": "A dial-up Internet connection uses which device over telephone lines?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A program stored on a blockchain that runs automatically when agreed conditions are met is called a",
       "options": {
-        "A": "Bridge",
-        "B": "Switch",
-        "C": "Modem",
-        "D": "Repeater",
+        "A": "digital signature",
+        "B": "consensus protocol",
+        "C": "mining pool",
+        "D": "smart contract",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Dial-up connections use a modem to send data over ordinary telephone lines and are the slowest type of connection.",
+      "explanation": "A smart contract executes agreed terms without a middleman. A consensus protocol decides which block is accepted by the network.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D13-Q06",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Comments",
-      "concept": "Single-line comment",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p40",
-      "question": "Which symbol is used for a single-line comment in Python?",
-      "options": {
-        "A": "//",
-        "B": "#",
-        "C": "/*",
-        "D": "--",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Python single-line comments start with #.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D13-Q07",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Digital Payment Terms",
-      "concept": "RTGS",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "RTGS, used for high-value bank transfers, stands for:",
-      "options": {
-        "A": "Real Time Gross Settlement",
-        "B": "Real Time General Settlement",
-        "C": "Real Transaction Gross Service",
-        "D": "Rapid Transfer Gross System",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "RTGS is Real Time Gross Settlement: each transaction is settled individually (gross) in real time.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D13-Q08",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Commands",
-      "concept": "UPDATE modifies records",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p21",
-      "question": "Which DML command changes values in existing records of a table?",
-      "options": {
-        "A": "INSERT",
-        "B": "ALTER",
-        "C": "UPDATE",
-        "D": "COMMIT",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "UPDATE is a DML command that modifies existing records.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D13-Q09",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Character Encoding",
-      "concept": "EBCDIC full form",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p27",
-      "question": "EBCDIC stands for:",
-      "options": {
-        "A": "Extended Binary Character Data Interchange Code",
-        "B": "Encoded Binary Coded Decimal Information Code",
-        "C": "Extended Basic Coded Decimal Interchange Code",
-        "D": "Extended Binary Coded Decimal Interchange Code",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "EBCDIC is Extended Binary Coded Decimal Interchange Code, used mainly on IBM mainframes.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D13-Q10",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AI Basics",
-      "concept": "Subfields of AI",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q247",
-      "question": "Which of the following is NOT a subfield of Artificial Intelligence?",
-      "options": {
-        "A": "Virtual reality",
-        "B": "Robotics",
-        "C": "Machine learning",
-        "D": "Natural language processing",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Machine learning, NLP and robotics are branches of AI. Virtual reality is a simulated-environment display technology, not an AI subfield.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D13-Q11",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Port Numbers",
-      "concept": "DHCP server/client ports",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "In DHCP, which ports are used by the server and the client respectively?",
-      "options": {
-        "A": "Server 67, Client 68",
-        "B": "Server 53, Client 54",
-        "C": "Server 68, Client 67",
-        "D": "Server 20, Client 21",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Clients send DHCP messages to the server on port 67, and the server replies to clients on port 68.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D13-Q12",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Graph Algorithms",
-      "concept": "Dijkstra limitation",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q152",
-      "question": "Dijkstra's algorithm cannot be correctly applied to:",
-      "options": {
-        "A": "Graphs having negative edge weights",
-        "B": "Unweighted graphs",
-        "C": "Directed weighted graphs",
-        "D": "Undirected graphs",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Dijkstra assumes a finalized vertex's distance cannot later decrease, which negative edges violate; Bellman-Ford handles them.",
-      "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Conceptual",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D13-Q13",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory",
-      "concept": "SRAM vs DRAM",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q124",
-      "question": "What is the difference between static RAM and dynamic RAM?",
-      "options": {
-        "A": "SRAM is slower than DRAM",
-        "B": "Dynamic RAM must be refreshed, static RAM does not",
-        "C": "Static RAM must be refreshed, dynamic RAM does not",
-        "D": "There is no difference",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "DRAM stores bits as charge on capacitors that leak, so it needs periodic refresh; SRAM uses flip-flops and is faster.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D13-Q14",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "OSI Model",
-      "concept": "Address used per layer",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p10",
-      "question": "Which pairing of OSI layer and addressing is correct?",
-      "options": {
-        "A": "Data Link layer: Port address",
-        "B": "Network layer: IP (logical) address",
-        "C": "Transport layer: MAC address",
-        "D": "Physical layer: IP address",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "The Network layer uses logical IP addresses, the Transport layer uses port addresses and the Data Link layer uses physical MAC addresses.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D13-Q15",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Commands",
-      "concept": "DELETE with WHERE",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p21",
-      "question": "Which SQL command removes selected rows from a table and can use a WHERE clause?",
-      "options": {
-        "A": "TRUNCATE",
-        "B": "DROP",
-        "C": "DELETE",
-        "D": "ALTER",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "DELETE removes one or more rows and supports a WHERE clause; TRUNCATE removes all rows without WHERE.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D13-Q16",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "E-commerce Models",
-      "concept": "Municipal tax",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "Paying house tax and water tax online to a municipal corporation is classified as:",
-      "options": {
-        "A": "C2C",
-        "B": "B2A / B2G",
-        "C": "C2A / C2G",
-        "D": "B2B",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "An individual paying taxes to a government administration is Consumer-to-Administration, also called Consumer-to-Government.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D13-Q17",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "File Systems",
-      "concept": "FAT32 max file size",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p48",
-      "question": "A user cannot copy a 6 GB video file to a pen drive although the drive has 30 GB free. Which file system is the drive most likely using?",
-      "options": {
-        "A": "APFS",
-        "B": "exFAT",
-        "C": "NTFS",
-        "D": "FAT32",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "FAT32 limits a single file to 4 GB, so a 6 GB file cannot be stored even when free space is available.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D13-Q18",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Data Types",
-      "concept": "Immutable tuple",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p40",
-      "question": "Which of the following data types is immutable in Python?",
-      "options": {
-        "A": "tuple",
-        "B": "set",
-        "C": "list",
-        "D": "dict",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "A tuple cannot be changed after creation; list, dict and set are mutable.",
-      "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D13-Q19",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Machine Learning",
-      "concept": "Reinforcement mistakes",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p31",
-      "question": "Which type of machine learning learns from mistakes through rewards and penalties?",
-      "options": {
-        "A": "Supervised learning",
-        "B": "Unsupervised learning",
-        "C": "Reinforcement learning",
-        "D": "Deep clustering",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Reinforcement learning lets an agent learn from its mistakes by receiving rewards or penalties from the environment.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D13-Q20",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Firewall",
-      "concept": "Firewall layers",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p13",
-      "question": "A typical (packet-filtering) firewall works at which OSI layers?",
-      "options": {
-        "A": "Layer 5 (Session) and Layer 6 (Presentation)",
-        "B": "Layer 1 (Physical) and Layer 2 (Data Link)",
-        "C": "Only Layer 7 (Application)",
-        "D": "Layer 3 (Network) and Layer 4 (Transport)",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Packet-filtering firewalls inspect IP addresses (Layer 3) and port numbers (Layer 4).",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D13-Q21",
-      "type": "single",
       "difficulty": "Medium",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Arrays",
-      "concept": "Third dimension of a 3-D array",
+      "subtopic": "Complexity & Recurrences",
+      "concept": "Loop with square condition",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q58",
-      "question": "In a 3-D array, the first two dimensions behave like a matrix (rows and columns). What does the third dimension represent?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The loop for (i = 1; i * i <= n; i++) executes its body about how many times?",
       "options": {
-        "A": "Diagonals",
-        "B": "Rows",
-        "C": "Columns",
-        "D": "Pages or sheets",
+        "A": "n^2",
+        "B": "log2 n",
+        "C": "n",
+        "D": "√n",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "A 3-D array can be viewed as a stack of 2-D matrices; the third index selects the page (sheet/layer), and the other two select the row and column within it.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D13-Q22",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Hierarchy",
-      "concept": "Lowest level of memory hierarchy",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q281",
-      "question": "Which of the following is lowest (slowest and cheapest per bit) in the memory hierarchy?",
-      "options": {
-        "A": "Secondary memory",
-        "B": "Registers",
-        "C": "RAM",
-        "D": "Cache memory",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Secondary storage such as hard disks sits at the bottom of the hierarchy: largest and cheapest but slowest. Registers are at the top.",
-      "distractorMistakeType": {
-        "B": "Question Misread",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D13-Q23",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Java Data Types",
-      "concept": "boolean values",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p46",
-      "question": "Which values can a Java boolean variable hold?",
-      "options": {
-        "A": "Any integer",
-        "B": "0 and 1 only",
-        "C": "'Y' and 'N'",
-        "D": "true and false only",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "In Java a boolean can only be true or false; unlike C, integers cannot be used as booleans.",
+      "explanation": "The loop continues while i is at most √n and i increases by 1 each time, so the body runs about √n times.",
       "distractorMistakeType": {
         "A": "Conceptual",
         "B": "Confusion Between Concepts",
@@ -624,57 +165,516 @@
       }
     },
     {
-      "id": "D13-Q24",
+      "id": "D13-Q07",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gates",
-      "concept": "XNOR gate behaviour",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Medium Access Control",
+      "concept": "Hidden station and RTS/CTS",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q94",
-      "question": "Which gate gives a HIGH output when both inputs are LOW and also when both inputs are HIGH?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The RTS and CTS control frames of IEEE 802.11 are used mainly to reduce the",
       "options": {
-        "A": "OR gate",
-        "B": "XNOR gate",
-        "C": "XOR gate",
-        "D": "AND gate",
+        "A": "signal attenuation problem",
+        "B": "hidden station problem",
+        "C": "silly window syndrome",
+        "D": "count-to-infinity problem",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "XNOR outputs 1 when both inputs are equal (00 or 11); AND gives 0 for 00, OR gives 0 for 00, and XOR gives 0 for equal inputs.",
+      "explanation": "The CTS from the receiver is heard by stations that cannot hear the sender, so they stay silent. Count-to-infinity concerns distance vector routing.",
       "distractorMistakeType": {
         "A": "Conceptual",
         "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D13-Q08",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Polymorphism",
+      "concept": "unoverridden pure virtual",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Shape has a pure virtual function area(). Class Circle is derived from Shape but does not define area(). Then Circle is:",
+      "options": {
+        "A": "invalid and gives an error when declared",
+        "B": "also an abstract class",
+        "C": "a final class that cannot be derived",
+        "D": "a normal class with area() returning 0",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A derived class that does not override an inherited pure virtual function stays abstract. The error comes only if one tries to create a Circle object.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
         "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D13-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Python Programming",
+      "subtopic": "Dictionaries",
+      "concept": "character frequency count",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following Python code?\nd = {}\nfor ch in 'NALANDA':\n    d[ch] = d.get(ch, 0) + 1\nprint(len(d), d['A'])",
+      "options": {
+        "A": "4 3",
+        "B": "4 2",
+        "C": "3 3",
+        "D": "7 3",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The dictionary has one key for each distinct letter: N, A, L and D. The letter A occurs 3 times.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D13-Q10",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Application Layer",
+      "concept": "Non-persistent HTTP time",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A web page has one HTML file and 5 images on the same server. Using non-persistent HTTP with one connection at a time and ignoring transmission time, how many RTTs are needed to fetch the page?",
+      "options": {
+        "A": "12",
+        "B": "6",
+        "C": "10",
+        "D": "7",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Each of the 6 objects needs 1 RTT to open a TCP connection and 1 RTT for the request and response: 6 x 2 = 12 RTTs. A persistent connection without pipelining needs only 7.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Careless Error",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D13-Q11",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "arithmetic right shift",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The 8-bit 2's complement number 11101000 is given one arithmetic right shift. The result in decimal is",
+      "options": {
+        "A": "+116",
+        "B": "-48",
+        "C": "-24",
+        "D": "-12",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "11101000 is -24. An arithmetic right shift keeps the sign bit, giving 11110100 = -12. A logical shift would give 01110100 = +116.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Question Misread"
+      }
+    },
+    {
+      "id": "D13-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "XML",
+      "concept": "valid vs well-formed",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements:\n1. Every valid XML document is well-formed.\n2. Every well-formed XML document is valid.\nWhich is/are correct?",
+      "options": {
+        "A": "Both 1 and 2",
+        "B": "2 only",
+        "C": "Neither 1 nor 2",
+        "D": "1 only",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Well-formed means the syntax rules are followed. Valid means that it also obeys a DTD or schema, so a well-formed document need not be valid.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D13-Q13",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Signals and Encoding",
+      "concept": "SNR from decibels",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If the signal-to-noise ratio of a channel is 30 dB, the ratio of signal power to noise power is",
+      "options": {
+        "A": "30",
+        "B": "1000",
+        "C": "300",
+        "D": "100",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "SNR in dB = 10 log10(SNR), so log10(SNR) = 3 and SNR = 1000.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D13-Q14",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks & Expressions",
+      "concept": "Push-pop string for an output",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Input symbols 1, 2, 3, 4 arrive in order. S means push the next symbol and X means pop to the output. Which operation string produces the output 2, 4, 3, 1?",
+      "options": {
+        "A": "SSXSSXXX",
+        "B": "SXSSSXXX",
+        "C": "SSSXXSXX",
+        "D": "SSXXSSXX",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "SS stores 1 and 2, X outputs 2, SS stores 3 and 4, and XXX outputs 4, 3, 1. The string SSSXXSXX would output 3, 2, 4, 1.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Careless Error",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D13-Q15",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C preprocessor",
+      "concept": "macro expansion precedence",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C code?\n#define SQ(x) x * x\nint main() { printf(\"%d\", SQ(2 + 3)); return 0; }",
+      "options": {
+        "A": "10",
+        "B": "13",
+        "C": "25",
+        "D": "11",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The macro is replaced as text: 2 + 3 * 2 + 3 = 2 + 6 + 3 = 11. Brackets around each x in the macro are needed to get 25.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D13-Q16",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Software Engineering",
+      "subtopic": "DFD and UML",
+      "concept": "DFD balancing",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "When a process of a DFD is expanded into a lower-level DFD, the diagrams are balanced if:",
+      "options": {
+        "A": "the inputs and outputs of the parent process are the same in the child",
+        "B": "each child process has exactly one input and one output",
+        "C": "the number of data stores is equal at both levels",
+        "D": "the child has the same number of processes as the parent",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Balancing means that the net data flows entering and leaving the parent process are preserved in the lower-level diagram.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D13-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "Leaves of a full 3-ary tree",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a tree every internal node has exactly 3 children. If there are 10 internal nodes, the number of leaf nodes is",
+      "options": {
+        "A": "31",
+        "B": "30",
+        "C": "21",
+        "D": "20",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The total number of nodes is 3 x 10 + 1 = 31, so the leaves are 31 - 10 = 21.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "B": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D13-Q18",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "gate network evaluation",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "For A = 1, B = 0, C = 1, the values of (AB)' and (AB)' ⊕ C are, in order,",
+      "options": {
+        "A": "0 and 1",
+        "B": "0 and 0",
+        "C": "1 and 0",
+        "D": "1 and 1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "AB = 0, so (AB)' = 1. Then 1 ⊕ 1 = 0 because the two inputs of the XOR are equal.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D13-Q19",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Sorting",
+      "concept": "order by two keys",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "EMP has these rows (Name, Dept, Sal):\nAsha, IT, 50\nRavi, HR, 40\nJaya, HR, 60\nOm, IT, 70\nWhich name appears first in this output?\nSELECT Name FROM EMP ORDER BY Dept ASC, Sal DESC;",
+      "options": {
+        "A": "Ravi",
+        "B": "Jaya",
+        "C": "Asha",
+        "D": "Om",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Rows are first sorted by Dept, so HR comes first. Within HR the higher salary comes first, which is Jaya with 60.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "C": "Question Misread",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D13-Q20",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "File Systems",
+      "concept": "Relative path resolution",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The current directory in Linux is /home/ravi/notes. The relative path ../marks/a.txt refers to:",
+      "options": {
+        "A": "/home/ravi/marks/a.txt",
+        "B": "/home/marks/a.txt",
+        "C": "/marks/a.txt",
+        "D": "/home/ravi/notes/marks/a.txt",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The symbol .. means the parent directory, /home/ravi. From there the path goes to marks/a.txt.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D13-Q21",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Theory of Computation",
+      "subtopic": "P and NP",
+      "concept": "reduction conclusion",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Problem A is polynomial-time reducible to problem B, and B is in P. It follows that",
+      "options": {
+        "A": "B is NP-complete",
+        "B": "A is undecidable",
+        "C": "A is in P",
+        "D": "A is NP-complete",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "An instance of A can be converted into one of B and solved, and both steps take polynomial time.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D13-Q22",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Floating Point Representation",
+      "concept": "single precision field sizes",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In IEEE 754 single precision, the numbers of bits for sign, exponent and fraction are, in order,",
+      "options": {
+        "A": "1, 11, 52",
+        "B": "1, 8, 23",
+        "C": "1, 23, 8",
+        "D": "1, 7, 24",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The 32 bits are divided as 1 + 8 + 23. The split 1, 11, 52 belongs to 64-bit double precision.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Careless Error",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "D13-Q23",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Deadlock",
+      "concept": "Maximum processes without deadlock",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A system has 9 identical printers and every process needs at most 3 of them. What is the largest number of processes for which deadlock can never occur?",
+      "options": {
+        "A": "9",
+        "B": "4",
+        "C": "3",
+        "D": "5",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The worst case gives each process 2 printers; one spare is needed: 2n + 1 <= 9, so n = 4. With 5 processes, 9 printers could be held with nobody able to finish.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D13-Q24",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Instruction Formats and Addressing Modes",
+      "concept": "Opcode and address field",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 16-bit instruction has a 4-bit opcode and one address field in the remaining bits. How many operations and memory words can it directly specify?",
+      "options": {
+        "A": "16 operations and 65536 words",
+        "B": "4 operations and 12 words",
+        "C": "8 operations and 2048 words",
+        "D": "16 operations and 4096 words",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A 4-bit opcode gives 2^4 = 16 operations, and the 12-bit address gives 2^12 = 4096 words.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Calculation"
       }
     },
     {
       "id": "D13-Q25",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "SDLC Models",
-      "concept": "Spiral model risk",
+      "topic": "Operating Systems",
+      "subtopic": "OS Types and Functions",
+      "concept": "Type 2 hypervisor",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "Which SDLC model emphasises risk analysis in each iteration and was proposed by Barry Boehm?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A student installs virtual machine software as an ordinary application on Windows and runs Linux inside it. This software is a:",
       "options": {
-        "A": "V-shaped model",
-        "B": "Big Bang model",
-        "C": "Waterfall model",
-        "D": "Spiral model",
+        "A": "dual-boot loader",
+        "B": "Type 1 (native) hypervisor",
+        "C": "Type 2 (hosted) hypervisor",
+        "D": "device driver",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "The Spiral model (Barry Boehm, 1986) combines iterative development with explicit risk analysis in every loop.",
+      "explanation": "A Type 2 hypervisor runs on top of a host operating system, while a Type 1 hypervisor runs directly on the hardware.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     }
   ]

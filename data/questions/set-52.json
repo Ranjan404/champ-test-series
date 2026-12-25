@@ -1,0 +1,681 @@
+{
+  "setId": 52,
+  "title": "Set 52",
+  "questions": [
+    {
+      "id": "S52-Q01",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "SOP, POS and K-Map",
+      "concept": "K-map first row",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: SOP, POS and K-Map",
+      "question": "Simplify F(A, B, C) = Σm(0, 1, 2, 3).",
+      "options": {
+        "A": "B'",
+        "B": "A'",
+        "C": "A",
+        "D": "C'",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "These four minterms are all the cases with A = 0, so F = A'.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Confusion Between Concepts",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "S52-Q02",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Video Compression",
+      "concept": "Lossless compression examples",
+      "source": "Generated",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "Which of the following is an example of lossless compression?",
+      "options": {
+        "A": "MPEG",
+        "B": "MP3",
+        "C": "JPEG",
+        "D": "FLAC",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Lossless compression keeps all original quality; examples include ZIP, PNG, BMP, WAV, FLAC, GIF and PDF. JPEG, MP3 and MPEG are lossy.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S52-Q03",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Tree Traversal",
+      "concept": "unique tree traversals",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Tree Traversal",
+      "question": "Which pair of traversals can uniquely determine any binary tree with distinct keys?",
+      "options": {
+        "A": "Inorder and preorder",
+        "B": "Postorder and reverse preorder",
+        "C": "Preorder and reverse postorder",
+        "D": "Preorder and postorder",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Inorder separates the left and right subtrees. Preorder and postorder together can be ambiguous.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S52-Q04",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C++ History",
+      "concept": "Designer and lab of C++",
+      "source": "Generated",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "C++ was designed by ____ at ____.",
+      "options": {
+        "A": "Bjarne Stroustrup, IBM",
+        "B": "Dennis Ritchie, Bell Laboratories",
+        "C": "Bjarne Stroustrup, Bell Laboratories",
+        "D": "James Gosling, Sun Microsystems",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Bjarne Stroustrup created C++ at Bell Laboratories. Dennis Ritchie created C and James Gosling created Java.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S52-Q05",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL Query Order",
+      "concept": "Complete clause order of SQL query",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "Which sequence shows the correct order of clauses in an SQL query?",
+      "options": {
+        "A": "SELECT, FROM, GROUP BY, WHERE, HAVING, ORDER BY",
+        "B": "SELECT, WHERE, FROM, GROUP BY, ORDER BY, HAVING",
+        "C": "SELECT, FROM, WHERE, HAVING, GROUP BY, ORDER BY",
+        "D": "SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The order is SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY; HAVING follows GROUP BY because it filters grouped aggregates.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Careless Error",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S52-Q06",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Boolean Algebra",
+      "concept": "founder of boolean algebra",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Boolean Algebra",
+      "question": "Boolean algebra is named after which mathematician?",
+      "options": {
+        "A": "Augustus De Morgan",
+        "B": "Maurice Karnaugh",
+        "C": "George Boole",
+        "D": "Claude Shannon",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "George Boole introduced this algebra. Shannon later applied it to switching circuits.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S52-Q07",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Software Engineering",
+      "subtopic": "CASE Tools",
+      "concept": "CASE full form",
+      "source": "Generated",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "In software engineering, CASE stands for:",
+      "options": {
+        "A": "Computer Assisted System Execution",
+        "B": "Code Analysis and Software Evaluation",
+        "C": "Computer Aided Software Engineering",
+        "D": "Computer Automated System Engineering",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "CASE stands for Computer Aided Software Engineering. A CASE repository stores all project-related information from development to maintenance.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S52-Q08",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Paging",
+      "concept": "Number of pages from logical address bits",
+      "source": "Generated",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "A system has a 27-bit logical address, a 21-bit physical address and a page size of 1 KB. How many pages are there in the logical address space?",
+      "options": {
+        "A": "131072",
+        "B": "1024",
+        "C": "2048",
+        "D": "2097152",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Page size 1 KB = 2^10, so the offset d = 10 bits. Page bits P = 27 - 10 = 17, giving 2^17 = 131072 pages. 2048 (2^11) is the number of frames.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "S52-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Chomsky Hierarchy",
+      "concept": "Language class of Linear Bounded Automata",
+      "source": "Generated",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "In the Chomsky hierarchy, which language class is exactly characterized by Linear Bounded Automata?",
+      "options": {
+        "A": "Recursively enumerable (Type 0)",
+        "B": "Context-sensitive (Type 1)",
+        "C": "Regular (Type 3)",
+        "D": "Context-free (Type 2)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Type 1 context-sensitive languages are accepted by Linear Bounded Automata. Type 0 maps to Turing machines, Type 2 to pushdown automata and Type 3 to finite automata.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S52-Q10",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Network Devices",
+      "concept": "Distance after which signals need a repeater",
+      "source": "Generated",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "A repeater is used because signals travelling on a cable lose strength after about what distance?",
+      "options": {
+        "A": "100 m",
+        "B": "40 km",
+        "C": "1 km",
+        "D": "10 m",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Signals lose strength after roughly 100 m, so a repeater regenerates them to let them travel further.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S52-Q11",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Synchronisation",
+      "concept": "semaphore inventor",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Synchronisation",
+      "question": "Who introduced the concept of the semaphore?",
+      "options": {
+        "A": "Donald Knuth",
+        "B": "Ken Thompson",
+        "C": "Edsger Dijkstra",
+        "D": "Dennis Ritchie",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Dijkstra proposed semaphores, and the names P and V come from Dutch words.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S52-Q12",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Phishing Variants",
+      "concept": "Vishing",
+      "source": "Generated",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "An attacker uses VoIP calls and voicemails to trick victims into revealing confidential information. This is called:",
+      "options": {
+        "A": "Spooling",
+        "B": "Vishing",
+        "C": "Phishing",
+        "D": "Smishing",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Vishing (voice phishing) uses voice calls and voicemails, often placed through VoIP. Smishing uses SMS, and phishing uses emails and links.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S52-Q13",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "DBMS Architecture",
+      "concept": "Two-tier DBMS architecture",
+      "source": "Generated",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "In which DBMS architecture is the database kept on a server machine while clients access it using ODBC or JDBC?",
+      "options": {
+        "A": "Single-tier architecture",
+        "B": "Two-tier architecture",
+        "C": "Three-tier architecture",
+        "D": "Peer-to-peer architecture",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "In two-tier architecture the database is on the server and clients access it through query languages using ODBC and JDBC. Single-tier is a local database needing no network, and three-tier has external, conceptual and internal levels.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S52-Q14",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Storage Specifiers",
+      "concept": "Mutable storage specifier",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "Which of the five C++ storage specifiers allows an object to be changed after it is created?",
+      "options": {
+        "A": "Register",
+        "B": "Automatic",
+        "C": "Static",
+        "D": "Mutable",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A mutable object can be changed after it is created. Register allocates memory in a register, Automatic is the default for local variables and Static is initialised only once.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S52-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Hashing",
+      "concept": "hash average search",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Hashing",
+      "question": "What is the average time complexity of searching in a good hash table?",
+      "options": {
+        "A": "O(1)",
+        "B": "O(n log n)",
+        "C": "O(n)",
+        "D": "O(log n)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The index is computed directly from the key. O(n) is the worst case when many keys collide.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S52-Q16",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Introduction to OS",
+      "concept": "OS as intermediary between user and hardware",
+      "source": "Generated",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "What role does an operating system play between the user and the computer hardware?",
+      "options": {
+        "A": "It permanently stores user files without managing them",
+        "B": "It only provides an internet connection to applications",
+        "C": "It acts as an intermediary that manages hardware and software resources",
+        "D": "It translates high-level source code into machine code",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "An operating system is core system software that acts as an intermediary between the user and the hardware, managing processes, memory, files and devices.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S52-Q17",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory Hierarchy",
+      "concept": "Memory speed order",
+      "source": "Generated",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "Which order correctly arranges memory from fastest to slowest?",
+      "options": {
+        "A": "RAM, Cache, Register, Hard Disk",
+        "B": "Register, Cache, RAM, Hard Disk",
+        "C": "Register, RAM, Cache, Hard Disk",
+        "D": "Cache, Register, RAM, Hard Disk",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The memory hierarchy from fastest to slowest is Register, Cache, RAM, Hard Disk. Cache is the second fastest memory.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S52-Q18",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stack",
+      "concept": "Stack removal order (LIFO)",
+      "source": "Generated",
+      "sourceRef": "07_PDF_31_TO_35.md",
+      "question": "The elements A, B, C and D are pushed onto a stack in that order and then deleted one at a time. In what order are they removed?",
+      "options": {
+        "A": "DABC",
+        "B": "BADC",
+        "C": "ABCD",
+        "D": "DCBA",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A stack follows LIFO (Last In First Out), so the last element pushed (D) is removed first, giving DCBA. A queue would give ABCD.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S52-Q19",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Systems",
+      "concept": "hex symbol count",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Number Systems",
+      "question": "How many different symbols are used in the hexadecimal number system?",
+      "options": {
+        "A": "8",
+        "B": "15",
+        "C": "10",
+        "D": "16",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Hexadecimal uses 0 to 9 and A to F, which makes 16 symbols. F stands for 15, but counting starts from 0.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Careless Error",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S52-Q20",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "pivot element",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Sorting",
+      "question": "Which sorting algorithm uses a pivot element to partition the list?",
+      "options": {
+        "A": "Heap sort",
+        "B": "Quick sort",
+        "C": "Merge sort",
+        "D": "Insertion sort",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Quick sort places the pivot in its final position and sorts the two parts.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S52-Q21",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Ports and Protocols",
+      "concept": "IMAP port number",
+      "source": "Generated",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "Which port number is used by IMAP?",
+      "options": {
+        "A": "110",
+        "B": "443",
+        "C": "194",
+        "D": "143",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "IMAP uses port 143. Port 110 is POP3, 194 is IRC and 443 is HTTPS.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S52-Q22",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Arduino",
+      "concept": "Microcontroller of Arduino UNO",
+      "source": "Generated",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Which microcontroller is used in the Arduino UNO?",
+      "options": {
+        "A": "ATmega328p",
+        "B": "ATmega2560",
+        "C": "AT91SAM3x8E",
+        "D": "ATmega32U4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The Arduino UNO uses the ATmega328p microcontroller; ATmega2560 is used on the Arduino Mega.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S52-Q23",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "ROM Types",
+      "concept": "Mask ROM is factory custom built",
+      "source": "Generated",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Which type of ROM has to be custom built by the factory and cannot be reprogrammed afterwards?",
+      "options": {
+        "A": "Mask ROM",
+        "B": "EPROM",
+        "C": "EEPROM",
+        "D": "PROM",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Mask ROM is programmed at the factory during manufacture and cannot be reprogrammed if the stored data needs to change.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S52-Q24",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Arithmetic",
+      "concept": "binary addition",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Binary Arithmetic",
+      "question": "What is the sum of the binary numbers 1011 and 0110?",
+      "options": {
+        "A": "01111",
+        "B": "10011",
+        "C": "10001",
+        "D": "10101",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "11 + 6 = 17, which is 10001.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "S52-Q25",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Types of Binary Tree",
+      "concept": "Complete versus perfect binary tree",
+      "source": "Generated",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "A binary tree has levels 0 and 1 completely filled, and its last level holds only 2 of 4 possible nodes, placed from the left. Which classification fits it?",
+      "options": {
+        "A": "Perfect binary tree",
+        "B": "Degenerate binary tree",
+        "C": "General tree",
+        "D": "Complete binary tree",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A complete binary tree fills all levels completely except possibly the last. A perfect binary tree requires all levels, including the last, to be completely filled.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    }
+  ]
+}

@@ -6,107 +6,107 @@
       "id": "S25-Q01",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Video Editing Tools",
-      "concept": "Adobe Illustrator is not a video editor",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Hashing",
+      "concept": "mid square method",
       "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "Which of the following is NOT a video editing tool?",
+      "sourceRef": "TRE 3.0 level: Hashing",
+      "question": "In which hashing method is the key squared and some middle digits taken as the address?",
       "options": {
-        "A": "Adobe Premiere",
-        "B": "Adobe After Effects",
-        "C": "Final Cut Pro",
-        "D": "Adobe Illustrator",
+        "A": "Digit analysis method",
+        "B": "Mid-square method",
+        "C": "Folding method",
+        "D": "Division method",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "Adobe Illustrator is a vector graphics program; Premiere, Final Cut Pro and After Effects are video editing tools.",
+      "explanation": "The mid-square method takes the middle digits of the squared key. Folding adds parts of the key.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Question Misread",
-        "C": "Question Misread"
+        "A": "Conceptual",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S25-Q02",
-      "type": "multiple",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "DCL Commands",
-      "concept": "Identifying DCL commands",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "SDLC Phases",
+      "concept": "Regression testing in maintenance phase",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which of the following are DCL (Data Control Language) commands? Select all that apply.",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "After a bug fix during the maintenance phase, a team re-runs the earlier test cases to make sure nothing that previously worked has broken. This is called:",
       "options": {
-        "A": "GRANT",
-        "B": "TRUNCATE",
-        "C": "COMMIT",
-        "D": "REVOKE",
+        "A": "Regression testing",
+        "B": "Unit testing",
+        "C": "Smoke testing",
+        "D": "Alpha testing",
         "E": "Not Attempted"
       },
       "correct": [
-        "A",
-        "D"
+        "A"
       ],
-      "explanation": "DCL commands are GRANT, which permits users, and REVOKE, which removes authorization. COMMIT is TCL and TRUNCATE is DDL.",
+      "explanation": "In maintenance, the current product is tested against previous test cases; this is regression testing.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S25-Q03",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Project Based Learning",
-      "concept": "Restaurant project manager login functions",
+      "topic": "Operating Systems",
+      "subtopic": "Memory Management",
+      "concept": "Compaction solves external fragmentation",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "In the restaurant order-processing project, which task is available through the manager login rather than the customer kiosk?",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "Which memory management technique collects all free memory into one large chunk to solve external fragmentation?",
       "options": {
-        "A": "Entering or changing the menu",
-        "B": "Placing an order using item code and quantity",
-        "C": "Viewing the menu before ordering",
-        "D": "Viewing the soft copy of the bill",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Manager login allows menu entry/change, deletion of orders and sales reports; customers view the menu, order by item code and quantity, and see the bill on the kiosk.",
-      "distractorMistakeType": {
-        "B": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
-      }
-    },
-    {
-      "id": "S25-Q04",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Everything is an Object",
-      "concept": "Object identity constant during lifetime",
-      "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "Which statement about the identity (ID) of a Python object is correct?",
-      "options": {
-        "A": "It is the same for every object of the same data type",
-        "B": "It is unique and remains constant during the object's lifetime",
-        "C": "It changes each time the object's value is printed",
-        "D": "It is assigned only to numeric objects",
+        "A": "Segmentation",
+        "B": "Compaction",
+        "C": "Paging",
+        "D": "Thrashing",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Python treats every value as an object, and each object has a unique ID, returned by id(), that stays constant while the object exists.",
+      "explanation": "Compaction gathers all free memory into one large block for other processes, which solves external fragmentation. Segmentation itself suffers from external fragmentation.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S25-Q04",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "expression tree leaves",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Trees",
+      "question": "In an expression tree, the leaf nodes represent:",
+      "options": {
+        "A": "Operators",
+        "B": "Precedence levels",
+        "C": "Operands",
+        "D": "Parentheses",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Operators are stored in internal nodes and operands in the leaves.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
         "D": "Conceptual"
       }
     },
@@ -114,25 +114,25 @@
       "id": "S25-Q05",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "Windows Versions",
-      "concept": "First Windows version",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory",
+      "concept": "SRAM element",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Which was the first version of Microsoft Windows?",
+      "sourceRef": "TRE 3.0 level: Memory",
+      "question": "Which element is used to store one bit in Static RAM?",
       "options": {
-        "A": "Windows 95",
-        "B": "Windows NT",
-        "C": "Windows 1.0",
-        "D": "Windows 3.0",
+        "A": "Capacitor",
+        "B": "Fuse",
+        "C": "Flip-flop",
+        "D": "Magnetic core",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "The Windows version sequence begins with Windows 1.0, after MS-DOS.",
+      "explanation": "SRAM stores each bit in a flip-flop and needs no refreshing. DRAM uses a capacitor.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
+        "A": "Confusion Between Concepts",
         "B": "Memory/Fact",
         "D": "Memory/Fact"
       }
@@ -141,351 +141,351 @@
       "id": "S25-Q06",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "CoAP Protocol",
-      "concept": "CoAP based on client-server model",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java Data Types",
+      "concept": "Truncation of floating-point to integer",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "The Constrained Application Protocol (CoAP) is based on which model, and how are its messages encoded?",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "In Java, when a floating-point value such as 4.75 is assigned to an integer type, the fractional part is discarded and the result is 4. This is called:",
       "options": {
-        "A": "Client-server model; plain text format",
-        "B": "Peer-to-peer model; XML format",
-        "C": "Client-server model; binary format",
-        "D": "Publish-subscribe model; binary format",
+        "A": "Rounding",
+        "B": "Truncation",
+        "C": "Overflow",
+        "D": "Widening",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "CoAP is an application layer protocol based on the client-server model, and its messages are encoded in binary.",
+      "explanation": "Truncation occurs when a floating-point value is assigned to an integer type; the fractional part is discarded, so 4.75 becomes 4. Rounding would give 5.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S25-Q07",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Transport Layer",
-      "concept": "Transport layer service types",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Deadlock",
+      "concept": "Bankers algorithm purpose",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which kind of service does the Transport layer provide?",
+      "sourceRef": "TRE 3.0 level: Deadlock",
+      "question": "Banker's algorithm is used for deadlock:",
       "options": {
-        "A": "Only connectionless services",
-        "B": "Connection-oriented and connectionless services",
-        "C": "Only connection-oriented services",
-        "D": "Only node-to-node delivery services",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "The Transport layer offers connection-oriented (TCP) and connectionless (UDP) services.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S25-Q08",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Polymorphism in Java",
-      "concept": "Java supports operator overloading only in a limited way",
-      "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "As per the syllabus, how does Java support operator overloading?",
-      "options": {
-        "A": "Only through the final keyword",
-        "B": "Fully, exactly as C++ does",
-        "C": "Only inside interfaces",
-        "D": "In a very limited way",
+        "A": "Prevention",
+        "B": "Detection",
+        "C": "Recovery",
+        "D": "Avoidance",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Java does not let programmers overload operators freely; it supports operator overloading only in a very limited way (for example + for string concatenation).",
+      "explanation": "It grants a request only if the system remains in a safe state, which is deadlock avoidance.",
       "distractorMistakeType": {
-        "A": "Conceptual",
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Conceptual"
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S25-Q08",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "Database Schema",
+      "concept": "DDL used to create database schema",
+      "source": "Generated",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "Which category of SQL language is used to create a database schema?",
+      "options": {
+        "A": "DML",
+        "B": "TCL",
+        "C": "DCL",
+        "D": "DDL",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A database schema is created using DDL (Data Definition Language).",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S25-Q09",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "topic": "Computer Networks",
-      "subtopic": "Bandwidth",
-      "concept": "Unit of bandwidth",
+      "subtopic": "IP Addressing",
+      "concept": "Invalid IPv4 octet",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "Bandwidth of a communication channel is measured in:",
+      "sourceRef": "TRE 3.0 level: IP Addressing",
+      "question": "Which of the following is NOT a valid IPv4 address?",
       "options": {
-        "A": "Hertz (Hz)",
-        "B": "Bytes",
-        "C": "Bits per second (bps)",
-        "D": "Decibels (dB)",
+        "A": "200.100.50.25",
+        "B": "8.8.8.8",
+        "C": "172.16.0.5",
+        "D": "192.168.256.1",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Bandwidth is a range of frequencies and is measured in Hertz; data transfer rate is measured in bps.",
+      "explanation": "Each octet is 8 bits, so its value can be only 0 to 255. The octet 256 is invalid.",
       "distractorMistakeType": {
+        "A": "Careless Error",
         "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "C": "Question Misread"
       }
     },
     {
       "id": "S25-Q10",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Stack Implementation in Python",
-      "concept": "Python list method used for PUSH",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Function Overloading",
+      "concept": "Same name different arguments is overloading",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "When a stack is implemented using a Python list, which list method performs the PUSH operation?",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "The declarations int test(); int test(int a); float test(double a); int test(int a, double b); in one C++ program illustrate:",
       "options": {
-        "A": "extend(x)",
-        "B": "pop()",
-        "C": "append(x)",
-        "D": "insert(0, x)",
+        "A": "Function overloading",
+        "B": "Inline functions",
+        "C": "Function overriding",
+        "D": "Recursion",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "append() adds the element at the rightmost end of the list, which acts as the TOP of the stack. pop() is used for POP, not PUSH.",
+      "explanation": "Several functions sharing one name but differing in their argument lists is function overloading.",
       "distractorMistakeType": {
-        "A": "Conceptual",
         "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S25-Q11",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Laws of Boolean Algebra",
-      "concept": "Distributive law simplification (A+B)(A+C)",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Using the laws of Boolean algebra, (A + B)·(A + C) simplifies to:",
-      "options": {
-        "A": "A + B + C",
-        "B": "A·B + C",
-        "C": "A + B·C",
-        "D": "A·B + A·C",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "By the distributive law A + (B·C) = (A + B)·(A + C), so the expression equals A + BC.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Calculation",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S25-Q12",
-      "type": "single",
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "topic": "Python Programming",
-      "subtopic": "Writing to a Text File",
-      "concept": "write() return count with newline counted as one character",
+      "subtopic": "Built-in Exceptions",
+      "concept": "ImportError when module not found",
       "source": "Generated",
       "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "What value does f.write('Hello\\n') return when f is a text file opened in 'w' mode?",
+      "question": "Which built-in exception is raised when the requested module definition is not found?",
       "options": {
-        "A": "7",
-        "B": "None",
-        "C": "5",
-        "D": "6",
+        "A": "IndexError",
+        "B": "NameError",
+        "C": "IOError",
+        "D": "ImportError",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "write() returns the number of characters written. '\\n' counts as one character, so 'Hello\\n' gives 5 + 1 = 6.",
+      "explanation": "ImportError is raised when a requested module cannot be found. NameError is for undefined variables.",
       "distractorMistakeType": {
-        "A": "Calculation",
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Conceptual"
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S25-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "HAVING Clause",
+      "concept": "Reason HAVING was added to SQL",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "Why was the HAVING clause added to SQL?",
+      "options": {
+        "A": "WHERE cannot be used with aggregate functions",
+        "B": "To sort query output in a chosen order",
+        "C": "To join two tables on a shared column",
+        "D": "To delete duplicate rows from a grouped result table",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "HAVING was added because the WHERE keyword cannot be used with aggregate functions such as MIN(), MAX(), SUM(), AVG() and COUNT(). It is used with GROUP BY.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S25-Q13",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Classes and Objects",
-      "concept": "Audi Nissan Volvo as objects of Car class",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Systems",
+      "concept": "largest octal digit",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "If Car is a class, then Audi, Nissan and Volvo are best described as:",
+      "sourceRef": "TRE 3.0 level: Number Systems",
+      "question": "What is the largest single digit in the octal number system?",
       "options": {
-        "A": "Access specifiers of Car",
-        "B": "Objects (instances) of Car",
-        "C": "Member functions of Car",
-        "D": "Derived classes of Car",
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "6",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "A class is a group of similar objects; Audi, Nissan and Volvo are individual objects of the Car class.",
+      "explanation": "In base 8 the digits run from 0 to 7, so 8 itself is never a digit.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact",
+        "D": "Careless Error"
       }
     },
     {
       "id": "S25-Q14",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "DFA vs NFA",
-      "concept": "Subset relationship between DFA and NFA",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "quick sort worst",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which statement correctly describes the relationship between DFA and NFA?",
+      "sourceRef": "TRE 3.0 level: Sorting",
+      "question": "What is the worst-case time complexity of quick sort?",
       "options": {
-        "A": "DFA and NFA are disjoint classes of machines",
-        "B": "No DFA can be an NFA",
-        "C": "Every DFA is an NFA, but not every NFA is a DFA",
-        "D": "Every NFA is a DFA, but not every DFA is an NFA",
+        "A": "O(log n)",
+        "B": "O(n)",
+        "C": "O(n²)",
+        "D": "O(n log n)",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "All DFA are NFA, but not all NFA are DFA.",
+      "explanation": "It occurs when the pivot is always the smallest or largest element. The average case is O(n log n).",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "B": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "B": "Confusion Between Concepts",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S25-Q15",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Online Advertising",
-      "concept": "Click-through definition",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Paging",
+      "concept": "TLB effective access time",
       "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "In online advertising, the count of users who click an ad and reach the advertiser's site is called:",
+      "sourceRef": "TRE 3.0 level: Paging",
+      "question": "TLB access takes 10 ns, memory access 100 ns and the TLB hit ratio is 80%. What is the effective access time?",
       "options": {
-        "A": "Click-through",
-        "B": "Conversion",
-        "C": "Impression share",
-        "D": "Chargeback",
+        "A": "130 ns",
+        "B": "210 ns",
+        "C": "110 ns",
+        "D": "120 ns",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Click-through counts users who click an ad and land on the advertiser's site; conversion counts visitors who actually buy.",
+      "explanation": "Hit time is 110 ns and miss time is 210 ns. EAT = 0.8 x 110 + 0.2 x 210 = 130 ns.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "S25-Q16",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Cookies",
-      "concept": "Authentication cookie vs session cookie",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Encoding Schemes",
+      "concept": "ISCII bit length",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "One cookie records that a user is already logged in, while another tracks the current visit and may end it after a timeout. These are, respectively:",
+      "sourceRef": "01_PDF_01_TO_05.md",
+      "question": "ISCII, developed in India in the mid-1980s for Indian languages, uses how many bits per character?",
       "options": {
-        "A": "third-party cookie and supercookie",
-        "B": "zombie cookie and session cookie",
-        "C": "session cookie and authentication cookie",
-        "D": "authentication cookie and session cookie",
+        "A": "7",
+        "B": "16",
+        "C": "32",
+        "D": "8",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Authentication cookies record whether a user is already logged in; session cookies track current sessions and may terminate them after timeout.",
+      "explanation": "ISCII is an 8-bit code, so it can represent 2^8 = 256 characters. It keeps all 128 ASCII codes and uses the rest for Indian scripts.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Careless Error"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S25-Q17",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "Operations by Language Class",
-      "concept": "Complement listed for CSL but not RE languages",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Bubble Sort",
+      "concept": "Bubble sort passes for 10 elements",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which operation is listed for Context-Sensitive Languages (Type 1) but NOT for Recursively Enumerable Languages (Type 0)?",
+      "sourceRef": "03_PDF_11_TO_15.md",
+      "question": "According to the bubble sort rule, how many passes are made to sort a list of 10 elements?",
       "options": {
-        "A": "Complement",
-        "B": "Union",
-        "C": "Concatenation",
-        "D": "Intersection",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "RE languages list union, intersection, concatenation and Kleene closure; context-sensitive languages additionally list complement and reversal.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S25-Q18",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Software Engineering",
-      "subtopic": "SDLC",
-      "concept": "Stage between Design and Deployment",
-      "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "In the six-stage SDLC, which stage lies between Design and Deployment, and what activity does it involve?",
-      "options": {
-        "A": "Planning, involving risk analysis",
-        "B": "Development, involving coding and programming",
-        "C": "Maintenance, involving updating and upgrading",
-        "D": "Requirement Analysis, involving SWOT analysis",
+        "A": "10",
+        "B": "9",
+        "C": "11",
+        "D": "5",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Design is followed by Development (coding and programming), after which Deployment (installation and release) happens.",
+      "explanation": "Bubble sort makes n-1 passes for n elements, so 10 elements need 9 passes.",
       "distractorMistakeType": {
         "A": "Careless Error",
-        "C": "Careless Error",
-        "D": "Careless Error"
+        "C": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S25-Q18",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Addressing Modes",
+      "concept": "relative addressing",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Addressing Modes",
+      "question": "In relative addressing mode, the effective address is found by adding the offset to the:",
+      "options": {
+        "A": "Program counter",
+        "B": "Stack pointer",
+        "C": "Accumulator",
+        "D": "Instruction register",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Effective address = PC + offset. This mode is commonly used in branch instructions.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
@@ -493,186 +493,186 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Arithmetic Expression Notations",
-      "concept": "Reverse Polish notation is postfix",
+      "subtopic": "AVL Tree",
+      "concept": "avl LL rotation",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "In the notations for arithmetic expressions, 'Reverse Polish' notation is another name for which form?",
+      "sourceRef": "TRE 3.0 level: AVL Tree",
+      "question": "An LL imbalance in an AVL tree is corrected by a:",
       "options": {
-        "A": "Infix notation",
-        "B": "Parenthesized notation",
-        "C": "Prefix notation",
-        "D": "Postfix notation",
+        "A": "Right-left double rotation",
+        "B": "Single right rotation",
+        "C": "Single left rotation",
+        "D": "Left-right double rotation",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "Postfix is called Reverse Polish notation because operators come after their operands; prefix is the (forward) Polish notation.",
+      "explanation": "In the LL case the left side is heavy, so the node is rotated once to the right.",
       "distractorMistakeType": {
         "A": "Memory/Fact",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S25-Q20",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Error Detection",
-      "concept": "Parity bit for detection not correction",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Parity and Error Codes",
+      "concept": "hamming positions",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Parity bit coding is used for:",
+      "sourceRef": "TRE 3.0 level: Parity and Error Codes",
+      "question": "In a Hamming code, the parity bits are placed at positions that are:",
       "options": {
-        "A": "Error detection only, not correction",
-        "B": "Data encryption",
-        "C": "Error correction of multi-bit errors",
-        "D": "Data compression",
+        "A": "Powers of two",
+        "B": "Odd numbers",
+        "C": "Multiples of three",
+        "D": "Prime numbers",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "A parity bit can detect (usually single-bit) errors but cannot correct them.",
+      "explanation": "Parity bits occupy positions 1, 2, 4, 8 and so on.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
         "C": "Conceptual",
-        "D": "Conceptual"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S25-Q21",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "ALTER TABLE",
-      "concept": "ALTER TABLE DROP removes an attribute",
+      "difficulty": "Easy",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Image Formats",
+      "concept": "GIF best suited for animation",
       "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "An attribute named income was added to the GUARDIAN table and must now be removed while keeping the rest of the table. Which statement does this?",
+      "sourceRef": "07_PDF_31_TO_35.md",
+      "question": "Which image format is described as the best choice for animation?",
       "options": {
-        "A": "ALTER TABLE GUARDIAN DELETE income;",
-        "B": "DELETE income FROM GUARDIAN;",
-        "C": "ALTER TABLE GUARDIAN DROP income;",
-        "D": "DROP TABLE GUARDIAN income;",
+        "A": "JPEG",
+        "B": "TIFF",
+        "C": "GIF",
+        "D": "PNG",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "ALTER TABLE ... DROP attribute removes a column; DROP TABLE removes the whole table and DELETE removes rows, not columns.",
+      "explanation": "GIF is the animation-friendly format. PNG is best for web images and JPEG is best for photos.",
       "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S25-Q22",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "Page Replacement",
-      "concept": "Optimal page replacement fault count",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Encoding",
+      "concept": "ASCII lowercase value calculation",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "Using the Optimal page replacement algorithm with 3 frames (initially empty), how many page faults occur for the reference string 4, 7, 6, 1, 7, 6, 1, 2, 7, 2?",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "The ASCII value of 'A' is 65, and each lowercase letter is 32 more than its uppercase letter. What is the decimal ASCII value of 'e'?",
       "options": {
-        "A": "5",
-        "B": "6",
-        "C": "7",
-        "D": "4",
+        "A": "69",
+        "B": "133",
+        "C": "100",
+        "D": "101",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Faults on 4, 7, 6; page 1 replaces 4 (never used again); 7, 6, 1 hit; page 2 replaces 6 or 1 (not used again); 7 and 2 hit. Total 5 faults, while FIFO and LRU give 6.",
+      "explanation": "'E' is 65 + 4 = 69, and adding the uppercase-to-lowercase difference of 32 gives 101 for 'e'. This matches 'a' = 97 plus 4.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Calculation",
-        "D": "Calculation"
+        "A": "Question Misread",
+        "B": "Calculation",
+        "C": "Calculation"
       }
     },
     {
       "id": "S25-Q23",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Microprocessors",
-      "concept": "8085 pin count",
+      "topic": "Theory of Computation",
+      "subtopic": "Moore and Mealy Machines",
+      "concept": "Moore and Mealy machines belong to Type 3 automata theory",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "How many pins does the Intel 8085 microprocessor have?",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "Moore and Mealy machines are used in the automata theory of which Chomsky grammar type?",
       "options": {
-        "A": "64",
-        "B": "40",
-        "C": "16",
-        "D": "20",
+        "A": "Type 0",
+        "B": "Type 2",
+        "C": "Type 3",
+        "D": "Type 1",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "The 8085 is a 40-pin chip; 16 and 8 bits are its address and data bus widths.",
+      "explanation": "Both Moore and Mealy machines are finite automata models, which belong to Type 3 (regular).",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Confusion Between Concepts",
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S25-Q24",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Types of IoT",
-      "concept": "Military IoT examples",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Network Topology",
+      "concept": "Links in a full mesh network",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Surveillance robots and human-wearable biometrics belong to which type of IoT?",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "How many links are required to connect 12 devices in a fully connected mesh network?",
       "options": {
-        "A": "Infrastructure IoT",
-        "B": "Commercial IoT",
-        "C": "Consumer IoT",
-        "D": "Military Things (IoMT)",
+        "A": "144",
+        "B": "132",
+        "C": "66",
+        "D": "12",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "Internet of Military Things covers surveillance robots and human-wearable biometrics.",
+      "explanation": "A full mesh of n devices needs n(n-1)/2 links: 12 x 11 / 2 = 66.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S25-Q25",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Antivirus Software",
-      "concept": "Bitdefender as an antivirus product",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Machine Learning Types",
+      "concept": "Reinforcement learning maze robot scenario",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Which of the following is an antivirus software product?",
+      "sourceRef": "07_PDF_31_TO_35.md",
+      "question": "A robot learns to navigate a maze by receiving rewards for correct moves and penalties for collisions. Which type of machine learning is this?",
       "options": {
-        "A": "WannaCry",
-        "B": "Bitdefender",
-        "C": "Pegasus",
-        "D": "TeslaCrypt",
+        "A": "Data mining",
+        "B": "Reinforcement learning",
+        "C": "Unsupervised learning",
+        "D": "Supervised learning",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Bitdefender is antivirus software; WannaCry and TeslaCrypt are ransomware and Pegasus is spyware.",
+      "explanation": "Reinforcement learning uses rewards and penalties; robot navigation and game AI are its typical applications.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }

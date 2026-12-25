@@ -4,8 +4,8 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, CheckCircle2, CircleSlash, Clock, Percent, RotateCcw, Target, Trophy, XCircle } from "lucide-react";
 import { requireUser } from "@/lib/session";
 import { getProgress } from "@/lib/store";
-import { getDailySet } from "@/lib/daily-questions";
-import { istDateKey } from "@/lib/daily";
+import { dailySetCount, getDailySet } from "@/lib/daily-questions";
+import { hasCurrentQuestions, istDateKey } from "@/lib/daily";
 import { evaluate, formatDuration, formatScore } from "@/lib/scoring";
 import type { ReviewItem } from "@/lib/report";
 import { DAILY_DURATION_SECONDS, type OptionKey } from "@/lib/types";
@@ -51,7 +51,7 @@ export default async function DailyResultPage({ searchParams }: Props) {
   if (!date || !/^\d{4}-\d{2}-\d{2}$/.test(date) || !attempt || !/^\d{1,4}$/.test(attempt)) notFound();
   const progress = await getProgress(user.id);
   const entry = progress.daily?.history.find((h) => h.date === date && h.attemptNo === Number(attempt));
-  const set = entry ? await getDailySet(entry.setId) : null;
+  const set = entry && hasCurrentQuestions(entry, await dailySetCount()) ? await getDailySet(entry.setId) : null;
   if (!entry || !set) notFound();
 
   const items: ReviewItem[] = set.questions.map((q, i) => {

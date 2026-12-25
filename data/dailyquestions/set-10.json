@@ -5,107 +5,107 @@
     {
       "id": "D10-Q01",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Transmission Media",
-      "concept": "STP use",
+      "difficulty": "Easy",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Classical Ciphers",
+      "concept": "Caesar wrap-around",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p15",
-      "question": "Shielded Twisted Pair (STP) cable is preferred in factories mainly because it:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Using a Caesar cipher with a shift of 5, the plaintext XYZ is encrypted as",
       "options": {
-        "A": "Has no copper conductors",
-        "B": "Has shielding that reduces electromagnetic interference",
-        "C": "Is the cheapest cable available",
-        "D": "Carries light signals",
+        "A": "BCD",
+        "B": "CDE",
+        "C": "STU",
+        "D": "DEF",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "STP has a metallic shield that protects against interference from heavy machinery, so it suits factory environments.",
+      "explanation": "The alphabet wraps round after Z: X + 5 = C, Y + 5 = D and Z + 5 = E. Shifting backwards by 5 would give STU.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "C": "Question Misread",
+        "D": "Calculation"
       }
     },
     {
       "id": "D10-Q02",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Computing",
-      "concept": "SaaS",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Unix/Linux",
+      "concept": "Linux directory contents match",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p41",
-      "question": "What is the full form of SaaS?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the Linux directory with its usual contents:\n(P) /etc   (Q) /dev   (R) /home\n(i) Device files   (ii) Personal directories of users   (iii) System configuration files",
       "options": {
-        "A": "Storage as a Service",
-        "B": "System as a Service",
-        "C": "Software as a Service",
-        "D": "Security as a Service",
+        "A": "P-ii, Q-i, R-iii",
+        "B": "P-iii, Q-i, R-ii",
+        "C": "P-iii, Q-ii, R-i",
+        "D": "P-i, Q-iii, R-ii",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "SaaS stands for Software as a Service.",
+      "explanation": "Configuration files are kept in /etc, devices appear as files in /dev and each ordinary user has a directory in /home.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
         "D": "Memory/Fact"
       }
     },
     {
       "id": "D10-Q03",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "De Morgan's Theorem",
-      "concept": "De Morgan rule",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks & Expressions",
+      "concept": "Postfix converted directly to prefix",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p7",
-      "question": "When applying De Morgan's theorem, 'break the bar and change the sign' means:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A stack is used to convert the postfix string X Y Z * + W / directly into prefix notation. The result is",
       "options": {
-        "A": "Replace each 1 with 0 only",
-        "B": "Remove all complements",
-        "C": "Complement each variable and swap AND with OR",
-        "D": "Change AND to XOR",
+        "A": "/ * + X Y Z W",
+        "B": "+ X / * Y Z W",
+        "C": "/ W + X * Y Z",
+        "D": "/ + X * Y Z W",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Breaking the overbar complements each variable and the operator changes: AND becomes OR and OR becomes AND.",
+      "explanation": "Y Z * becomes * Y Z, then X is added to give + X * Y Z, and dividing this by W gives / + X * Y Z W.",
       "distractorMistakeType": {
         "A": "Conceptual",
         "B": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "C": "Careless Error"
       }
     },
     {
       "id": "D10-Q04",
       "type": "single",
-      "difficulty": "Medium",
+      "difficulty": "Hard",
       "topic": "DBMS & SQL",
-      "subtopic": "ER Model",
-      "concept": "Underlined ellipse key",
+      "subtopic": "Relational Algebra",
+      "concept": "full outer join size",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p23",
-      "question": "In an ER diagram, an ellipse with the attribute name underlined represents a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "R has 6 tuples and S has 5 tuples. Exactly 4 tuples of R match, each with a different single tuple of S, and nothing else matches. How many tuples does the full outer join give?",
       "options": {
-        "A": "Key (primary key) attribute",
-        "B": "Weak relationship",
-        "C": "Multivalued attribute",
-        "D": "Composite entity",
+        "A": "11",
+        "B": "7",
+        "C": "4",
+        "D": "6",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Underlining the attribute name inside an ellipse marks the key attribute.",
+      "explanation": "4 matched rows + 2 unmatched of R + 1 unmatched of S = 7. The inner join gives 4 and the left outer join gives 6.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
+        "A": "Calculation",
         "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
@@ -113,348 +113,24 @@
     {
       "id": "D10-Q05",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversal",
-      "concept": "Preorder order",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q26",
-      "question": "Which order describes preorder traversal of a binary tree?",
-      "options": {
-        "A": "Right subtree, left subtree, root",
-        "B": "Right subtree, root, left subtree",
-        "C": "Root, left subtree, right subtree",
-        "D": "Left subtree, right subtree, root",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "In preorder traversal the root is visited first, then the left subtree, then the right subtree.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D10-Q06",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AI History",
-      "concept": "IPL first AI language",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q256",
-      "question": "What was the first AI programming language called?",
-      "options": {
-        "A": "IPL",
-        "B": "Machine Language",
-        "C": "Python",
-        "D": "LISP",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "IPL (Information Processing Language), created by Newell, Shaw and Simon around 1956, was the first AI language; LISP came later in 1958.",
-      "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D10-Q07",
-      "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "OS Types",
-      "concept": "Not RTOS example",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p48",
-      "question": "Which of the following is LEAST likely to run a real-time/embedded OS?",
-      "options": {
-        "A": "Multi-user university Unix server",
-        "B": "Printer",
-        "C": "Fax machine",
-        "D": "Industrial robot",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Fax machines, robots and printers are embedded real-time devices; a multi-user Unix server is a general-purpose multi-user OS.",
-      "distractorMistakeType": {
-        "B": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
-      }
-    },
-    {
-      "id": "D10-Q08",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "DBMS Basics",
-      "concept": "Database definition",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p18",
-      "question": "A database is best defined as:",
-      "options": {
-        "A": "A program that translates source code",
-        "B": "A network protocol for file transfer",
-        "C": "A device that stores electricity",
-        "D": "An organized collection of data that can be accessed, updated and managed",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "A database is an organized collection of data or information that can be easily accessed, updated and managed.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D10-Q09",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "CSS",
-      "concept": "CSS types",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p43",
-      "question": "Which of the following is NOT one of the three types of CSS?",
-      "options": {
-        "A": "Internal CSS",
-        "B": "Dynamic CSS",
-        "C": "External CSS",
-        "D": "Inline CSS",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "The three ways to apply CSS are external, internal (embedded) and inline.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D10-Q10",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Network Protocols",
-      "concept": "ARP resolves MAC address",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q327",
-      "question": "Which protocol is used to find the hardware (MAC) address of a local device from its IP address?",
-      "options": {
-        "A": "RARP",
-        "B": "IP",
-        "C": "ICMP",
-        "D": "ARP",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "ARP (Address Resolution Protocol) maps a known IP address to a MAC address on the local network. RARP does the reverse.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D10-Q11",
-      "type": "single",
-      "difficulty": "Hard",
       "topic": "Digital Logic & Number Systems",
-      "subtopic": "Boolean Functions",
-      "concept": "Number of Boolean functions",
+      "subtopic": "Binary, Octal and Hex Arithmetic",
+      "concept": "binary division",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q128",
-      "question": "How many distinct Boolean functions can be formed with three Boolean variables?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The quotient when binary 110110 is divided by binary 110 is",
       "options": {
-        "A": "1024",
-        "B": "16",
-        "C": "256",
-        "D": "32",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "3 variables give 2^3 = 8 truth table rows and each row can be 0 or 1, so there are 2^8 = 256 functions.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Calculation",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "D10-Q12",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Trees",
-      "concept": "Leaf node",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p33",
-      "question": "In a tree, a node with no children is called a:",
-      "options": {
-        "A": "Edge",
-        "B": "Leaf node",
-        "C": "Parent node",
-        "D": "Root node",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "A leaf (terminal) node has no children; the root is the topmost node and edges connect nodes.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D10-Q13",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "CPU Registers",
-      "concept": "Program counter",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q300",
-      "question": "The program counter:",
-      "options": {
-        "A": "Contains the address of the next instruction to be executed",
-        "B": "Decides which program to run",
-        "C": "Counts the number of instructions that have been executed",
-        "D": "Is where arithmetic is done in a computer",
+        "A": "1001",
+        "B": "1010",
+        "C": "1011",
+        "D": "111",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "The program counter (PC) holds the memory address of the next instruction to fetch; it is updated after each fetch or by jumps.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Question Misread",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D10-Q14",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Hashing",
-      "concept": "SHA full form",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q25",
-      "question": "In hashing, what does SHA stand for?",
-      "options": {
-        "A": "Secure Hash Algorithm",
-        "B": "Strong Hash Algorithm",
-        "C": "Secure Hardware Application",
-        "D": "Structure Hash Algorithm",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "SHA stands for Secure Hash Algorithm, a family of cryptographic hash functions (SHA-1, SHA-2, SHA-3) published by NIST.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D10-Q15",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "File Systems",
-      "concept": "FAT32 year",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p48",
-      "question": "FAT32 was introduced in which year?",
-      "options": {
-        "A": "2006",
-        "B": "1984",
-        "C": "1980",
-        "D": "1996",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "FAT32 was introduced in 1996 (with Windows 95 OSR2) and later used by Windows 98.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D10-Q16",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Units",
-      "concept": "Bits in KB",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p2",
-      "question": "How many bits are there in 1 Kilobyte (binary)?",
-      "options": {
-        "A": "1000",
-        "B": "1024",
-        "C": "8000",
-        "D": "8192",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "1 KB = 1024 bytes and 1 byte = 8 bits, so 1 KB = 1024 x 8 = 8192 bits.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Question Misread",
-        "C": "Calculation"
-      }
-    },
-    {
-      "id": "D10-Q17",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Arrays",
-      "concept": "2-D array size with index bounds",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q66",
-      "question": "How many elements can be held by an array A(-3:10, 5:12)?",
-      "options": {
-        "A": "112",
-        "B": "104",
-        "C": "91",
-        "D": "119",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Rows: 10 - (-3) + 1 = 14; columns: 12 - 5 + 1 = 8; total = 14 x 8 = 112.",
+      "explanation": "110110 is 54 and 110 is 6. 54 / 6 = 9, which is 1001.",
       "distractorMistakeType": {
         "B": "Calculation",
         "C": "Calculation",
@@ -462,136 +138,460 @@
       }
     },
     {
-      "id": "D10-Q18",
+      "id": "D10-Q06",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Memory Management",
+      "concept": "Dynamic linking benefit",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The main memory-saving benefit of dynamic linking with shared libraries is that:",
+      "options": {
+        "A": "all programs are loaded at fixed addresses",
+        "B": "library code is copied into every program file",
+        "C": "one copy of library code can serve many processes",
+        "D": "unused library routines are removed from the disk",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The shared library is linked at run time and one copy in memory is used by all programs. Copying into every executable is static linking.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D10-Q07",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Payment Systems & Security",
+      "concept": "payment gateway role",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In online shopping, the service that securely passes card details from the merchant's site to the bank and returns the approval is the:",
+      "options": {
+        "A": "Search engine",
+        "B": "Web browser",
+        "C": "Payment gateway",
+        "D": "Shopping cart",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A payment gateway links the merchant's site with the banking network. The shopping cart only holds the items chosen.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D10-Q08",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "ER Model",
+      "concept": "primary key of weak entity table",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "DEPENDENT is a weak entity with partial key DName. Its owner EMPLOYEE has the primary key EmpID. The primary key of the table for DEPENDENT is:",
+      "options": {
+        "A": "(EmpID, DName)",
+        "B": "EmpID alone",
+        "C": "(EmpID, DName, all other attributes)",
+        "D": "DName alone",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A weak entity is identified by the owner's key together with its own partial key. EmpID alone fails when an employee has two dependents.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D10-Q09",
       "type": "single",
       "difficulty": "Medium",
       "topic": "Python Programming",
-      "subtopic": "Python Implementations",
-      "concept": "CPython",
+      "subtopic": "Lists",
+      "concept": "list copy by slicing",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p38",
-      "question": "Which is the default (reference) Python implementation, written in C?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following Python code?\np = [3, 4, 5]\nq = p[:]\nq[0] = 6\nprint(sum(p), sum(q))",
       "options": {
-        "A": "Jython",
-        "B": "PyPy",
-        "C": "IronPython",
-        "D": "CPython",
+        "A": "15 15",
+        "B": "15 12",
+        "C": "12 15",
+        "D": "12 12",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "p[:] creates a separate list, so the change made through q does not reach p. With q = p, both sums would be 15.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D10-Q10",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory Interleaving",
+      "concept": "Low order interleaving module",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A memory is divided into 8 modules with low-order interleaving. In which module is the word with address 1101011 (binary) stored?",
+      "options": {
+        "A": "Module 5",
+        "B": "Module 6",
+        "C": "Module 3",
+        "D": "Module 13",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "With 8 modules the lowest 3 bits, 011, select module 3. The highest 3 bits, 110, would be used in high-order interleaving.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Confusion Between Concepts",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D10-Q11",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Inheritance",
+      "concept": "virtual inheritance ctor output",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C++ code?\nstruct A { A() { cout << \"A\"; } };\nstruct B : virtual A { B() { cout << \"B\"; } };\nstruct C : virtual A { C() { cout << \"C\"; } };\nstruct D : B, C { D() { cout << \"D\"; } };\nint main() { D d; }",
+      "options": {
+        "A": "BCAD",
+        "B": "ABCD",
+        "C": "ABACD",
+        "D": "DCBA",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Because A is a virtual base, it is constructed only once and before everything else. Without virtual, the output would have been ABACD.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D10-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Complexity & Recurrences",
+      "concept": "Space used by recursive factorial",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A recursive function computes n! by calling itself with n - 1. Its auxiliary space complexity is",
+      "options": {
+        "A": "O(n!)",
+        "B": "O(1)",
+        "C": "O(log n)",
+        "D": "O(n)",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "CPython, written in C, is the standard implementation downloaded from python.org.",
+      "explanation": "n activation records are on the stack at the deepest point, each of constant size. The iterative version needs only O(1) extra space.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D10-Q13",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Polymorphism",
+      "concept": "virtual versus non-virtual call",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C++ code?\nclass A { public: virtual void f() { cout << \"A\"; } void g() { cout << \"A\"; } };\nclass B : public A { public: void f() { cout << \"B\"; } void g() { cout << \"B\"; } };\nint main() { B b; A *p = &b; p->f(); p->g(); }",
+      "options": {
+        "A": "AA",
+        "B": "AB",
+        "C": "BA",
+        "D": "BB",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "f() is virtual, so the call uses the actual object (B). g() is not virtual, so it is bound at compile time by the pointer type (A).",
+      "distractorMistakeType": {
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D10-Q14",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "B-Trees & B+ Trees",
+      "concept": "Maximum keys in B-tree node",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a B-tree of order 5 (a node has at most 5 children), what is the maximum number of keys in a node?",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "10",
+        "D": "5",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A node with m children has m - 1 keys separating them, so the maximum is 5 - 1 = 4.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D10-Q15",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Software Engineering",
+      "subtopic": "Software Testing",
+      "concept": "Cyclomatic complexity from regions",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A planar control flow graph of a program has 4 enclosed (bounded) regions. Its cyclomatic complexity is:",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "3",
+        "D": "4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Cyclomatic complexity equals the total number of regions including the outer one: 4 + 1 = 5.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D10-Q16",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "IPv4 Addressing",
+      "concept": "Leading bits of Class C",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If the first three bits of a classful IPv4 address are 110, the address belongs to",
+      "options": {
+        "A": "Class B",
+        "B": "Class C",
+        "C": "Class D",
+        "D": "Class A",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Class A starts with 0, B with 10, C with 110 and D with 1110.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D10-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Relational Model",
+      "concept": "tuple order and duplicates",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements:\n1. The order of tuples in a relation has no significance.\n2. A relation, as defined in the relational model, can contain two identical tuples.\nWhich is/are correct?",
+      "options": {
+        "A": "Both 1 and 2",
+        "B": "Neither 1 nor 2",
+        "C": "2 only",
+        "D": "1 only",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A relation is a set of tuples, so order does not matter and duplicates are not allowed.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
         "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D10-Q18",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graphs",
+      "concept": "BFS order on six vertices",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An undirected graph has edges P-R, P-T, R-S, T-Q, T-S and S-U. Starting from P and taking neighbours in alphabetical order, the BFS order is",
+      "options": {
+        "A": "P R T S Q U",
+        "B": "P R S T Q U",
+        "C": "P R T Q S U",
+        "D": "P Q R S T U",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "P gives R and T, R gives S, T gives Q, and S gives U. P R S T Q U is the depth-first order.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Careless Error",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D10-Q19",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Computing",
-      "concept": "PaaS users",
+      "topic": "Computer Networks",
+      "subtopic": "Transmission Media",
+      "concept": "Geostationary satellite delay",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p41",
-      "question": "The PaaS layer of the cloud is primarily targeted at:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A ground station sends a signal to another ground station through a satellite 36,000 km above the Earth. Taking the speed as 3 x 10^8 m/s, the approximate propagation delay from station to station is",
       "options": {
-        "A": "Hardware manufacturers",
-        "B": "Application developers",
-        "C": "Network architects",
-        "D": "End users",
+        "A": "24 ms",
+        "B": "480 ms",
+        "C": "120 ms",
+        "D": "240 ms",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "In the SaaS-PaaS-IaaS pyramid, SaaS targets end users, PaaS targets application developers and IaaS targets network architects.",
+      "explanation": "The signal goes up and down: 72,000 km = 7.2 x 10^7 m. Delay = 7.2 x 10^7 / 3 x 10^8 = 0.24 s. The value 120 ms counts the upward path only.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Careless Error",
+        "C": "Question Misread"
       }
     },
     {
       "id": "D10-Q20",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "SDLC Models",
-      "concept": "RAD full form",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Instruction Formats and Addressing Modes",
+      "concept": "Implied mode CMA",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "What does RAD stand for in SDLC models?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The instruction 'Complement Accumulator' has no operand field, because the operand is understood from the opcode. Which addressing mode is this?",
       "options": {
-        "A": "Random Access Design",
-        "B": "Rapid Application Development",
-        "C": "Requirement Analysis Document",
-        "D": "Reliable Agile Delivery",
+        "A": "Immediate mode",
+        "B": "Direct mode",
+        "C": "Register indirect mode",
+        "D": "Implied mode",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "RAD is Rapid Application Development, which emphasises quick prototyping and component reuse.",
+      "explanation": "In implied mode the operand is fixed by the instruction definition itself. Immediate mode would carry a value in the instruction.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D10-Q21",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Access Specifiers",
-      "concept": "Private members",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Boolean Algebra",
+      "concept": "nand associativity",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p26",
-      "question": "In C++, members declared as private:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about the NAND operation:\n1. NAND is commutative.\n2. NAND is associative.\nWhich is/are correct?",
       "options": {
-        "A": "Cannot be accessed directly from outside the class",
-        "B": "Can be accessed directly by any function in the file",
-        "C": "Can be accessed from anywhere in the program",
-        "D": "Are automatically public in derived classes",
+        "A": "1 only",
+        "B": "Neither 1 nor 2",
+        "C": "Both 1 and 2",
+        "D": "2 only",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Private members are hidden and cannot be accessed directly from outside the class.",
+      "explanation": "(AB)' = (BA)', but ((AB)'C)' = AB + C' differs from (A(BC)')' = A' + BC.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D10-Q22",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Canonical Forms",
-      "concept": "Sum of products",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Big Data and Data Mining",
+      "concept": "KDD steps order",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q91",
-      "question": "A logical sum (OR) of two or more logical product (AND) terms is called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Arrange the steps of knowledge discovery from databases (KDD):\n1. Data mining\n2. Data cleaning and selection\n3. Interpretation of patterns\n4. Data transformation",
       "options": {
-        "A": "OR operation",
-        "B": "SOP",
-        "C": "NAND operation",
-        "D": "POS",
+        "A": "2, 1, 4, 3",
+        "B": "2, 4, 1, 3",
+        "C": "1, 2, 4, 3",
+        "D": "4, 2, 1, 3",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Sum of Products is an OR of AND terms, e.g. AB + BC; POS is an AND of OR terms.",
+      "explanation": "Data is first cleaned and selected, then transformed into a suitable form, mined for patterns, and the patterns are finally interpreted.",
       "distractorMistakeType": {
-        "A": "Conceptual",
+        "A": "Confusion Between Concepts",
         "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
@@ -599,82 +599,82 @@
     {
       "id": "D10-Q23",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Port Numbers",
-      "concept": "Scenario mail retrieval",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Processes",
+      "concept": "Orphan process adoption",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "A mail client downloads messages from the server with POP3 and sends new mail with SMTP. Which pair of ports does it use?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a traditional UNIX system, if a parent process ends while its child is still running, the child is:",
       "options": {
-        "A": "143 and 25",
-        "B": "110 and 80",
-        "C": "25 and 443",
-        "D": "110 and 25",
+        "A": "moved to the New state again",
+        "B": "turned into a zombie process",
+        "C": "killed immediately by the kernel",
+        "D": "adopted by the init process",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "POP3 uses port 110 for retrieval and SMTP uses port 25 for sending.",
+      "explanation": "The running child becomes an orphan and init (process ID 1) becomes its parent, which later collects its exit status.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "C": "Conceptual"
       }
     },
     {
       "id": "D10-Q24",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "File Formats and Extensions",
-      "concept": "JPEG full form",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Congestion Control",
+      "concept": "cwnd trace with threshold",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "JPEG stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A TCP connection starts with cwnd = 1 MSS and a slow start threshold of 8 MSS. If no loss occurs, what is cwnd after 6 round-trip times?",
       "options": {
-        "A": "Joint Photographic Encoding Group",
-        "B": "Java Photographic Experts Group",
-        "C": "Joint Photographic Experts Group",
-        "D": "Joint Picture Encoding Graphics",
+        "A": "14 MSS",
+        "B": "8 MSS",
+        "C": "11 MSS",
+        "D": "64 MSS",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "JPEG/JPG stands for Joint Photographic Experts Group, the committee that created the standard.",
+      "explanation": "cwnd grows 1, 2, 4, 8 in slow start (3 RTTs) and then increases by 1 per RTT: 9, 10, 11. Doubling all the way would give 64.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Calculation",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D10-Q25",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Relational Model",
-      "concept": "Degree and cardinality calculation",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Decoders, Encoders and Comparators",
+      "concept": "bcd to decimal decoder lines",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p20",
-      "question": "A STUDENT table has 6 columns and 40 rows. What are its degree and cardinality?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A BCD-to-decimal decoder has how many input and output lines?",
       "options": {
-        "A": "Degree 240, Cardinality 6",
-        "B": "Degree 40, Cardinality 6",
-        "C": "Degree 6, Cardinality 40",
-        "D": "Degree 6, Cardinality 240",
+        "A": "10 inputs, 4 outputs",
+        "B": "4 inputs, 10 outputs",
+        "C": "4 inputs, 16 outputs",
+        "D": "3 inputs, 8 outputs",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Degree is the number of attributes (6) and cardinality is the number of tuples (40).",
+      "explanation": "A BCD digit has 4 bits and there are ten decimal digits. A decimal-to-BCD encoder has 10 inputs and 4 outputs.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Confusion Between Concepts",
-        "D": "Calculation"
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     }
   ]

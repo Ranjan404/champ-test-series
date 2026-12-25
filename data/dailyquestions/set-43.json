@@ -1,0 +1,681 @@
+{
+  "setId": 43,
+  "title": "Daily Set 43",
+  "questions": [
+    {
+      "id": "D43-Q01",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Searching",
+      "concept": "Second probe positions",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Binary search with mid = (low + high) // 2 is used on a sorted list having indices 0 to 14. Which indices can be examined in the second step?",
+      "options": {
+        "A": "6 or 8",
+        "B": "3 or 11",
+        "C": "4 or 11",
+        "D": "3 or 10",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The first mid is 7. The next range is 0 to 6 with mid 3, or 8 to 14 with mid 11.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D43-Q02",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "OS Types and Functions",
+      "concept": "Polling",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The method in which the CPU repeatedly checks the status of a device to see whether it is ready is called:",
+      "options": {
+        "A": "swapping",
+        "B": "trapping",
+        "C": "polling",
+        "D": "spooling",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "In polling the CPU keeps testing the device status bit. In interrupt-driven I/O the device informs the CPU instead.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D43-Q03",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Overloading",
+      "concept": "ambiguous overloaded call",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Only two overloads exist: void f(long) and void f(double). What happens on the call f(5); where 5 is an int?",
+      "options": {
+        "A": "f(long) is called",
+        "B": "f(double) is called",
+        "C": "Compile-time error due to ambiguity",
+        "D": "Run-time error due to type mismatch",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "int to long and int to double are both standard conversions of equal rank, so the compiler cannot choose between them and reports an ambiguous call.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D43-Q04",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "IoT Architecture, Protocols and Devices",
+      "concept": "MQTT wildcard match",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An MQTT client subscribes to the topic filter home/+/temp. Which published topic will it receive?",
+      "options": {
+        "A": "home/floor1/kitchen/temp",
+        "B": "home/kitchen/temp",
+        "C": "home/kitchen/temp/max",
+        "D": "home/temp",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The + wildcard matches exactly one topic level. Matching several levels at the end requires the # wildcard.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D43-Q05",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Conversion",
+      "concept": "hex to octal",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Convert (3A7)16 directly into octal.",
+      "options": {
+        "A": "3517",
+        "B": "1647",
+        "C": "1467",
+        "D": "1747",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "3A7 is 0011 1010 0111. Grouped in threes from the right it is 001 110 100 111, that is 1647.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Careless Error",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D43-Q06",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "B-Trees & B+ Trees",
+      "concept": "Fan-out of B+ tree nodes",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "For the same disk block size, a B+ tree index usually has fewer levels than a B-tree index on the same data because",
+      "options": {
+        "A": "its internal nodes are allowed to be empty",
+        "B": "its internal nodes store no record pointers, so more keys fit",
+        "C": "its leaf nodes are not linked with one another",
+        "D": "each key of the file is stored in it only once",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Without record pointers, each internal node has more keys and so more children. This larger fan-out reduces the height. Keys may in fact be repeated in a B+ tree.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D43-Q07",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Generations and Classification",
+      "concept": "IC integration ordering",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which sequence shows the levels of chip integration in increasing number of components per chip?",
+      "options": {
+        "A": "SSI, LSI, MSI, VLSI",
+        "B": "VLSI, LSI, MSI, SSI",
+        "C": "SSI, MSI, LSI, VLSI",
+        "D": "MSI, SSI, LSI, VLSI",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Small, Medium, Large and Very Large Scale Integration is the increasing order.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Question Misread",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "D43-Q08",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "Extra space of merge sort",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The usual array implementation of merge sort for n elements needs extra (auxiliary) memory of the order of",
+      "options": {
+        "A": "O(n^2)",
+        "B": "O(1)",
+        "C": "O(n)",
+        "D": "O(log n)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Merging two sorted halves needs a temporary array of up to n elements. This is a drawback when compared with heap sort, which is in-place.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D43-Q09",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "IPv4 Addressing",
+      "concept": "Prefix of 255.255.248.0",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The subnet mask 255.255.248.0 is written in CIDR notation as",
+      "options": {
+        "A": "/20",
+        "B": "/22",
+        "C": "/19",
+        "D": "/21",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "248 = 11111000 has five 1s, so the prefix length is 8 + 8 + 5 = 21.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "D43-Q10",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Aggregates & GROUP BY",
+      "concept": "distinct on two columns",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Table T(A, B) has the rows (P, 1), (P, 2), (P, 1), (Q, 1) and (Q, 1). How many rows does SELECT DISTINCT A, B FROM T; return?",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "5",
+        "D": "3",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "DISTINCT applies to the whole selected row, not to the first column alone. The different pairs are (P, 1), (P, 2) and (Q, 1).",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D43-Q11",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Error Detection and Correction",
+      "concept": "Burst length caught by CRC-16",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A CRC generator polynomial of degree 16 has a non-zero constant term. Which burst errors is it guaranteed to detect?",
+      "options": {
+        "A": "Only bursts longer than 16",
+        "B": "Every burst of length 32 or less",
+        "C": "Every burst of length 16 or less",
+        "D": "Only bursts of odd length",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A generator of degree r with a non-zero constant term catches every burst of length up to r. Longer bursts are caught with high probability, not with certainty.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D43-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Database Architecture",
+      "concept": "moving file, independence type",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A DBA shifts a table's file to a faster disk and changes its file organisation. No table definition or program needs any change. This shows:",
+      "options": {
+        "A": "Physical data independence",
+        "B": "Program-data dependence",
+        "C": "Logical data independence",
+        "D": "Data inconsistency",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Only the internal (storage) level changed while the conceptual schema stayed the same, which is physical data independence.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "D43-Q13",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Signals and Encoding",
+      "concept": "Nyquist bit rate",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A noiseless channel has a bandwidth of 3000 Hz and uses a signal with 4 levels. Its maximum bit rate by the Nyquist formula is",
+      "options": {
+        "A": "3,000 bps",
+        "B": "12,000 bps",
+        "C": "24,000 bps",
+        "D": "6,000 bps",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Bit rate = 2 x B x log2(L) = 2 x 3000 x log2(4) = 12,000 bps. Using L directly in place of log2(L) gives the wrong 24,000.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D43-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "HTTP & Web Servers",
+      "concept": "dynamic page steps",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Arrange the steps for showing a dynamic web page in the correct order:\nP. The server runs the script, which reads the database\nQ. The browser sends an HTTP request\nR. The browser displays the page\nS. The server sends the generated HTML",
+      "options": {
+        "A": "Q, S, P, R",
+        "B": "Q, P, R, S",
+        "C": "Q, P, S, R",
+        "D": "P, Q, S, R",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The request goes first, the server-side script creates the HTML, the HTML is sent back, and finally the browser renders it.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Careless Error",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D43-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Python Programming",
+      "subtopic": "Dictionaries",
+      "concept": "get with default",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "For d = {'a': 1, 'b': 2} in Python, which expression gives 0 without any error?",
+      "options": {
+        "A": "d.get('c', 0)",
+        "B": "d['c']",
+        "C": "d.pop('c')",
+        "D": "d['a']",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "get() returns the given default when the key is missing. d['c'] and d.pop('c') raise KeyError.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Question Misread"
+      }
+    },
+    {
+      "id": "D43-Q16",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C operators",
+      "concept": "short circuit and side effect",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C code?\nint a = 0, b = 5;\nint r = a && ++b;\nprintf(\"%d %d\", r, b);",
+      "options": {
+        "A": "1 5",
+        "B": "0 6",
+        "C": "1 6",
+        "D": "0 5",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "a is 0, so the result of && is already false and ++b is never evaluated (short circuit). Hence b stays 5.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D43-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory and Storage",
+      "concept": "Moving down hierarchy",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "As we move down the memory hierarchy from registers to magnetic disks, which statement is INCORRECT?",
+      "options": {
+        "A": "The CPU accesses the level more frequently",
+        "B": "The storage capacity increases",
+        "C": "The cost per bit decreases",
+        "D": "The access time increases",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Lower levels are accessed less often, because most requests are met by registers and cache.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Question Misread",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D43-Q18",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Memory Management",
+      "concept": "Hole selected by each fit",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Free holes in memory order are 150 KB, 350 KB, 250 KB and 600 KB. For a request of 240 KB, the holes chosen by First Fit, Best Fit and Worst Fit are respectively:",
+      "options": {
+        "A": "350, 250, 600 KB",
+        "B": "350, 250, 350 KB",
+        "C": "150, 250, 600 KB",
+        "D": "250, 350, 600 KB",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "First Fit takes the first hole that is large enough (350), Best Fit the smallest sufficient one (250) and Worst Fit the largest one (600).",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Careless Error",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D43-Q19",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "AVL Trees",
+      "concept": "AVL insertion trace with seven keys",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Keys 14, 17, 11, 7, 53, 4, 13 are inserted in this order into an empty AVL tree. The left child of the root is",
+      "options": {
+        "A": "7",
+        "B": "11",
+        "C": "13",
+        "D": "4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Inserting 4 makes node 11 unbalanced (LL case), so a right rotation puts 7 in its place with children 4 and 11. Inserting 13 below 11 needs no rotation.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Careless Error",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D43-Q20",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Boolean Algebra",
+      "concept": "xor of many bits",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The value of 1 ⊕ 0 ⊕ 1 ⊕ 1 ⊕ 0 ⊕ 1 ⊕ 1 is",
+      "options": {
+        "A": "0",
+        "B": "5",
+        "C": "10",
+        "D": "1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "XOR of many bits is 1 when the number of 1s is odd. Here there are five 1s.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D43-Q21",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Unix/Linux",
+      "concept": "Numeric form of listing",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "ls -l shows drwxr-x--x for an item. What is it, and what are its permissions in numbers?",
+      "options": {
+        "A": "A regular file with 751",
+        "B": "A regular file with 754",
+        "C": "A directory with 741",
+        "D": "A directory with 751",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The first letter d means directory. rwx = 7, r-x = 5 and --x = 1, so the mode is 751.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "D43-Q22",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Relational Algebra",
+      "concept": "join on foreign key size",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "ORDERS has 100 tuples and CUSTOMER has 40 tuples. CID is the primary key of CUSTOMER and a NOT NULL foreign key in ORDERS. How many tuples does the natural join on CID give?",
+      "options": {
+        "A": "140",
+        "B": "40",
+        "C": "100",
+        "D": "4000",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Every order matches exactly one customer, so each of the 100 orders appears once. 4000 is the size of the Cartesian product.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D43-Q23",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "DFD and UML",
+      "concept": "Context diagram content",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A context diagram (level 0 DFD) shows the whole system as:",
+      "options": {
+        "A": "a set of classes with attributes and methods",
+        "B": "one process with external entities and data flows",
+        "C": "a sequence of decisions with start and stop",
+        "D": "several processes connected by data stores",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "It shows only the system boundary and its links with the outside. The detailed processes and data stores appear at lower levels.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D43-Q24",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Finite Automata",
+      "concept": "dfa transition trace",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A DFA has the transitions:\nP on a: Q, P on b: P\nQ on a: R, Q on b: P\nR on a: R, R on b: Q\nStarting from P, the state after reading aabab is",
+      "options": {
+        "A": "undefined",
+        "B": "R",
+        "C": "P",
+        "D": "Q",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The path is P, Q, R, Q, R, Q. A DFA always has exactly one next state, so the result cannot be undefined.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Calculation",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "D43-Q25",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Decoders, Encoders and Comparators",
+      "concept": "seven segment digit zero",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a seven-segment display, g is the middle segment. Which digit is shown by lighting all the segments except g?",
+      "options": {
+        "A": "0",
+        "B": "8",
+        "C": "6",
+        "D": "9",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Lighting a, b, c, d, e and f draws the outer loop, which is 0. Digit 8 lights all seven segments.",
+      "distractorMistakeType": {
+        "B": "Careless Error",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    }
+  ]
+}

@@ -6,26 +6,26 @@
       "id": "D02-Q01",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Network Topologies",
-      "concept": "Mesh links calculation",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Hashing",
+      "concept": "Linear probing with wrap-around",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q76",
-      "question": "How many links are required to connect 12 devices in a fully connected mesh network?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Keys 27, 18, 29, 28 and 39 are inserted in this order into an empty hash table of size 10 with h(k) = k mod 10 and linear probing. Key 39 is stored at index",
       "options": {
-        "A": "144",
-        "B": "132",
-        "C": "66",
-        "D": "72",
+        "A": "0",
+        "B": "9",
+        "C": "1",
+        "D": "2",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Links = n(n-1)/2 = 12 x 11 / 2 = 66.",
+      "explanation": "28 finds 8 and 9 occupied and goes to 0. Then 39 finds 9 and 0 occupied and goes to index 1.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Calculation",
+        "A": "Careless Error",
+        "B": "Conceptual",
         "D": "Calculation"
       }
     },
@@ -33,25 +33,25 @@
       "id": "D02-Q02",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversal",
-      "concept": "Inorder rule",
+      "topic": "DBMS & SQL",
+      "subtopic": "Keys & Constraints",
+      "concept": "on delete cascade",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p34",
-      "question": "Inorder traversal visits nodes in which order?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A foreign key is defined with ON DELETE CASCADE. When a row of the parent table is deleted, the DBMS:",
       "options": {
-        "A": "Root, Right, Left",
-        "B": "Left, Right, Root",
-        "C": "Left, Root, Right",
-        "D": "Root, Left, Right",
+        "A": "Leaves the child rows unchanged",
+        "B": "Rejects the delete with an error",
+        "C": "Deletes the matching child rows also",
+        "D": "Sets the child's key value to NULL",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "In inorder, the root is visited in between: Left, Root, Right.",
+      "explanation": "CASCADE passes the delete on to the child rows. SET NULL and RESTRICT are the actions described by the first two wrong choices.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
@@ -59,159 +59,51 @@
     {
       "id": "D02-Q03",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Canonical Forms",
-      "concept": "Minterms and maxterms",
+      "difficulty": "Easy",
+      "topic": "Python Programming",
+      "subtopic": "Strings",
+      "concept": "join method output",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q240",
-      "question": "For the SOP expression A'BC + AB'C' + AB'C + ABC' + ABC, which gives the correct minterm and maxterm lists?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of print('-'.join('ABC')) in Python?",
       "options": {
-        "A": "Minterms = 1, 3, 5, 6, 7; Maxterms = 0, 2, 4",
-        "B": "Minterms = 0, 1, 3, 6, 7; Maxterms = 2, 4, 5",
-        "C": "Minterms = 3, 4, 5, 6, 7; Maxterms = 0, 1, 2",
-        "D": "Minterms = 1, 2, 4, 6, 7; Maxterms = 0, 3, 5",
+        "A": "-ABC",
+        "B": "-A-B-C-",
+        "C": "A-B-C",
+        "D": "ABC-",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "A'BC = 011 = 3, AB'C' = 100 = 4, AB'C = 101 = 5, ABC' = 110 = 6, ABC = 111 = 7; the remaining 0, 1, 2 are the maxterms.",
+      "explanation": "join() places the string '-' between the characters of 'ABC', not before the first or after the last.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Calculation",
-        "D": "Calculation"
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D02-Q04",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Network Commands",
-      "concept": "netstat command",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q65",
-      "question": "Which command is used to display network statistics?",
-      "options": {
-        "A": "NetInfo",
-        "B": "NetSTATIS",
-        "C": "NetAllStat",
-        "D": "NetStat",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "netstat (network statistics) displays active connections, listening ports, routing tables and interface statistics.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Careless Error",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D02-Q05",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Computing",
-      "concept": "PaaS",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p41",
-      "question": "What is the full form of PaaS?",
-      "options": {
-        "A": "Programming as a Service",
-        "B": "Protocol as a Service",
-        "C": "Platform as a Service",
-        "D": "Processing as a Service",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "PaaS stands for Platform as a Service.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D02-Q06",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "ER Model",
-      "concept": "Types of cardinality",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p23",
-      "question": "How many types of cardinality relationships are there in an ER model (one-to-one, one-to-many, many-to-many)?",
-      "options": {
-        "A": "5",
-        "B": "3",
-        "C": "4",
-        "D": "2",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "The three cardinality types are one-to-one, one-to-many and many-to-many.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D02-Q07",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Arrays",
-      "concept": "Array address calculation",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q195",
-      "question": "If a float occupies 4 bytes and the base address of a float array is 100, what is the address of the 4th element?",
-      "options": {
-        "A": "112",
-        "B": "400",
-        "C": "116",
-        "D": "104",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The 4th element has index 3, so its address = 100 + 3 x 4 = 112.",
-      "distractorMistakeType": {
-        "B": "Calculation",
-        "C": "Calculation",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "D02-Q08",
-      "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Joins",
-      "concept": "Equi join is inner join",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Knowledge Representation and Expert Systems",
+      "concept": "Simple reflex agent",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p24",
-      "question": "An inner join is also known as a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A thermostat switches a heater on or off by looking only at the present temperature, using a fixed condition-action rule. It is an example of a",
       "options": {
-        "A": "Outer join",
-        "B": "Full join",
-        "C": "Cartesian join",
-        "D": "Simple join or equi join",
+        "A": "goal-based agent",
+        "B": "learning agent",
+        "C": "utility-based agent",
+        "D": "simple reflex agent",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Inner join is also called simple join or equi join.",
+      "explanation": "A simple reflex agent acts only on the current input and ignores past inputs and future goals.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -219,28 +111,136 @@
       }
     },
     {
-      "id": "D02-Q09",
+      "id": "D02-Q05",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Input and Output Devices",
+      "concept": "Plotter",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which output device is best suited to producing large engineering drawings and maps with continuous, accurate lines?",
+      "options": {
+        "A": "Dot matrix printer",
+        "B": "Plotter",
+        "C": "Thermal receipt printer",
+        "D": "Line printer",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Plotters draw precise lines on large sheets, so they are used for CAD drawings and maps.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D02-Q06",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Computing",
-      "concept": "IaaS provides infrastructure",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "Swaps in bubble sort equal inversions",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p19",
-      "question": "Which cloud model provides basic computing infrastructure such as servers, storage and networking?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many exchanges are made in all when bubble sort arranges 4, 1, 3, 2 in ascending order?",
       "options": {
-        "A": "IaaS",
-        "B": "FaaS",
-        "C": "PaaS",
-        "D": "SaaS",
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "3",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "IaaS (Infrastructure as a Service) offers raw infrastructure and network support, e.g. Amazon Web Services, Rackspace.",
+      "explanation": "Each exchange removes one inversion. The inversions are (4,1), (4,3), (4,2) and (3,2), so there are 4 exchanges. The value 6 is the number of comparisons.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D02-Q07",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "File Systems",
+      "concept": "Reads needed in linked allocation",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A file uses linked allocation with the pointer stored inside each disk block. Only the address of the first block is known. How many disk reads are needed to read the 9th block of the file?",
+      "options": {
+        "A": "1",
+        "B": "8",
+        "C": "9",
+        "D": "10",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Blocks 1 to 8 have to be read just to follow the pointers and then the 9th is read, making 9 reads. With contiguous allocation 1 read would do.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D02-Q08",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Normalization",
+      "concept": "choosing lossless decomposition",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "R(A, B, C) has only the functional dependency B → C. Which decomposition of R is lossless?",
+      "options": {
+        "A": "(A, C) and (B, C)",
+        "B": "(A, B) and (B, C)",
+        "C": "(A) and (B, C)",
+        "D": "(A, B) and (A, C)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The common attribute B is a key of (B, C). In the other choices the common attribute (C, A or none) determines neither part.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D02-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Software and Translators",
+      "concept": "Semantic analysis phase",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which compiler phase reports an error when a string is assigned to an integer variable in a strictly typed language?",
+      "options": {
+        "A": "Code optimisation",
+        "B": "Semantic analysis",
+        "C": "Lexical analysis",
+        "D": "Syntax analysis",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The statement is grammatically valid, so syntax analysis accepts it. Type checking is done during semantic analysis.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
@@ -250,430 +250,430 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "Computer Networks",
-      "subtopic": "Network Types",
-      "concept": "Network types by size",
+      "subtopic": "IPv6",
+      "concept": "IPv6 address compression",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "Arrange the network types in increasing order of geographic coverage.",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the shortest correct form of the IPv6 address 2001:0DB8:0000:0000:0000:FF00:0042:8329?",
       "options": {
-        "A": "PAN, LAN, MAN, WAN",
-        "B": "PAN, MAN, LAN, WAN",
-        "C": "LAN, MAN, PAN, WAN",
-        "D": "LAN, PAN, MAN, WAN",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "PAN (personal) < LAN (building/campus) < MAN (city) < WAN (country/world).",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Careless Error",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D02-Q11",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "CPU Scheduling",
-      "concept": "Starvation in priority",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p50",
-      "question": "Which scheduling algorithm is most prone to starvation of low-priority processes?",
-      "options": {
-        "A": "Time-sharing with equal quanta",
-        "B": "FCFS",
-        "C": "Round Robin",
-        "D": "Priority scheduling",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "In priority scheduling, low-priority processes may wait indefinitely if higher-priority ones keep arriving (solved by aging).",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D02-Q12",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Raster and Vector Graphics",
-      "concept": "Photoshop is pixel-based",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "Adobe Photoshop is primarily based on which type of graphics?",
-      "options": {
-        "A": "ASCII art",
-        "B": "Raster (pixel-based)",
-        "C": "3-D wireframe",
-        "D": "Vector (path-based)",
+        "A": "2001:DB8::FF00::42:8329",
+        "B": "2001:DB8::FF00:42:8329",
+        "C": "2001:DB8:0:FF00:42:8329",
+        "D": "2001:DB8::FF:42:8329",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Photoshop edits pixel-based (raster) images, whereas Illustrator and CorelDRAW are vector tools.",
+      "explanation": "Leading zeros of each group are dropped and one run of zero groups is replaced by ::. The trailing zeros of FF00 must be kept.",
       "distractorMistakeType": {
         "A": "Conceptual",
+        "C": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D02-Q11",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Images & Graphics",
+      "concept": "16 colour image size",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An uncompressed 640 x 480 image uses 16 colours. How much memory is needed for its pixels? (1 KB = 1024 bytes)",
+      "options": {
+        "A": "75 KB",
+        "B": "600 KB",
+        "C": "300 KB",
+        "D": "150 KB",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "16 colours need 4 bits per pixel, so 640 x 480 x 4 / 8 = 153,600 bytes = 150 KB. Using 16 bits per pixel wrongly gives 600 KB.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Conceptual",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "D02-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Boolean Algebra",
+      "concept": "xor recovery property",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If A ⊕ B = C, then A ⊕ C is equal to",
+      "options": {
+        "A": "C",
+        "B": "B",
+        "C": "A",
+        "D": "B'",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A ⊕ C = A ⊕ A ⊕ B = 0 ⊕ B = B. This property is used in simple encryption and parity recovery.",
+      "distractorMistakeType": {
+        "A": "Calculation",
         "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "D": "Careless Error"
       }
     },
     {
       "id": "D02-Q13",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "CPU",
-      "concept": "ALU executes instructions",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Overloading",
+      "concept": "char promotion overload",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q73",
-      "question": "In which part of a computer system does the actual execution of arithmetic and logical instructions take place during processing?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C++ code?\nvoid f(int x) { cout << \"I\"; }\nvoid f(double x) { cout << \"D\"; }\nint main() { f('A'); f(2.5f); }",
       "options": {
-        "A": "ALU",
-        "B": "RAM",
-        "C": "Control unit",
-        "D": "Registers",
+        "A": "II",
+        "B": "DD",
+        "C": "DI",
+        "D": "ID",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "The Arithmetic Logic Unit carries out the actual arithmetic and logical operations; the control unit only directs and coordinates the execution.",
+      "explanation": "There is no f(char), so 'A' is promoted to int, which is preferred over conversion to double. Likewise the float 2.5f is promoted to double.",
       "distractorMistakeType": {
+        "A": "Conceptual",
         "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Conceptual"
       }
     },
     {
       "id": "D02-Q14",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gate Characteristics",
-      "concept": "Propagation delay",
+      "topic": "Computer Networks",
+      "subtopic": "Multiplexing",
+      "concept": "Statistical TDM",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q260",
-      "question": "The time required for a gate or inverter to change its output state after its input changes is called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How does statistical TDM differ from synchronous TDM?",
       "options": {
-        "A": "Rise time",
-        "B": "Propagation time",
-        "C": "Decay time",
-        "D": "Charging time",
+        "A": "Slots are given only to inputs that have data",
+        "B": "Each input uses a different carrier frequency",
+        "C": "Slots carry data without any addressing",
+        "D": "Every input gets a fixed slot in each frame",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Propagation time (propagation delay) is the delay between an input change and the resulting output change of a gate. Rise time is only the 10%-90% transition of a signal edge.",
+      "explanation": "Statistical TDM allots slots on demand, so empty slots are avoided, but each slot must then carry an address. Fixed slots per input describe synchronous TDM.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D02-Q15",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Keys",
-      "concept": "Composite key",
+      "topic": "Software Engineering",
+      "subtopic": "Software Design",
+      "concept": "Coincidental cohesion",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p23",
-      "question": "A primary key made up of two or more attributes is called a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A module contains several functions placed together with no meaningful relation among them. Its cohesion is:",
       "options": {
-        "A": "Composite key",
-        "B": "Super key",
-        "C": "Alternate key",
-        "D": "Foreign key",
+        "A": "temporal",
+        "B": "sequential",
+        "C": "communicational",
+        "D": "coincidental",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "A composite key combines multiple columns to uniquely identify a row.",
+      "explanation": "Coincidental cohesion is the weakest type, because the elements are together only by chance.",
       "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D02-Q16",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Network Topologies",
-      "concept": "Mesh topology link count",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks & Expressions",
+      "concept": "Count of stack permutations",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q9",
-      "question": "How many links are needed in a fully connected mesh network of n nodes?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Three distinct items are pushed onto an empty stack in a fixed order, with pops allowed at any time. How many different pop sequences are possible?",
       "options": {
-        "A": "n(n+1)/2",
-        "B": "n-1",
-        "C": "n",
-        "D": "n(n-1)/2",
+        "A": "8",
+        "B": "6",
+        "C": "5",
+        "D": "3",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "Every pair of nodes needs a dedicated link, so the number of links is nC2 = n(n-1)/2.",
+      "explanation": "The count is the Catalan number C(3) = 5. Of the 3! = 6 arrangements, only 3, 1, 2 cannot be produced.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
+        "A": "Memory/Fact",
+        "B": "Conceptual",
+        "D": "Calculation"
       }
     },
     {
       "id": "D02-Q17",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Computing",
-      "concept": "Control level",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Memory Management",
+      "concept": "Internal fragmentation in last page",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p41",
-      "question": "Among the cloud service models, which one gives the user the MOST control over the computing resources?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A process of 10,500 bytes is loaded in a paging system with 4096-byte pages. The internal fragmentation is:",
       "options": {
-        "A": "PaaS",
-        "B": "Equal control in all three",
-        "C": "SaaS",
-        "D": "IaaS",
+        "A": "2308 bytes",
+        "B": "4096 bytes",
+        "C": "1788 bytes",
+        "D": "0 bytes",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "IaaS sits at the base of the pyramid: users manage OS, middleware and applications themselves, so they get the most control.",
+      "explanation": "It needs 3 pages = 12,288 bytes, so 12,288 - 10,500 = 1788 bytes are unused. The value 2308 is the used part of the last page.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
+        "A": "Calculation",
         "B": "Conceptual",
-        "C": "Confusion Between Concepts"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D02-Q18",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Raster and Vector Graphics",
-      "concept": "Vector software",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Canonical Forms (SOP and POS)",
+      "concept": "expanding to minterm list",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "Which pair of software is used to create vector graphics?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The minterm list of F(A, B, C) = AB' + C is",
       "options": {
-        "A": "VLC and Windows Media Player",
-        "B": "Adobe Illustrator and CorelDRAW",
-        "C": "MS Word and Notepad",
-        "D": "Adobe Photoshop and MS Paint",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Adobe Illustrator and CorelDRAW are vector drawing programs; Photoshop and Paint are pixel based.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D02-Q19",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Balanced Trees",
-      "concept": "AVL tree balance factor",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q278",
-      "question": "Which tree obeys the binary search tree property and also keeps a balance factor of -1, 0 or +1 at every node?",
-      "options": {
-        "A": "AVL tree",
-        "B": "Extended binary tree",
-        "C": "Red-black tree",
-        "D": "B-tree",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "An AVL tree is a self-balancing BST where the balance factor (left height minus right height) of every node is -1, 0 or +1. Red-black trees balance using node colours instead.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D02-Q20",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Microprocessors",
-      "concept": "Intel 8008 fabrication technology",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q2",
-      "question": "Which technology was used by Intel to design its first 8-bit microprocessor (the 8008)?",
-      "options": {
-        "A": "NMOS",
-        "B": "TTL",
-        "C": "PMOS",
-        "D": "HMOS",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Intel's first 8-bit microprocessor, the 8008 (1972), was fabricated using PMOS technology; NMOS came with the 8080 and HMOS later.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D02-Q21",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "OS Functions",
-      "concept": "OS function list",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p47",
-      "question": "Which of the following is NOT a function of an operating system?",
-      "options": {
-        "A": "File management",
-        "B": "Device management",
-        "C": "Spell checking of documents",
-        "D": "Memory management",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Spell checking is a feature of application software such as word processors; memory, file and device management are OS functions.",
-      "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Question Misread",
-        "D": "Question Misread"
-      }
-    },
-    {
-      "id": "D02-Q22",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing",
-      "concept": "Integration testing",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "Testing that combined modules work correctly together is called:",
-      "options": {
-        "A": "Integration testing",
-        "B": "Alpha testing",
-        "C": "Accessibility testing",
-        "D": "Unit testing",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Integration testing tests a collection of modules together to find interface defects.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D02-Q23",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Arrays in C",
-      "concept": "Array size",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q140",
-      "question": "Assuming int is 4 bytes, what is the size of int arr[15]; ?",
-      "options": {
-        "A": "11",
-        "B": "15",
-        "C": "19",
-        "D": "60",
+        "A": "Σm(0, 2, 6)",
+        "B": "Σm(1, 4, 5, 6, 7)",
+        "C": "Σm(1, 3, 5, 7)",
+        "D": "Σm(1, 3, 4, 5, 7)",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Size = number of elements x element size = 15 x 4 = 60 bytes.",
+      "explanation": "C covers 1, 3, 5, 7 and AB' covers 4, 5. The list 0, 2, 6 gives the maxterms.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Careless Error",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "D02-Q19",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Virtual Memory",
+      "concept": "Remedy for thrashing",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The CPU utilisation falls because of thrashing. Which action by the operating system is most suitable?",
+      "options": {
+        "A": "Suspend some processes",
+        "B": "Admit more processes",
+        "C": "Reduce the frames given to each process",
+        "D": "Increase the CPU time quantum",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Suspending some processes frees frames for the rest, so the page fault rate drops. Admitting more processes makes thrashing worse.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D02-Q20",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java strings",
+      "concept": "string immutability",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following Java code?\nString s = \"TRE\";\ns.concat(\"4\");\nSystem.out.println(s);",
+      "options": {
+        "A": "TRE 4",
+        "B": "TRE",
+        "C": "TRE4",
+        "D": "4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "String objects are immutable. concat() returns a new string, which is not stored here, so s still refers to \"TRE\".",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "C": "Conceptual",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D02-Q21",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Public Key Cryptography",
+      "concept": "RSA private exponent",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In RSA with p = 3, q = 11 and public exponent e = 7, the private exponent d is",
+      "options": {
+        "A": "13",
+        "B": "3",
+        "C": "7",
+        "D": "20",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "phi(n) = 2 x 10 = 20, and d must satisfy 7d mod 20 = 1. Since 7 x 3 = 21, d = 3.",
       "distractorMistakeType": {
         "A": "Calculation",
-        "B": "Question Misread",
-        "C": "Calculation"
+        "C": "Calculation",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D02-Q22",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Linked Lists",
+      "concept": "Polynomial node fields",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "When a polynomial in one variable is stored as a linked list, each node normally contains",
+      "options": {
+        "A": "coefficient, exponent and link",
+        "B": "only coefficient and exponent",
+        "C": "exponent, degree and link",
+        "D": "coefficient, variable name and link",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Each non-zero term needs its coefficient and exponent, and the link gives the address of the next term.",
+      "distractorMistakeType": {
+        "B": "Careless Error",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D02-Q23",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Multiplexers and Demultiplexers",
+      "concept": "demux select lines numerical",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A demultiplexer has 1 data input and 32 output lines. The number of select lines it needs is",
+      "options": {
+        "A": "5",
+        "B": "32",
+        "C": "4",
+        "D": "6",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The select lines must address 32 outputs and 2^5 = 32.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D02-Q24",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "Match keyword purpose",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Medium Access Control",
+      "concept": "Backoff after third collision",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Which keyword-purpose pair is correctly matched?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In Ethernet binary exponential backoff, after the third successive collision of a frame a station chooses its waiting time (in slots) at random from the range",
       "options": {
-        "A": "del: defines a class",
-        "B": "try: begins a block to handle exceptions",
-        "C": "for: defines a function",
-        "D": "import: exits a loop",
+        "A": "0 to 3",
+        "B": "0 to 15",
+        "C": "1 to 8",
+        "D": "0 to 7",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "try starts an exception-handling block used with except; the other pairs are mismatched.",
+      "explanation": "After n collisions (n up to 10) the station picks K from 0 to 2^n - 1. For n = 3 the range is 0 to 7.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Careless Error"
       }
     },
     {
       "id": "D02-Q25",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Canonical Forms",
-      "concept": "SOP full form",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Aggregates & GROUP BY",
+      "concept": "three counts with NULL",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p7",
-      "question": "SOP stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The column Marks of table T has the values 10, 20, NULL, 20 and NULL. The results of COUNT(*), COUNT(Marks) and COUNT(DISTINCT Marks) are respectively:",
       "options": {
-        "A": "Sum of Parities",
-        "B": "Sum of Products",
-        "C": "Sequence of Programs",
-        "D": "Set of Products",
+        "A": "5, 3, 2",
+        "B": "3, 3, 2",
+        "C": "5, 5, 3",
+        "D": "5, 3, 3",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "SOP = Sum of Products: AND terms joined by OR, e.g., AB + AB'C.",
+      "explanation": "COUNT(*) counts all rows, COUNT(Marks) ignores NULLs, and DISTINCT further counts the repeated 20 only once.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Careless Error",
+        "B": "Conceptual",
+        "C": "Conceptual",
         "D": "Careless Error"
       }
     }

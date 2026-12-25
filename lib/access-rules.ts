@@ -7,7 +7,7 @@ export type PreviewSection = keyof typeof FREE_PREVIEW;
 export const isFreePreview = (section: PreviewSection, setId: number) => FREE_PREVIEW[section] === setId;
 
 /** Set list pages guests may browse (they see the sets, but only the free preview set can be started). */
-export const BROWSE_PAGES = ["/practice", "/pyq", "/full-length", "/gk", "/daily"] as const;
+export const BROWSE_PAGES = ["/practice", "/pyq", "/full-length", "/tre4", "/gk", "/daily"] as const;
 
 /**
  * Pages anyone may open. Everything else needs a session (default deny), so a new page is private unless it is added here.

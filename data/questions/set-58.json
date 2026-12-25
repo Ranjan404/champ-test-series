@@ -1,0 +1,681 @@
+{
+  "setId": 58,
+  "title": "Set 58",
+  "questions": [
+    {
+      "id": "S58-Q01",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Minimum Spanning Tree",
+      "concept": "mst edge count numeric",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Minimum Spanning Tree",
+      "question": "How many edges are there in a minimum spanning tree of a connected graph with 10 vertices and 20 edges?",
+      "options": {
+        "A": "19",
+        "B": "20",
+        "C": "10",
+        "D": "9",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A spanning tree always has V - 1 edges, whatever the number of edges in the graph.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "S58-Q02",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Payment Systems",
+      "concept": "MICR full form",
+      "source": "Generated",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "MICR, used for processing cheques, stands for:",
+      "options": {
+        "A": "Mechanical Ink Card Reader",
+        "B": "Machine Integrated Cheque Reader",
+        "C": "Magnetic Ink Character Recognition",
+        "D": "Magnetic Information Card Register",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "MICR stands for Magnetic Ink Character Recognition.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S58-Q03",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Memory Management",
+      "concept": "swapping",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Memory Management",
+      "question": "Moving a process temporarily from main memory to disk and back is called:",
+      "options": {
+        "A": "Spooling",
+        "B": "Swapping",
+        "C": "Buffering",
+        "D": "Compaction",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Swapping frees main memory for other processes by moving a process to the backing store.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Memory/Fact",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S58-Q04",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "minus five in 8 bits",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Complements and Signed Numbers",
+      "question": "What is -5 in 8-bit 2's complement form?",
+      "options": {
+        "A": "10000101",
+        "B": "11111010",
+        "C": "11110101",
+        "D": "11111011",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "+5 is 00000101; inverting gives 11111010 and adding 1 gives 11111011. The form 10000101 is sign-magnitude.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "S58-Q05",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graph",
+      "concept": "dag",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Graph",
+      "question": "What does DAG stand for in graph theory?",
+      "options": {
+        "A": "Directed Adjacent Graph",
+        "B": "Directed Acyclic Graph",
+        "C": "Dynamic Acyclic Graph",
+        "D": "Double Adjacency Graph",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A DAG is a directed graph that contains no cycle.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S58-Q06",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Physical Layer",
+      "concept": "Layer specifying voltage and cables",
+      "source": "Generated",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Which OSI layer specifies voltage, wire speed and cables, and moves bits between devices?",
+      "options": {
+        "A": "Transport layer",
+        "B": "Physical layer",
+        "C": "Network layer",
+        "D": "Data Link layer",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The Physical layer is closest to the medium and deals with bits, voltages and cabling.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S58-Q07",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Theory of Computation",
+      "subtopic": "DFA",
+      "concept": "DFA as a machine without output",
+      "source": "Generated",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "Which of the following finite-state models is described as a machine without output?",
+      "options": {
+        "A": "DFA",
+        "B": "Turing machine with output tape",
+        "C": "Mealy machine",
+        "D": "Moore machine",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A DFA is a machine without output, while Moore and Mealy machines produce output.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S58-Q08",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "SOP, POS and K-Map",
+      "concept": "grouping zeros",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: SOP, POS and K-Map",
+      "question": "Grouping the 0s of a K-map gives the simplified expression in:",
+      "options": {
+        "A": "Truth table form",
+        "B": "Gray code form",
+        "C": "SOP form",
+        "D": "POS form",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Grouping 0s gives a product of sums, while grouping 1s gives a sum of products.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S58-Q09",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Synchronisation",
+      "concept": "negative semaphore value",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Synchronisation",
+      "question": "A semaphore with a waiting queue has the value -3. What does this indicate?",
+      "options": {
+        "A": "3 processes are waiting on it",
+        "B": "3 resources are free",
+        "C": "3 processes are in the critical section",
+        "D": "3 signal operations have been done",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "In the queue-based implementation, a negative value shows the number of blocked processes.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S58-Q10",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL Commands",
+      "concept": "UPDATE is DML",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: SQL Commands",
+      "question": "The SQL command UPDATE belongs to which category?",
+      "options": {
+        "A": "TCL",
+        "B": "DML",
+        "C": "DCL",
+        "D": "DDL",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "UPDATE changes the data in existing rows, so it is a Data Manipulation Language command.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S58-Q11",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java Execution",
+      "concept": "JDK composition",
+      "source": "Generated",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "In Java, the JDK is made up of which components?",
+      "options": {
+        "A": "Compiler + .class files",
+        "B": "JRE + compilers + debugger",
+        "C": "JRE + JVM only",
+        "D": "JVM + byte code + editor",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "JDK (Java Development Kit) = JRE (Java Runtime Environment) + compilers + debugger. The JDK must be installed to create, compile and run Java programs.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Memory/Fact",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S58-Q12",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "number of structures of binary tree",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Trees",
+      "question": "How many structurally different binary trees are possible with 3 nodes?",
+      "options": {
+        "A": "8",
+        "B": "3",
+        "C": "5",
+        "D": "6",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The count is the Catalan number (2n)! / ((n + 1)! n!) = 5 for n = 3.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S58-Q13",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Input/Output Devices",
+      "concept": "not input device",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Input/Output Devices",
+      "question": "Which of the following is NOT an input device?",
+      "options": {
+        "A": "Scanner",
+        "B": "Light pen",
+        "C": "Plotter",
+        "D": "Joystick",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A plotter draws large graphics on paper, so it is an output device.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S58-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Cohesion",
+      "concept": "weakest cohesion",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Cohesion",
+      "question": "Which type of cohesion is the weakest?",
+      "options": {
+        "A": "Functional cohesion",
+        "B": "Coincidental cohesion",
+        "C": "Sequential cohesion",
+        "D": "Temporal cohesion",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "In coincidental cohesion, the elements of a module have no meaningful relation. Functional cohesion is the strongest.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S58-Q15",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory Types",
+      "concept": "Founder of DRAM",
+      "source": "Generated",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "Who is credited as the founder of DRAM (Dynamic RAM)?",
+      "options": {
+        "A": "Robert Heath Dennard",
+        "B": "Charles Bachman",
+        "C": "Alan Turing",
+        "D": "John Von Neumann",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Robert Heath Dennard is the founder of DRAM, which is made of capacitors and needs refreshing. John Von Neumann is the founder of computer architecture.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S58-Q16",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Multiplexers and Demultiplexers",
+      "concept": "mux inputs",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Multiplexers and Demultiplexers",
+      "question": "A multiplexer with five select lines can have at most how many data inputs?",
+      "options": {
+        "A": "16",
+        "B": "25",
+        "C": "32",
+        "D": "10",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "n select lines can choose among 2^n inputs, and 2^5 = 32.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Conceptual",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "S58-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stack Applications",
+      "concept": "Maximum stack depth while matching nested parentheses",
+      "source": "Generated",
+      "sourceRef": "03_PDF_11_TO_15.md",
+      "question": "A stack is used to check the parentheses in the expression ((2+3)*(4/2))+2, pushing on '(' and popping on ')'. What is the maximum number of left parentheses present on the stack at any moment?",
+      "options": {
+        "A": "1",
+        "B": "4",
+        "C": "3",
+        "D": "2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The outer '(' and the '(' of (2+3) are on the stack together (2). The first inner pair is popped before (4/2) is pushed, so the depth never exceeds 2.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "S58-Q18",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Cryptography Basics",
+      "concept": "Encryption converts plaintext to ciphertext",
+      "source": "Generated",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "The process of converting plaintext into ciphertext is called:",
+      "options": {
+        "A": "Encryption",
+        "B": "Steganography",
+        "C": "Decryption",
+        "D": "Cryptanalysis",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Encryption converts plaintext to ciphertext; decryption converts ciphertext back to plaintext.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S58-Q19",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Polymorphism in Java",
+      "concept": "Method overloading characteristics",
+      "source": "Generated",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "In Java, which statement correctly describes method overloading?",
+      "options": {
+        "A": "Same name and different signatures in parent and child, resolved at run time",
+        "B": "Same name and different signatures in the same class, with static binding",
+        "C": "Different names but the same signature, resolved during execution",
+        "D": "Same name and same signature in parent and child, with dynamic binding",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Overloading uses the same method name with different signatures within the same class, with static binding at compile time. Overriding uses the same name and signature across parent and child classes with dynamic binding.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S58-Q20",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "CPU Scheduling",
+      "concept": "SJF gives minimum average waiting time",
+      "source": "Generated",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "Which CPU scheduling algorithm usually achieves the minimum average waiting time for a given set of processes?",
+      "options": {
+        "A": "Shortest Job First",
+        "B": "Round Robin",
+        "C": "First-Come, First-Served",
+        "D": "Priority scheduling",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "By running the shortest jobs first, SJF reduces the waiting time of most processes, so it is considered the optimal algorithm for minimum average waiting time.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S58-Q21",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Robotics",
+      "concept": "Sensors as prime components of robots",
+      "source": "Generated",
+      "sourceRef": "01_PDF_01_TO_05.md",
+      "question": "Which of the following is considered a prime component of a robot?",
+      "options": {
+        "A": "Optical disks",
+        "B": "Printers",
+        "C": "Routers",
+        "D": "Sensors",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Sensors are prime components of a robot because they let it observe its environment.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S58-Q22",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Networking History",
+      "concept": "First public internet service in India",
+      "source": "Generated",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "The first publicly available Internet service in India was launched by VSNL on which date?",
+      "options": {
+        "A": "26 January 1995",
+        "B": "15 August 1991",
+        "C": "15 August 1995",
+        "D": "1 April 1998",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "State-owned Videsh Sanchar Nigam Limited (VSNL) launched India's first public Internet service on 15 August 1995.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S58-Q23",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "DBMS History",
+      "concept": "First DBMS Integrated Data Store",
+      "source": "Generated",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "Who created the first DBMS, known as the Integrated Data Store (IDS)?",
+      "options": {
+        "A": "Charles Bachman",
+        "B": "Donald Chamberlin",
+        "C": "Raymond Boyce",
+        "D": "E. F. Codd",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Charles Bachman created the first DBMS, the Integrated Data Store (IDS). E. F. Codd is known as the father of the relational database.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S58-Q24",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "high rows of OR",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Logic Gates",
+      "question": "For how many input combinations is the output of a three-input OR gate high?",
+      "options": {
+        "A": "8",
+        "B": "3",
+        "C": "7",
+        "D": "1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Out of 8 combinations, only 000 gives a low output, so 7 give a high output.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S58-Q25",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Design Paradigms",
+      "concept": "not divide and conquer",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Design Paradigms",
+      "question": "Which of the following is NOT based on divide and conquer?",
+      "options": {
+        "A": "Strassen's matrix multiplication",
+        "B": "Quick sort",
+        "C": "Merge sort",
+        "D": "Bubble sort",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Bubble sort repeatedly swaps adjacent elements and does not split the problem.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact"
+      }
+    }
+  ]
+}

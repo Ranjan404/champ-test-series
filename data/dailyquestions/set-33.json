@@ -6,131 +6,266 @@
       "id": "D33-Q01",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "IP Addressing",
-      "concept": "IPv6 bytes",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Codes",
+      "concept": "bcd correction rule",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p12",
-      "question": "How many bytes make up an IPv6 address?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In BCD addition, the correction 0110 is added to a 4-bit group when",
       "options": {
-        "A": "6 bytes",
-        "B": "8 bytes",
-        "C": "4 bytes",
-        "D": "16 bytes",
+        "A": "its sum is less than 0110",
+        "B": "its sum exceeds 1001 or produces a carry",
+        "C": "its sum is exactly 1001 with no carry",
+        "D": "its most significant bit is 1",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "128 bits divided by 8 bits per byte = 16 bytes.",
+      "explanation": "A 4-bit group has six unused codes, so adding 6 skips them when the sum exceeds 9 or carries out.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Calculation",
-        "C": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Careless Error",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D33-Q02",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Time Complexity",
-      "concept": "Big-O upper bound",
+      "subtopic": "Linked Lists",
+      "concept": "Pointer changes in doubly list insertion",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p35",
-      "question": "Big-O notation (O) represents which bound of an algorithm's running time?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "When a new node is inserted between two existing nodes of a doubly linked list, how many pointer fields are assigned in total?",
       "options": {
-        "A": "Average bound only",
-        "B": "Lower bound",
-        "C": "Tightest bound",
-        "D": "Upper bound",
+        "A": "4",
+        "B": "6",
+        "C": "3",
+        "D": "2",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "Big-O gives the upper bound (worst-case growth), Omega gives the lower bound, and Theta gives the tight bound.",
+      "explanation": "The new node's prev and next, the next of the left node and the prev of the right node are set, making 4. A singly linked list needs only 2.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "B": "Calculation",
+        "C": "Careless Error",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D33-Q03",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Keys",
-      "concept": "Foreign key definition",
+      "topic": "Theory of Computation",
+      "subtopic": "Pushdown Automata",
+      "concept": "two stack machine",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q102",
-      "question": "An attribute in a relation is a foreign key if the ____ key of another relation is used as an attribute in that relation.",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A finite automaton with two independent stacks has the same power as a",
       "options": {
-        "A": "Candidate",
-        "B": "Super",
-        "C": "Primary",
-        "D": "Sub",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "A foreign key references the primary key of another (or the same) relation to link the two tables.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D33-Q04",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Computer Generations",
-      "concept": "First generation language",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p1",
-      "question": "Which language was used to program first-generation computers?",
-      "options": {
-        "A": "Machine (binary) language",
-        "B": "Database query language",
-        "C": "Assembly language",
-        "D": "High-level language",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "First-generation computers were programmed directly in machine language, i.e., binary 0s and 1s.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D33-Q05",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Canonical Forms",
-      "concept": "Identify SOP",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p7",
-      "question": "Which expression is in SOP form?",
-      "options": {
-        "A": "(A + B)'",
-        "B": "(A + B).C'",
-        "C": "(A + B).(A + B' + C)",
-        "D": "AB + AB'C + A'B",
+        "A": "finite automaton",
+        "B": "linear bounded automaton",
+        "C": "pushdown automaton",
+        "D": "Turing machine",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "SOP consists of product (AND) terms combined with OR, such as AB + AB'C + A'B; the others are POS or not in either standard form.",
+      "explanation": "The two stacks can hold the tape contents to the left and right of the head, so a Turing machine can be simulated.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D33-Q04",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Views",
+      "concept": "with check option",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the definition of an updatable view, the clause WITH CHECK OPTION is used to:",
+      "options": {
+        "A": "Check that the user has the right to read the base table",
+        "B": "Check the syntax of the query before the view is created",
+        "C": "Stop inserts and updates that the view itself could not show",
+        "D": "Stop every kind of insert and update made through the view",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "It rejects any insert or update through the view whose row would not satisfy the WHERE condition of the view.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D33-Q05",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Adders and Subtractors",
+      "concept": "half subtractor borrow",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a half subtractor that finds A - B, the borrow output is",
+      "options": {
+        "A": "AB",
+        "B": "AB'",
+        "C": "A XOR B",
+        "D": "A'B",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A borrow is needed only for 0 - 1, that is A = 0 and B = 1. A XOR B is the difference output.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Careless Error",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D33-Q06",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks & Expressions",
+      "concept": "Two stacks in one array",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Two stacks share an array S[0..n-1]. Stack 1 grows from index 0 upwards and stack 2 from index n - 1 downwards, with top1 and top2 at their top elements. Both stacks are full when",
+      "options": {
+        "A": "top1 = n / 2 and top2 = n / 2 + 1",
+        "B": "top1 + top2 = n",
+        "C": "top1 + 1 = top2",
+        "D": "top1 = top2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The array is full when the two tops are adjacent. With this scheme neither stack overflows while any free cell remains.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D33-Q07",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "OS Types and Functions",
+      "concept": "Time sharing versus multiprogramming",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A time-sharing system differs from a simple multiprogrammed batch system because in time sharing the CPU is also switched when:",
+      "options": {
+        "A": "the running process waits for its child",
+        "B": "the time slice of the running process expires",
+        "C": "the running process asks for disk I/O",
+        "D": "the running process terminates normally",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "I/O waits and termination cause a switch in both systems. Switching on expiry of a time slice is what gives time sharing its quick response.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D33-Q08",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Python Programming",
+      "subtopic": "Dictionaries",
+      "concept": "in operator checks keys",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of print(5 in {1: 5, 2: 6}) in Python?",
+      "options": {
+        "A": "False",
+        "B": "True",
+        "C": "KeyError",
+        "D": "1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "in checks only the keys (1 and 2) of a dictionary. To search the values, d.values() must be used.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D33-Q09",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Ethernet",
+      "concept": "Maximum Ethernet payload",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The maximum amount of data (payload) that a standard Ethernet frame can carry is",
+      "options": {
+        "A": "65,535 bytes",
+        "B": "1024 bytes",
+        "C": "1518 bytes",
+        "D": "1500 bytes",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The standard Ethernet MTU is 1500 bytes. The figure 1518 is the maximum frame length, including 18 bytes of header and FCS.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D33-Q10",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "PLA, PAL and ROM",
+      "concept": "match pld arrays",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the devices with their arrays:\nP. PROM     1. Programmable AND, fixed OR\nQ. PAL      2. Fixed AND, programmable OR\nR. PLA      3. Programmable AND, programmable OR",
+      "options": {
+        "A": "P-1, Q-2, R-3",
+        "B": "P-2, Q-3, R-1",
+        "C": "P-3, Q-1, R-2",
+        "D": "P-2, Q-1, R-3",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "PROM has a fixed decoder (AND) part, PAL has a fixed OR part, and PLA allows programming of both arrays.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -138,191 +273,56 @@
       }
     },
     {
-      "id": "D33-Q06",
+      "id": "D33-Q11",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Generative AI",
-      "concept": "GPT full form",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Concurrency Control",
+      "concept": "wait-die scheme",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q272",
-      "question": "What does 'GPT' stand for in ChatGPT?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the wait-die deadlock prevention scheme, an older transaction T1 requests an item locked by a younger transaction T2. What happens?",
       "options": {
-        "A": "Generative Pre-trained Transformer",
-        "B": "General Purpose Transformer",
-        "C": "Generative Post-trained Transformer",
-        "D": "Global Prediction Tool",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "GPT stands for Generative Pre-trained Transformer: a transformer model pre-trained on large text data that generates text.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Careless Error",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D33-Q07",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "CPU Scheduling",
-      "concept": "FCFS full form",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p50",
-      "question": "FCFS in CPU scheduling stands for:",
-      "options": {
-        "A": "First Come First Serve",
-        "B": "First Cycle First Served",
-        "C": "Fast CPU First Schedule",
-        "D": "Fixed CPU Frame Scheduling",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "FCFS is First Come First Serve: processes are executed in the order they arrive.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D33-Q08",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Character Codes",
-      "concept": "ASCII value of 'A'",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q241",
-      "question": "What is the decimal ASCII code of the character 'A'?",
-      "options": {
-        "A": "66",
-        "B": "64",
-        "C": "65",
-        "D": "67",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Uppercase letters start at 65 for 'A' (64 is '@').",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Careless Error",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D33-Q09",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "E-commerce Models",
-      "concept": "C2B examples",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "Freelance websites, blogs, product reviews, and polls and surveys, where individuals provide value or services to companies, are examples of which model?",
-      "options": {
-        "A": "C2C",
-        "B": "C2B",
-        "C": "G2G",
-        "D": "B2C",
+        "A": "T1 and T2 are both rolled back",
+        "B": "T1 waits for T2 to release the item",
+        "C": "T1 is rolled back and restarted later",
+        "D": "T2 is rolled back and T1 gets the item",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "In Consumer-to-Business (C2B) the consumer creates value (services, reviews, opinions) that a business consumes or pays for.",
+      "explanation": "In wait-die the older one waits and a younger requester dies. Forcing the younger holder to roll back is the wound-wait scheme.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D33-Q10",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "ER Model",
-      "concept": "Rectangle entity",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p23",
-      "question": "In an ER diagram, a rectangle represents a(n):",
-      "options": {
-        "A": "Entity",
-        "B": "Relationship",
-        "C": "Attribute",
-        "D": "Multivalued attribute",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Rectangles represent entities, ellipses represent attributes and diamonds represent relationships.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
+        "A": "Conceptual",
         "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
-      "id": "D33-Q11",
+      "id": "D33-Q12",
       "type": "single",
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory",
-      "concept": "DRAM refresh modes",
+      "subtopic": "8085 and 8086 Microprocessors",
+      "concept": "8085 highest priority interrupt",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q141",
-      "question": "Which pair lists the two basic refresh modes for dynamic RAM?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which interrupt of the 8085 has the highest priority?",
       "options": {
-        "A": "Burst refresh and distributed refresh",
-        "B": "Static refresh and dynamic refresh",
-        "C": "Open refresh and closed refresh",
-        "D": "Read refresh and write refresh",
+        "A": "TRAP",
+        "B": "RST 7.5",
+        "C": "RST 5.5",
+        "D": "INTR",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "DRAM is refreshed either in a burst (all rows at once) or distributed (rows refreshed at intervals across the refresh period).",
+      "explanation": "The priority order is TRAP, RST 7.5, RST 6.5, RST 5.5 and INTR. TRAP is also non-maskable.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
         "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D33-Q12",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Binary Heap",
-      "concept": "Heap array indices",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p35",
-      "question": "In a heap stored in an array with 0-based indexing, the children of the node at index i are at:",
-      "options": {
-        "A": "2i and 2i + 1",
-        "B": "i + 1 and i + 2",
-        "C": "2i + 1 and 2i + 2",
-        "D": "i/2 and i/2 + 1",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "With 0-based indexing, left child = 2i+1 and right child = 2i+2; the 2i and 2i+1 formula applies to 1-based indexing.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
@@ -330,214 +330,214 @@
       "id": "D33-Q13",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Application Layer",
-      "concept": "DNS function",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Machine Learning",
+      "concept": "Mean squared error",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p11",
-      "question": "Which Application layer service translates domain names such as example.com into IP addresses?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The actual values are 3, 5, 7 and the predicted values are 2, 5, 9. What is the mean squared error?",
       "options": {
-        "A": "DHCP",
-        "B": "FTP",
-        "C": "DNS",
-        "D": "POP",
+        "A": "5.00",
+        "B": "1.00",
+        "C": "1.67",
+        "D": "0.33",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "DNS (Domain Name System) resolves human-readable domain names into IP addresses.",
+      "explanation": "Squared errors are 1, 0 and 4, with a sum of 5, so MSE = 5 / 3 = 1.67. The value 1.00 is the mean absolute error.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D33-Q14",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing",
-      "concept": "Alpha testing",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "IPv4 Datagram",
+      "concept": "Number of fragments",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "Alpha testing is performed by:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An IPv4 datagram of 4000 bytes (including a 20-byte header) must cross a link with an MTU of 1500 bytes. Into how many fragments is it divided?",
       "options": {
-        "A": "Government auditors",
-        "B": "Developers/internal testers at the developer's site",
-        "C": "Real end customers at their site",
-        "D": "Hackers",
+        "A": "5",
+        "B": "3",
+        "C": "4",
+        "D": "2",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Alpha testing is done in-house at the developer's site before the product is released to customers.",
+      "explanation": "Each fragment carries at most 1480 bytes of data. The 3980 data bytes are split as 1480 + 1480 + 1020, giving 3 fragments.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D33-Q15",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Loops",
-      "concept": "Loop statements",
+      "topic": "Software Engineering",
+      "subtopic": "Project Management",
+      "concept": "Slack of an activity",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p26",
-      "question": "Which statement about loops in C++ is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A (3 days) is followed by both B (5 days) and C (2 days). D (4 days) starts only after B and C are over. The slack of C is:",
       "options": {
-        "A": "A for loop always executes at least once",
-        "B": "while is an exit controlled loop",
-        "C": "do-while checks its condition before the first iteration",
-        "D": "for and while are entry controlled loops",
+        "A": "5 days",
+        "B": "3 days",
+        "C": "2 days",
+        "D": "0 days",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "for and while verify the condition before entering the body; do-while verifies it after.",
+      "explanation": "B ends on day 8 and C could end on day 5, so C can be delayed by 3 days without affecting D. B is on the critical path and has zero slack.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Calculation",
+        "C": "Careless Error",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D33-Q16",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "CSS",
-      "concept": "Cell padding",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C strings",
+      "concept": "sizeof versus strlen",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p43",
-      "question": "In a table, the space between a cell's content and its border is called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C code?\nchar s[] = \"PATNA\";\nprintf(\"%d %d\", (int)sizeof(s), (int)strlen(s));",
       "options": {
-        "A": "Border spacing between tables",
-        "B": "Cell padding",
-        "C": "Margin collapse",
-        "D": "Cell spacing",
+        "A": "5 6",
+        "B": "6 5",
+        "C": "5 5",
+        "D": "6 6",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Cell padding is the gap inside a cell between content and border; cell spacing is the gap between adjacent cells.",
+      "explanation": "The array has 5 letters plus the ending '\\0', so sizeof gives 6 bytes. strlen counts only the characters before '\\0'.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D33-Q17",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Transport Layer",
-      "concept": "Heart of OSI",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "HTML",
+      "concept": "nav semantic element",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p11",
-      "question": "Which layer is known as the 'Heart of the OSI model'?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which HTML5 semantic element is meant for the main block of navigation links of a page?",
       "options": {
-        "A": "Network layer",
-        "B": "Application layer",
-        "C": "Transport layer",
-        "D": "Session layer",
+        "A": "<section>",
+        "B": "<menuitem>",
+        "C": "<aside>",
+        "D": "<nav>",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "The Transport layer is called the heart of the OSI model because it provides end-to-end, reliable delivery between processes.",
+      "explanation": "<nav> marks a set of navigation links. <aside> is for side content related to the main content.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
+        "A": "Conceptual",
         "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D33-Q18",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Adders",
-      "concept": "Half adder outputs 01",
+      "topic": "Computer Networks",
+      "subtopic": "Routing",
+      "concept": "Count-to-infinity",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p9",
-      "question": "For a half adder with inputs A = 0 and B = 1, the outputs are:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The count-to-infinity problem, in which bad news about a failed link spreads very slowly, occurs in",
       "options": {
-        "A": "Sum = 0, Carry = 0",
-        "B": "Sum = 0, Carry = 1",
-        "C": "Sum = 1, Carry = 0",
-        "D": "Sum = 1, Carry = 1",
+        "A": "distance vector routing",
+        "B": "static routing",
+        "C": "source routing",
+        "D": "link state routing",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "Sum = A XOR B = 1 and Carry = A.B = 0, matching the half adder truth table.",
+      "explanation": "Distance vector routers know only what neighbours tell them, so they may keep raising the cost using each other's stale routes. Link state routers know the full topology.",
       "distractorMistakeType": {
-        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "D": "Calculation"
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D33-Q19",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "Transactions",
-      "concept": "Consistency valid state",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Hashing",
+      "concept": "Double hashing probe",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p20",
-      "question": "Which statement about ACID properties is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A hash table of size 11 uses the probe sequence (h1 + i x h2) mod 11 for i = 0, 1, 2, ..., with h1(k) = k mod 11 and h2(k) = 7 - (k mod 7). If only slots 7 and 9 are occupied, key 40 is stored at index",
       "options": {
-        "A": "Durability means a transaction is executed either fully or not at all",
-        "B": "Consistency means a transaction takes the database from one valid state to another valid state",
-        "C": "Isolation means committed data survives a power failure",
-        "D": "Atomicity means transactions running together cannot see each other's data",
+        "A": "0",
+        "B": "2",
+        "C": "10",
+        "D": "8",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Consistency maintains a valid state; the other statements swap the meanings of atomicity, durability and isolation.",
+      "explanation": "h1(40) = 7 and h2(40) = 7 - 5 = 2, so the probes are at 7, 9 and 11 mod 11 = 0. Linear probing would have used slot 8.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "B": "Calculation",
         "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Calculation"
       }
     },
     {
       "id": "D33-Q20",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Chomsky Hierarchy",
-      "concept": "Type 0 grammar",
+      "topic": "DBMS & SQL",
+      "subtopic": "ER Model",
+      "concept": "discriminator underline",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p45",
-      "question": "Type 0 grammar in the Chomsky hierarchy is also known as:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the ER model, the partial key (discriminator) of a weak entity is shown by:",
       "options": {
-        "A": "Unrestricted grammar",
-        "B": "Context-free grammar",
-        "C": "Regular grammar",
-        "D": "Context-sensitive grammar",
+        "A": "A dashed underline below the attribute name",
+        "B": "A double ellipse around the attribute name",
+        "C": "A dashed ellipse around the attribute name",
+        "D": "A solid underline below the attribute name",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Type 0 grammars are unrestricted grammars; they generate the recursively enumerable languages.",
+      "explanation": "A dashed underline marks the partial key. A solid underline is for a full key, and a dashed ellipse is for a derived attribute.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
+        "B": "Memory/Fact",
         "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
@@ -545,136 +545,136 @@
     {
       "id": "D33-Q21",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "Python Implementations",
-      "concept": "IronPython",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Pipelining and Speedup",
+      "concept": "Structural hazard",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p38",
-      "question": "Which Python implementation is designed for the Microsoft .NET framework?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A pipeline stalls because an instruction fetch and an operand read need the single memory port in the same cycle. This is a",
       "options": {
-        "A": "IronPython",
-        "B": "Stackless Python",
-        "C": "CPython",
-        "D": "Jython",
+        "A": "structural hazard",
+        "B": "branch hazard",
+        "C": "control hazard",
+        "D": "data hazard",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "IronPython is the Python implementation that targets .NET.",
+      "explanation": "Two instructions compete for the same hardware resource, which is a structural hazard. Separate instruction and data caches reduce it.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D33-Q22",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversal",
-      "concept": "Inorder 7 nodes",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Virtual Memory",
+      "concept": "Effective access time with page faults",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p34",
-      "question": "A tree has root A with children B (left) and C (right). B has children D and E; C has children F and G. What is its inorder traversal?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Memory access time is 200 ns, page fault service time is 8 ms and 1 access in 1000 causes a page fault. The effective access time is about:",
       "options": {
-        "A": "A B D E C F G",
-        "B": "D B E F C G A",
-        "C": "D E B F G C A",
-        "D": "D B E A F C G",
+        "A": "8 milliseconds",
+        "B": "200 nanoseconds",
+        "C": "0.82 microseconds",
+        "D": "8.2 microseconds",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Inorder visits Left, Root, Right: D B E (left subtree), A, then F C G (right subtree).",
+      "explanation": "EAT = 0.999 x 200 + 0.001 x 8,000,000 = 8199.8 ns, about 8.2 microseconds. Even one fault in 1000 slows memory about 40 times.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Calculation",
-        "C": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Calculation"
       }
     },
     {
       "id": "D33-Q23",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Process States",
-      "concept": "Waiting to ready",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C data types",
+      "concept": "enum values",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p49",
-      "question": "When the I/O a waiting process was blocked on completes, the process moves to:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C code?\nenum code { A = 2, B, C = 7, D };\nprintf(\"%d\", B + D);",
       "options": {
-        "A": "New",
-        "B": "Ready",
-        "C": "Running",
-        "D": "Terminated",
+        "A": "5",
+        "B": "6",
+        "C": "11",
+        "D": "10",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "After I/O or event completion, the process goes from Waiting to Ready, then waits for the scheduler to dispatch it.",
+      "explanation": "B follows A = 2, so B is 3. C is 7, so D is 8. The sum is 3 + 8 = 11.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Calculation",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D33-Q24",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Instruction Cycle",
-      "concept": "Fetch step",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queues, Deques & Priority Queues",
+      "concept": "Next rear position in circular queue",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q138",
-      "question": "The first step of the instruction cycle, in which the instruction is read from memory, is:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A circular queue uses an array of size 6 with indices 0 to 5. If rear = 5 and the queue is not full, the next element is inserted at index",
       "options": {
-        "A": "Execute",
-        "B": "Store",
-        "C": "Decode",
-        "D": "Fetch",
+        "A": "6",
+        "B": "1",
+        "C": "0",
+        "D": "5",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "The instruction cycle starts with fetch (reading the instruction from memory), followed by decode and execute.",
+      "explanation": "The new rear is (rear + 1) % size = 6 % 6 = 0, so insertion wraps around to the beginning of the array.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Careless Error",
         "B": "Conceptual",
-        "C": "Confusion Between Concepts"
+        "D": "Calculation"
       }
     },
     {
       "id": "D33-Q25",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Machine Learning",
-      "concept": "Unsupervised clusters",
+      "topic": "Operating Systems",
+      "subtopic": "Process Synchronisation",
+      "concept": "Mutex ownership",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p31",
-      "question": "An online store groups its customers into segments based on buying behaviour without any predefined labels. Which type of learning is this?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which property normally belongs to a mutex lock but not to a semaphore?",
       "options": {
-        "A": "Transfer learning",
-        "B": "Unsupervised learning",
-        "C": "Reinforcement learning",
-        "D": "Supervised learning",
+        "A": "It can protect a critical section",
+        "B": "It can be used by more than one thread",
+        "C": "Only the thread that locked it may unlock it",
+        "D": "It can make a thread wait",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "Identifying clusters in unlabelled data is the hallmark of unsupervised learning.",
+      "explanation": "A mutex has an owner. A semaphore has no owner, so one process may do wait() and a different one may do signal().",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     }
   ]

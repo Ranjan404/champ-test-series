@@ -5,540 +5,540 @@
     {
       "id": "S29-Q01",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Generations of Languages",
-      "concept": "Assembly language second generation",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Encoders, Decoders and Comparators",
+      "concept": "magnitude comparator outputs",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "Which generation of programming languages uses mnemonics and requires an assembler?",
+      "sourceRef": "TRE 3.0 level: Encoders, Decoders and Comparators",
+      "question": "Which of the following is NOT an output of a magnitude comparator?",
       "options": {
-        "A": "Third generation",
-        "B": "First generation",
-        "C": "Second generation",
-        "D": "Fourth generation",
+        "A": "A + B",
+        "B": "A > B",
+        "C": "A < B",
+        "D": "A = B",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "2nd generation languages are assembly languages using mnemonics; 1st generation is machine/binary language.",
+      "explanation": "A comparator only tells whether A is greater than, equal to or less than B. Addition is done by an adder.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Question Misread",
+        "C": "Question Misread",
+        "D": "Question Misread"
       }
     },
     {
       "id": "S29-Q02",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Applications of TOC",
-      "concept": "Error-correcting codes as a TOC application",
+      "topic": "Computer Networks",
+      "subtopic": "Network Topologies",
+      "concept": "Star topology central device failure",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which of the following is listed as an application of Theory of Computation?",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "In a star topology, which failure can disrupt the entire network?",
       "options": {
-        "A": "Designing printed circuit boards",
-        "B": "Correcting errors in codes",
-        "C": "Formatting spreadsheet cells",
-        "D": "Crimping network cables",
+        "A": "Failure of any one end device",
+        "B": "Failure of the terminator at one end of the bus",
+        "C": "Failure of the central hub or switch",
+        "D": "Failure of the cable to a single node",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "Applications listed include cryptography, algorithm design, quantum calculation, correcting errors in codes, string pattern matching, compiler design and AI.",
+      "explanation": "Failure of one device in a star does not affect others, but the central node is a single point of failure.",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "C": "Conceptual",
+        "B": "Confusion Between Concepts",
         "D": "Conceptual"
       }
     },
     {
       "id": "S29-Q03",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Malware and Intrusion Tools",
-      "concept": "Rootkit administrative access and stealth",
+      "difficulty": "Easy",
+      "topic": "Theory of Computation",
+      "subtopic": "Branches of TOC",
+      "concept": "Number of types of TOC",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Which malicious software gives an attacker administrative access while hiding its own presence on the system?",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "Into how many types (branches) is Theory of Computation divided?",
       "options": {
-        "A": "Adware",
-        "B": "Worm",
-        "C": "Rootkit",
-        "D": "Botnet",
+        "A": "Five",
+        "B": "Two",
+        "C": "Four",
+        "D": "Three",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Rootkits provide administrative access along with stealth capability, hiding malicious activity.",
+      "explanation": "The three types are computability theory, computational complexity theory and automata theory; four is the count of primary machines, not branches.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S29-Q04",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Machine Learning Steps",
-      "concept": "ML step immediately before training",
+      "topic": "Software Engineering",
+      "subtopic": "Verification and Validation",
+      "concept": "Validation checks that the right product is built",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "In the seven steps of machine learning, which step comes immediately before Training?",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "Which activity checks whether the right product has been built for the user's needs and is the responsibility of all stakeholders?",
       "options": {
-        "A": "Preparing the data",
-        "B": "Choosing a model",
-        "C": "Hyperparameter tuning",
-        "D": "Evaluation",
+        "A": "Validation",
+        "B": "Smoke testing",
+        "C": "Verification",
+        "D": "Regression testing",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "The order is Gathering data, Preparing data, Choosing a model, Training, Evaluation, Hyperparameter tuning, Prediction.",
+      "explanation": "Validation checks whether the right product was built for user needs and involves all stakeholders. Verification checks whether the product was built correctly.",
       "distractorMistakeType": {
-        "A": "Careless Error",
-        "C": "Careless Error",
-        "D": "Careless Error"
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S29-Q05",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "Paging Address Calculation",
-      "concept": "Frame number bits for 64 KB physical memory",
+      "difficulty": "Easy",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Web Tracking",
+      "concept": "Cookies definition",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Physical memory is 64 KB and the frame size is 1 KB. How many bits does the physical address use for the frame number?",
+      "sourceRef": "07_PDF_31_TO_35.md",
+      "question": "In the context of e-commerce websites, cookies are:",
       "options": {
-        "A": "16",
-        "B": "6",
-        "C": "10",
-        "D": "64",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "64 KB = 2^16, so the physical address is 16 bits. The offset for 1 KB is 10 bits, leaving 16 - 10 = 6 bits for the frame number (64 frames).",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "S29-Q06",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Subnetting",
-      "concept": "Mask giving exactly 2 usable hosts",
-      "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "Which subnet mask allows exactly 2 usable hosts?",
-      "options": {
-        "A": "255.255.255.248",
-        "B": "255.255.255.240",
-        "C": "255.255.255.254",
-        "D": "255.255.255.252",
+        "A": "Advertisements that open underneath the current page",
+        "B": "Small programs that encrypt card numbers during checkout",
+        "C": "Server logs that record only payment failures",
+        "D": "Text files stored in the browser about the user's interaction with a website",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "252 leaves 2 host bits: 2^2 - 2 = 2 hosts; 248 gives 6 and 240 gives 14.",
+      "explanation": "Cookies are text files stored in a browser that relate to a user's interaction with a website.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Calculation",
-        "C": "Calculation"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S29-Q06",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Microprocessor History",
+      "concept": "Microprocessor in 4th generation of computers",
+      "source": "Generated",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "The microprocessor belongs to which generation of computers?",
+      "options": {
+        "A": "Fifth generation",
+        "B": "Third generation",
+        "C": "Second generation",
+        "D": "Fourth generation",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Microprocessors (from LSI/VLSI chips) mark the 4th generation of computers. Third generation used integrated circuits.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact"
       }
     },
     {
       "id": "S29-Q07",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "C++, Java & OOP",
-      "subtopic": "OOPS Concepts",
-      "concept": "Abstraction meaning in OOP",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Processes",
+      "concept": "not in PCB",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "In object-oriented programming, abstraction refers to:",
+      "sourceRef": "TRE 3.0 level: Processes",
+      "question": "Which of the following is NOT stored in the Process Control Block?",
       "options": {
-        "A": "Giving one function name more than one form",
-        "B": "Deriving a new class from an existing class",
-        "C": "Hiding the implementation and showing only the features",
-        "D": "Binding data and functions into a single unit",
+        "A": "Program counter value",
+        "B": "Process ID",
+        "C": "Source code of the program",
+        "D": "Process state",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Abstraction hides implementation details and exposes only the essential features. Binding data and functions is encapsulation, deriving classes is inheritance and many forms is polymorphism.",
+      "explanation": "The PCB holds control information such as ID, state and program counter. The source code is just a file on disk.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Question Misread",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S29-Q08",
-      "type": "multiple",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Network Layer",
-      "concept": "Network layer protocol identification",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "Keys",
+      "concept": "Alternate key",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Which of the following are listed as Network layer protocols? (Select all that apply)",
+      "sourceRef": "TRE 3.0 level: Keys",
+      "question": "A candidate key that is not chosen as the primary key is called:",
       "options": {
-        "A": "ARP",
-        "B": "ICMP",
-        "C": "SLIP",
-        "D": "MIME",
+        "A": "Foreign key",
+        "B": "Alternate key",
+        "C": "Partial key",
+        "D": "Composite key",
         "E": "Not Attempted"
       },
       "correct": [
-        "A",
         "B"
       ],
-      "explanation": "ARP, RARP, ICMP and IGMP are Network layer protocols; SLIP is Data Link and MIME is Presentation.",
+      "explanation": "The candidate keys left over after choosing the primary key are alternate keys.",
       "distractorMistakeType": {
-        "C": "Confusion Between Concepts",
+        "A": "Confusion Between Concepts",
+        "C": "Memory/Fact",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S29-Q09",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Protocols",
-      "concept": "Creator of MQTT",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "NAND low output",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "Who is credited with creating the MQTT protocol?",
+      "sourceRef": "TRE 3.0 level: Logic Gates",
+      "question": "Which gate gives a low output only when all its inputs are high?",
       "options": {
-        "A": "Andy Stanford-Clark",
-        "B": "Tim Berners-Lee",
-        "C": "Vint Cerf",
-        "D": "Robert Cailliau",
+        "A": "XOR",
+        "B": "NAND",
+        "C": "NOR",
+        "D": "AND",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "MQTT was created by Andy Stanford-Clark and is associated with IBM. Berners-Lee and Cailliau are linked to the WWW and Vint Cerf to the Internet.",
+      "explanation": "NAND is the inverse of AND, so it is 0 only for all-high inputs.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S29-Q10",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Graph Traversal",
-      "concept": "BFS preferred when target is near source",
+      "topic": "Operating Systems",
+      "subtopic": "Schedulers",
+      "concept": "Medium-term scheduler swapping",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "When the target vertex is expected to be close to the source vertex, which traversal is generally better?",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "Which scheduler performs swap-in and swap-out of processes between RAM and secondary memory?",
       "options": {
-        "A": "DFS, because it uses recursion",
-        "B": "BFS, because it uses a stack",
-        "C": "BFS, because it explores level by level using a queue",
-        "D": "DFS, because it uses a queue",
+        "A": "Medium-term scheduler",
+        "B": "Dispatcher",
+        "C": "Short-term scheduler",
+        "D": "Long-term scheduler",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "BFS uses a queue and is better when the target is close to the source; DFS (stack/recursion) is better when the target is far.",
+      "explanation": "The medium-term scheduler swaps processes in and out between RAM and secondary memory. The long-term scheduler brings processes from disk to RAM.",
       "distractorMistakeType": {
-        "A": "Conceptual",
         "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S29-Q11",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Process Models",
-      "concept": "Number of phases in RAD model",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Loops in C++",
+      "concept": "do-while executes at least once",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "The RAD (Rapid Application Development) model is organised into how many phases?",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "How many times is \"Good morning\" printed by this C++ code?\nint i = 2;\ndo {\n    cout << \"Good morning\\n\";\n    i++;\n} while (i < 1);",
       "options": {
-        "A": "4",
-        "B": "6",
-        "C": "3",
-        "D": "5",
+        "A": "2",
+        "B": "Infinitely",
+        "C": "0",
+        "D": "1",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "As per the syllabus, the RAD model has 5 phases.",
+      "explanation": "do-while is exit-controlled, so the body runs once before the condition is checked. After i becomes 3, i < 1 is false and the loop ends.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
+        "A": "Calculation",
+        "B": "Careless Error",
+        "C": "Conceptual"
       }
     },
     {
       "id": "S29-Q12",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Hard",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Queue Applications",
-      "concept": "Shared printer requests as queue application",
+      "subtopic": "Searching",
+      "concept": "binary search two steps",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "Which of the following is an application of a queue rather than a stack?",
+      "sourceRef": "TRE 3.0 level: Searching",
+      "question": "Binary search is applied to 5, 10, 15, 20, 25, 30, 35 to find 30. Which elements are compared?",
       "options": {
-        "A": "Handling requests sent to a shared printer",
-        "B": "Undo/redo in a text editor",
-        "C": "Matching nested parentheses in an expression",
-        "D": "Reversing a string",
+        "A": "15, 25, 30",
+        "B": "20, 35, 30",
+        "C": "20, 25, 30",
+        "D": "20, 30",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Shared printer requests are served first come first served, which is FIFO queue behaviour. Undo/redo, parenthesis matching and string reversal are stack applications.",
+      "explanation": "The first middle element is 20. The right half is 25, 30, 35, whose middle element is 30.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Calculation",
+        "C": "Careless Error"
       }
     },
     {
       "id": "S29-Q13",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "String Indexing",
-      "concept": "Negative index maps to positive index",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "IoT Devices",
+      "concept": "Transducer examples",
       "source": "Generated",
-      "sourceRef": "02_PDF_06_TO_10.md",
-      "question": "Given str1 = 'Hello World!', what does str1[-6] return?",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "Which pair is given as examples of transducers, one acting as input and the other as output?",
       "options": {
-        "A": "'W'",
-        "B": "'o'",
-        "C": "' '",
-        "D": "'r'",
+        "A": "Thermostat and relay switch",
+        "B": "Microphone and loudspeaker",
+        "C": "Keyboard and monitor",
+        "D": "Barcode reader and printer",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "The string has 12 characters, so index -6 is the same as index 12 - 6 = 6, which is 'W'.",
+      "explanation": "Transducers convert energy from one form to another. The microphone (input) and loudspeaker (output) are examples.",
       "distractorMistakeType": {
-        "B": "Calculation",
-        "C": "Calculation",
-        "D": "Calculation"
+        "A": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S29-Q14",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL History",
-      "concept": "SQL old name SEQUEL",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Loop Control Statements",
+      "concept": "goto is the jump statement transferring control",
       "source": "Generated",
       "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "What was the original name of SQL?",
+      "question": "Which C++ statement, also known as a jump statement, transfers control to another (labelled) part of the program?",
       "options": {
-        "A": "QUEL",
-        "B": "QBE",
-        "C": "SEQUEL",
-        "D": "SQUARE",
+        "A": "goto",
+        "B": "continue",
+        "C": "return",
+        "D": "switch",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "SQL was originally called SEQUEL, Structured English Query Language.",
+      "explanation": "goto transfers control to a labelled statement elsewhere in the program. continue only skips the current iteration and switch selects among cases.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S29-Q15",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Image Types",
-      "concept": "Vector graphics software",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Search by Hashing",
+      "concept": "Remainder method with table size 11",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Which software is primarily used to create vector images?",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "A hash table has 11 positions and uses the remainder method h(element) = element % size(hash table). At which index is the element 46 stored?",
       "options": {
-        "A": "Adobe Photoshop",
-        "B": "Microsoft Paint",
-        "C": "Adobe Premiere",
-        "D": "CorelDraw",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Adobe Illustrator and CorelDraw are vector tools; Photoshop is pixel-based.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S29-Q16",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Software Engineering",
-      "subtopic": "Process Model Selection",
-      "concept": "Matching model to project situation",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Match each situation with the most suitable model: (i) a 150-line programming exercise, (ii) a project whose team lacks experience on similar projects and needs risk analysis, (iii) a project where the user is involved in every phase. Which mapping is correct?",
-      "options": {
-        "A": "(i) Waterfall, (ii) Spiral, (iii) Prototyping",
-        "B": "(i) Build and Fix, (ii) Spiral, (iii) Prototyping",
-        "C": "(i) Prototyping, (ii) Spiral, (iii) Build and Fix",
-        "D": "(i) Build and Fix, (ii) Waterfall, (iii) Prototyping",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Build and Fix suits exercises of about 100-200 LOC, spiral suits inexperienced teams and includes risk analysis, and prototyping suits full user involvement.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Careless Error",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S29-Q17",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Operators",
-      "concept": "Bitwise AND and OR output",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "What is the output of this C++ code?\n\nint a = 12, b = 10;\ncout << (a & b) << \" \" << (a | b);",
-      "options": {
-        "A": "8 14",
-        "B": "8 6",
-        "C": "14 8",
-        "D": "6 14",
+        "A": "2",
+        "B": "1",
+        "C": "6",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "12 = 1100 and 10 = 1010. AND gives 1000 = 8 and OR gives 1110 = 14. 6 (0110) would be the XOR result.",
+      "explanation": "46 % 11 = 2 (11 x 4 = 44), so 46 is placed at index 2. Index 6 would come from wrongly using a table size of 10.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
+        "B": "Calculation",
         "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "S29-Q16",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Wireless Technologies",
+      "concept": "Bluetooth frequency band",
+      "source": "Generated",
+      "sourceRef": "05_PDF_21_TO_25.md",
+      "question": "Bluetooth operates in which unlicensed frequency band?",
+      "options": {
+        "A": "900 MHz",
+        "B": "2.4 GHz",
+        "C": "60 GHz",
+        "D": "5 GHz",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Bluetooth uses the 2.4 GHz unlicensed band, with a range of about 10 m.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S29-Q17",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory",
+      "concept": "sequential access device",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Memory",
+      "question": "Which storage device allows only sequential access to data?",
+      "options": {
+        "A": "Compact disc",
+        "B": "Hard disk",
+        "C": "Magnetic tape",
+        "D": "Pen drive",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "On a tape, earlier data must be passed over to reach later data. The others allow direct access.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S29-Q18",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Cyber Security Tools",
-      "concept": "VPN as a cyber security tool",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arrays",
+      "concept": "sparse matrix",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Which of the following is a cyber security tool rather than a threat?",
+      "sourceRef": "TRE 3.0 level: Arrays",
+      "question": "A matrix in which most of the elements are zero is called a:",
       "options": {
-        "A": "Virtual Private Network (VPN)",
-        "B": "Rootkit",
-        "C": "Botnet",
-        "D": "Keylogger",
+        "A": "Square matrix",
+        "B": "Dense matrix",
+        "C": "Sparse matrix",
+        "D": "Identity matrix",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "Cyber security tools include antivirus, antimalware, encryption tools, VPN and strong passwords; keyloggers, botnets and rootkits are threats.",
+      "explanation": "A sparse matrix has mainly zero elements. An identity matrix is only a special case with 1s on the diagonal.",
       "distractorMistakeType": {
+        "A": "Memory/Fact",
         "B": "Conceptual",
-        "C": "Conceptual",
-        "D": "Conceptual"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S29-Q19",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "Catching Exceptions",
-      "concept": "Matching except clause among multiple handlers",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Checksum and CRC",
+      "concept": "Internet checksum uses one's complement arithmetic",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "What is the output of the following code?\ntry:\n    x = [1, 2][5]\nexcept ZeroDivisionError:\n    print('Z')\nexcept IndexError:\n    print('I')\nexcept:\n    print('O')",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "The traditional 16-bit Internet checksum is computed using which type of arithmetic?",
       "options": {
-        "A": "I",
-        "B": "I O",
-        "C": "O",
-        "D": "Z",
+        "A": "One's complement arithmetic",
+        "B": "BCD arithmetic",
+        "C": "Floating-point arithmetic",
+        "D": "Two's complement arithmetic",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Accessing index 5 of a two-element list raises IndexError. Only the first matching handler runs, so just 'I' is printed.",
+      "explanation": "The Internet checksum is traditionally 16 bits and uses one's complement arithmetic. It is an error-detection technique, not an error-correction one.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Careless Error"
+        "B": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S29-Q20",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Schedulers",
-      "concept": "Role of the dispatcher",
+      "topic": "DBMS & SQL",
+      "subtopic": "DDL Commands",
+      "concept": "TRUNCATE vs DELETE",
       "source": "Generated",
       "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "What is the role of the dispatcher in process management?",
+      "question": "A developer must remove every row from a table quickly while keeping the table structure, without using a WHERE clause. Which command fits?",
       "options": {
-        "A": "It loads new processes from disk into RAM",
-        "B": "It gives the CPU to the process selected by the short-term scheduler",
-        "C": "It de-allocates the resources of terminated processes",
-        "D": "It swaps processes between RAM and secondary memory",
+        "A": "DELETE",
+        "B": "ALTER",
+        "C": "TRUNCATE",
+        "D": "DROP",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "The dispatcher allocates the CPU to the process chosen by the short-term scheduler. Swapping is the medium-term scheduler's job.",
+      "explanation": "TRUNCATE deletes all rows faster and keeps the table structure; WHERE is not used. DELETE removes selected rows with WHERE, and DROP removes the whole table.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Conceptual",
+        "B": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
@@ -546,135 +546,135 @@
       "id": "S29-Q21",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Flip-Flops",
-      "concept": "Flip-flop basic memory element",
+      "topic": "Operating Systems",
+      "subtopic": "Synchronisation",
+      "concept": "bounded buffer",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "What is the basic memory element in a digital circuit?",
+      "sourceRef": "TRE 3.0 level: Synchronisation",
+      "question": "The producer-consumer problem is also known as the:",
       "options": {
-        "A": "Multiplexer",
-        "B": "Flip-flop",
-        "C": "Decoder",
-        "D": "Logic gate",
+        "A": "Dining philosophers problem",
+        "B": "Bounded-buffer problem",
+        "C": "Sleeping barber problem",
+        "D": "Readers-writers problem",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "A flip-flop is a bistable sequential circuit that stores one bit and is the basic memory element.",
+      "explanation": "Producer and consumer share a buffer of limited size, hence the name bounded-buffer problem.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S29-Q22",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "DCL Commands",
-      "concept": "REVOKE removes authorization",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graph",
+      "concept": "not graph representation",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "A user's previously granted access to a table must be withdrawn. Which SQL command is used?",
+      "sourceRef": "TRE 3.0 level: Graph",
+      "question": "Which of the following is NOT used to represent a graph in memory?",
       "options": {
-        "A": "ROLLBACK",
-        "B": "DROP",
-        "C": "DELETE",
-        "D": "REVOKE",
+        "A": "Adjacency matrix",
+        "B": "Adjacency list",
+        "C": "Incidence matrix",
+        "D": "Expression tree",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "REVOKE is a DCL command that removes authorization granted with GRANT; ROLLBACK undoes transaction changes.",
+      "explanation": "An expression tree represents an arithmetic expression, not a general graph.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Memory/Fact"
       }
     },
     {
       "id": "S29-Q23",
       "type": "single",
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "topic": "Python Programming",
-      "subtopic": "Identifiers",
-      "concept": "Keyword case-sensitivity when choosing identifiers",
+      "subtopic": "Python Keywords",
+      "concept": "yield keyword purpose",
       "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "Which of the following names CANNOT be used as an identifier in Python?",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "Which Python keyword is used for returning values from a generator?",
       "options": {
-        "A": "Pass_1",
-        "B": "_None",
-        "C": "TRUE",
-        "D": "nonlocal",
+        "A": "yield",
+        "B": "return",
+        "C": "lambda",
+        "D": "pass",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "nonlocal is a reserved keyword. Keywords are case-sensitive, so TRUE is not the keyword True, and Pass_1 and _None are ordinary valid names.",
+      "explanation": "yield returns values from a generator. return exits a function and returns a value, lambda creates an anonymous function, and pass executes nothing.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S29-Q24",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "Turing Machine Formal Definition",
-      "concept": "Output function not part of TM 7-tuple",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Deque Operations",
+      "concept": "Deque used as a stack",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Which of the following is NOT one of the components of the Turing machine 7-tuple?",
+      "sourceRef": "03_PDF_11_TO_15.md",
+      "question": "A deque can behave like a stack when:",
       "options": {
-        "A": "Transition function (delta)",
-        "B": "Set of final states (F)",
-        "C": "Output transition function (lambda)",
-        "D": "Initial state (q0)",
+        "A": "insertion is done at the rear and deletion at the front",
+        "B": "deletion is done alternately from front and rear",
+        "C": "insertion and deletion are both done at the same end",
+        "D": "insertion is done at both ends and deletion at none",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "The TM 7-tuple has Q, two alphabets, delta, q0, B and F; the output function lambda belongs to Moore and Mealy machines.",
+      "explanation": "Inserting and deleting at the same end gives LIFO (stack) behaviour; rear insertion with front deletion gives queue (FIFO) behaviour.",
       "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Careless Error",
-        "D": "Careless Error"
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S29-Q25",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "HTML Hyperlinks",
-      "concept": "Mailto email link syntax",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Error Detection",
+      "concept": "Even parity bit determination",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "Which is the correct HTML code to create an e-mail link?",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "In an even parity transmission system, which data word needs a parity bit of 1?",
       "options": {
-        "A": "<a mail=\"xxx@yyy\">",
-        "B": "<mail href=\"xxx@yyy\">",
-        "C": "<link mailto=\"xxx@yyy\">",
-        "D": "<a href=\"mailto:xxx@yyy\">",
+        "A": "1111000",
+        "B": "0110010",
+        "C": "1100110",
+        "D": "1011010",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "E-mail links use the anchor tag with the mailto: scheme in href.",
+      "explanation": "Even parity needs a parity bit of 1 when the data has an odd number of 1s. 0110010 has three 1s, while the others each have four.",
       "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     }
   ]

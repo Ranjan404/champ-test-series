@@ -7,8 +7,11 @@ import { toPublic } from "./questions";
 // Daily Question: every IST day maps to one daily set (rotating through all of them), the test runs for
 // 25 minutes on the server clock, and it can be attempted any number of times while that day lasts.
 
-/** Daily set 1 is the set of the day on this date; the rotation steps one set per day from here. */
-export const DAILY_START_DATE = "2026-10-13";
+/**
+ * Daily set 1 is the set of the day on this date; the rotation steps one set per day from here.
+ * Move it when the question files are replaced: attempts from before it belong to the old questions (see hasCurrentQuestions).
+ */
+export const DAILY_START_DATE = "2026-12-25";
 const IST_OFFSET_MS = 330 * 60_000;
 const DAY_MS = 86_400_000;
 /** A submit that arrives this long after the deadline (slow network at auto-submit) still counts its answers. */
@@ -31,6 +34,14 @@ export function dailySetFor(dateKey: string, total: number) {
   if (total < 1) return null;
   const days = dayNumber(dateKey) - dayNumber(DAILY_START_DATE);
   return (((days % total) + total) % total) + 1;
+}
+
+/**
+ * True when a past attempt was made on the questions now on disk. Set numbers and question ids are reused when the
+ * files are replaced, so an older attempt must not be reviewed against the new questions.
+ */
+export function hasCurrentQuestions(h: { date: string; setId: number }, total: number) {
+  return h.date >= DAILY_START_DATE && h.setId === dailySetFor(h.date, total);
 }
 
 /** When the next daily set appears (midnight IST), as epoch ms. */

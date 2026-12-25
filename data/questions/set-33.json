@@ -6,81 +6,81 @@
       "id": "S33-Q01",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Theory of Computation",
-      "subtopic": "Automata Basics",
-      "concept": "Symbol defined as a character",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "AVL Tree",
+      "concept": "balance factor formula",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "In automata basics, a symbol is defined as a:",
+      "sourceRef": "TRE 3.0 level: AVL Tree",
+      "question": "The balance factor of a node in an AVL tree is the difference between the:",
       "options": {
-        "A": "Character",
-        "B": "Set of states",
-        "C": "Finite set of alphabets",
-        "D": "Finite set of words",
+        "A": "Levels of the root and that node",
+        "B": "Keys of its left and right children",
+        "C": "Number of nodes in its two subtrees",
+        "D": "Heights of its left and right subtrees",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "A symbol is a character; an alphabet is a finite set of symbols, a word a finite set of alphabets and a language a finite set of words.",
+      "explanation": "Balance factor = height of left subtree - height of right subtree.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
       }
     },
     {
       "id": "S33-Q02",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Bubble Sort",
-      "concept": "Bubble sort list after three passes",
+      "difficulty": "Easy",
+      "topic": "Python Programming",
+      "subtopic": "Python Keywords",
+      "concept": "assert keyword purpose",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "Bubble sort (ascending) is applied to [7, 11, 3, 10, 17, 23, 1, 4, 21, 5]. What is the list after three complete passes?",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "Which Python keyword is used for debugging?",
       "options": {
-        "A": "[3, 7, 10, 11, 1, 4, 17, 5, 21, 23]",
-        "B": "[3, 7, 10, 1, 4, 11, 5, 17, 21, 23]",
-        "C": "[3, 7, 1, 10, 4, 11, 5, 17, 21, 23]",
-        "D": "[1, 3, 4, 5, 7, 10, 11, 17, 21, 23]",
+        "A": "pass",
+        "B": "assert",
+        "C": "yield",
+        "D": "with",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Pass 1 moves 23 to the end, pass 2 places 21 and pass 3 places 17, giving [3, 7, 10, 1, 4, 11, 5, 17, 21, 23]. The second option is the state after only two passes.",
+      "explanation": "assert is used for debugging. pass executes nothing, yield returns values from a generator and with is used for the exception-handling context.",
       "distractorMistakeType": {
-        "A": "Careless Error",
-        "C": "Calculation",
-        "D": "Conceptual"
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S33-Q03",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Transmission Media",
-      "concept": "Radio wave frequency that penetrates walls",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "bubble adjacent swap",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "Radio waves in which frequency range can penetrate walls?",
+      "sourceRef": "TRE 3.0 level: Sorting",
+      "question": "Which sorting algorithm repeatedly compares and swaps adjacent elements?",
       "options": {
-        "A": "1 GHz-300 GHz",
-        "B": "3-300 KHz",
-        "C": "300 GHz-400 THz",
-        "D": "300 KHz-30 MHz",
+        "A": "Selection sort",
+        "B": "Bubble sort",
+        "C": "Merge sort",
+        "D": "Radix sort",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Radio waves of 3-300 KHz penetrate walls; 300 KHz-30 MHz travel long distances, while microwaves and infrared cannot penetrate solid objects.",
+      "explanation": "Bubble sort moves the largest remaining element to the end in every pass.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Conceptual",
+        "D": "Memory/Fact"
       }
     },
     {
@@ -88,157 +88,265 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "Software Engineering",
-      "subtopic": "SDLC",
-      "concept": "Design stage involves algorithm and flowchart",
+      "subtopic": "Process Models",
+      "concept": "V-model emphasises testing",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "In the SDLC stages, preparing the algorithm and flowchart for the solution is done during:",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "Which software process model is particularly known for its emphasis on testing, pairing each development stage with a corresponding test activity?",
       "options": {
-        "A": "Deployment",
-        "B": "Design",
-        "C": "Development",
-        "D": "Requirement Analysis",
+        "A": "Spiral model",
+        "B": "RAD model",
+        "C": "V-model",
+        "D": "Build and Fix model",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "The Design stage involves the algorithm and flowchart; coding is done in Development.",
+      "explanation": "The V-model emphasises testing; it is the model highlighted for this characteristic.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S33-Q05",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "OOPS Concepts",
-      "concept": "Abstraction implemented using encapsulation",
+      "topic": "Computer Networks",
+      "subtopic": "Protocols and Ports",
+      "concept": "ICMP not application layer",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "Which OOP feature can be implemented using encapsulation?",
+      "sourceRef": "TRE 3.0 level: Protocols and Ports",
+      "question": "Which of the following is NOT an Application layer protocol?",
       "options": {
-        "A": "Abstraction",
-        "B": "Polymorphism",
-        "C": "Inheritance",
-        "D": "Function overloading",
+        "A": "ICMP",
+        "B": "FTP",
+        "C": "SMTP",
+        "D": "DNS",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "By wrapping data inside a class and exposing only selected members, encapsulation makes it possible to achieve abstraction.",
+      "explanation": "ICMP is a Network layer protocol. FTP, SMTP and DNS work at the Application layer.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Memory/Fact",
+        "C": "Question Misread",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S33-Q06",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "CASE Tools",
-      "concept": "CASE repository stores project information",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory",
+      "concept": "locations from lines",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "In CASE tools, which component stores all project-related changes and information from development through maintenance?",
+      "sourceRef": "TRE 3.0 level: Memory",
+      "question": "How many memory locations can be addressed with 10 address lines?",
       "options": {
-        "A": "CASE compiler",
-        "B": "CASE prototype",
-        "C": "CASE debugger",
-        "D": "CASE repository",
+        "A": "2048",
+        "B": "512",
+        "C": "1024",
+        "D": "100",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "The CASE repository is the central store of all project-related information and changes, from development to maintenance.",
+      "explanation": "n address lines can address 2^n locations, so 2^10 = 1024.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S33-Q07",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Robotics",
-      "concept": "Sophia as a humanoid robot",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "SOP, POS and K-Map",
+      "concept": "K-map purpose",
       "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "Sophia, which uses AI, visual data processing, facial recognition and human-like gestures, is an example of which type of robot?",
+      "sourceRef": "TRE 3.0 level: SOP, POS and K-Map",
+      "question": "The Karnaugh map is mainly used to:",
       "options": {
-        "A": "Drone",
-        "B": "Manipulator",
-        "C": "Humanoid",
-        "D": "Wheeled robot",
+        "A": "Convert number systems",
+        "B": "Detect errors in data",
+        "C": "Draw timing diagrams",
+        "D": "Simplify Boolean expressions",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Sophia is a humanoid, a robot that resembles humans.",
+      "explanation": "A K-map groups adjacent 1s to obtain a minimal expression.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
       "id": "S33-Q08",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Common HTML Tags",
-      "concept": "Marquee tag for scrolling text",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Priority Queue",
+      "concept": "Equal-priority elements follow FIFO",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Which HTML tag is used to create scrolling text?",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "In a priority queue, how are elements that have the same priority arranged?",
       "options": {
-        "A": "<marquee>",
-        "B": "<center>",
-        "C": "<scroll>",
-        "D": "<move>",
+        "A": "In ascending order of value",
+        "B": "In LIFO order",
+        "C": "In FIFO order",
+        "D": "In random order",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "The <marquee> tag creates a scrolling effect; <center> only centres content.",
+      "explanation": "A priority queue arranges elements by priority, and elements with the same priority are arranged according to the FIFO principle.",
       "distractorMistakeType": {
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "C": "Conceptual",
         "D": "Conceptual"
       }
     },
     {
       "id": "S33-Q09",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Network Topologies",
-      "concept": "Star topology central device failure",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Laws of Boolean Algebra",
+      "concept": "Simplify (A+B)(A+B')",
       "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "In a star topology, which failure can disrupt the entire network?",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "What does the expression (A + B)·(A + B') simplify to?",
       "options": {
-        "A": "Failure of the terminator at one end of the bus",
-        "B": "Failure of the central hub or switch",
-        "C": "Failure of the cable to a single node",
-        "D": "Failure of any one end device",
+        "A": "A",
+        "B": "1",
+        "C": "B",
+        "D": "A + B",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "By distributive law (A + B)(A + B') = A + B·B' = A + 0 = A (complement and identity laws).",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "S33-Q10",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Expressions",
+      "concept": "bracket postfix with division",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Expressions",
+      "question": "Convert P * (Q + R) / S into Reverse Polish notation.",
+      "options": {
+        "A": "P Q R + * S /",
+        "B": "P Q + R * S /",
+        "C": "P Q * R + S /",
+        "D": "P Q R + S / *",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Q + R is done first, then * and / are applied from left to right.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S33-Q11",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Paging",
+      "concept": "dirty bit",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Paging",
+      "question": "What does the dirty bit in a page table entry indicate?",
+      "options": {
+        "A": "The page has been modified",
+        "B": "The page is shared",
+        "C": "The page has an error",
+        "D": "The page is not in memory",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "If the dirty bit is set, the page must be written back to disk before replacement. Absence from memory is shown by the valid-invalid bit.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S33-Q12",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Registers",
+      "concept": "accumulator",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Registers",
+      "question": "Which register usually stores the result of ALU operations?",
+      "options": {
+        "A": "Stack pointer",
+        "B": "Program counter",
+        "C": "Accumulator",
+        "D": "Instruction register",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The accumulator holds one operand and receives the result of arithmetic and logic operations.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S33-Q13",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Constructors",
+      "concept": "Constructor order output",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Constructors",
+      "question": "What is the output of this C++ code?\nstruct A { A() { cout<<\"A\"; } ~A() { cout<<\"a\"; } };\nstruct B : A { B() { cout<<\"B\"; } ~B() { cout<<\"b\"; } };\n// in main:\nB x;",
+      "options": {
+        "A": "ABab",
+        "B": "ABba",
+        "C": "BAba",
+        "D": "BAab",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Failure of one device in a star does not affect others, but the central node is a single point of failure.",
+      "explanation": "Constructors run from base to derived, and destructors run in the reverse order.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Conceptual",
@@ -246,215 +354,80 @@
       }
     },
     {
-      "id": "S33-Q10",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "MySQL Basics",
-      "concept": "Multiline statement prompt in MySQL",
-      "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "While typing a multiline SQL statement in the MySQL client, what does the prompt change to until the statement is completed with a semicolon?",
-      "options": {
-        "A": "->",
-        "B": ">>>",
-        "C": "$",
-        "D": "mysql>",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "For multiline statements the prompt changes from mysql> to -> until the statement is terminated with a semicolon.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Question Misread"
-      }
-    },
-    {
-      "id": "S33-Q11",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Operators",
-      "concept": "Ternary operator absolute difference",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "What is the output of this C++ code?\n\nint a = 7, b = 4;\nint m = (a > b) ? a - b : b - a;\ncout << m * 2;",
-      "options": {
-        "A": "-6",
-        "B": "6",
-        "C": "22",
-        "D": "3",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Since 7 > 4 is true, m = a - b = 3, and m * 2 = 6.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Careless Error"
-      }
-    },
-    {
-      "id": "S33-Q12",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Types of Hackers",
-      "concept": "White hat hacker is a penetration tester",
-      "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "An ethical hacker who legally tests a system with the owner's permission, also called a penetration tester, is a:",
-      "options": {
-        "A": "Black hat hacker",
-        "B": "Grey hat hacker",
-        "C": "White hat hacker",
-        "D": "Security cracker",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "White hat hackers are ethical hackers or penetration testers who have permission to hack the system.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S33-Q13",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "List Methods",
-      "concept": "count() and index() on a list",
-      "source": "Generated",
-      "sourceRef": "02_PDF_06_TO_10.md",
-      "question": "What is the output of the following code?\nlst = [5, 3, 5, 7, 5]\nprint(lst.count(5), lst.index(7))",
-      "options": {
-        "A": "3 4",
-        "B": "5 3",
-        "C": "3 3",
-        "D": "2 3",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "5 appears three times, and the first occurrence of 7 is at index 3 (indices start from 0).",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Confusion Between Concepts",
-        "D": "Careless Error"
-      }
-    },
-    {
       "id": "S33-Q14",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Error Correction",
-      "concept": "Hamming distance between two codewords",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Primary Machines in TOC",
+      "concept": "Turing machine as model of a general-purpose computer",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "What is the Hamming distance between the codewords 1011101 and 1001001?",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "Which machine is described as a theoretical model of a general-purpose computer, capable of solving any computable problem?",
       "options": {
-        "A": "4",
-        "B": "3",
-        "C": "2",
-        "D": "1",
+        "A": "Mealy machine",
+        "B": "Pushdown automata",
+        "C": "Turing machine",
+        "D": "Finite automata",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Comparing bit by bit, the words differ only at the 3rd and 5th positions, so the Hamming distance is 2.",
+      "explanation": "The Turing machine is the theoretical model of a general-purpose computer and the most powerful of the primary machines.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Calculation",
-        "D": "Careless Error"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S33-Q15",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Selection",
-      "concept": "if-elif chain stops at first true condition",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Classes and Access",
+      "concept": "Default access of class members",
       "source": "Generated",
-      "sourceRef": "02_PDF_06_TO_10.md",
-      "question": "What is the output of the following code?\nx = 15\nif x > 10:\n    print('A')\nelif x > 5:\n    print('B')\nelse:\n    print('C')",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "In C++, the data members and member functions of a class are by default:",
       "options": {
-        "A": "C",
-        "B": "B",
-        "C": "A B",
-        "D": "A",
+        "A": "public",
+        "B": "static",
+        "C": "protected",
+        "D": "private",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "In an if..elif..else chain, only the block of the first true condition runs and the structure ends, so only A is printed even though x > 5 is also true.",
+      "explanation": "Unless an access specifier is given, members of a C++ class are private by default.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Question Misread",
-        "C": "Conceptual"
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Memory/Fact"
       }
     },
     {
       "id": "S33-Q16",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "ASCII",
-      "concept": "ASCII is fixed length code",
-      "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "What kind of code is ASCII?",
-      "options": {
-        "A": "Variable length code",
-        "B": "Weighted BCD code",
-        "C": "Error correcting code",
-        "D": "Fixed length code",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Every ASCII character uses the same number of bits, so ASCII is a fixed length code.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S33-Q17",
-      "type": "single",
-      "difficulty": "Medium",
+      "difficulty": "Easy",
       "topic": "DBMS & SQL",
-      "subtopic": "MySQL Data Types",
-      "concept": "DATE data type value range",
+      "subtopic": "Transactions",
+      "concept": "ACID non-member",
       "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "What is the range of values supported by the MySQL DATE data type?",
+      "sourceRef": "TRE 3.0 level: Transactions",
+      "question": "Which of the following is NOT an ACID property of a transaction?",
       "options": {
-        "A": "1970-01-01 to 2038-01-19",
-        "B": "1000-01-01 to 9999-12-31",
-        "C": "1900-01-01 to 2099-12-31",
-        "D": "0001-01-01 to 9999-12-31",
+        "A": "Atomicity",
+        "B": "Concurrency",
+        "C": "Isolation",
+        "D": "Durability",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "The MySQL DATE type stores dates in YYYY-MM-DD format with a range from 1000-01-01 to 9999-12-31.",
+      "explanation": "ACID stands for Atomicity, Consistency, Isolation and Durability.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Memory/Fact",
@@ -462,134 +435,80 @@
       }
     },
     {
-      "id": "S33-Q18",
+      "id": "S33-Q17",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "Paging Address Calculation",
-      "concept": "Number of pages for 16-bit logical address and 4K page",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "BCD, Gray and Excess-3 Codes",
+      "concept": "excess-3 property",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "A logical address is 16 bits long and the page size is 4 KB. How many pages does the logical address space contain?",
+      "sourceRef": "TRE 3.0 level: BCD, Gray and Excess-3 Codes",
+      "question": "Which of the following is a self-complementing code?",
       "options": {
-        "A": "16",
-        "B": "12",
-        "C": "4",
-        "D": "4096",
+        "A": "Excess-3",
+        "B": "Gray",
+        "C": "ASCII",
+        "D": "8421 BCD",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "4 KB = 2^12, so the offset is 12 bits and the page number is 16 - 12 = 4 bits, giving 2^4 = 16 pages.",
+      "explanation": "In Excess-3, inverting the bits of a digit gives the code of its 9's complement.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
-        "C": "Calculation",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S33-Q18",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Network Devices",
+      "concept": "Ethernet card data transfer range",
+      "source": "Generated",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "An Ethernet card (NIC) typically supports data transfer in which range?",
+      "options": {
+        "A": "10 Mbps to 1 Gbps",
+        "B": "10 Gbps to 100 Gbps",
+        "C": "1 Mbps to 2 Mbps",
+        "D": "1 Kbps to 56 Kbps",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Ethernet cards support data transfer between 10 Mbps and 1 Gbps; 1-2 Mbps is the Bluetooth speed.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S33-Q19",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Linear Bounded Automata",
-      "concept": "ML in LBA definition",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "LPWAN Technologies",
+      "concept": "LoRaWAN applications",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "In the formal definition of a Linear Bounded Automaton, what does ML represent?",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "Which low-power wide-area IoT technology is used in smart farming, smart meters and industrial IoT operations?",
       "options": {
-        "A": "Right end marker",
-        "B": "Machine language symbol",
-        "C": "Left end marker",
-        "D": "Main loop state",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "ML is the left end marker and MR the right end marker of an LBA.",
-      "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Conceptual",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S33-Q20",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Arrays",
-      "concept": "Lower bound and upper bound of an array",
-      "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "In array terminology, what are the lower bound and upper bound?",
-      "options": {
-        "A": "The first and last elements after sorting",
-        "B": "The base address and the last address of the array",
-        "C": "The smallest and largest values stored in the array",
-        "D": "The smallest and largest valid index values",
+        "A": "NFC",
+        "B": "Bluetooth Low Energy",
+        "C": "Z-Wave",
+        "D": "LoRaWAN",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Lower bound and upper bound refer to the smallest and largest valid index values, not to the stored values or addresses.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S33-Q21",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Ports and Protocols",
-      "concept": "Correct protocol-port pairs",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which option lists correct protocol-port pairs?",
-      "options": {
-        "A": "HTTPS 80, HTTP 443",
-        "B": "SMTP 25, DNS 53",
-        "C": "POP3 143, IMAP 110",
-        "D": "Telnet 22, SSH 23",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "SMTP uses 25 and DNS 53; the other options swap Telnet/SSH (23/22), POP3/IMAP (110/143) and HTTP/HTTPS (80/443).",
-      "distractorMistakeType": {
-        "A": "Careless Error",
-        "C": "Careless Error",
-        "D": "Careless Error"
-      }
-    },
-    {
-      "id": "S33-Q22",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Cybercrime and Forensics",
-      "concept": "Cyber forensics combines law and computer science",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Which field combines law and computer science to collect and analyse digital evidence?",
-      "options": {
-        "A": "Cyber stalking",
-        "B": "Cyber laundering",
-        "C": "Cryptanalysis",
-        "D": "Cyber forensics",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Cyber forensics combines law and computer science to collect and analyse information as digital evidence.",
+      "explanation": "LoRaWAN (Long Range Wide Area Network) is an LPWAN technology used in smart farming, smart meters, transportation and industrial IoT. Zigbee, NFC and Z-Wave are short-range networks.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -597,84 +516,165 @@
       }
     },
     {
-      "id": "S33-Q23",
+      "id": "S33-Q20",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Gateway",
-      "concept": "Function not performed by IoT gateway",
+      "difficulty": "Easy",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Search Engine Marketing",
+      "concept": "SERP full form",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Which of the following is NOT a key functionality of an IoT gateway?",
+      "sourceRef": "07_PDF_31_TO_35.md",
+      "question": "In digital marketing, SERP stands for:",
       "options": {
-        "A": "Data computing at edge level",
-        "B": "Performing data aggregation",
-        "C": "Converting energy into motion to drive devices",
-        "D": "Providing local storage as cache or buffer",
+        "A": "Secure Electronic Retail Payment",
+        "B": "Search Engine Results Page",
+        "C": "Search Engine Ranking Protocol",
+        "D": "Site Engagement Rate Percentage",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Gateways aggregate data, cache it locally, compute at the edge, add security and run diagnostics. Converting energy into motion is the job of actuators.",
+      "explanation": "SERP is the Search Engine Results Page, where rankings improved by SEO appear.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Question Misread",
-        "D": "Question Misread"
+        "A": "Confusion Between Concepts",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
       }
     },
     {
-      "id": "S33-Q24",
+      "id": "S33-Q21",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "SJF Scheduling",
-      "concept": "SJF average waiting time calculation",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary Search Tree",
+      "concept": "BST placement of inserted keys",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "Processes P1, P2 and P3 arrive at time 0 with CPU bursts of 24 ms, 3 ms and 3 ms. What is the average waiting time under non-preemptive SJF?",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "Keys 50, 30, 70, 20, 40 are inserted in that order into an empty binary search tree (left value less than parent, right value greater). What is the right child of 30?",
       "options": {
-        "A": "3 ms",
-        "B": "17 ms",
-        "C": "9 ms",
-        "D": "6 ms",
+        "A": "50",
+        "B": "20",
+        "C": "70",
+        "D": "40",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "50 is the root, 30 goes left, 70 right; 20 < 30 goes left of 30, and 40 (less than 50, greater than 30) becomes the right child of 30.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S33-Q22",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Relational Algebra",
+      "concept": "Cartesian product degree",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Relational Algebra",
+      "question": "Relations R and S have 3 and 4 attributes. What is the degree of R × S?",
+      "options": {
+        "A": "7",
+        "B": "4",
+        "C": "3",
+        "D": "12",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "SJF runs P2 (0-3), P3 (3-6), then P1 (6-30). Waiting times are 0, 3 and 6, so the average is 9 / 3 = 3 ms.",
+      "explanation": "The degree of a Cartesian product is the sum of the degrees, 3 + 4 = 7. It is the row counts that multiply.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Calculation",
-        "D": "Calculation"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S33-Q23",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Linux Commands",
+      "concept": "grep command",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Linux Commands",
+      "question": "Which Linux command searches for a pattern of text inside files?",
+      "options": {
+        "A": "cat",
+        "B": "sort",
+        "C": "find",
+        "D": "grep",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "grep prints the lines that match a pattern. find searches for files by name or attributes.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S33-Q24",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "why twos complement",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Complements and Signed Numbers",
+      "question": "Why do computers use 2's complement for signed numbers?",
+      "options": {
+        "A": "It stores fractions exactly",
+        "B": "It removes the need for a carry",
+        "C": "Subtraction can be done by addition",
+        "D": "It needs no sign information",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A - B is computed as A plus the 2's complement of B, so one adder circuit does both operations.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S33-Q25",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "HTML Attributes",
-      "concept": "bgcolor versus background attribute",
+      "topic": "Operating Systems",
+      "subtopic": "Virtual Memory",
+      "concept": "thrashing remedy",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Which attribute of the body tag sets a background colour rather than a background image?",
+      "sourceRef": "TRE 3.0 level: Virtual Memory",
+      "question": "Which action helps to reduce thrashing?",
       "options": {
-        "A": "style-image",
-        "B": "src",
-        "C": "background",
-        "D": "bgcolor",
+        "A": "Using a faster printer",
+        "B": "Reducing the degree of multiprogramming",
+        "C": "Decreasing the size of RAM",
+        "D": "Adding more processes to memory",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "bgcolor sets the background colour, while background sets a background image.",
+      "explanation": "With fewer processes, each one gets enough frames, so paging activity falls.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     }
   ]

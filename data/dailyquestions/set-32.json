@@ -5,27 +5,27 @@
     {
       "id": "D32-Q01",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Internet Connections",
-      "concept": "Dial-up vs DSL",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "Concurrency Control",
+      "concept": "wait-for graph",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p13",
-      "question": "Which statement comparing dial-up and DSL is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A lock-based DBMS detects deadlock among transactions by looking for a cycle in the:",
       "options": {
-        "A": "Dial-up is the slowest connection, while DSL is a broadband connection",
-        "B": "Both dial-up and DSL require fibre optic cable",
-        "C": "DSL is slower than dial-up",
-        "D": "Dial-up is a broadband connection",
+        "A": "Wait-for graph",
+        "B": "ER diagram",
+        "C": "Query tree",
+        "D": "Precedence graph",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Dial-up is the slowest connection over telephone lines via modem, whereas DSL provides high-speed broadband.",
+      "explanation": "An edge Ti → Tj means Ti waits for a lock held by Tj, so a cycle is a deadlock. The precedence graph tests serializability.",
       "distractorMistakeType": {
         "B": "Conceptual",
-        "C": "Confusion Between Concepts",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
@@ -33,77 +33,104 @@
       "id": "D32-Q02",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversal",
-      "concept": "Inorder of BST is sorted",
+      "topic": "Python Programming",
+      "subtopic": "Functions",
+      "concept": "list rebinding in function",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p34",
-      "question": "Which traversal of a binary search tree outputs the keys in ascending (sorted) order?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following Python code?\ndef paint(t):\n    t.append('B')\n    t = ['W']\ncolours = ['R', 'G']\npaint(colours)\nprint(''.join(colours))",
       "options": {
-        "A": "Preorder",
-        "B": "Level order",
-        "C": "Inorder",
-        "D": "Postorder",
+        "A": "RGB",
+        "B": "RG",
+        "C": "RGBW",
+        "D": "W",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "In a BST, left < root < right, so the Left-Root-Right (inorder) traversal yields sorted order.",
+      "explanation": "append() changes the list shared with the caller. The next line only makes the local name t refer to a new list, so colours is not affected by it.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D32-Q03",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Software Types",
-      "concept": "Firmware",
+      "topic": "Computer Networks",
+      "subtopic": "Transport Layer",
+      "concept": "Field absent from UDP",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q48",
-      "question": "Instructions permanently written in ROM are called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of these fields is present in a TCP header but NOT in a UDP header?",
       "options": {
-        "A": "Hardware",
-        "B": "Malware",
-        "C": "Firmware",
-        "D": "Software",
+        "A": "Source port",
+        "B": "Checksum",
+        "C": "Sequence number",
+        "D": "Destination port",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Firmware is software stored in non-volatile memory such as ROM that provides low-level control of hardware (e.g. BIOS).",
+      "explanation": "UDP has only source port, destination port, length and checksum. It does not number its data, so it cannot detect loss or put data in order.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Question Misread",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Question Misread"
       }
     },
     {
       "id": "D32-Q04",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Hexadecimal to Binary",
-      "concept": "5AD to binary",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Virtual Memory",
+      "concept": "Victim page FIFO versus LRU",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p4",
-      "question": "Convert (5AD)16 into binary.",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Three frames are empty at first and pages 5, 1, 2, 5, 3 are referenced in this order. To bring in page 3, which pages are replaced by FIFO and LRU respectively?",
       "options": {
-        "A": "010110101101",
-        "B": "010110111101",
-        "C": "011010101101",
-        "D": "010111001101",
+        "A": "5 and 1",
+        "B": "1 and 5",
+        "C": "1 and 1",
+        "D": "5 and 2",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "5 = 0101, A = 1010, D = 1101, so (5AD)16 = 0101 1010 1101.",
+      "explanation": "Page 5 was loaded first, so FIFO removes it. Page 5 was used again recently, so under LRU the least recently used page is 1.",
+      "distractorMistakeType": {
+        "B": "Careless Error",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D32-Q05",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Routing",
+      "concept": "Dijkstra shortest path",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The link costs in a network are A-B = 2, A-D = 1, B-C = 3, D-C = 3, D-E = 1, E-C = 1, C-F = 5 and E-F = 2. The least cost from A to F by Dijkstra's algorithm is",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "8",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The path A-D-E-F costs 1 + 1 + 2 = 4. The path A-D-E-C-F costs 8.",
       "distractorMistakeType": {
         "B": "Calculation",
         "C": "Calculation",
@@ -111,404 +138,242 @@
       }
     },
     {
-      "id": "D32-Q05",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Functions",
-      "concept": "MIN function",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p22",
-      "question": "SELECT MIN(marks) FROM result; returns:",
-      "options": {
-        "A": "The smallest value in the marks column",
-        "B": "The first value in the marks column",
-        "C": "The number of rows in the table",
-        "D": "The average of the marks column",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "MIN() returns the smallest value; FIRST() returns the first value.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
       "id": "D32-Q06",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Number Systems",
-      "concept": "Hexadecimal base",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Polymorphism",
+      "concept": "which can be virtual",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p3",
-      "question": "The hexadecimal number system has a base of:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of these can be declared virtual in C++?",
       "options": {
-        "A": "12",
-        "B": "8",
-        "C": "10",
-        "D": "16",
+        "A": "Constructor",
+        "B": "Non-member friend function",
+        "C": "Static member function",
+        "D": "Destructor",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Hexadecimal uses 16 symbols (0-9 and A-F), so its base is 16.",
+      "explanation": "A destructor can and often should be virtual. Constructors, static members and non-member functions cannot be, as virtual dispatch needs an already existing object.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D32-Q07",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "Normalization",
-      "concept": "Third normal form",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Flip-Flops",
+      "concept": "jk input sequence trace",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q167",
-      "question": "A relation that is in 2NF and in which no non-prime attribute is transitively dependent on a candidate key is in which normal form (at least)?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A JK flip-flop starts with Q = 0. At four successive clock edges (J, K) = (1, 1), (0, 0), (1, 1), (1, 0). The values of Q after each clock are",
       "options": {
-        "A": "Second",
-        "B": "Third",
-        "C": "First",
-        "D": "Fourth",
+        "A": "0, 0, 1, 1",
+        "B": "1, 1, 0, 1",
+        "C": "1, 1, 0, 0",
+        "D": "1, 0, 1, 1",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "3NF requires 2NF plus no transitive dependency of non-prime attributes on any candidate key.",
+      "explanation": "Toggle gives 1, hold keeps 1, toggle gives 0, and set gives 1.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Careless Error",
+        "C": "Calculation",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D32-Q08",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Computing",
-      "concept": "PaaS use case",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Instruction Formats and Addressing Modes",
+      "concept": "Expanding opcode",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p19",
-      "question": "A developer rents a ready environment from the cloud to host and deploy a website without managing servers. Which cloud service model is this?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A machine has 16-bit instructions and 6-bit addresses. If 12 two-address instructions are used, what is the maximum number of one-address instructions possible with expanding opcodes?",
       "options": {
-        "A": "SaaS",
-        "B": "IaaS",
-        "C": "DaaS",
-        "D": "PaaS",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "PaaS (Platform as a Service) provides an app and website hosting platform, e.g. Google App Engine.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D32-Q09",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversal",
-      "concept": "BFS uses queue",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p33",
-      "question": "Breadth First Search (BFS) uses which data structure?",
-      "options": {
-        "A": "Stack (LIFO)",
-        "B": "Heap",
-        "C": "Queue (FIFO)",
-        "D": "Hash table",
+        "A": "1024",
+        "B": "4",
+        "C": "256",
+        "D": "64",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "BFS visits nodes level by level, so it uses a queue (First In First Out).",
+      "explanation": "Two-address instructions leave 4 opcode bits, so 16 - 12 = 4 codes are free. Each frees a 6-bit field: 4 x 64 = 256.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D32-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Registers and Counters",
+      "concept": "shift right trace",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 4-bit register holds 1011. It is shifted right two times with serial input 0. The register now holds",
+      "options": {
+        "A": "1100",
+        "B": "0010",
+        "C": "0101",
+        "D": "1000",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The first shift gives 0101 and the second gives 0010.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Careless Error",
+        "D": "Calculation"
       }
     },
     {
       "id": "D32-Q10",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "OSI Model",
-      "concept": "PDU of transport layer",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "AI Search and Heuristics",
+      "concept": "Shallowest goal search",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p10",
-      "question": "In the OSI model, the data unit (PDU) at the Transport layer is called a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which uninformed search is guaranteed to find the goal with the fewest steps when every step has the same cost?",
       "options": {
-        "A": "Segment",
-        "B": "Bit",
-        "C": "Frame",
-        "D": "Packet",
+        "A": "Depth-first search",
+        "B": "Hill climbing search",
+        "C": "Depth-limited search",
+        "D": "Breadth-first search",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "The Transport layer breaks data into segments; packets belong to the Network layer and frames to the Data Link layer.",
+      "explanation": "BFS explores the tree level by level, so it reaches the shallowest goal first. DFS may find a deeper goal earlier.",
       "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D32-Q11",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "OS Types",
-      "concept": "RTOS characteristic",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Algorithm Design Paradigms",
+      "concept": "Job sequencing with deadlines",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p48",
-      "question": "What is the defining characteristic of a Real-Time Operating System?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Each job takes one unit of time. Jobs J1, J2, J3 and J4 have profits 100, 19, 27 and 25 and deadlines 2, 1, 2 and 1. What is the maximum profit that can be earned?",
       "options": {
-        "A": "It has no scheduler",
-        "B": "It supports the largest number of users",
-        "C": "It runs only on mainframes",
-        "D": "It must respond to inputs within a strict, guaranteed time limit",
+        "A": "171",
+        "B": "146",
+        "C": "127",
+        "D": "125",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "An RTOS guarantees processing and response within fixed time constraints, as needed by robots, routers and similar devices.",
+      "explanation": "Only two time slots exist. J1 and J3, the two most profitable jobs, both have deadline 2 and can fill slots 1 and 2, giving 100 + 27 = 127.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Question Misread",
+        "B": "Calculation",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D32-Q12",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Translators",
-      "concept": "Types of translators",
+      "difficulty": "Easy",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Hashing and Digital Signatures",
+      "concept": "Collision in hashing",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p27",
-      "question": "Which of the following is NOT a language translator?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "When two different messages produce the same hash value, it is called a",
       "options": {
-        "A": "Loader",
-        "B": "Assembler",
-        "C": "Interpreter",
-        "D": "Compiler",
+        "A": "digest",
+        "B": "replay",
+        "C": "salt",
+        "D": "collision",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "The three translators are assembler, compiler and interpreter; a loader loads programs into memory.",
+      "explanation": "A good cryptographic hash function makes it infeasible to find such collisions. The digest is the hash value itself.",
       "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D32-Q13",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Multimedia Protocols",
-      "concept": "RTSP use",
+      "topic": "DBMS & SQL",
+      "subtopic": "Database Architecture",
+      "concept": "number of schemas per level",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p28",
-      "question": "Which protocol is used to control media sessions between clients and servers, enabling play, pause and fast-forward (as on Netflix)?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "For one database in the three-schema architecture, the number of schemas at the external, conceptual and internal levels is respectively:",
       "options": {
-        "A": "RTP",
-        "B": "SMTP",
-        "C": "RTSP",
-        "D": "SNMP",
+        "A": "Many, many, one",
+        "B": "Many, one, one",
+        "C": "One, many, one",
+        "D": "One, one, many",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "RTSP (Real-Time Streaming Protocol) controls streaming media sessions, providing VCR-like commands such as play, pause and fast-forward.",
+      "explanation": "There can be a separate external schema (view) for each user group, but only one conceptual and one internal schema.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D32-Q14",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Units",
-      "concept": "Yottabyte power",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p2",
-      "question": "1 Yottabyte is equal to how many bytes in binary units?",
-      "options": {
-        "A": "2^80",
-        "B": "2^70",
-        "C": "2^60",
-        "D": "2^90",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "1 YB = 1024 ZB = 2^80 bytes; 2^70 is a Zettabyte and 2^90 is a Brontobyte.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Calculation",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D32-Q15",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gates",
-      "concept": "Basic gate NOT",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p5",
-      "question": "Which of the following is NOT a basic logic gate?",
-      "options": {
-        "A": "AND",
-        "B": "NOT",
-        "C": "OR",
-        "D": "NAND",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "The basic gates are AND, OR and NOT; NAND is a universal gate.",
-      "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Question Misread",
-        "C": "Question Misread"
-      }
-    },
-    {
-      "id": "D32-Q16",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "TOC Basics",
-      "concept": "Computability theory scope",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p45",
-      "question": "Which branch of Theory of Computation deals with the question of what can and cannot be computed at all?",
-      "options": {
-        "A": "Computational complexity theory",
-        "B": "Computability theory",
-        "C": "Automata theory",
-        "D": "Formal grammar theory",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Computability theory studies which problems are solvable by an algorithm and which are not (e.g. the halting problem).",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D32-Q17",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "Capital keyword count",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "How many Python keywords begin with an uppercase letter?",
-      "options": {
-        "A": "2",
-        "B": "1",
-        "C": "5",
-        "D": "3",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Only True, False and None start with an uppercase letter, so the count is 3.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Careless Error",
-        "C": "Calculation"
-      }
-    },
-    {
-      "id": "D32-Q18",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Java Arrays",
-      "concept": "Array declaration with initializer",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q265",
-      "question": "In Java, which of the following statements correctly declares, constructs and initializes an array with the values 1, 2 and 3?",
-      "options": {
-        "A": "int arr[3] = {1, 2, 3};",
-        "B": "int arr[][] = {1, 2, 3, 4};",
-        "C": "int arr[] = {1, 2, 3};",
-        "D": "int[] arr = (1, 2, 3);",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "int arr[] = {1, 2, 3}; is valid Java: the initializer creates a 3-element array. Java does not allow a size inside the declaration brackets, parentheses as an initializer, or 1-D values for a 2-D array.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Careless Error",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D32-Q19",
-      "type": "single",
       "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "Virtual Memory",
-      "concept": "Virtual memory definition",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "Postfix from expression tree",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q297",
-      "question": "Virtual memory is:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which traversal of an expression tree gives the postfix form of the expression?",
       "options": {
-        "A": "Supercomputer memory",
-        "B": "An illusion of an extremely large main memory",
-        "C": "An extremely large secondary memory",
-        "D": "An extremely large main memory",
+        "A": "Level order",
+        "B": "Postorder",
+        "C": "Preorder",
+        "D": "Inorder",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Virtual memory uses disk space and paging to give programs the illusion of a main memory much larger than the physical RAM.",
+      "explanation": "Postorder visits both operand subtrees before the operator at their root, which is exactly the order of a postfix expression.",
       "distractorMistakeType": {
         "A": "Conceptual",
         "C": "Confusion Between Concepts",
@@ -516,165 +381,300 @@
       }
     },
     {
-      "id": "D32-Q20",
+      "id": "D32-Q15",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Machine Learning",
-      "concept": "Types of ML",
+      "topic": "Operating Systems",
+      "subtopic": "CPU Scheduling",
+      "concept": "Throughput calculation",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p31",
-      "question": "Which of the following is NOT a type of machine learning?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A system completes 6 processes in 24 ms. Its throughput is:",
       "options": {
-        "A": "Reinforcement learning",
-        "B": "Compiled learning",
-        "C": "Supervised learning",
-        "D": "Unsupervised learning",
+        "A": "0.25 process per ms",
+        "B": "6 processes per ms",
+        "C": "4 processes per ms",
+        "D": "0.4 process per ms",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "The three main types of machine learning are supervised, unsupervised and reinforcement learning.",
+      "explanation": "Throughput is the number of processes completed per unit time: 6/24 = 0.25 process per ms. The value 4 ms is the average time per process.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "B": "Question Misread",
+        "C": "Confusion Between Concepts",
+        "D": "Calculation"
       }
     },
     {
-      "id": "D32-Q21",
+      "id": "D32-Q16",
       "type": "single",
       "difficulty": "Medium",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Binary Trees",
-      "concept": "Perfect binary tree definition",
+      "subtopic": "Sorting",
+      "concept": "Limitation of counting sort",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q257",
-      "question": "A binary tree in which every internal node has exactly two children and all leaf nodes are at the same level is called a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Counting sort on n integers in the range 0 to k takes O(n + k) time. It is a poor choice when",
       "options": {
-        "A": "Full binary tree",
-        "B": "Perfect binary tree",
-        "C": "Complete binary tree",
-        "D": "Balanced binary tree",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "A perfect binary tree is full (every internal node has two children) and also has all leaves at the same depth. A full tree alone does not require leaves on one level.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D32-Q22",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Presentation Layer",
-      "concept": "MIME full form",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p11",
-      "question": "MIME, which allows email to carry images, audio and other non-text content, stands for:",
-      "options": {
-        "A": "Mail Interface for Multimedia Exchange",
-        "B": "Multipurpose Internet Mail Extensions",
-        "C": "Multiple Internet Mail Encoding",
-        "D": "Multimedia Internet Message Exchange",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "MIME is Multipurpose Internet Mail Extensions, which extends email format to support non-ASCII content.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D32-Q23",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Command Categories",
-      "concept": "SELECT belongs to DQL",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q306",
-      "question": "When SQL commands are divided into five sub-languages (DDL, DML, DQL, DCL, TCL), to which category does SELECT belong?",
-      "options": {
-        "A": "DCL",
-        "B": "DDL",
-        "C": "DQL",
-        "D": "TCL",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "SELECT only retrieves data, so in the five-way classification it is the Data Query Language (DQL) command.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D32-Q24",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing",
-      "concept": "Black box testing",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "In which testing is the internal code hidden from the tester, who tests only inputs and outputs?",
-      "options": {
-        "A": "Glass box testing",
-        "B": "Unit code review",
-        "C": "White box testing",
-        "D": "Black box testing",
+        "A": "the integers are already sorted",
+        "B": "the list contains duplicate values",
+        "C": "n is much larger than k",
+        "D": "k is much larger than n",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Black box testing treats the software as opaque: the code is hidden and only functionality is tested.",
+      "explanation": "An array of k + 1 counters must be created and scanned, so a huge range wastes time and memory even for a few elements.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D32-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "E-commerce",
+      "concept": "disintermediation",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A farmer starts selling directly to customers through his own website, removing wholesalers and retailers from the chain. In e-commerce this is called:",
+      "options": {
+        "A": "Affiliate marketing",
+        "B": "Reverse auction",
+        "C": "Disintermediation",
+        "D": "Personalization",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Disintermediation means removing the middlemen between producer and consumer, which can lower the price.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "D32-Q18",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queues, Deques & Priority Queues",
+      "concept": "Reversing part of queue with stack",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A queue holds 1, 2, 3, 4, 5 with 1 at the front. The first three elements are dequeued and pushed one by one onto an empty stack; the stack is then emptied, each popped element being enqueued. The queue from front to rear is now",
+      "options": {
+        "A": "5, 4, 3, 2, 1",
+        "B": "4, 5, 3, 2, 1",
+        "C": "3, 2, 1, 4, 5",
+        "D": "4, 5, 1, 2, 3",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "After removing 1, 2, 3 the queue is 4, 5. The stack gives back 3, 2, 1, which are added at the rear.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
+        "C": "Careless Error",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D32-Q19",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Input and Output Devices",
+      "concept": "Laser printer carbon copy",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): A laser printer cannot be used to print through carbon paper to make duplicate copies.\nReason (R): A laser printer is a non-impact printer.",
+      "options": {
+        "A": "Both are true but R does not explain A",
+        "B": "A is true but R is false",
+        "C": "Both are true and R explains A",
+        "D": "A is false but R is true",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Carbon copies need a mechanical strike on the paper. A non-impact printer such as a laser printer does not strike it.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Question Misread",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D32-Q20",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "IPv4 Addressing",
+      "concept": "Broadcast address of /27",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the broadcast address of the subnet that contains the host 192.168.5.70/27?",
+      "options": {
+        "A": "192.168.5.95",
+        "B": "192.168.5.96",
+        "C": "192.168.5.255",
+        "D": "192.168.5.127",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "/27 gives blocks of 32 addresses. The host lies in the block 64 to 95, so the last address, 192.168.5.95, is the broadcast address.",
+      "distractorMistakeType": {
+        "B": "Careless Error",
+        "C": "Conceptual",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D32-Q21",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C strings",
+      "concept": "strcmp equal strings",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In C, what does strcmp(s1, s2) return when the two strings are identical?",
+      "options": {
+        "A": "1",
+        "B": "The length of the strings",
+        "C": "-1",
+        "D": "0",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "strcmp returns 0 for equal strings, and a negative or positive value otherwise. So if (strcmp(a, b)) is true when the strings differ.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D32-Q22",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "TLB and Access Time",
+      "concept": "Effective access time with TLB",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "TLB lookup takes 20 ns, a memory access takes 100 ns and the TLB hit ratio is 80%. With a single-level page table in memory, the effective access time is:",
+      "options": {
+        "A": "100 ns",
+        "B": "120 ns",
+        "C": "220 ns",
+        "D": "140 ns",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A hit costs 20 + 100 = 120 ns and a miss 20 + 100 + 100 = 220 ns. So 0.8 x 120 + 0.2 x 220 = 140 ns.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
         "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D32-Q23",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Project Management",
+      "concept": "Brooks law",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "According to Brooks' law, adding more people to a software project that is already late will:",
+      "options": {
+        "A": "halve its total cost",
+        "B": "make it later",
+        "C": "finish it on time",
+        "D": "remove its defects",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "New members need training and increase the communication effort, so the work slows down further.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D32-Q24",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Canonical Forms (SOP and POS)",
+      "concept": "complement of minterm list",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If F(A, B, C) = Σm(0, 2, 5), then F' is equal to",
+      "options": {
+        "A": "Σm(2, 5, 7)",
+        "B": "Σm(0, 2, 5)",
+        "C": "Σm(1, 3, 4, 6, 7)",
+        "D": "ΠM(1, 3, 4, 6, 7)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "F' has exactly the minterms missing from F. ΠM(1, 3, 4, 6, 7) is F itself, not its complement.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Question Misread",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D32-Q25",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Digital Payment Terms",
-      "concept": "NPCI",
+      "topic": "DBMS & SQL",
+      "subtopic": "Relational Algebra",
+      "concept": "derived operator",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "What does NPCI stand for?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of these relational algebra operations is NOT fundamental, that is, it can be written using the other three?",
       "options": {
-        "A": "National Payments Corporation of India",
-        "B": "National Processing Corporation of India",
-        "C": "Net Payments Commission of India",
-        "D": "National Payment Council of India",
+        "A": "Set difference",
+        "B": "Cartesian product",
+        "C": "Union",
+        "D": "Intersection",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "NPCI is the National Payments Corporation of India, which operates UPI, IMPS and RuPay.",
+      "explanation": "R ∩ S = R - (R - S), so intersection is a derived operation. The other three belong to the basic set of operations.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Memory/Fact"
       }
     }
   ]

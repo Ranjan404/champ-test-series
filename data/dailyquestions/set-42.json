@@ -1,0 +1,681 @@
+{
+  "setId": 42,
+  "title": "Daily Set 42",
+  "questions": [
+    {
+      "id": "D42-Q01",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Karnaugh Map",
+      "concept": "gray numbering AR",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): The rows of a 4-variable K-map are labelled 00, 01, 11, 10.\nReason (R): Physically adjacent cells must differ in exactly one variable.",
+      "options": {
+        "A": "A is true, R is false",
+        "B": "A is false, R is true",
+        "C": "A and R are true, and R explains A",
+        "D": "A and R are true, but R does not explain A",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The Gray code order makes neighbouring cells differ in one variable, so that the variable can be eliminated by grouping.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D42-Q02",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arrays",
+      "concept": "Finding index from address",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An array indexed from 0 has base address 3000 and 8-byte elements. Which element begins at address 3096?",
+      "options": {
+        "A": "A[12]",
+        "B": "A[96]",
+        "C": "A[11]",
+        "D": "A[13]",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Index = (3096 - 3000) / 8 = 12. As indexing starts from 0, it is A[12], the 13th element.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Careless Error",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D42-Q03",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Cache Memory",
+      "concept": "Direct mapping address fields",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A byte-addressable main memory of 1 MB uses a 16 KB direct mapped cache with 16-byte blocks. How are the 20 address bits divided into tag, line and block offset?",
+      "options": {
+        "A": "2, 14, 4",
+        "B": "4, 12, 4",
+        "C": "6, 10, 4",
+        "D": "10, 6, 4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Offset = 4 bits for 16 bytes, lines = 16 KB / 16 = 1024, so 10 bits, and tag = 20 - 14 = 6 bits.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Confusion Between Concepts",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D42-Q04",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL Functions",
+      "concept": "mid of information",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In MySQL, what does SELECT MID('INFORMATION', 3, 5); return?",
+      "options": {
+        "A": "FOR",
+        "B": "FORMA",
+        "C": "ORMAT",
+        "D": "NFORM",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Positions start at 1, so 5 characters are taken from position 3 (F). The third argument is a length, not an end position.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "C": "Careless Error",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D42-Q05",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Generations and Classification",
+      "concept": "EDVAC stored program",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which early computer was designed around the stored program concept, unlike ENIAC which was programmed with switches and cables?",
+      "options": {
+        "A": "ABC (Atanasoff-Berry Computer)",
+        "B": "Analytical Engine",
+        "C": "EDVAC",
+        "D": "Harvard Mark I",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The EDVAC design kept both program and data in memory. ENIAC had to be rewired by hand for a new problem.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "D42-Q06",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "Radix sort first pass",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Radix sort (least significant digit first) is applied to 170, 45, 75, 90, 802, 24, 2, 66. The list after the first pass is",
+      "options": {
+        "A": "802, 2, 24, 45, 66, 170, 75, 90",
+        "B": "2, 24, 45, 66, 75, 90, 170, 802",
+        "C": "90, 170, 2, 802, 24, 45, 75, 66",
+        "D": "170, 90, 802, 2, 24, 45, 75, 66",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Numbers are grouped by units digit 0, 2, 4, 5, 6, and those with the same digit keep their original order, so 170 stays before 90 and 802 before 2.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D42-Q07",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Streams and files",
+      "concept": "seekg record offset",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A binary file stores student records of 40 bytes each, one after another. Which call moves the get pointer to the beginning of the 6th record?",
+      "options": {
+        "A": "fin.seekg(200);",
+        "B": "fin.tellg(200);",
+        "C": "fin.seekg(6);",
+        "D": "fin.seekg(240);",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Five records must be skipped, so the offset is 5 x 40 = 200 bytes from the beginning. tellg() only reports the position and takes no argument.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D42-Q08",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Memory Management",
+      "concept": "Translation with page table",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Page size is 1024 bytes. The page table maps pages 0, 1, 2 to frames 5, 3, 7. The physical address for logical address 2500 is:",
+      "options": {
+        "A": "3524",
+        "B": "7168",
+        "C": "9668",
+        "D": "7620",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "2500 / 1024 gives page 2 and offset 452. Physical address = 7 x 1024 + 452 = 7620. The value 7168 leaves out the offset.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Careless Error",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "D42-Q09",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Complexity & Recurrences",
+      "concept": "Master theorem root-dominated case",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "By the Master theorem, the solution of T(n) = 2T(n/2) + n^2 is",
+      "options": {
+        "A": "Θ(n log n)",
+        "B": "Θ(n^2)",
+        "C": "Θ(n^2 log n)",
+        "D": "Θ(n)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Here n^(log2 2) = n, which grows more slowly than n^2, so the work outside the recursion dominates and T(n) = Θ(n^2).",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D42-Q10",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Processes",
+      "concept": "CPU efficiency with switch overhead",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In Round Robin scheduling every process uses its full quantum of 8 ms, and each context switch takes 2 ms. What percentage of CPU time does useful work?",
+      "options": {
+        "A": "25%",
+        "B": "20%",
+        "C": "80%",
+        "D": "75%",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "In every cycle of 8 + 2 = 10 ms, 8 ms is useful, giving 80%. The other 20% is overhead.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Question Misread",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D42-Q11",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Adders and Subtractors",
+      "concept": "parallel adder components",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An n-bit parallel adder with no input carry needs at least",
+      "options": {
+        "A": "n - 1 full adders and 1 half adder",
+        "B": "n - 1 half adders and 1 full adder",
+        "C": "n half adders and no full adder",
+        "D": "n half adders and 1 full adder",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Only the least significant stage has no carry input, so a half adder is enough there. Every other stage adds three bits.",
+      "distractorMistakeType": {
+        "B": "Careless Error",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D42-Q12",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C file handling",
+      "concept": "fopen failure return",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What does the C library function fopen() return if the file cannot be opened?",
+      "options": {
+        "A": "A garbage address",
+        "B": "EOF",
+        "C": "0 bytes",
+        "D": "NULL",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "fopen() returns a FILE pointer on success and NULL on failure, so the result should be tested before use. EOF is returned by reading functions such as fgetc().",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D42-Q13",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Machine Learning",
+      "concept": "SVM margin",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A linear support vector machine selects the separating line (hyperplane) that",
+      "options": {
+        "A": "maximises the margin between the two classes",
+        "B": "passes through the largest number of points",
+        "C": "divides the points into two equal halves",
+        "D": "minimises the distance between class means",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "SVM chooses the hyperplane with the largest distance from the nearest points of each class, called support vectors.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D42-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "WHERE, LIKE & Operators",
+      "concept": "like second last letter",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of these names satisfies the condition Name LIKE '%a_'?",
+      "options": {
+        "A": "Sunita",
+        "B": "Kiran",
+        "C": "Mohit",
+        "D": "Ravi",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The pattern needs 'a' as the second last character, followed by exactly one character, as in Kir-a-n. Sunita ends with 'a' itself.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "C": "Careless Error",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D42-Q15",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "OSI and TCP/IP Models",
+      "concept": "Session layer checkpoints",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A very large file transfer breaks after 90% completion, but it resumes from the last checkpoint instead of restarting. Which OSI layer provides this feature?",
+      "options": {
+        "A": "Presentation layer",
+        "B": "Transport layer",
+        "C": "Session layer",
+        "D": "Data link layer",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Inserting synchronisation points (checkpoints) is a session layer service. The transport layer retransmits lost segments but does not define checkpoints.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D42-Q16",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "ER Model",
+      "concept": "unary relationship degree",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the relationship 'an employee supervises other employees', only the EMPLOYEE entity set takes part. The degree of this relationship is:",
+      "options": {
+        "A": "0 (null)",
+        "B": "1 (unary)",
+        "C": "4 (quaternary)",
+        "D": "3 (ternary)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Degree is the number of participating entity sets. The same entity set takes part twice in different roles, so it is unary (recursive).",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "D42-Q17",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "CPU Scheduling",
+      "concept": "Practical difficulty of SJF",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The main difficulty in using Shortest Job First for CPU scheduling is that:",
+      "options": {
+        "A": "it needs more than one CPU to work",
+        "B": "it can be used only with equal bursts",
+        "C": "the length of the next CPU burst is not known",
+        "D": "it gives the highest average waiting time",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "SJF is optimal for average waiting time, but the next burst length has to be estimated from past bursts.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D42-Q18",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Searching",
+      "concept": "Interpolation search condition",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Interpolation search performs better than binary search when the elements are sorted and",
+      "options": {
+        "A": "stored in a linked list",
+        "B": "uniformly distributed",
+        "C": "arranged in descending groups",
+        "D": "all equal to each other",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "It estimates the position of the key from its value, and the estimate is accurate when values are evenly spread, giving about O(log log n) time on average.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D42-Q19",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "HTML",
+      "concept": "alt attribute",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the use of the alt attribute of the <img> tag?",
+      "options": {
+        "A": "It gives the text shown when the image cannot be displayed",
+        "B": "It sets the height of the image in proportion to its width",
+        "C": "It gives the address of a second image shown on mouse click",
+        "D": "It sets the alignment of the image with the nearby text",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The alternative text is displayed if the image fails to load and is read aloud by screen readers.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D42-Q20",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "universality AR",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): Any Boolean function can be built using only two-input XOR gates and constants 0 and 1.\nReason (R): An XOR gate with one input at 1 works as a NOT gate.",
+      "options": {
+        "A": "A is false, R is true",
+        "B": "A and R are true, but R does not explain A",
+        "C": "A and R are true, and R explains A",
+        "D": "A is true, R is false",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "XOR and constants can give only parity type functions, so AND and OR cannot be made. The reason is a true fact: A ⊕ 1 = A'.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D42-Q21",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Python Programming",
+      "subtopic": "Strings",
+      "concept": "partition method",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What does 'a-b-c'.partition('-') return in Python?",
+      "options": {
+        "A": "('a-b', '-', 'c')",
+        "B": "['a', 'b', 'c']",
+        "C": "('a', 'b-c')",
+        "D": "('a', '-', 'b-c')",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "partition() splits only at the first occurrence and returns a tuple of three parts, including the separator. split('-') would give the list of a, b and c.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D42-Q22",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Cyber Law",
+      "concept": "Section 66F of IT Act",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Under the Information Technology Act, 2000 (as amended in 2008), Section 66F deals with",
+      "options": {
+        "A": "identity theft",
+        "B": "cyber terrorism",
+        "C": "digital signatures",
+        "D": "violation of privacy",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Section 66F covers punishment for cyber terrorism. Identity theft is covered by Section 66C and violation of privacy by Section 66E.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "D42-Q23",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Wireless and Mobile Networks",
+      "concept": "Cellular handoff",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A person on a mobile call travels from one cell to another and the call is transferred to the new base station. This process is called",
+      "options": {
+        "A": "frequency reuse",
+        "B": "multiplexing",
+        "C": "paging",
+        "D": "handoff",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Handoff (handover) transfers an active call to the base station of the new cell. Frequency reuse means using the same frequencies again in cells that are far apart.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D42-Q24",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "SDLC Models",
+      "concept": "Scrum backlog ownership",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In Scrum, who is responsible for ordering the items in the product backlog?",
+      "options": {
+        "A": "Testing team",
+        "B": "Scrum Master",
+        "C": "Project sponsor",
+        "D": "Product Owner",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The Product Owner sets priorities according to value to the customer. The Scrum Master helps the team follow Scrum and removes obstacles.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D42-Q25",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Error Detection and Correction",
+      "concept": "CRC remainder calculation",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The data word 101101 is to be sent using CRC with the divisor 1011. What CRC bits are appended to the data?",
+      "options": {
+        "A": "110",
+        "B": "011",
+        "C": "001",
+        "D": "101",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Append three 0s and divide 101101000 by 1011 using modulo-2 division. The remainder is 011, so the codeword sent is 101101011.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    }
+  ]
+}

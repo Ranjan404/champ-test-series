@@ -5,271 +5,271 @@
     {
       "id": "S14-Q01",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Short-Range Networks",
-      "concept": "NFC connection distance",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL for Data Manipulation",
+      "concept": "Referenced row must exist before inserting foreign key",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which short-range IoT wireless technology needs a distance of 4 cm or less to start a connection?",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "STUDENT.GUID is a foreign key referencing GUARDIAN.GUID. A new student and the student's guardian are both being added. In which order should the records be inserted?",
       "options": {
-        "A": "Bluetooth",
-        "B": "NFC",
-        "C": "Z-Wave",
-        "D": "Zigbee",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Near-Field Communication (NFC) needs a distance of 4 cm or less to start a connection. Bluetooth has a range of about 10 metres.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S14-Q02",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Asymmetric Cryptography",
-      "concept": "Receiver's private key for decryption",
-      "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "In asymmetric-key cryptography, which key does the receiver use to decrypt the message?",
-      "options": {
-        "A": "Receiver's public key",
-        "B": "A shared secret key",
-        "C": "Sender's public key",
-        "D": "Receiver's private key",
+        "A": "Insert the STUDENT row with GUID left out permanently",
+        "B": "Insert the STUDENT row first, then the GUARDIAN row",
+        "C": "Insert both in any order since keys are checked later",
+        "D": "Insert the GUARDIAN row first, then the STUDENT row",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "In asymmetric encryption the sender uses the public key and the receiver uses the private key, which is kept secret by the receiver. A single shared secret key belongs to symmetric cryptography.",
+      "explanation": "When inserting a foreign key value, the referenced data should already exist, so the guardian must be inserted before the student who refers to it.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
+        "A": "Question Misread",
+        "B": "Conceptual",
         "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S14-Q02",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Parity and Error Codes",
+      "concept": "error detection methods",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Parity and Error Codes",
+      "question": "Which of the following is NOT an error detection method?",
+      "options": {
+        "A": "Gray coding",
+        "B": "Checksum",
+        "C": "Parity check",
+        "D": "Cyclic redundancy check",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Gray code only makes neighbouring values differ in one bit. It adds no check bits.",
+      "distractorMistakeType": {
+        "B": "Question Misread",
+        "C": "Question Misread",
+        "D": "Question Misread"
       }
     },
     {
       "id": "S14-Q03",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Layers and Protocols",
-      "concept": "Layer of 6LoWPAN in IoT stack",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Attribute Types",
+      "concept": "Key attribute shown as underlined text",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "In the five-layer IoT protocol stack, 6LoWPAN (IPv6 over Low-Power Wireless Personal Area Networks) belongs to which layer?",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "How is a key attribute, which represents the primary key, shown in an ER diagram?",
       "options": {
-        "A": "Physical Layer",
-        "B": "Data Link Layer",
-        "C": "Network Layer",
-        "D": "Transport Layer",
+        "A": "As a double ellipse",
+        "B": "As a dashed oval",
+        "C": "As a diamond",
+        "D": "As underlined text in an oval",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "The Network Layer protocols of the IoT stack are IPv6 and 6LoWPAN. IEEE 802.15.4 and LPWAN sit at the Data Link Layer, and TCP and UDP at the Transport Layer.",
+      "explanation": "A key attribute is shown with its name underlined; a dashed oval is a derived attribute and a double ellipse is multivalued.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S14-Q04",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Priority Queue",
-      "concept": "Equal-priority elements follow FIFO",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number System Complements",
+      "concept": "Radix complement equals diminished radix complement plus one",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "In a priority queue, how are elements that have the same priority arranged?",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "Which general statement about number system complements is correct?",
       "options": {
-        "A": "In LIFO order",
-        "B": "In FIFO order",
-        "C": "In ascending order of value",
-        "D": "In random order",
+        "A": "The r's complement equals the (r-1)'s complement plus 1, for example 16's = 15's + 1",
+        "B": "The (r-1)'s complement equals the r's complement plus 1, for example 15's = 16's + 1",
+        "C": "The 9's complement of an n-digit decimal number N equals 10^n - N",
+        "D": "The 2's complement is found by flipping every bit of the 1's complement",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "A priority queue arranges elements by priority, and elements with the same priority are arranged according to the FIFO principle.",
+      "explanation": "2's = 1's + 1, 10's = 9's + 1 and 16's = 15's + 1. The 9's complement is (10^n - 1) - N, and flipping the 1's complement just gives back the original number.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
         "D": "Conceptual"
       }
     },
     {
       "id": "S14-Q05",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Hard",
       "topic": "Operating Systems",
-      "subtopic": "Windows Features",
-      "concept": "Hibernate mode",
+      "subtopic": "Interrupts",
+      "concept": "Number of software interrupts in 8085",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Which Windows power mode is meant for a computer that will not be used for a long time?",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "How many software interrupts does the 8085 microprocessor have?",
       "options": {
-        "A": "Sleep",
-        "B": "Hibernate",
-        "C": "Restart",
-        "D": "Log off",
+        "A": "4",
+        "B": "8",
+        "C": "5",
+        "D": "16",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Hibernate mode is used when the computer will not be used for a long time, while Sleep mode is used for a short break.",
+      "explanation": "The 8085 has 8 software interrupts, RST 0 to RST 7. It has 5 hardware interrupts: TRAP, RST 7.5, RST 6.5, RST 5.5 and INTR.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Conceptual"
+        "C": "Confusion Between Concepts",
+        "D": "Calculation"
       }
     },
     {
       "id": "S14-Q06",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Data Types",
-      "concept": "Mutable data types",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "TCP/IP",
+      "concept": "TCP ordering and reassembly",
       "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "Which of the following Python data types is mutable?",
+      "sourceRef": "05_PDF_21_TO_25.md",
+      "question": "In TCP/IP, which component is responsible for ordering packets and reassembling them at the destination?",
       "options": {
-        "A": "list",
-        "B": "tuple",
-        "C": "string",
-        "D": "int",
+        "A": "HTTP",
+        "B": "IP",
+        "C": "TCP",
+        "D": "DNS",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "In Python, list, set and dictionary are mutable, while int, tuple and string are immutable.",
+      "explanation": "TCP breaks messages into packets, guarantees delivery and reassembles them in order; IP handles addressing.",
       "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S14-Q07",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Software Engineering Fundamentals",
-      "concept": "Father of software engineering",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Types of Trees",
+      "concept": "Balanced tree height difference rule",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Who is known as the father of software engineering?",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "In a balanced tree, what is the allowed relationship between the heights of the left and right sub-trees?",
       "options": {
-        "A": "Barry Boehm",
-        "B": "Harlan Mills",
-        "C": "Winston Royce",
-        "D": "Watts S. Humphrey",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Watts S. Humphrey is called the father of software engineering. Mills is associated with the Cleanroom philosophy.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S14-Q08",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Halting Problem",
-      "concept": "Halting states of a Turing machine",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "The halting state of a Turing machine, where it stops processing input, corresponds to which outcomes?",
-      "options": {
-        "A": "Push and Pop",
-        "B": "Read and Write",
-        "C": "Accept and Reject",
-        "D": "Left and Right",
+        "A": "Right must always be taller than left",
+        "B": "Left must be exactly twice the right",
+        "C": "Equal, or differing by not more than 1",
+        "D": "Difference must be exactly 2",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "The halting state of a Turing machine is Accept or Reject: Accept means the computation succeeded and Reject means it was unsuccessful.",
+      "explanation": "A balanced tree has left and right sub-tree heights equal or differing by at most 1.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "S14-Q08",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Security Controls",
+      "concept": "WPA2 used for Wi-Fi security",
+      "source": "Generated",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "WPA2 is used to provide security for:",
+      "options": {
+        "A": "HTTP connections",
+        "B": "ATM transactions",
+        "C": "Email messages",
+        "D": "Wi-Fi networks",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "WPA2 is used for Wi-Fi security; PGP secures email, TLS protects HTTP and AES is used in most ATMs.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S14-Q09",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "Nested Lists",
-      "concept": "Nested list indexing and length",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Primary Machines in TOC",
+      "concept": "LBA as a limited-memory Turing machine",
       "source": "Generated",
-      "sourceRef": "02_PDF_06_TO_10.md",
-      "question": "What is the output of the following Python code?\n\nlist1 = [1, 2, 'a', 'c', [6, 7, 8], 4, 9]\nprint(len(list1), list1[4][1])",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "Which machine is described as a type of Turing machine with limited memory?",
       "options": {
-        "A": "7 7",
-        "B": "9 7",
-        "C": "7 6",
-        "D": "9 6",
+        "A": "Finite Automata",
+        "B": "Linear Bounded Automata",
+        "C": "Pushdown Automata",
+        "D": "Moore Machine",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "The nested list [6, 7, 8] counts as one element, so len(list1) is 7. list1[4] is [6, 7, 8] and index 1 of it is 7.",
+      "explanation": "Linear Bounded Automata are a type of Turing machine with limited memory. Pushdown automata recognize context-free languages and finite automata recognize regular languages.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Calculation",
-        "D": "Conceptual"
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S14-Q10",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Multimedia Authoring",
-      "concept": "Multimedia authoring system tools",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "ASCII",
+      "concept": "Two types of ASCII",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Which of the following is a multimedia authoring system software tool?",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "The two types of ASCII are:",
       "options": {
-        "A": "Authorware",
-        "B": "Adobe Illustrator",
-        "C": "CorelDraw",
-        "D": "Adobe Photoshop",
+        "A": "ASCII-8 and ASCII-16",
+        "B": "ASCII-7 and ASCII-8",
+        "C": "ASCII-4 and ASCII-8",
+        "D": "ASCII-4 and ASCII-16",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Multimedia authoring tools include Macromedia/Adobe Flash, Director, Authorware and Quest. Illustrator and CorelDraw are vector image software, and Photoshop is pixel-based image software.",
+      "explanation": "ASCII-7 represents 128 characters and ASCII-8 represents 256 characters.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
       }
     },
     {
@@ -277,103 +277,130 @@
       "type": "single",
       "difficulty": "Easy",
       "topic": "Computer Networks",
-      "subtopic": "Network Types by Access",
-      "concept": "Extranet",
+      "subtopic": "Error Control",
+      "concept": "CRC purpose",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "A network that is shared between two companies is called:",
+      "sourceRef": "TRE 3.0 level: Error Control",
+      "question": "CRC is a technique used in computer networks for:",
       "options": {
-        "A": "Intranet",
-        "B": "Internet",
-        "C": "Extranet",
-        "D": "Ethernet",
+        "A": "Congestion control",
+        "B": "Data encryption",
+        "C": "Error detection",
+        "D": "Address mapping",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "By access, the Internet is open to all, an intranet is only for employees, and an extranet is between two companies.",
+      "explanation": "Cyclic Redundancy Check adds check bits so that the receiver can detect transmission errors.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S14-Q12",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "HTML Singleton Tags",
-      "concept": "Unpaired HTML tag",
+      "topic": "Operating Systems",
+      "subtopic": "CPU Scheduling",
+      "concept": "SRTF is the preemptive form of SJF",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Which of the following is an unpaired (singleton) HTML tag that has no closing tag?",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "Which CPU scheduling algorithm is the preemptive version of Shortest Job First?",
       "options": {
-        "A": "<p>",
-        "B": "<ol>",
-        "C": "<td>",
-        "D": "<meta>",
+        "A": "Non-preemptive Priority",
+        "B": "Round Robin",
+        "C": "Shortest Remaining Time First",
+        "D": "First-Come, First-Served",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "<meta> gives metadata and is an unpaired tag, like <br>, <hr>, <img>, <input> and <link>. <p>, <ol> and <td> have closing tags.",
+      "explanation": "SRTF preempts the running job when a new job with a shorter remaining time arrives; SJF itself is non-preemptive.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "C": "Conceptual"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S14-Q13",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Logical Operators",
-      "concept": "Value returned by and operator",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Registers and Counters",
+      "concept": "SISO clock pulses",
       "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "What is the output of the following Python code?\n\nx = 100\ny = 50\nprint(x and y)",
+      "sourceRef": "TRE 3.0 level: Registers and Counters",
+      "question": "How many clock pulses are needed to load 4 bits into a 4-bit serial-in shift register?",
       "options": {
-        "A": "50",
-        "B": "True",
-        "C": "100",
-        "D": "150",
+        "A": "2",
+        "B": "8",
+        "C": "1",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "The and operator returns y when x is truthy. Since 100 is truthy, x and y gives 50.",
+      "explanation": "One bit enters per clock pulse. A parallel-in register would need only one pulse.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Conceptual",
-        "D": "Question Misread"
+        "A": "Calculation",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S14-Q14",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "PostgreSQL",
-      "concept": "Maximum table name length in PostgreSQL",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Linked List Applications",
+      "concept": "Circular linked list for Round Robin CPU allocation",
       "source": "Generated",
       "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "What is the maximum length of a table name in PostgreSQL as per the syllabus?",
+      "question": "Which type of linked list is used for allocating the CPU to resources in Round Robin scheduling?",
       "options": {
-        "A": "32 characters",
-        "B": "128 characters",
-        "C": "64 characters",
-        "D": "255 characters",
+        "A": "Linked Stack Structure",
+        "B": "Circular Linked List",
+        "C": "Singly Linked List",
+        "D": "Doubly Linked List",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A circular linked list is used for allocating CPU in Round Robin scheduling. A doubly linked list is used for Undo and Redo.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S14-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Video Formats",
+      "concept": "AVI full form",
+      "source": "Generated",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "In video file formats, AVI stands for:",
+      "options": {
+        "A": "Audio Visual Integration",
+        "B": "Animated Video Image",
+        "C": "Audio Video Interleave",
+        "D": "Advanced Video Interface",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "The maximum length of a table name in PostgreSQL is given as 64 characters.",
+      "explanation": "AVI is Audio Video Interleave, a video container format.",
       "distractorMistakeType": {
         "A": "Memory/Fact",
         "B": "Memory/Fact",
@@ -381,80 +408,53 @@
       }
     },
     {
-      "id": "S14-Q15",
-      "type": "multiple",
-      "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing",
-      "concept": "Alpha, beta, regression and black-box testing",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Which of the following statements about software testing are correct? (Select all that apply)",
-      "options": {
-        "A": "Beta testing is done by the development team at the developer's site.",
-        "B": "Alpha testing is performed at the developer's end.",
-        "C": "In black-box testing, the internal code is visible to the tester.",
-        "D": "Regression testing reruns previous test cases after maintenance.",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B",
-        "D"
-      ],
-      "explanation": "Alpha testing happens at the developer's end, and regression testing reruns earlier test cases after maintenance. Beta testing is done at the client end, and in black-box testing the internal design is not considered.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
       "id": "S14-Q16",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Functions",
-      "concept": "Scalar vs aggregate functions",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "insertion best case",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "Which of the following is an SQL scalar function rather than an aggregate function?",
+      "sourceRef": "TRE 3.0 level: Sorting",
+      "question": "What is the best-case time complexity of insertion sort?",
       "options": {
-        "A": "MID()",
-        "B": "FIRST()",
-        "C": "COUNT()",
-        "D": "LAST()",
+        "A": "O(n)",
+        "B": "O(n²)",
+        "C": "O(1)",
+        "D": "O(n log n)",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "MID() extracts characters from a text field and is a scalar function. FIRST(), LAST() and COUNT() return a single value from a column and are aggregate functions.",
+      "explanation": "For an already sorted list, each element needs only one comparison.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "B": "Memory/Fact",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S14-Q17",
       "type": "single",
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "CPU Architecture Types",
-      "concept": "CISC processor example",
+      "subtopic": "ALU",
+      "concept": "Logic section compares and merges data",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Which of the following processors is an example of CISC architecture?",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Which section of the CPU performs operations such as comparing, selecting, matching and merging of data?",
       "options": {
-        "A": "DEC Alpha 21064",
-        "B": "Intel Pentium Pro",
-        "C": "Motorola MC88100",
-        "D": "Intel IA-64",
+        "A": "Control unit",
+        "B": "Logic section of the ALU",
+        "C": "Memory unit (registers)",
+        "D": "Arithmetic section of the ALU",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Intel 386/486 and the Pentium family are CISC examples. DEC Alpha and MC88100 are RISC, and IA-64 is EPIC.",
+      "explanation": "The logic section of the ALU performs comparing, selecting, matching and merging; the arithmetic section does addition, subtraction and so on.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -464,108 +464,108 @@
     {
       "id": "S14-Q18",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Cryptography Basics",
-      "concept": "Role of a cryptanalyst",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Scheduling",
+      "concept": "throughput definition",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "A person who attempts to break ciphertext in order to obtain the original plaintext is called a:",
+      "sourceRef": "TRE 3.0 level: Scheduling",
+      "question": "In CPU scheduling, the number of processes completed per unit time is called:",
       "options": {
-        "A": "Cryptographer",
-        "B": "Steganographer",
-        "C": "Key distributor",
-        "D": "Cryptanalyst",
+        "A": "CPU utilisation",
+        "B": "Throughput",
+        "C": "Response time",
+        "D": "Turnaround time",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "A cryptanalyst attempts to break ciphertext to recover the original plaintext.",
+      "explanation": "Throughput counts completed processes per unit time. Turnaround time is measured for a single process.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
+        "A": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S14-Q19",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Ports and Protocols",
-      "concept": "DHCP server port number",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory",
+      "concept": "cache RAM type",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "A DHCP client sends a request to the DHCP server. Which port number does the server use?",
+      "sourceRef": "TRE 3.0 level: Memory",
+      "question": "Cache memory is generally made of which type of memory?",
       "options": {
-        "A": "68",
-        "B": "53",
-        "C": "110",
-        "D": "67",
+        "A": "SRAM",
+        "B": "EPROM",
+        "C": "DRAM",
+        "D": "Flash memory",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "DHCP server uses port 67 (client sends to server) and DHCP client uses port 68 (server sends to client). Port 53 is DNS and 110 is POP3.",
+      "explanation": "SRAM is faster than DRAM, so it is used for cache. DRAM is used for main memory.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
         "B": "Memory/Fact",
-        "C": "Memory/Fact"
+        "C": "Confusion Between Concepts",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S14-Q20",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "C++, Java & OOP",
-      "subtopic": "OOPS Basics",
-      "concept": "C++ as semi-object-oriented language",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Structures and Classes",
+      "concept": "Default access of struct vs class",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "How is C++ classified in terms of object orientation?",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "In C++, what is the default access of members of a struct and of a class?",
       "options": {
-        "A": "Pure object-oriented language",
-        "B": "Purely procedural language",
-        "C": "Semi-object-oriented language",
-        "D": "Purely functional language",
+        "A": "Both are private by default",
+        "B": "struct: public, class: private",
+        "C": "struct: private, class: public",
+        "D": "Both are public by default",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "C++ is a semi-object-oriented programming language. Smalltalk is the 100% (pure) object-oriented language.",
+      "explanation": "Structure members are public by default, while class members are private by default.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
+        "A": "Conceptual",
+        "C": "Careless Error",
         "D": "Conceptual"
       }
     },
     {
       "id": "S14-Q21",
       "type": "single",
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Linked List Types",
-      "concept": "Null pointer count in linked lists",
+      "subtopic": "Arrays",
+      "concept": "disadvantage of arrays",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "Which type of linked list contains exactly two null pointers?",
+      "sourceRef": "TRE 3.0 level: Arrays",
+      "question": "Which of the following is a disadvantage of a static array?",
       "options": {
-        "A": "Singly linked list",
-        "B": "Circular linked list",
-        "C": "Circular doubly linked list",
-        "D": "Doubly linked list",
+        "A": "Its elements cannot be accessed directly",
+        "B": "It needs an extra pointer for each element",
+        "C": "It cannot store elements of the same type",
+        "D": "Its size cannot be changed at run time",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "A doubly linked list has two null pointers (start and end). A singly linked list has one, and a circular linked list has none because the last node points back to the head.",
+      "explanation": "The size of a static array is fixed, so memory may be wasted or fall short.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "B": "Memory/Fact",
         "C": "Conceptual"
       }
     },
@@ -573,108 +573,108 @@
       "id": "S14-Q22",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Inline Functions",
-      "concept": "inline keyword copies body to call site",
+      "topic": "Software Engineering",
+      "subtopic": "Software Quality",
+      "concept": "SQA full form",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "In C++, which keyword creates a function whose body is copied to the location of the function call at compile time?",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "In software engineering, the abbreviation SQA stands for:",
       "options": {
-        "A": "static",
-        "B": "register",
-        "C": "inline",
-        "D": "mutable",
+        "A": "Software Quality Analysis",
+        "B": "System Quality Audit",
+        "C": "Software Quality Assurance",
+        "D": "Standard Quality Assurance",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "An inline function, created with the inline keyword, has its body copied to the call location at compile time, which may make execution faster.",
+      "explanation": "SQA stands for Software Quality Assurance, the activity of ensuring the software process and product meet quality standards.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S14-Q23",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Types of Operating Systems",
-      "concept": "Single-user single-tasking OS",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queues",
+      "concept": "priority queue removal",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Which of the following is an example of a single-user, single-tasking operating system?",
+      "sourceRef": "TRE 3.0 level: Queues",
+      "question": "In a priority queue, which element is removed first?",
       "options": {
-        "A": "macOS",
-        "B": "MS-DOS",
-        "C": "Windows Server",
-        "D": "Windows 2000",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "MS-DOS is single-user, single-tasking. Windows and macOS are single-user multi-tasking, Windows Server is multi-user multi-tasking, and Windows 2000 is a client/server OS.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S14-Q24",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "Primary Machines in TOC",
-      "concept": "Linear bounded automata",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which of the four primary machines in TOC is described as a type of Turing machine with limited memory?",
-      "options": {
-        "A": "Linear bounded automata",
-        "B": "Pushdown automata",
-        "C": "Finite automata",
-        "D": "Universal Turing machine",
+        "A": "Element with the highest priority",
+        "B": "Element inserted first",
+        "C": "Element at the middle",
+        "D": "Element inserted last",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "A linear bounded automaton is a Turing machine with limited memory. Finite automata recognize regular languages and pushdown automata recognize context-free languages.",
+      "explanation": "Removal depends on priority, not on arrival order.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "C": "Memory/Fact",
         "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S14-Q24",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "IoT Protocols",
+      "concept": "Creator of MQTT",
+      "source": "Generated",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "Who is credited with creating the MQTT protocol?",
+      "options": {
+        "A": "Robert Cailliau",
+        "B": "Vint Cerf",
+        "C": "Tim Berners-Lee",
+        "D": "Andy Stanford-Clark",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "MQTT was created by Andy Stanford-Clark and is associated with IBM. Berners-Lee and Cailliau are linked to the WWW and Vint Cerf to the Internet.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
       }
     },
     {
       "id": "S14-Q25",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Microprocessor Generations",
-      "concept": "8086 generation and bit width",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Exception Handling",
+      "concept": "Non-C++ exception keyword",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "The Intel 8086 microprocessor belongs to which generation and bit width?",
+      "sourceRef": "TRE 3.0 level: Exception Handling",
+      "question": "Which of the following is NOT an exception handling keyword in C++?",
       "options": {
-        "A": "2nd generation, 8-bit",
-        "B": "3rd generation, 16-bit",
-        "C": "4th generation, 32-bit",
-        "D": "1st generation, 4-bit",
+        "A": "finally",
+        "B": "catch",
+        "C": "throw",
+        "D": "try",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "3rd generation microprocessors are 16-bit (8086, 8088, 80186, 80188, 80286). The 8-bit 2nd generation includes 8008, 8080 and 8085.",
+      "explanation": "C++ uses try, throw and catch. The finally block exists in Java but not in C++.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
+        "B": "Question Misread",
         "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "D": "Confusion Between Concepts"
       }
     }
   ]

@@ -5,132 +5,159 @@
     {
       "id": "D25-Q01",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversal",
-      "concept": "DFS uses stack",
+      "difficulty": "Hard",
+      "topic": "Python Programming",
+      "subtopic": "Functions",
+      "concept": "mutable default argument",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p33",
-      "question": "Depth First Search (DFS) is implemented using which data structure?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following Python code?\ndef add(x, L=[]):\n    L.append(x)\n    return L\nadd(1)\nprint(add(2))",
       "options": {
-        "A": "Array of lists",
-        "B": "Stack",
-        "C": "Priority queue",
-        "D": "Queue",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "DFS goes as deep as possible before backtracking, which is implemented using a stack (or recursion).",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D25-Q02",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Languages",
-      "concept": "Number of SQL language types",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p21",
-      "question": "How many types of SQL sub-languages are commonly listed (DDL, DML, DCL, TCL, DQL)?",
-      "options": {
-        "A": "5",
-        "B": "6",
-        "C": "4",
-        "D": "3",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The five SQL sub-languages are DDL, DML, DCL, TCL and DQL (Data Query Language).",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D25-Q03",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Units",
-      "concept": "Bit full form",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p2",
-      "question": "The term 'bit' is short for:",
-      "options": {
-        "A": "Binary Interface",
-        "B": "Basic Information Token",
-        "C": "Binary Digit",
-        "D": "Byte Integer",
+        "A": "[2, 1]",
+        "B": "[2]",
+        "C": "[1, 2]",
+        "D": "[1]",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "A bit is a Binary Digit, taking the value 0 or 1.",
+      "explanation": "The default list is created only once, when the function is defined, so both calls append to the same list.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "D": "Careless Error"
       }
     },
     {
-      "id": "D25-Q04",
+      "id": "D25-Q02",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Graph Algorithms",
-      "concept": "Data structures behind graph algorithms",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Machine Learning",
+      "concept": "kNN majority vote",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q32",
-      "question": "What are the appropriate data structures for the following algorithms, respectively? 1. Breadth-First Search 2. Depth-First Search 3. Prim's MST 4. Kruskal's MST",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a k-nearest neighbour classifier, the training points at distances 1, 2, 3, 4 and 5 from a new point have classes A, B, B, A and A. What class is predicted for k = 3 and for k = 5?",
       "options": {
-        "A": "Stack, Queue, Priority Queue, Union-Find",
-        "B": "Queue, Stack, Priority Queue, Union-Find",
-        "C": "Queue, Stack, Union-Find, Priority Queue",
-        "D": "Stack, Queue, Union-Find, Priority Queue",
+        "A": "A in each case",
+        "B": "B for k = 3 and A for k = 5",
+        "C": "A for k = 3 and B for k = 5",
+        "D": "B in each case",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "BFS uses a queue, DFS uses a stack, Prim's algorithm picks the minimum edge with a priority queue, and Kruskal's algorithm detects cycles with a union-find (disjoint set) structure.",
+      "explanation": "The three nearest points are A, B, B, so B wins. All five points give three votes for A, so A wins.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "A": "Careless Error",
+        "C": "Careless Error",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D25-Q03",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Flip-Flops",
+      "concept": "nand latch forbidden input",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "For a basic SR latch made of two cross-coupled NAND gates with active-low inputs S' and R', the forbidden input is",
+      "options": {
+        "A": "S' = 1, R' = 0",
+        "B": "S' = 0, R' = 1",
+        "C": "S' = 0, R' = 0",
+        "D": "S' = 1, R' = 1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A 0 at either NAND input forces its output to 1, so both outputs become 1. In a NAND latch, 1, 1 is the hold state.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
         "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D25-Q04",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL Functions",
+      "concept": "mod plus power",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of this MySQL query?\nSELECT MOD(17, 5) + POWER(2, 3);",
+      "options": {
+        "A": "10",
+        "B": "9",
+        "C": "11",
+        "D": "8",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "MOD(17, 5) gives the remainder 2 and POWER(2, 3) gives 8, so the sum is 10.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D25-Q05",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gates",
-      "concept": "Bubble meaning",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Inheritance",
+      "concept": "containership has-a relation",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p5",
-      "question": "In logic gate symbols, a small bubble (circle) at an input or output indicates:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A class Car has a data member of class Engine. This design represents which relationship?",
       "options": {
-        "A": "A clock signal",
-        "B": "A ground connection",
-        "C": "Amplification",
-        "D": "Inversion (complement)",
+        "A": "Containership (has-a)",
+        "B": "Polymorphism (acts-as)",
+        "C": "Inheritance (is-a)",
+        "D": "Friendship (uses-a)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "An object of one class placed as a member in another is containership (composition), a has-a relation. Inheritance would mean that a Car is an Engine, which is wrong.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D25-Q06",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Software Design",
+      "concept": "Stamp coupling",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Module A passes a complete student record to module B, although B uses only the roll number. The coupling between them is:",
+      "options": {
+        "A": "data coupling",
+        "B": "common coupling",
+        "C": "control coupling",
+        "D": "stamp coupling",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "A bubble represents inversion; for example NAND is an AND gate with a bubble on its output.",
+      "explanation": "Passing a whole data structure when only part is needed is stamp coupling. Passing only the roll number would be data coupling.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -138,111 +165,84 @@
       }
     },
     {
-      "id": "D25-Q06",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Port Numbers",
-      "concept": "POP3 port",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "POP3 (Post Office Protocol version 3) uses which port?",
-      "options": {
-        "A": "194",
-        "B": "25",
-        "C": "110",
-        "D": "143",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "POP3 retrieves email on port 110; IMAP uses 143.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
       "id": "D25-Q07",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "File Formats and Extensions",
-      "concept": "Vector file formats",
+      "topic": "Operating Systems",
+      "subtopic": "Inter-process Communication",
+      "concept": "Kernel role in IPC models",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "Which group contains only vector file formats?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about inter-process communication:\n1. In shared memory, a system call is needed for every read and write of the shared region.\n2. In message passing, the kernel is normally involved in each send and receive.\nWhich is/are correct?",
       "options": {
-        "A": "JPG, SVG, PNG",
-        "B": "JPG, GIF, TIFF",
-        "C": "EPS, AI, SVG",
-        "D": "PSD, PNG, BMP",
+        "A": "2 only",
+        "B": "1 only",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "EPS, AI, SVG (and PDF) are vector formats, while JPG, GIF, TIF, PSD and PNG are raster formats.",
+      "explanation": "With shared memory the kernel is needed only to set up the region; later accesses are ordinary memory accesses. Message passing uses system calls for each transfer.",
       "distractorMistakeType": {
-        "A": "Careless Error",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D25-Q08",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "ROUND Function",
-      "concept": "ROUND negative length",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "E-commerce",
+      "concept": "edifact standard",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p22",
-      "question": "What is the result of SELECT ROUND(125.9152, -2);?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "UN/EDIFACT and ANSI X12, used in e-commerce, are:",
       "options": {
-        "A": "125.91",
-        "B": "100",
-        "C": "130",
-        "D": "126",
+        "A": "Networks for transferring money abroad",
+        "B": "Standards for the format of EDI documents",
+        "C": "Standards for compressing product images",
+        "D": "Algorithms for encrypting card numbers",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "A length of -2 rounds to the nearest multiple of 100; 125.9152 rounds to 100.",
+      "explanation": "They fix the structure of documents such as orders and invoices, so computers of different companies can exchange them without re-typing.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Calculation",
-        "D": "Conceptual"
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D25-Q09",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Network Devices",
-      "concept": "Device that is NOT data link",
+      "difficulty": "Easy",
+      "topic": "Theory of Computation",
+      "subtopic": "Regular Expressions and Languages",
+      "concept": "string not in regex",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p10",
-      "question": "Which device does NOT operate at the Data Link layer?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which string is NOT generated by the regular expression 0*1*?",
       "options": {
-        "A": "Layer-2 switch",
-        "B": "Hub",
-        "C": "Switch",
-        "D": "Bridge",
+        "A": "00",
+        "B": "010",
+        "C": "111",
+        "D": "0011",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "A hub simply repeats bits to all ports and works at the Physical layer, whereas switches and bridges use MAC addresses at the Data Link layer.",
+      "explanation": "0*1* never allows a 0 after a 1, so 010 cannot be generated. Either part may be empty.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Question Misread"
       }
     },
     {
@@ -250,319 +250,238 @@
       "type": "single",
       "difficulty": "Hard",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversal",
-      "concept": "Postorder from inorder and preorder",
+      "subtopic": "Linked Lists",
+      "concept": "Pair exchange trace",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q50",
-      "question": "The inorder traversal of a binary tree is 8 12 20 22 25 30 40 and its preorder traversal is 22 12 8 20 30 25 40. What is its postorder traversal?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A singly linked list contains 1, 2, 3, 4, 5, 6, 7 in order. The function below is called with the head pointer. What does the list contain afterwards?\nvoid f(struct node *p) {\n  int t;\n  while (p && p->next) {\n    t = p->data; p->data = p->next->data;\n    p->next->data = t;\n    p = p->next->next;\n  }\n}",
       "options": {
-        "A": "12 25 40 30 22 20 8",
-        "B": "22 30 40 25 12 20 8",
-        "C": "8 20 12 25 40 30 22",
-        "D": "8 12 25 40 30 22 20",
+        "A": "2, 3, 4, 5, 6, 7, 1",
+        "B": "2, 1, 4, 3, 6, 5, 7",
+        "C": "7, 6, 5, 4, 3, 2, 1",
+        "D": "1, 3, 2, 5, 4, 7, 6",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Root 22 has left subtree {8, 12, 20} with root 12 (children 8, 20) and right subtree {25, 30, 40} with root 30 (children 25, 40). Postorder (left, right, root) gives 8 20 12 25 40 30 22.",
+      "explanation": "The loop swaps the data of each pair of adjacent nodes and then jumps two nodes ahead. Node 7 has no partner, so it is unchanged.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "D": "Calculation"
+        "A": "Question Misread",
+        "C": "Conceptual",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D25-Q11",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "assert",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "The Python keyword 'assert' is mainly used for:",
-      "options": {
-        "A": "Debugging, by testing that a condition is true",
-        "B": "Defining a loop",
-        "C": "Importing a module",
-        "D": "Declaring a constant",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "assert checks a condition and raises AssertionError if it is false, which helps in debugging.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D25-Q12",
-      "type": "single",
       "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "SOP and POS",
-      "concept": "Canonical POS identification",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Streams and files",
+      "concept": "match file pointer functions",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q276",
-      "question": "The expression (X + Y + Z)(X + Y + Z') is a product of sum terms in which each term contains every variable. It is therefore in:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the C++ file function with its work:\nP. seekg()  Q. tellg()  R. seekp()  S. tellp()\n1. Reports the put pointer position\n2. Moves the get pointer\n3. Reports the get pointer position\n4. Moves the put pointer",
       "options": {
-        "A": "Canonical (standard) SOP form",
-        "B": "A mixed form that is neither SOP nor POS",
-        "C": "Minimal SOP form",
-        "D": "Canonical (standard) POS form",
+        "A": "P-3, Q-2, R-1, S-4",
+        "B": "P-4, Q-1, R-2, S-3",
+        "C": "P-2, Q-1, R-4, S-3",
+        "D": "P-2, Q-3, R-4, S-1",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "A product of sum terms is POS, and when every sum term contains all the variables (a maxterm), it is the canonical or standard POS form.",
+      "explanation": "seek moves and tell reports; the last letter g stands for get (reading) and p for put (writing).",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
+        "B": "Confusion Between Concepts",
+        "C": "Careless Error"
+      }
+    },
+    {
+      "id": "D25-Q12",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graphs",
+      "concept": "In-degree and out-degree sum",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a directed graph with 12 edges, the sum of the in-degrees of all vertices is",
+      "options": {
+        "A": "11",
+        "B": "12",
+        "C": "24",
+        "D": "6",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Each directed edge adds exactly 1 to the in-degree of one vertex. The value 24 is the sum of in-degrees and out-degrees together.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "C": "Confusion Between Concepts",
+        "D": "Calculation"
       }
     },
     {
       "id": "D25-Q13",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT",
-      "concept": "Number of IoT types",
+      "topic": "Computer Networks",
+      "subtopic": "Network Devices",
+      "concept": "Router separating hubs",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p17",
-      "question": "IoT is commonly classified as Consumer IoT, Commercial IoT, Internet of Military Things (IoMT), Industrial IoT (IIoT) and Infrastructure IoT. Into how many types does this classification divide IoT?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A router connects three LANs through three interfaces, and each LAN consists of computers attached to a single hub. The numbers of collision domains and broadcast domains are",
       "options": {
-        "A": "5",
-        "B": "3",
-        "C": "7",
-        "D": "4",
+        "A": "1 and 1",
+        "B": "3 and 1",
+        "C": "1 and 3",
+        "D": "3 and 3",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "The five types are Consumer IoT, Commercial IoT, Military Things (IoMT), Industrial IoT (IIoT) and Infrastructure IoT.",
+      "explanation": "A hub keeps its whole LAN in one collision domain, and each router interface ends both collision and broadcast domains. So there are 3 of each.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D25-Q14",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Computer Hardware",
-      "concept": "RAM on motherboard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "Leaves in complete tree of even size",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q311",
-      "question": "Where is RAM located in a computer?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many leaf nodes are there in a complete binary tree with 50 nodes?",
       "options": {
-        "A": "Inside the monitor",
-        "B": "On the hard disk",
-        "C": "In peripheral devices",
-        "D": "On the motherboard",
+        "A": "24",
+        "B": "26",
+        "C": "25",
+        "D": "18",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "RAM modules plug into memory slots on the motherboard, close to the CPU.",
+      "explanation": "With the root at index 1, nodes 26 to 50 have no children because 2i exceeds 50, so there are 25 leaves.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D25-Q15",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Web Development",
-      "concept": "Front-end trio",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Transport Layer",
+      "concept": "Registered ports",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p42",
-      "question": "Which three core technologies are used in front-end development?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the IANA division of port numbers, the range 1024 to 49151 is known as",
       "options": {
-        "A": "Java, C# and Kotlin",
-        "B": "HTML, CSS and JavaScript",
-        "C": "PHP, MySQL and Ruby",
-        "D": "Python, Golang and Oracle",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "HTML gives structure, CSS gives style and JavaScript adds interactivity on the client side.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D25-Q16",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "nonlocal",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Inside a nested function, which keyword allows you to modify a variable of the enclosing (outer) function that is not global?",
-      "options": {
-        "A": "local",
-        "B": "outer",
-        "C": "global",
-        "D": "nonlocal",
+        "A": "dynamic ports",
+        "B": "private ports",
+        "C": "well-known ports",
+        "D": "registered ports",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "nonlocal binds the name to the nearest enclosing function scope, excluding the global scope.",
+      "explanation": "Ports 0 to 1023 are well-known, 1024 to 49151 are registered, and 49152 to 65535 are dynamic (private) ports.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Conceptual",
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D25-Q16",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Process Synchronisation",
+      "concept": "Dining philosophers prevention",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Five philosophers share five forks, one between each pair, and each needs two forks to eat. Deadlock is surely avoided if:",
+      "options": {
+        "A": "at most 4 philosophers may sit at a time",
+        "B": "each philosopher holds a fork until fed",
+        "C": "each philosopher picks up the left fork first",
+        "D": "all philosophers get hungry at the same time",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "With at most 4 seated, at least one can get both forks. If all five pick up the left fork first, a circular wait can form.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D25-Q17",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Basics",
-      "concept": "IoT full form",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "overflow detection example",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q19",
-      "question": "What is the full form of IoT?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Using 8-bit 2's complement numbers, which addition causes overflow?",
       "options": {
-        "A": "Internet of Technology",
-        "B": "Internet of Things",
-        "C": "Incorporate of Technology",
-        "D": "Incorporate of Things",
+        "A": "(+100) + (+50)",
+        "B": "(+100) + (-50)",
+        "C": "(-60) + (-60)",
+        "D": "(+90) + (+30)",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "IoT stands for Internet of Things: physical devices connected to the internet that collect and exchange data.",
+      "explanation": "The range is -128 to +127, and +150 is outside it. The other results, 50, -120 and 120, all fit.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "B": "Conceptual",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D25-Q18",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Java Comments",
-      "concept": "Single-line comment syntax",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p46",
-      "question": "A single-line comment in Java starts with:",
-      "options": {
-        "A": "//",
-        "B": "<!--",
-        "C": "#",
-        "D": "/*",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Single-line comments in Java begin with a double forward slash (//).",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D25-Q19",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Sorting Algorithms",
-      "concept": "Not a sorting algorithm",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p35",
-      "question": "Which of the following is NOT a sorting algorithm?",
-      "options": {
-        "A": "Bucket sort",
-        "B": "Shell sort",
-        "C": "Binary search",
-        "D": "Radix sort",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Binary search is a searching technique; shell, radix and bucket sort are sorting algorithms.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D25-Q20",
-      "type": "single",
-      "difficulty": "Easy",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Storage Devices",
-      "concept": "Solid-state storage",
+      "subtopic": "Registers, Buses and Instruction Cycle",
+      "concept": "Register function match",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q109",
-      "question": "Which of the following is an example of a solid-state storage device?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the register with its content:\nP. PC   Q. IR   R. MAR   S. SP\n1. Address of the memory word being accessed\n2. Instruction being decoded\n3. Address of the top of the stack\n4. Address of the next instruction",
       "options": {
-        "A": "USB flash drive",
-        "B": "DVD",
-        "C": "CD",
-        "D": "Hard drive",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "USB flash drives use flash memory with no moving parts; hard drives are magnetic and CDs/DVDs are optical.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D25-Q21",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Presentation Layer",
-      "concept": "Encryption layer",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p11",
-      "question": "Translation, encryption and decryption of data are functions of which OSI layer?",
-      "options": {
-        "A": "Transport layer",
-        "B": "Session layer",
-        "C": "Network layer",
-        "D": "Presentation layer",
+        "A": "P-2, Q-4, R-1, S-3",
+        "B": "P-4, Q-2, R-3, S-1",
+        "C": "P-1, Q-2, R-4, S-3",
+        "D": "P-4, Q-2, R-1, S-3",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "The Presentation layer handles data translation (format conversion), encryption/decryption and compression.",
+      "explanation": "PC points to the next instruction, IR holds the current one, MAR holds a memory address and SP points to the stack top.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -570,84 +489,165 @@
       }
     },
     {
-      "id": "D25-Q22",
+      "id": "D25-Q19",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Chomsky Hierarchy",
-      "concept": "Type 1 grammar",
+      "topic": "Computer Networks",
+      "subtopic": "Transmission Media",
+      "concept": "Condition for total internal reflection",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p45",
-      "question": "Which Chomsky type corresponds to context-sensitive grammar?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Light travelling in the core of an optical fibre is completely reflected back at the core-cladding boundary when the angle of incidence is",
       "options": {
-        "A": "Type 1",
-        "B": "Type 0",
-        "C": "Type 3",
-        "D": "Type 2",
+        "A": "equal to the critical angle",
+        "B": "less than the critical angle",
+        "C": "greater than the critical angle",
+        "D": "equal to zero degrees",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Total internal reflection needs an angle of incidence greater than the critical angle, with a denser core and a less dense cladding. At exactly the critical angle the ray travels along the boundary.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D25-Q20",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Disk Scheduling",
+      "concept": "Time to read one sector",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A disk makes one full rotation in 10 ms and has 200 sectors on each track. Once the head is at the start of a sector, how long does reading that sector take?",
+      "options": {
+        "A": "20 ms",
+        "B": "0.5 ms",
+        "C": "0.05 ms",
+        "D": "5 ms",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "All 200 sectors pass under the head in 10 ms, so one sector takes 10 / 200 = 0.05 ms. The value 5 ms is the average rotational latency.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D25-Q21",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Instruction Formats and Addressing Modes",
+      "concept": "Memory references for indirect",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Apart from fetching the instruction itself, how many memory references are needed to obtain an operand using memory indirect addressing?",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "0",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Type 1 is context-sensitive grammar, recognised by linear bounded automata.",
+      "explanation": "The first reference reads the effective address and the second reads the operand. Direct addressing needs one and immediate needs none.",
       "distractorMistakeType": {
-        "B": "Careless Error",
-        "C": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Calculation",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D25-Q22",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Registers and Counters",
+      "concept": "ripple counter total delay",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a 4-bit ripple counter each flip-flop has a propagation delay of 25 ns. The maximum total delay is",
+      "options": {
+        "A": "400 ns",
+        "B": "100 ns",
+        "C": "50 ns",
+        "D": "25 ns",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The change ripples through all four flip-flops one after another: 4 x 25 = 100 ns. In a synchronous counter it would be about 25 ns.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D25-Q23",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Threads",
-      "concept": "Thread smallest unit",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p49",
-      "question": "Which statement about threads is correct?",
-      "options": {
-        "A": "A thread is the smallest unit of a program that can be scheduled; a process can contain one or more threads",
-        "B": "Threads of the same process never share memory",
-        "C": "A thread can contain several processes",
-        "D": "A process can have only one thread",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "A process contains one or more threads; a thread is the smallest schedulable unit of execution and shares the process's resources.",
-      "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D25-Q24",
-      "type": "single",
       "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gates",
-      "concept": "XOR error detection",
+      "topic": "DBMS & SQL",
+      "subtopic": "Subqueries",
+      "concept": "greater than any vs all",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p6",
-      "question": "Which gate is commonly used for parity generation and error detection, and also in simple encryption?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A subquery returns the values 20, 30 and 50. For which value of Sal is Sal > ANY (subquery) TRUE but Sal > ALL (subquery) FALSE?",
       "options": {
-        "A": "NAND",
-        "B": "AND",
-        "C": "XOR",
-        "D": "NOT",
+        "A": "20",
+        "B": "10",
+        "C": "40",
+        "D": "60",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "XOR is used in arithmetic, error detection (parity), encryption and data selection, because it detects differences between bits.",
+      "explanation": "> ANY needs a value above the smallest (20), while > ALL needs a value above the largest (50). 40 meets only the first; 60 meets both.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "A": "Careless Error",
+        "B": "Careless Error",
         "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D25-Q24",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary Search Trees",
+      "concept": "Lowest common ancestor in BST",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Keys 50, 30, 70, 20, 40, 10, 35 are inserted in this order into an empty BST. The lowest common ancestor of 10 and 35 is",
+      "options": {
+        "A": "50",
+        "B": "20",
+        "C": "40",
+        "D": "30",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Starting at 50 both keys lie to the left, and at 30 the keys separate (10 < 30 < 35), so 30 is their lowest common ancestor.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "C": "Careless Error"
       }
     },
     {
@@ -655,26 +655,26 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "DBMS & SQL",
-      "subtopic": "SQL Queries",
-      "concept": "ORDER BY default ASC",
+      "subtopic": "Transactions & Schedules",
+      "concept": "conflicting operations",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q319",
-      "question": "If neither ASC nor DESC is specified after an SQL ORDER BY clause, which order is used by default?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "R means read and W means write. Which pair of operations of two transactions T1 and T2 is a conflicting pair?",
       "options": {
-        "A": "Random order",
-        "B": "DESC",
-        "C": "There is no default order",
-        "D": "ASC",
+        "A": "R1(X), W2(X)",
+        "B": "R1(X), R2(X)",
+        "C": "W1(X), W2(Y)",
+        "D": "R1(X), W2(Y)",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "ORDER BY sorts in ascending order (ASC) by default; DESC must be written explicitly.",
+      "explanation": "Operations conflict when they belong to different transactions, act on the same item and at least one of them is a write.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Memory/Fact",
-        "C": "Conceptual"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Careless Error"
       }
     }
   ]

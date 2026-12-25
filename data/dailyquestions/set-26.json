@@ -5,28 +5,28 @@
     {
       "id": "D26-Q01",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Graphs",
-      "concept": "Edges in a complete graph",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Cache Memory",
+      "concept": "Dirty bit",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q83",
-      "question": "What is the number of edges in a complete undirected graph with n vertices?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The dirty bit of a cache block is needed in the",
       "options": {
-        "A": "n^2",
-        "B": "n(n+1)/2",
-        "C": "n",
-        "D": "n(n-1)/2",
+        "A": "direct mapping technique",
+        "B": "write-through policy",
+        "C": "LRU replacement policy",
+        "D": "write-back policy",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Every pair of distinct vertices is joined by exactly one edge, so the count is nC2 = n(n-1)/2.",
+      "explanation": "In write-back, main memory is updated only when a modified block is replaced, and the dirty bit marks such blocks. Write-through updates memory on every write.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Calculation",
-        "C": "Conceptual"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
@@ -34,268 +34,268 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "Computer Networks",
-      "subtopic": "Network Topology",
-      "concept": "Hybrid topology",
+      "subtopic": "Signals and Encoding",
+      "concept": "ASK and noise",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "A network that combines two or more different topologies is called a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which digital-to-analog modulation technique is most easily affected by noise because the information is held in the strength of the carrier?",
       "options": {
-        "A": "Mesh topology",
-        "B": "Tree topology",
-        "C": "Star topology",
-        "D": "Hybrid topology",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "A hybrid topology is a combination of two or more topologies, such as star-bus or star-ring.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D26-Q03",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "ROM Types",
-      "concept": "EEPROM erased electrically",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q287",
-      "question": "In EEPROM, data is erased with the help of:",
-      "options": {
-        "A": "It cannot be erased",
-        "B": "Ultraviolet rays",
-        "C": "Transistors",
-        "D": "Electrical signals",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "EEPROM stands for Electrically Erasable Programmable ROM; it is erased with electrical signals. UV light is used for EPROM.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "D26-Q04",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Octal to Binary",
-      "concept": "540 octal to binary",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p3",
-      "question": "Convert (540)8 into binary.",
-      "options": {
-        "A": "110100000",
-        "B": "101100100",
-        "C": "101100000",
-        "D": "100101000",
+        "A": "PSK",
+        "B": "QPSK",
+        "C": "ASK",
+        "D": "FSK",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Replace each octal digit with 3 bits: 5 = 101, 4 = 100, 0 = 000, giving 101100000.",
+      "explanation": "Noise mainly changes the amplitude of a signal, so amplitude shift keying suffers most. FSK and PSK keep the amplitude constant.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Calculation",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "D26-Q05",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Queue",
-      "concept": "Priority queue",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p33",
-      "question": "In a hospital emergency ward, patients are served according to the seriousness of their condition rather than arrival time. Which queue models this?",
-      "options": {
-        "A": "Priority queue",
-        "B": "Deque",
-        "C": "Simple queue",
-        "D": "Circular queue",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "In a priority queue each element has a priority, and the highest-priority element is served first.",
-      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
-      "id": "D26-Q06",
+      "id": "D26-Q03",
       "type": "single",
       "difficulty": "Medium",
       "topic": "DBMS & SQL",
-      "subtopic": "SQL Queries",
-      "concept": "HAVING clause",
+      "subtopic": "Keys & Constraints",
+      "concept": "insert violating foreign key",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p21",
-      "question": "Which SQL clause is used to apply conditions on aggregate (grouped) values?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "DEPT has rows with DNo 10, 20 and 30 (primary key). In EMP, ENo is the primary key and DNo is a foreign key to DEPT that allows NULL. EMP has rows with ENo 101 and 102. Which new EMP row (ENo, EName, DNo) is rejected?",
       "options": {
-        "A": "WHERE",
-        "B": "HAVING",
-        "C": "ORDER BY",
-        "D": "FROM",
+        "A": "(105, 'Ravi', 10)",
+        "B": "(103, 'Ravi', 40)",
+        "C": "(106, 'Meena', 30)",
+        "D": "(104, 'Asha', NULL)",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "HAVING filters groups using aggregate conditions; WHERE filters individual rows.",
+      "explanation": "DNo 40 does not exist in DEPT, so referential integrity fails. NULL is allowed in a foreign key unless NOT NULL is declared.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Careless Error",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D26-Q04",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Wireless and Mobile Networks",
+      "concept": "Ad hoc mode",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Some laptops communicate directly with one another over Wi-Fi without any access point. This arrangement is called",
+      "options": {
+        "A": "roaming mode",
+        "B": "ad hoc mode",
+        "C": "infrastructure mode",
+        "D": "bridge mode",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "In ad hoc mode stations form a network by themselves. Infrastructure mode needs an access point.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D26-Q05",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graphs",
+      "concept": "Structure for cycle check in Kruskal",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which data structure is used in Kruskal's algorithm to test quickly whether an edge would form a cycle?",
+      "options": {
+        "A": "Disjoint set (union-find)",
+        "B": "Binary search tree",
+        "C": "Circular queue",
+        "D": "Hash table with chaining",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "If both end vertices of the edge belong to the same set, adding it would create a cycle. Otherwise the two sets are joined by a union.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "D26-Q06",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "JavaScript",
+      "concept": "parseInt vs Number",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of this JavaScript code?\nconsole.log(parseInt(\"12px\"), Number(\"12px\"));",
+      "options": {
+        "A": "NaN NaN",
+        "B": "12 NaN",
+        "C": "12 12",
+        "D": "NaN 12",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "parseInt reads digits from the start and stops at the first non-digit. Number needs the whole string to be numeric, otherwise it gives NaN.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D26-Q07",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Decimal to Binary",
-      "concept": "Bits needed",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Hashing",
+      "concept": "Longest chain in chaining",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p3",
-      "question": "What is the minimum number of bits needed to represent the decimal number 100 in binary?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Keys 5, 28, 19, 15, 20, 33, 12, 17 and 10 are inserted into a hash table with 9 slots using h(k) = k mod 9 and chaining. How many keys are in the longest chain?",
       "options": {
-        "A": "8",
-        "B": "7",
-        "C": "10",
-        "D": "6",
+        "A": "1",
+        "B": "3",
+        "C": "2",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "100 = 1100100 in binary, which has 7 bits (2^6 = 64 <= 100 < 128 = 2^7).",
+      "explanation": "Keys 28, 19 and 10 all have remainder 1, so slot 1 has 3 keys. Slot 6 has only 15 and 33.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "C": "Conceptual",
+        "A": "Conceptual",
+        "C": "Calculation",
         "D": "Calculation"
       }
     },
     {
       "id": "D26-Q08",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "E-commerce Models",
-      "concept": "Not C2C",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "Which of the following is NOT an example of a C2C platform?",
-      "options": {
-        "A": "IndiaMART",
-        "B": "OLX",
-        "C": "eBay",
-        "D": "Quikr",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "eBay, OLX and Quikr are consumer-to-consumer marketplaces, while IndiaMART is a B2B marketplace connecting businesses.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D26-Q09",
-      "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Transmission Media",
-      "concept": "Unguided media",
+      "topic": "DBMS & SQL",
+      "subtopic": "Normalization",
+      "concept": "1NF violation",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p16",
-      "question": "Which of the following is an example of unguided media?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a table CONTACT(ID, Name, Phone), the Phone cell of one row holds '98350, 70045'. Which normal form is violated?",
       "options": {
-        "A": "Coaxial cable",
-        "B": "Twisted pair cable",
-        "C": "Microwaves",
-        "D": "Fibre optic cable",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Unguided (wireless) media include radio waves, microwaves and infrared waves; cables are guided media.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D26-Q10",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversal",
-      "concept": "Standard binary tree traversals",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q4",
-      "question": "Which of the following is NOT a standard traversal technique for a binary tree?",
-      "options": {
-        "A": "Inorder traversal",
-        "B": "Randomized traversal",
-        "C": "Postorder traversal",
-        "D": "Preorder traversal",
+        "A": "3NF",
+        "B": "1NF",
+        "C": "BCNF",
+        "D": "2NF",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "The standard binary tree traversals are preorder, inorder, postorder (and level order); there is no standard 'randomized traversal'.",
+      "explanation": "1NF needs a single atomic value in every cell. Here one cell holds a list of two phone numbers.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D26-Q09",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary Search Trees",
+      "concept": "Valid BST preorder",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following can be the preorder traversal of a binary search tree?",
+      "options": {
+        "A": "40, 20, 30, 10, 60, 50",
+        "B": "40, 60, 50, 20, 10, 30",
+        "C": "40, 20, 10, 60, 30, 50",
+        "D": "40, 20, 10, 30, 60, 50",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "In preorder, once a key greater than a node appears, no later key in its subtree can be smaller than that node. In each of the other sequences a smaller key appears after the traversal has moved to the right of 20 or 40.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "C": "Careless Error"
+      }
+    },
+    {
+      "id": "D26-Q10",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "CPU Scheduling",
+      "concept": "Very small time quantum",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the main problem if the Round Robin time quantum is made extremely small?",
+      "options": {
+        "A": "The algorithm behaves like FCFS",
+        "B": "Only one process can stay in memory",
+        "C": "Context switch overhead becomes too high",
+        "D": "Long processes are never given the CPU",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Most of the CPU time then goes into switching. Behaving like FCFS is the result of a very large quantum.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D26-Q11",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Software Types",
-      "concept": "Software two categories",
+      "topic": "Python Programming",
+      "subtopic": "Data types",
+      "concept": "int truncates negative float",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p47",
-      "question": "Software is broadly classified into which two categories?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the value of int(-7.9) in Python?",
       "options": {
-        "A": "System software and Application software",
-        "B": "Open source and Freeware",
-        "C": "Hardware and Firmware",
-        "D": "Compiler and Interpreter",
+        "A": "-7",
+        "B": "7",
+        "C": "-7.0",
+        "D": "-8",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Software is broadly divided into system software (OS, drivers, translators, utilities) and application software (word processors, browsers etc.).",
+      "explanation": "int() cuts off the fractional part and moves towards zero, giving -7. math.floor(-7.9) would give -8.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
@@ -303,23 +303,131 @@
       "id": "D26-Q12",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Command Categories",
-      "concept": "DCL commands GRANT and REVOKE",
+      "topic": "Operating Systems",
+      "subtopic": "File Systems",
+      "concept": "Data through direct pointers",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q253",
-      "question": "Which of the following are DCL (Data Control Language) commands?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a UNIX-type inode with 12 direct block pointers and a block size of 4 KB, the largest file that can be reached using only direct pointers is:",
       "options": {
-        "A": "UPDATE and TRUNCATE",
-        "B": "COMMIT and ROLLBACK",
-        "C": "SELECT and INSERT",
-        "D": "GRANT and REVOKE",
+        "A": "48 KB",
+        "B": "3 KB",
+        "C": "12 KB",
+        "D": "16 KB",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Each direct pointer addresses one data block, so the size is 12 x 4 KB = 48 KB. Bigger files need the indirect pointers.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D26-Q13",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "PLA, PAL and ROM",
+      "concept": "rom size for functions",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A ROM is used to implement 3 output functions of the same 4 input variables. Its minimum size is",
+      "options": {
+        "A": "4 x 3 bits",
+        "B": "8 x 4 bits",
+        "C": "16 x 4 bits",
+        "D": "16 x 3 bits",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "DCL controls access rights: GRANT gives privileges and REVOKE removes them. COMMIT and ROLLBACK are TCL commands.",
+      "explanation": "4 inputs address 2^4 = 16 words, and each word stores one bit for each of the 3 outputs.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D26-Q14",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Classical Ciphers",
+      "concept": "Rail fence cipher",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The word COMPUTER is encrypted with a rail fence cipher of depth 2. The ciphertext is",
+      "options": {
+        "A": "CUOTMEPR",
+        "B": "OPTRCMUE",
+        "C": "CMUEOPTR",
+        "D": "RETUPMOC",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Write the letters alternately on two rows: C M U E and O P T R. Reading row by row gives CMUEOPTR.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D26-Q15",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Boolean Algebra",
+      "concept": "self dual function",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following functions is self-dual?",
+      "options": {
+        "A": "AB + C",
+        "B": "A XOR B",
+        "C": "A + BC",
+        "D": "AB + BC + CA",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Replacing + with . gives (A+B)(B+C)(C+A), which expands back to AB + BC + CA. The dual of XOR is XNOR.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D26-Q16",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Quality and Maintenance",
+      "concept": "CMM Defined level",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An organisation has documented a standard software process, and all its projects follow it, but it does not yet control the process by measurement. Its CMM level is:",
+      "options": {
+        "A": "Optimizing",
+        "B": "Managed",
+        "C": "Repeatable",
+        "D": "Defined",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "At level 3 (Defined) the process is standardised across the organisation. Quantitative measurement and control come at level 4 (Managed).",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -327,246 +435,138 @@
       }
     },
     {
-      "id": "D26-Q13",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "del",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Which keyword is used to delete an object, such as a variable or list element, in Python?",
-      "options": {
-        "A": "del",
-        "B": "remove",
-        "C": "clear",
-        "D": "delete",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "del deletes objects or references; remove() and clear() are list methods, not keywords.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D26-Q14",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AI Basics",
-      "concept": "Father of AI",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p30",
-      "question": "Who is known as the founder (father) of Artificial Intelligence?",
-      "options": {
-        "A": "Alan Turing",
-        "B": "Charles Babbage",
-        "C": "John McCarthy",
-        "D": "Tim Berners-Lee",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "John McCarthy is regarded as the founder of AI; he coined the term Artificial Intelligence.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D26-Q15",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Automata Types",
-      "concept": "PDA recognises CFL",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p45",
-      "question": "Which machine is used to recognise context-free languages?",
-      "options": {
-        "A": "Mealy machine",
-        "B": "Linear bounded automaton",
-        "C": "Pushdown automaton",
-        "D": "Finite automaton",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "A pushdown automaton (a finite automaton plus a stack) accepts exactly the context-free languages.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D26-Q16",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "File Formats and Extensions",
-      "concept": "TIFF full form",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "TIFF stands for:",
-      "options": {
-        "A": "Tagged Interchange File Format",
-        "B": "Tagged Image File Format",
-        "C": "Transparent Image File Format",
-        "D": "Text Image File Format",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "TIFF is the Tagged Image File Format, a raster format used in publishing and scanning.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
       "id": "D26-Q17",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "OSI Protocols",
-      "concept": "Protocol layer mismatch",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java basics",
+      "concept": "main is static reason",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p11",
-      "question": "Which protocol and OSI layer pairing is INCORRECT?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Why is the main() method of a Java application declared static?",
       "options": {
-        "A": "ARP: Network layer",
-        "B": "ICMP: Transport layer",
-        "C": "HTTP: Application layer",
-        "D": "TCP: Transport layer",
+        "A": "It can then return a value to the JVM",
+        "B": "JVM can call it without creating an object",
+        "C": "It then runs faster than other methods",
+        "D": "Its local variables then become constants",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "ICMP (Internet Control Message Protocol) is a Network layer protocol, not a Transport layer protocol.",
+      "explanation": "When the program starts, no object exists. A static method belongs to the class, so the JVM can call it using only the class name.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D26-Q18",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "Normalization",
-      "concept": "Types of anomalies",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Algorithm Design Paradigms",
+      "concept": "Fractional knapsack value",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q280",
-      "question": "Into how many types are anomalies in DBMS commonly categorized?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Three items have (value, weight) = (60, 10), (100, 20) and (120, 30), and the knapsack capacity is 50. What is the maximum value if fractions of items may be taken?",
       "options": {
-        "A": "2",
-        "B": "3",
-        "C": "1",
-        "D": "4",
+        "A": "280",
+        "B": "180",
+        "C": "240",
+        "D": "220",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "There are three anomalies in poorly designed relations: insertion, deletion and update (modification) anomalies.",
+      "explanation": "By value per unit weight, the first two items are taken fully (160), and 20 of the 30 units of the third item add 80, giving 240. The value 220 is the 0/1 answer.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D26-Q19",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "File Systems",
-      "concept": "FAT versions chronology",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Structures and unions",
+      "concept": "arrow operator equivalence",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p48",
-      "question": "Which is the correct chronological order of FAT versions?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If p is a pointer to a structure having a member marks, then p->marks is equivalent to:",
       "options": {
-        "A": "FAT12, FAT16, FAT32",
-        "B": "FAT32, FAT16, FAT12",
-        "C": "FAT12, FAT32, FAT16",
-        "D": "FAT16, FAT12, FAT32",
+        "A": "*(p.marks)",
+        "B": "*p.marks",
+        "C": "&p.marks",
+        "D": "(*p).marks",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "FAT12 came first (around 1980), followed by FAT16 (1984) and FAT32 (1996).",
+      "explanation": "The brackets are needed because the dot has higher precedence than *. Without them, *p.marks means *(p.marks), which is wrong for a pointer p.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Careless Error",
-        "D": "Careless Error"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D26-Q20",
       "type": "single",
-      "difficulty": "Medium",
+      "difficulty": "Hard",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Computer History",
-      "concept": "First home computer",
+      "subtopic": "Pipelining and Speedup",
+      "concept": "Pipeline speedup for 100 tasks",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p1",
-      "question": "Which company launched its Personal Computer (model 5150) in 1981, the machine that popularised the term 'PC' for home and office users?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 5-segment pipeline has a 20 ns clock, and a non-pipelined unit takes 100 ns per task. What is the approximate speedup for 100 tasks?",
       "options": {
-        "A": "IBM",
-        "B": "Apple",
-        "C": "Intel",
-        "D": "Microsoft",
+        "A": "4.81",
+        "B": "4.00",
+        "C": "5.00",
+        "D": "20.00",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "IBM launched the IBM Personal Computer (model 5150) in 1981; it became the standard 'PC' architecture. Microsoft supplied its operating system (PC DOS) and Intel its 8088 processor.",
+      "explanation": "Pipelined time = (5 + 99) x 20 = 2080 ns and non-pipelined time = 10000 ns, so the speedup is 4.81. The value 5 is reached only for a very large number of tasks.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D26-Q21",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Java Program Execution",
-      "concept": "Java compiler name",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Transport Layer",
+      "concept": "TCP cumulative acknowledgement",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p46",
-      "question": "Which tool compiles a Java source file (.java) into bytecode?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A TCP sender sends a segment with sequence number 5001 that carries 1000 bytes of data. If everything up to this segment is received correctly, the acknowledgement number returned is",
       "options": {
-        "A": "javac",
-        "B": "jar",
-        "C": "javadoc",
-        "D": "java",
+        "A": "6000",
+        "B": "5001",
+        "C": "6001",
+        "D": "5002",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "javac is the Java compiler; it converts .java source code into bytecode stored in .class files.",
+      "explanation": "The segment holds bytes 5001 to 6000. The acknowledgement gives the next byte expected, which is 6001.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
@@ -574,53 +574,53 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Protocols",
-      "concept": "MQTT full form",
+      "subtopic": "AI Search and Heuristics",
+      "concept": "Hill climbing difficulties",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p18",
-      "question": "MQTT, a popular IoT protocol, stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following is NOT a usual difficulty of simple hill climbing search?",
       "options": {
-        "A": "Machine Query Transfer Technology",
-        "B": "Multi Queue Transmission Transport",
-        "C": "Message Queue Telemetry Transport",
-        "D": "Message Quality Transfer Tool",
+        "A": "Failing to progress along a ridge",
+        "B": "Getting stuck at a local maximum",
+        "C": "Storing every visited node in memory",
+        "D": "Wandering on a plateau",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "MQTT is Message Queue Telemetry Transport, a lightweight publish-subscribe protocol for IoT.",
+      "explanation": "Hill climbing keeps only the current state, so its memory need is very small. Local maxima, plateaus and ridges are its known problems.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Question Misread",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D26-Q23",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Queue",
-      "concept": "Front and rear after first insertion",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Relational Algebra",
+      "concept": "degree of natural join",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q86",
-      "question": "In an array-based queue where front and rear are both initially -1, what value do both front and rear hold after one element is inserted?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Relation R has 4 attributes and S has 3 attributes, and exactly one attribute name is common to them. The degree of their natural join is:",
       "options": {
-        "A": "-1",
-        "B": "2",
-        "C": "1",
-        "D": "0",
+        "A": "7",
+        "B": "6",
+        "C": "12",
+        "D": "5",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "On the first enqueue both front and rear move from -1 to index 0, since the single element is both the first and the last.",
+      "explanation": "The common attribute is kept only once: 4 + 3 - 1 = 6. The Cartesian product would have degree 7.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Calculation",
-        "C": "Careless Error"
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Calculation"
       }
     },
     {
@@ -628,25 +628,25 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gates",
-      "concept": "NAND truth table",
+      "subtopic": "Flip-Flops",
+      "concept": "jk characteristic equation",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q206",
-      "question": "Which gate gives a HIGH output whenever at least one input is LOW?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The characteristic equation of a JK flip-flop, with present state Q, is",
       "options": {
-        "A": "AND gate",
-        "B": "OR gate",
-        "C": "NAND gate",
-        "D": "XOR gate",
+        "A": "Q(next) = JQ' + K'Q",
+        "B": "Q(next) = J'Q + KQ'",
+        "C": "Q(next) = JQ + K'Q'",
+        "D": "Q(next) = J + K'Q",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "A NAND output is LOW only when all inputs are HIGH, so any LOW input makes the output HIGH.",
+      "explanation": "With Q = 0 the next state is J, and with Q = 1 it is K'. S + R'Q is the similar equation of the SR flip-flop, which does not toggle.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
+        "C": "Careless Error",
         "D": "Confusion Between Concepts"
       }
     },
@@ -654,27 +654,27 @@
       "id": "D26-Q25",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "Data Types",
-      "concept": "All mutable group",
+      "topic": "Operating Systems",
+      "subtopic": "Processes",
+      "concept": "Maximum blocked processes",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p40",
-      "question": "Which group contains ONLY mutable data types?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A system has one CPU and 6 processes. What is the maximum number of processes that can be in the Waiting (blocked) state at the same moment?",
       "options": {
-        "A": "list, tuple, set",
-        "B": "str, list, dict",
-        "C": "int, float, list",
-        "D": "list, dict, set",
+        "A": "6",
+        "B": "7",
+        "C": "5",
+        "D": "1",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "list, dictionary and set are mutable; tuple, str, int and float are immutable.",
+      "explanation": "All 6 processes may be waiting for I/O, in which case the CPU is idle. The limit of 5 applies to the Ready queue when one process is running.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "C": "Conceptual"
+        "B": "Careless Error",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     }
   ]

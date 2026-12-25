@@ -1,0 +1,681 @@
+{
+  "setId": 47,
+  "title": "Daily Set 47",
+  "questions": [
+    {
+      "id": "D47-Q01",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Exception handling",
+      "concept": "base handler before derived",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "MyError is publicly derived from BaseError. A try block that throws a MyError object is followed by catch(BaseError &) and then catch(MyError &). Which handler runs?",
+      "options": {
+        "A": "BaseError handler, then MyError handler",
+        "B": "Neither, as the program terminates",
+        "C": "Only the BaseError handler",
+        "D": "Only the MyError handler",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Handlers are tested in the order written, and a base class handler also accepts derived objects. So derived class handlers should be placed first.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D47-Q02",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Unix/Linux",
+      "concept": "Effect of umask 022",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The umask of a user is 022. A program creates a new ordinary file requesting mode 666. The permissions of the file will be:",
+      "options": {
+        "A": "666",
+        "B": "644",
+        "C": "755",
+        "D": "622",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The bits in umask are removed from the requested mode: write is removed for group and others, so 666 becomes 644. New directories, requested with 777, become 755.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D47-Q03",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Finite Automata",
+      "concept": "dfa states for substring",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The minimum number of states in a DFA that accepts all binary strings containing 101 as a substring is",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "3",
+        "D": "8",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "One state each is needed for matching 0, 1, 2 and 3 symbols of the pattern, so 3 + 1 = 4 states.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D47-Q04",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Floating Point Representation",
+      "concept": "biased exponent value",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The number 13.5 is stored in IEEE 754 single precision (bias 127). The stored exponent field, in decimal, is",
+      "options": {
+        "A": "130",
+        "B": "124",
+        "C": "131",
+        "D": "127",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "13.5 = 1101.1 = 1.1011 x 2^3, so the stored exponent is 3 + 127 = 130.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D47-Q05",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "Normalization",
+      "concept": "deletion anomaly example",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The last student enrolled in a course leaves, and removing that student's row also removes the only record of the course fee. This problem is called:",
+      "options": {
+        "A": "Insertion anomaly",
+        "B": "Update anomaly",
+        "C": "Dirty read",
+        "D": "Deletion anomaly",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Useful facts about the course are lost unintentionally because they were stored only with the student data.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D47-Q06",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Python Programming",
+      "subtopic": "Stack and queue",
+      "concept": "dequeue from list",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A Python list Q is used as a queue, with new elements added by Q.append(x). Which statement removes the front element?",
+      "options": {
+        "A": "Q.remove(0)",
+        "B": "Q.pop(0)",
+        "C": "Q.pop(-1)",
+        "D": "Q.pop()",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The front (oldest) element is at index 0. pop() and pop(-1) remove the newest element, as in a stack, and remove(0) looks for the value 0.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D47-Q07",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Multiplexing",
+      "concept": "FM radio as FDM",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Many FM radio stations broadcast at the same time over the air in one city without mixing. This is a common example of",
+      "options": {
+        "A": "frequency division multiplexing",
+        "B": "statistical multiplexing",
+        "C": "code division multiplexing",
+        "D": "time division multiplexing",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Each station is given its own carrier frequency band, which is the principle of FDM.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D47-Q08",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Deadlock",
+      "concept": "Prior information for avoidance",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which information must each process give in advance for deadlock avoidance to work?",
+      "options": {
+        "A": "Its total CPU burst time",
+        "B": "Its size in main memory",
+        "C": "Its order of arrival in the ready queue",
+        "D": "Its maximum need of each resource",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Avoidance checks whether future requests, up to the declared maximum, can still be met. That check is impossible without the maximum claim.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D47-Q09",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Software and Translators",
+      "concept": "Device driver",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A new printer is attached to a computer. Which software translates the operating system's requests into commands the printer understands?",
+      "options": {
+        "A": "Device driver",
+        "B": "Text editor",
+        "C": "Language processor",
+        "D": "Disk defragmenter",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A device driver is the system software interface between the operating system and a particular hardware device.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D47-Q10",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Codes",
+      "concept": "decoding ascii values",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The ASCII values 67, 65, 84 are received in this order. The word is",
+      "options": {
+        "A": "BAT",
+        "B": "CAR",
+        "C": "DAU",
+        "D": "CAT",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A is 65, so 67 is C, 65 is A and 84 is T.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Careless Error",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "D47-Q11",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "HTTP & Web Servers",
+      "concept": "non-idempotent method",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A client repeats the same HTTP request because the reply was lost. By definition, which method is NOT idempotent, so that repeating it may create a duplicate order?",
+      "options": {
+        "A": "GET",
+        "B": "PUT",
+        "C": "DELETE",
+        "D": "POST",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Repeating GET, PUT or DELETE has the same intended effect as doing it once. Each POST may create a new resource.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D47-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Process Synchronisation",
+      "concept": "Semaphore for ordering two processes",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Statement S2 of process P2 must execute only after statement S1 of process P1. P1 runs S1; signal(x); and P2 runs wait(x); S2;. The initial value of semaphore x should be:",
+      "options": {
+        "A": "1",
+        "B": "-1",
+        "C": "2",
+        "D": "0",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "With x = 0, P2 blocks at wait(x) until P1 has finished S1 and signalled. With x = 1, P2 could go ahead before S1.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D47-Q13",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Requirements Engineering",
+      "concept": "Unverifiable requirement",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An SRS says, 'The system should be very user friendly and fast.' Which quality of a good SRS does this statement mainly lack?",
+      "options": {
+        "A": "Verifiability",
+        "B": "Portability",
+        "C": "Modifiability",
+        "D": "Traceability",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "No test can decide whether 'very fast' has been achieved. A verifiable form would be 'the result appears within 2 seconds'.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D47-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Transmission Media",
+      "concept": "Attenuation in decibels",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A signal enters a cable with a power of 100 mW and leaves it with a power of 1 mW. The change in signal strength is",
+      "options": {
+        "A": "-2 dB",
+        "B": "-99 dB",
+        "C": "-20 dB",
+        "D": "-10 dB",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "dB = 10 log10(P2/P1) = 10 log10(1/100) = 10 x (-2) = -20 dB.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D47-Q15",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Aggregates & GROUP BY",
+      "concept": "avg with ifnull",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The column Bonus has the values 100, NULL and 200. In MySQL, the values of AVG(Bonus) and AVG(IFNULL(Bonus, 0)) are respectively:",
+      "options": {
+        "A": "100 and 150",
+        "B": "150 and 100",
+        "C": "100 and 100",
+        "D": "150 and 150",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "AVG ignores NULL: 300 / 2 = 150. IFNULL changes the NULL to 0, so that row is also counted: 300 / 3 = 100.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D47-Q16",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arrays",
+      "concept": "Sparse matrix triplet form",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 6 x 7 sparse matrix has 8 non-zero elements. In the 3-tuple (triplet) form whose first row stores the total rows, columns and non-zero count, how many rows does the triplet table have?",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "24",
+        "D": "9",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "There is one row (row, column, value) for each of the 8 non-zero elements plus one header row, giving 9 rows.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "D47-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Registers and Counters",
+      "concept": "up counter wrap trace",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 3-bit binary up counter is at 110. After 5 more clock pulses its state is",
+      "options": {
+        "A": "010",
+        "B": "011",
+        "C": "001",
+        "D": "100",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "6 + 5 = 11, and 11 mod 8 = 3, which is 011.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D47-Q18",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "ALU and Control Unit",
+      "concept": "Arithmetic shift right",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the result of one arithmetic right shift on the 8-bit signed number 11010110?",
+      "options": {
+        "A": "10101100",
+        "B": "01101011",
+        "C": "11101011",
+        "D": "10010110",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "An arithmetic right shift copies the sign bit, giving 11101011. A logical right shift would insert 0 and give 01101011.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D47-Q19",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graphs",
+      "concept": "Starting vertex in Kahn's method",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The queue-based (Kahn's) method of topological sorting begins by placing in the queue all vertices whose",
+      "options": {
+        "A": "degree is 1",
+        "B": "in-degree is 0",
+        "C": "out-degree is 0",
+        "D": "in-degree equals out-degree",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Vertices with no incoming edge have no prerequisites, so they can come first. Removing them reduces the in-degree of their neighbours.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D47-Q20",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Knowledge Representation and Expert Systems",
+      "concept": "Knowledge representation match",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the knowledge representation scheme with its form:\nP. Semantic network   Q. Frame   R. Production rules\n1. IF condition THEN action\n2. Nodes joined by labelled links\n3. Slots with filler values",
+      "options": {
+        "A": "P-2, Q-3, R-1",
+        "B": "P-3, Q-2, R-1",
+        "C": "P-1, Q-3, R-2",
+        "D": "P-2, Q-1, R-3",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Semantic networks are graphs of nodes and relations, frames use slots and fillers, and production rules use the IF-THEN form.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D47-Q21",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queues, Deques & Priority Queues",
+      "concept": "Input-restricted deque outputs",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The numbers 1, 2, 3, 4 are inserted in this order into an input-restricted deque, with deletions allowed at any time from either end. Which deletion order is NOT possible?",
+      "options": {
+        "A": "4, 3, 1, 2",
+        "B": "4, 1, 3, 2",
+        "C": "4, 2, 3, 1",
+        "D": "1, 3, 2, 4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "When 4 comes out first, the deque holds 1, 2, 3 with only 1 and 3 at the ends, so 2 cannot be deleted next.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D47-Q22",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Inheritance",
+      "concept": "protected inheritance effect",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Class B is derived from class A in protected mode (class B : protected A). A public member of A becomes ____ in B.",
+      "options": {
+        "A": "private",
+        "B": "public",
+        "C": "protected",
+        "D": "inaccessible",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "In protected inheritance, both public and protected members of the base become protected in the derived class.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D47-Q23",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks & Expressions",
+      "concept": "Python list used as stack output",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of this Python code?\ns = []\nfor ch in \"EXAM\":\n    s.append(ch)\ns.pop()\ns.append(\"T\")\nprint(s.pop() + s.pop())",
+      "options": {
+        "A": "AT",
+        "B": "TM",
+        "C": "TA",
+        "D": "MA",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "M is popped first and T is pushed, so the stack is E, X, A, T. The next two pops return T and then A.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D47-Q24",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Signals and Encoding",
+      "concept": "Baud rate of Manchester",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Data at 10 Mbps is encoded using Manchester encoding. What is the maximum signal (baud) rate on the cable?",
+      "options": {
+        "A": "5 Mbaud",
+        "B": "20 Mbaud",
+        "C": "10 Mbaud",
+        "D": "40 Mbaud",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Manchester encoding always has a transition in the middle of a bit and may have one at the start, so up to 2 signal elements are needed per bit: 2 x 10 = 20 Mbaud.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Conceptual",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D47-Q25",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Distributed & NoSQL",
+      "concept": "match NoSQL types",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the NoSQL database types with their data organisation:\nP. Key-value  Q. Document  R. Column-family  S. Graph\n1. Nodes and edges  2. JSON-like objects  3. Unique key with an opaque value  4. Rows with groups of related columns",
+      "options": {
+        "A": "P-2, Q-3, R-4, S-1",
+        "B": "P-3, Q-4, R-2, S-1",
+        "C": "P-3, Q-2, R-4, S-1",
+        "D": "P-4, Q-2, R-3, S-1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A key-value store sees only a key and its value, a document store keeps JSON-like documents, a column-family store groups columns, and a graph store uses nodes and edges.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    }
+  ]
+}

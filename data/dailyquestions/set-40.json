@@ -5,321 +5,321 @@
     {
       "id": "D40-Q01",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "CPU",
-      "concept": "Clock speed unit",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Keys & Constraints",
+      "concept": "super keys with two candidate keys",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q133",
-      "question": "The clock speed of a modern CPU is commonly measured in:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A relation R(A, B, C, D) has exactly two candidate keys: A and BC. How many super keys does R have?",
       "options": {
-        "A": "Gigahertz",
-        "B": "Bytes per second",
-        "C": "Dots per inch",
-        "D": "Gigabytes",
+        "A": "10",
+        "B": "16",
+        "C": "8",
+        "D": "12",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Clock speed is a frequency (cycles per second), so it is measured in hertz, typically gigahertz for modern CPUs.",
+      "explanation": "Supersets of A: 8. Supersets of BC: 4. Common ones (containing ABC): 2. So 8 + 4 - 2 = 10.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D40-Q02",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Queue",
-      "concept": "Queue definition",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Codes",
+      "concept": "utf8 versus utf32 size",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q171",
-      "question": "A linear list in which deletion is done at one end (front) and insertion only at the other end (rear) is called a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A text of 1000 plain English (ASCII) characters is saved without any header. Its sizes in UTF-8 and UTF-32 are, in order,",
       "options": {
-        "A": "Queue",
-        "B": "Tree",
-        "C": "Linked list",
-        "D": "Stack",
+        "A": "8000 bytes and 32000 bytes",
+        "B": "1000 bytes and 1000 bytes",
+        "C": "1000 bytes and 4000 bytes",
+        "D": "4000 bytes and 1000 bytes",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "A queue is a FIFO structure: elements are inserted at the rear and removed from the front.",
+      "explanation": "UTF-8 uses 1 byte for an ASCII character, while UTF-32 always uses 4 bytes. The figures 8 and 32 refer to bits.",
       "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Careless Error"
       }
     },
     {
       "id": "D40-Q03",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Network Devices",
-      "concept": "Modulation direction",
+      "topic": "Python Programming",
+      "subtopic": "Dictionaries",
+      "concept": "invalid dictionary key",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p12",
-      "question": "The modulator part of a modem performs which conversion?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following CANNOT be used as a key of a Python dictionary?",
       "options": {
-        "A": "Digital signal to analog signal",
-        "B": "Digital signal to digital signal of higher rate",
-        "C": "Analog signal to digital signal",
-        "D": "Analog signal to optical signal",
+        "A": "'12'",
+        "B": "12",
+        "C": "(1, 2)",
+        "D": "[1, 2]",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Modulation converts the computer's digital signal into an analog signal for transmission over telephone lines.",
+      "explanation": "Keys must be of an immutable type. A list is mutable, so it raises TypeError, while a tuple of numbers is allowed.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Question Misread",
+        "B": "Question Misread",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D40-Q04",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "File Formats and Extensions",
-      "concept": "AVI full form",
+      "topic": "Operating Systems",
+      "subtopic": "Unix/Linux",
+      "concept": "Redirecting error messages",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "AVI stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which command saves only the error messages of prog in the file err.txt?",
       "options": {
-        "A": "Audio Visual Integration",
-        "B": "Animated Video Image",
-        "C": "Audio Video Interleave",
-        "D": "Advanced Video Interface",
+        "A": "prog | err.txt",
+        "B": "prog > err.txt",
+        "C": "prog < err.txt",
+        "D": "prog 2> err.txt",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "AVI is Audio Video Interleave, a Microsoft multimedia container format.",
+      "explanation": "Standard error is file descriptor 2, so 2> redirects it. A plain > redirects standard output, which is descriptor 1.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D40-Q05",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "Data Hierarchy",
-      "concept": "File is group of records",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Big Data and Data Mining",
+      "concept": "Semi-structured data",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p19",
-      "question": "In the data hierarchy, a file (table) is a collection of:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following is an example of semi-structured data?",
       "options": {
-        "A": "Bits",
-        "B": "Databases",
-        "C": "Records",
-        "D": "Schemas",
+        "A": "A relational table",
+        "B": "An XML file",
+        "C": "A voice recording",
+        "D": "A video clip",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "A file or table is a group of related records.",
+      "explanation": "XML has tags that give some organisation but no fixed table schema. A table is structured, while video and audio are unstructured.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D40-Q06",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gates",
-      "concept": "XOR output",
+      "topic": "Operating Systems",
+      "subtopic": "File Systems",
+      "concept": "Weak point of linked allocation",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p6",
-      "question": "A 2-input XOR gate gives output 1 when:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Linked allocation of disk blocks is least suitable for:",
       "options": {
-        "A": "At least one input is 0",
-        "B": "Both inputs are 1",
-        "C": "Both inputs are 0",
-        "D": "The inputs are different",
+        "A": "using scattered free blocks",
+        "B": "reading the whole file in sequence",
+        "C": "direct access to a particular block",
+        "D": "files that keep growing in size",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "XOR outputs 1 only for 01 and 10, i.e., when its inputs differ.",
+      "explanation": "To reach the nth block, all earlier pointers must be followed. It handles growth and scattered blocks well.",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D40-Q07",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "File Formats and Extensions",
-      "concept": "Audio vs video extensions",
+      "topic": "DBMS & SQL",
+      "subtopic": "NULL Behaviour",
+      "concept": "adding NULL to salary",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "Which of the following is an AUDIO file extension?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In MySQL, for a row with Salary = 5000 and Commission = NULL, the expression Salary + Commission gives:",
       "options": {
-        "A": "MOV",
-        "B": "WAV",
-        "C": "FLV",
-        "D": "AVI",
+        "A": "0",
+        "B": "NULL",
+        "C": "5000",
+        "D": "A syntax error",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "WAV (Waveform Audio File) is an audio format; AVI, MOV and FLV are video formats.",
+      "explanation": "Any arithmetic operation with NULL gives NULL, because the result is unknown. IFNULL(Commission, 0) is used to avoid this.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D40-Q08",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Constraints",
-      "concept": "CHECK constraint",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "Incorrect binary tree statement",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p24",
-      "question": "To ensure that age entered in a table is always 18 or above, which constraint should be used?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which statement about binary trees is NOT correct?",
       "options": {
-        "A": "DEFAULT",
-        "B": "CHECK",
-        "C": "UNIQUE",
-        "D": "PRIMARY KEY",
+        "A": "A node in a binary tree has at most two children",
+        "B": "The root is the only node that has no parent",
+        "C": "Every complete binary tree is also a full binary tree",
+        "D": "Every perfect binary tree is also a complete binary tree",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "CHECK validates that new values satisfy a given condition.",
+      "explanation": "A complete binary tree may have a node with only one child in the second last level, so it need not be full. Every perfect tree is both full and complete.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D40-Q09",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Transmission Modes",
-      "concept": "Simplex example",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Constructors and destructors",
+      "concept": "ctor dtor order single inheritance",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p15",
-      "question": "Communication from a keyboard to a computer, where data flows in only one direction, is an example of:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C++ code?\nclass A { public: A() { cout << \"A\"; } ~A() { cout << \"a\"; } };\nclass B : public A { public: B() { cout << \"B\"; } ~B() { cout << \"b\"; } };\nint main() { B obj; return 0; }",
       "options": {
-        "A": "Multiplex mode",
-        "B": "Simplex mode",
-        "C": "Half duplex mode",
-        "D": "Full duplex mode",
+        "A": "ABab",
+        "B": "BAba",
+        "C": "BAab",
+        "D": "ABba",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "In simplex mode data travels in only one direction, as from keyboard to computer or computer to monitor.",
+      "explanation": "The base part is built first (A, then B), and destructors run in exactly the reverse order (b, then a).",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D40-Q10",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Networks",
-      "concept": "Zigbee standard",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p17",
-      "question": "Zigbee is based on which IEEE standard?",
-      "options": {
-        "A": "IEEE 802.11",
-        "B": "IEEE 802.3",
-        "C": "IEEE 802.16",
-        "D": "IEEE 802.15.4",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Zigbee is built on IEEE 802.15.4; Wi-Fi is 802.11 and Ethernet 802.3.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D40-Q11",
-      "type": "single",
       "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "File Systems",
-      "concept": "EXT for Linux",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Complexity & Recurrences",
+      "concept": "Order of growth",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p49",
-      "question": "The Extended file systems EXT2, EXT3 and EXT4 are mainly used by:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following is arranged in increasing order of growth?",
       "options": {
-        "A": "Windows",
-        "B": "MS-DOS",
-        "C": "Mac OS",
-        "D": "Unix and Linux",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "EXT2/EXT3/EXT4 (Extended file systems) are native to Linux and Unix-like systems.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D40-Q12",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Translators",
-      "concept": "Compiler vs interpreter",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p27",
-      "question": "Which statement about translators is correct?",
-      "options": {
-        "A": "An interpreter translates the whole program at once",
-        "B": "A compiler translates the whole program at once, while an interpreter translates line by line",
-        "C": "A compiler executes code line by line without producing object code",
-        "D": "An assembler translates high-level code into assembly",
+        "A": "n, log n, n log n, n^2",
+        "B": "log n, n, n log n, n^2",
+        "C": "log n, n log n, n, n^2",
+        "D": "n, n log n, n^2, log n",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "A compiler converts the complete source program into object code; an interpreter translates and executes one statement at a time.",
+      "explanation": "For large n, log n grows more slowly than n, and n log n lies between n and n^2.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "C": "Careless Error",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D40-Q11",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Transmission Media",
+      "concept": "Single-mode fibre statements",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about optical fibre.\n1. Single-mode fibre has a much thinner core than multimode fibre.\n2. Multimode fibre is preferred over single-mode fibre for very long distances.\nWhich is/are correct?",
+      "options": {
+        "A": "Both 1 and 2",
+        "B": "Neither 1 nor 2",
+        "C": "1 only",
+        "D": "2 only",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Single-mode fibre has a very thin core that carries one ray path, so dispersion is low and it suits long distances. Statement 2 reverses this.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D40-Q12",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Software Engineering",
+      "subtopic": "Project Management",
+      "concept": "Work breakdown structure",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Dividing a project step by step into smaller, manageable tasks in a tree form gives the:",
+      "options": {
+        "A": "Requirement Traceability Matrix",
+        "B": "Work Breakdown Structure",
+        "C": "Control Flow Graph",
+        "D": "Entity Relationship Diagram",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A WBS lists the tasks in a hierarchy and is the base for estimating and scheduling. It does not itself show the dates.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -329,135 +329,135 @@
     {
       "id": "D40-Q13",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Boolean Algebra",
-      "concept": "Meaning of literal",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Flow Control and Sliding Window",
+      "concept": "Selective Repeat maximum window",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q309",
-      "question": "In Boolean algebra, the word 'literal' means:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A Selective Repeat ARQ protocol uses 4-bit sequence numbers. The largest possible sender window is",
       "options": {
-        "A": "A product term",
-        "B": "An inverse function",
-        "C": "All the variables in a Boolean expression",
-        "D": "A variable or its complement",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "A literal is a single variable in true or complemented form, such as A or A'. Product terms are made of literals.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D40-Q14",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Sorting Algorithms",
-      "concept": "Heap sort complexity",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p36",
-      "question": "Heap sort has which time complexity in the best, average and worst cases?",
-      "options": {
-        "A": "O(n) best, O(n^2) worst",
-        "B": "O(n log n) in all cases",
-        "C": "O(n^2) in all cases",
-        "D": "O(log n) in all cases",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Building the heap takes O(n) and each of the n deletions takes O(log n), so heap sort is O(n log n) in every case.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "D40-Q15",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory",
-      "concept": "DIMM voltage",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q224",
-      "question": "What is the standard operating voltage of an SDR SDRAM DIMM?",
-      "options": {
-        "A": "5 V",
-        "B": "2.2 V",
-        "C": "3.3 V",
-        "D": "2 V",
+        "A": "16",
+        "B": "7",
+        "C": "8",
+        "D": "15",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "168-pin SDR SDRAM DIMMs operate at 3.3 V; later DDR generations use lower voltages (2.5 V, 1.8 V, etc.).",
+      "explanation": "In Selective Repeat the window cannot exceed 2^(m-1) = 8. The value 15 is the limit for Go-Back-N with the same number of bits.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Calculation",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
-      "id": "D40-Q16",
+      "id": "D40-Q14",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Robotics",
-      "concept": "Robot arm",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "AVL Trees",
+      "concept": "Balance factor of critical node",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q107",
-      "question": "In robotics, the robot's 'arm' is called the:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Balance factor is taken as height of left subtree minus height of right subtree. After inserting 50, 30, 70, 20, 40 and 10 in this order into a BST without rotation, the balance factor of node 50 is",
       "options": {
-        "A": "Sensor",
-        "B": "Manipulator",
-        "C": "Effector",
-        "D": "Actuator",
+        "A": "+1",
+        "B": "+3",
+        "C": "-2",
+        "D": "+2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The left subtree of 50 (30, 20, 10) has 3 levels and the right subtree has 1, so the difference is +2 and an AVL rotation would be needed.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Careless Error"
+      }
+    },
+    {
+      "id": "D40-Q15",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "IPv4 Addressing",
+      "concept": "Class B subnetted with /24 mask",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A Class B network uses the subnet mask 255.255.255.0. How many hosts can each subnet have?",
+      "options": {
+        "A": "65,534",
+        "B": "254",
+        "C": "256",
+        "D": "126",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "The manipulator is the arm-like mechanism of links and joints; the end effector is the tool at its tip and actuators are the motors driving it.",
+      "explanation": "The mask leaves 8 host bits: 2^8 - 2 = 254. The value 65,534 is for a Class B network that is not subnetted.",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Careless Error",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D40-Q16",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graphs",
+      "concept": "Counting topological orders",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A directed acyclic graph has edges A->C, B->C, C->D, C->E, D->F and E->F. How many different topological orders does it have?",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "6",
+        "D": "4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A and B can come in 2 orders, C must follow both, D and E can come in 2 orders, and F is last, giving 2 x 2 = 4.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Conceptual",
+        "C": "Calculation"
       }
     },
     {
       "id": "D40-Q17",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Linked Lists",
-      "concept": "Singly linked list last node",
+      "topic": "DBMS & SQL",
+      "subtopic": "DCL & TCL",
+      "concept": "with grant option",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q29",
-      "question": "In a (non-circular) singly linked list, what does the last node's next pointer point to?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A DBA wants user Meena to be able to read table EMP and also to pass this right on to other users. The GRANT statement must include:",
       "options": {
-        "A": "The second last node",
-        "B": "Itself",
-        "C": "NULL",
-        "D": "The first node",
+        "A": "WITH GRANT OPTION",
+        "B": "WITH CHECK OPTION",
+        "C": "AS PRIMARY OWNER",
+        "D": "ON DELETE CASCADE",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "The last node of a singly linked list has its next pointer set to NULL to mark the end of the list. Pointing to the first node happens only in a circular list.",
+      "explanation": "WITH GRANT OPTION lets the receiver grant the same privilege further. WITH CHECK OPTION belongs to views.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact",
         "D": "Confusion Between Concepts"
       }
     },
@@ -465,216 +465,216 @@
       "id": "D40-Q18",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Data Types",
-      "concept": "Complex category",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Cache Memory",
+      "concept": "AMAT with miss penalty",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p40",
-      "question": "In the classification of Python data types, complex numbers fall under which category?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A cache has a hit time of 2 ns, a miss rate of 5% and a miss penalty of 60 ns. What is the average memory access time?",
       "options": {
-        "A": "Numeric",
-        "B": "Mapping (Dictionary)",
-        "C": "Set",
-        "D": "Sequence",
+        "A": "62 ns",
+        "B": "5 ns",
+        "C": "3 ns",
+        "D": "59 ns",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Numeric types in Python are int, float and complex.",
+      "explanation": "Average time = hit time + miss rate x miss penalty = 2 + 0.05 x 60 = 5 ns.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D40-Q19",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "C Arrays",
-      "concept": "Array initialization syntax",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "OS Types and Functions",
+      "concept": "Warm booting",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q6",
-      "question": "Which of the following correctly initializes an array in C?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Restarting a running computer through the Restart option, without switching off the power, is called:",
       "options": {
-        "A": "int arr[3] = {1,2,3};",
-        "B": "int arr(3) = (1,2,3);",
-        "C": "int arr[3] = (1,2,3);",
-        "D": "int arr(3) = {1,2,3};",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "In C the size goes in square brackets and the initializer list in curly braces: int arr[3] = {1,2,3};",
-      "distractorMistakeType": {
-        "B": "Careless Error",
-        "C": "Careless Error",
-        "D": "Careless Error"
-      }
-    },
-    {
-      "id": "D40-Q20",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Raster and Vector Graphics",
-      "concept": "Rasterization",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "The process of transforming a vector (curve-based) image into a pixel-based image is called:",
-      "options": {
-        "A": "Morphing",
-        "B": "Vectorization",
-        "C": "Tracing",
-        "D": "Rasterization",
+        "A": "network booting",
+        "B": "cold booting",
+        "C": "dual booting",
+        "D": "warm booting",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Rasterization converts vector image to raster image (curves to pixels).",
+      "explanation": "Warm (soft) booting restarts the system while it is powered on. Cold booting starts it from the power-off state.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Memory/Fact",
         "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D40-Q20",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Class members",
+      "concept": "member chaining by value",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C++ code?\nclass C { public: int v; C() { v = 0; }\n  C add(int x) { v += x; return *this; } };\nint main() { C c; c.add(2).add(3); cout << c.v; }",
+      "options": {
+        "A": "2",
+        "B": "5",
+        "C": "0",
+        "D": "3",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "add() returns a copy because its return type is C and not C&. So add(3) changes only that temporary copy, and the original c keeps 2.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D40-Q21",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Session Layer",
-      "concept": "PAP full form",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "why twos complement AR",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p11",
-      "question": "In networking, PAP stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): Computers normally store signed integers in 2's complement form.\nReason (R): In 2's complement, subtraction can be done with the same adder circuit used for addition.",
       "options": {
-        "A": "Password Authentication Protocol",
-        "B": "Packet Access Protocol",
-        "C": "Public Authorization Process",
-        "D": "Primary Address Protocol",
+        "A": "A and R are true, and R explains A",
+        "B": "A is true, R is false",
+        "C": "A is false, R is true",
+        "D": "A and R are true, but R does not explain A",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "PAP is the Password Authentication Protocol, which sends a username and password for authentication.",
+      "explanation": "A - B is computed as A plus the 2's complement of B, so one adder is enough. This is a main reason for choosing the form.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D40-Q22",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Codes",
-      "concept": "ASCII-7 character count",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Attacks and Malware",
+      "concept": "Passive attack",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q305",
-      "question": "How many characters can be represented in 7-bit ASCII?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following is a passive attack?",
       "options": {
-        "A": "256",
-        "B": "32",
-        "C": "128",
-        "D": "64",
+        "A": "Traffic analysis",
+        "B": "Modification of messages",
+        "C": "Replay of messages",
+        "D": "Denial of service",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "7 bits give 2^7 = 128 distinct codes.",
+      "explanation": "A passive attack only observes the communication and does not alter it. Replay, modification and denial of service are active attacks.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Calculation",
-        "D": "Calculation"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D40-Q23",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Keys",
-      "concept": "Only one primary key per table",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Audio & Video",
+      "concept": "mp3 file size from bit rate",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q321",
-      "question": "Which statement about the PRIMARY KEY constraint in SQL is wrong?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A song of 4 minutes is stored as MP3 at 128 kbps. The size of the audio data is about (1 kbps = 1000 bits/s, 1 MB = 10^6 bytes):",
       "options": {
-        "A": "Primary key values cannot be duplicated",
-        "B": "It is one of the candidate keys",
-        "C": "A primary key field cannot be NULL",
-        "D": "A table can have more than one primary key",
+        "A": "3.84 MB",
+        "B": "0.51 MB",
+        "C": "30.72 MB",
+        "D": "7.68 MB",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "A table can have only one primary key (which may be composite over several columns). It is chosen from the candidate keys and must be unique and NOT NULL.",
+      "explanation": "128,000 x 240 s = 30,720,000 bits, and dividing by 8 gives 3,840,000 bytes = 3.84 MB.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Question Misread",
-        "C": "Question Misread"
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D40-Q24",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "32-bit vs 64-bit OS",
-      "concept": "32-bit only Windows",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Registers and Counters",
+      "concept": "cascaded counters modulus",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p49",
-      "question": "Which of the following Windows versions was available only as a 32-bit operating system?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A MOD-6 counter is connected in cascade with a MOD-10 counter. The overall modulus is",
       "options": {
-        "A": "Windows 7",
-        "B": "Windows 11",
-        "C": "Windows 98",
-        "D": "Windows 10",
+        "A": "10",
+        "B": "16",
+        "C": "60",
+        "D": "30",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Windows 95 and Windows 98 were 32-bit only; Windows 7 and 10 had 64-bit editions and Windows 11 is 64-bit only.",
+      "explanation": "Moduli multiply in a cascade: 6 x 10 = 60. This arrangement is used for the seconds count in digital clocks.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Calculation"
       }
     },
     {
       "id": "D40-Q25",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "SDLC Models",
-      "concept": "Big Bang model",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Input and Output Devices",
+      "concept": "Frame buffer size",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "Which SDLC model involves very little planning, with resources thrown into coding and requirements understood as development proceeds?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How much memory is needed to store one full screen image of 1024 x 768 pixels with 24-bit colour? (1 MB = 2^20 bytes)",
       "options": {
-        "A": "Big Bang model",
-        "B": "Spiral model",
-        "C": "V-shaped model",
-        "D": "Waterfall model",
+        "A": "0.75 MB",
+        "B": "18 MB",
+        "C": "3 MB",
+        "D": "2.25 MB",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "The Big Bang model starts coding with minimal planning and is suited only to small projects.",
+      "explanation": "1024 x 768 x 3 bytes = 2359296 bytes = 2.25 MB. The value 18 results from forgetting to convert bits into bytes.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Calculation"
       }
     }
   ]

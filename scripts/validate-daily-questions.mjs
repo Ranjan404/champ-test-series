@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Validates data/dailyquestions/set-XX.json (the Daily Question rotation).
 // Usage: node scripts/validate-daily-questions.mjs [setNumber ...]
-// Lighter than the practice-set rules: no fixed difficulty mix or syllabus batch files, but the same answer format.
+// Every set has the TRE 4 style topic mix below; difficulty is not fixed.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -25,6 +25,21 @@ export const DAILY_TOPICS = [
   "Software Engineering",
   "Office Tools & Internet",
 ];
+// Questions per set, weighted towards what TRE 3.0 asked most. The last slot alternates between the two ALTERNATING topics.
+const MIX = {
+  "Data Structures & Algorithms": 4,
+  "Digital Logic & Number Systems": 3,
+  "Operating Systems": 3,
+  "DBMS & SQL": 3,
+  "Computer Networks": 3,
+  "C, C++, Java & OOP": 2,
+  "Computer Fundamentals & Architecture": 2,
+  "Python Programming": 1,
+  "Software Engineering": 1,
+  "Web, Multimedia & E-commerce": 1,
+  "AI, IoT & Emerging Tech": 1,
+};
+const ALTERNATING = ["Theory of Computation", "Cybersecurity & Cryptography"];
 const MISTAKE_TYPES = ["Conceptual", "Calculation", "Confusion Between Concepts", "Careless Error", "Question Misread", "Memory/Fact"];
 const BANNED = /\b(all|none) of (the above|these|them)\b|\bboth (of )?(the above|these|[a-d]\b)|\bmore than one of\b/i;
 const LETTERS = ["A", "B", "C", "D"];
@@ -46,14 +61,12 @@ function validateSet(file) {
   if (!Array.isArray(qs)) return { errors: [...errors, "questions is not an array"], data };
   if (qs.length !== 25) errors.push(`expected 25 questions, got ${qs.length}`);
   const letterCount = { A: 0, B: 0, C: 0, D: 0 };
-  const topics = new Set();
   qs.forEach((q, i) => {
     const tag = `Q${i + 1}`;
     if (q.id !== `D${pad(n)}-Q${pad(i + 1)}`) errors.push(`${tag}: id should be D${pad(n)}-Q${pad(i + 1)}, got ${q.id}`);
     if (q.type !== "single") errors.push(`${tag}: daily questions are single-answer only`);
     if (!["Easy", "Medium", "Hard"].includes(q.difficulty)) errors.push(`${tag}: bad difficulty ${q.difficulty}`);
     if (!DAILY_TOPICS.includes(q.topic)) errors.push(`${tag}: unknown topic "${q.topic}"`);
-    topics.add(q.topic);
     for (const f of ["subtopic", "concept", "question", "explanation", "sourceRef"]) {
       if (typeof q[f] !== "string" || q[f].trim().length < 3) errors.push(`${tag}: missing ${f}`);
     }
@@ -77,7 +90,10 @@ function validateSet(file) {
     if (i > 0 && qs[i - 1].topic === q.topic) errors.push(`${tag}: same topic as previous question (${q.topic})`);
     if (JSON.stringify(q).includes("\u2014")) errors.push(`${tag}: contains an em dash`);
   });
-  if (topics.size < 7) errors.push(`only ${topics.size} topics (min 7)`);
+  const inTopic = (t) => qs.filter((q) => q.topic === t).length;
+  for (const [t, want] of Object.entries(MIX)) if (inTopic(t) !== want) errors.push(`${inTopic(t)} questions on ${t} (want ${want})`);
+  const alt = ALTERNATING.reduce((n, t) => n + inTopic(t), 0);
+  if (alt !== 1) errors.push(`${alt} questions on ${ALTERNATING.join(" / ")} (want 1)`);
   for (const l of LETTERS) if (letterCount[l] < 3 || letterCount[l] > 9) errors.push(`correct letter ${l} used ${letterCount[l]} times (want 3-9)`);
   return { errors, data };
 }

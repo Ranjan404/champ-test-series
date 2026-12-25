@@ -1,0 +1,681 @@
+{
+  "setId": 45,
+  "title": "Daily Set 45",
+  "questions": [
+    {
+      "id": "D45-Q01",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Theory of Computation",
+      "subtopic": "P and NP",
+      "concept": "first np complete problem",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The first problem proved to be NP-complete was",
+      "options": {
+        "A": "Boolean satisfiability (SAT)",
+        "B": "Travelling salesman problem",
+        "C": "Vertex cover problem",
+        "D": "Graph colouring problem",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Cook proved this result for SAT. The other problems were then shown to be NP-complete through reductions.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "D45-Q02",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Transmission Media",
+      "concept": "Sky propagation",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In which mode of propagation do radio waves reach distant places after being reflected by the ionosphere?",
+      "options": {
+        "A": "Line-of-sight propagation",
+        "B": "Guided propagation",
+        "C": "Ground propagation",
+        "D": "Sky propagation",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "In sky propagation, waves radiate upward and are reflected back to Earth by the ionosphere. Ground waves follow the curvature of the Earth instead.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D45-Q03",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Machine Learning",
+      "concept": "Overfitting symptom",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A model scores 99% accuracy on the training data but only 60% on new test data. The model is most likely",
+      "options": {
+        "A": "underfitted",
+        "B": "overfitted",
+        "C": "unsupervised",
+        "D": "well generalised",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A large gap between training and test accuracy shows that the model has memorised the training data. An underfitted model performs poorly on both.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D45-Q04",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "References and scope",
+      "concept": "global scope operator output",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C++ code?\nint x = 10;\nint main() { int x = 20; { int x = 30; cout << x << \" \" << ::x; } }",
+      "options": {
+        "A": "10 30",
+        "B": "30 10",
+        "C": "20 10",
+        "D": "30 20",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The plain name x means the innermost x (30), while ::x always means the global x (10), skipping the x of main().",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "C": "Careless Error",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D45-Q05",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Software and Translators",
+      "concept": "Program build order",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A C program passes through these tools before it runs. What is the correct order?",
+      "options": {
+        "A": "Preprocessor, Compiler, Linker, Assembler, Loader",
+        "B": "Preprocessor, Compiler, Assembler, Linker, Loader",
+        "C": "Preprocessor, Assembler, Compiler, Linker, Loader",
+        "D": "Compiler, Preprocessor, Assembler, Loader, Linker",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The compiler produces assembly code, the assembler makes object code, the linker joins modules and libraries, and the loader places the program in memory.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D45-Q06",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Aggregates & GROUP BY",
+      "concept": "having without group by",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Table EMP has 8 rows. What is the result of this query?\nSELECT COUNT(*) FROM EMP HAVING COUNT(*) > 10;",
+      "options": {
+        "A": "One row with the value 0",
+        "B": "One row with the value NULL",
+        "C": "One row with the value 8",
+        "D": "An empty result (no rows)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Without GROUP BY the whole table is a single group. The HAVING condition 8 > 10 is false, so that group is dropped and no row is shown.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D45-Q07",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Process Synchronisation",
+      "concept": "Critical section requirements",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of these is NOT a requirement for a correct solution to the critical section problem?",
+      "options": {
+        "A": "Hold and wait",
+        "B": "Bounded waiting",
+        "C": "Mutual exclusion",
+        "D": "Progress",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The three requirements are mutual exclusion, progress and bounded waiting. Hold and wait is one of the conditions for deadlock.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "D45-Q08",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Exception handling",
+      "concept": "exact type match in catch",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C++ code?\ntry { throw 'x'; }\ncatch (int e) { cout << \"int\"; }\ncatch (char e) { cout << \"char\"; }\ncatch (double e) { cout << \"double\"; }",
+      "options": {
+        "A": "char",
+        "B": "double",
+        "C": "int",
+        "D": "int char",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A catch block needs a matching type; the usual conversion of char to int is not applied to exceptions. So catch(int) is skipped and catch(char) runs.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Question Misread"
+      }
+    },
+    {
+      "id": "D45-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Deadlock",
+      "concept": "Cycle with multiple resource instances",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A resource allocation graph has a cycle, and the resource types in it have several instances each. This means that deadlock:",
+      "options": {
+        "A": "may or may not exist",
+        "B": "certainly does not exist",
+        "C": "certainly exists",
+        "D": "existed earlier but is over",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "With several instances a cycle is necessary but not sufficient, because a process outside the cycle may release an instance. It is sufficient only with single instances.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D45-Q10",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Keys & Constraints",
+      "concept": "composite key duplicate",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "RESULT has the primary key (RollNo, SubCode) and holds the rows (1, 'CS'), (1, 'MA') and (2, 'CS'). Which new key value will be rejected?",
+      "options": {
+        "A": "(2, 'MA')",
+        "B": "(1, 'PH')",
+        "C": "(1, 'MA')",
+        "D": "(3, 'CS')",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Only the combination must be unique, and (1, 'MA') already exists. RollNo or SubCode alone may repeat.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D45-Q11",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Python Programming",
+      "subtopic": "Strings",
+      "concept": "isalnum with space",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which expression evaluates to False in Python?",
+      "options": {
+        "A": "'12'.isdigit()",
+        "B": "'Class12'.isalnum()",
+        "C": "'class'.islower()",
+        "D": "'Class 12'.isalnum()",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "isalnum() needs every character to be a letter or a digit. The space in 'Class 12' is neither, so the result is False.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "B": "Conceptual",
+        "C": "Question Misread"
+      }
+    },
+    {
+      "id": "D45-Q12",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Routing",
+      "concept": "Distance vector update",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Router J has neighbours A, B and C at costs 3, 6 and 5. They report their distances to router X as 9, 4 and 8 respectively. By distance vector routing, J's new distance to X is",
+      "options": {
+        "A": "10 through B",
+        "B": "4 through B",
+        "C": "12 through A",
+        "D": "13 through C",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Via A = 3 + 9 = 12, via B = 6 + 4 = 10 and via C = 5 + 8 = 13. The minimum is 10 through B.",
+      "distractorMistakeType": {
+        "B": "Question Misread",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D45-Q13",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Software Engineering",
+      "subtopic": "DFD and UML",
+      "concept": "UML diagram for message order",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which UML diagram best shows the messages exchanged between objects in order of time?",
+      "options": {
+        "A": "Sequence diagram",
+        "B": "Class diagram",
+        "C": "Deployment diagram",
+        "D": "Use case diagram",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "In a sequence diagram time runs downwards along the lifelines. A class diagram shows the static structure, not the order of messages.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D45-Q14",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Hashing",
+      "concept": "Mid-square method result",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the mid-square method, the hash address of key 52 is taken as the middle two digits of the square of the key. The address is",
+      "options": {
+        "A": "52",
+        "B": "27",
+        "C": "04",
+        "D": "70",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "52 x 52 = 2704, and its middle two digits are 70.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Careless Error"
+      }
+    },
+    {
+      "id": "D45-Q15",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Registers, Buses and Instruction Cycle",
+      "concept": "Signed overflow case",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of these operations causes overflow when numbers are stored in 8-bit 2's complement form?",
+      "options": {
+        "A": "100 - 50",
+        "B": "70 + 60",
+        "C": "-70 - 50",
+        "D": "60 + 60",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The range is -128 to +127. 70 + 60 = 130 is outside it, while 120, -120 and 50 are inside.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D45-Q16",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Normalization",
+      "concept": "partial dependency highest form",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "R(A, B, C, D) has atomic values, the only candidate key AB, and the dependencies AB → D and B → C. The highest normal form of R is:",
+      "options": {
+        "A": "1NF",
+        "B": "BCNF",
+        "C": "2NF",
+        "D": "3NF",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The non-prime attribute C depends on B, which is only a part of the key AB. This partial dependency breaks 2NF.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D45-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Codes",
+      "concept": "bcd versus binary length",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many more bits does BCD need than pure binary to represent the decimal number 500?",
+      "options": {
+        "A": "2",
+        "B": "6",
+        "C": "3",
+        "D": "4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "BCD uses 3 x 4 = 12 bits, while pure binary needs 9 bits because 500 is less than 512.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D45-Q18",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary Search Trees",
+      "concept": "Insertion orders giving minimum height",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In how many of the 3! insertion orders of the keys 1, 2, 3 does an empty BST grow to the minimum possible height?",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "2",
+        "D": "4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The root must be 2, so 2 is inserted first and 1 and 3 follow in either order. The other four orders give skewed or bent chains.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D45-Q19",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "CPU Scheduling",
+      "concept": "SRTF average waiting numeric",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Four processes have (arrival, burst) times in ms: P1 (0, 7), P2 (2, 4), P3 (4, 1), P4 (5, 4). What is the average waiting time under Shortest Remaining Time First?",
+      "options": {
+        "A": "2 ms",
+        "B": "4 ms",
+        "C": "3 ms",
+        "D": "7 ms",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Order: P1 0-2, P2 2-4, P3 4-5, P2 5-7, P4 7-11, P1 11-16. Waits are 9, 1, 0, 2, average 12/4 = 3. Non-preemptive SJF would give 4.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Confusion Between Concepts",
+        "D": "Question Misread"
+      }
+    },
+    {
+      "id": "D45-Q20",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "HTTP & Web Servers",
+      "concept": "301 status",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A site has shifted permanently to a new address, and the old URL sends browsers and search engines to the new one. The most suitable HTTP status code is:",
+      "options": {
+        "A": "500",
+        "B": "301",
+        "C": "404",
+        "D": "200",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "301 Moved Permanently redirects to the new URL given in the Location header. 404 would mean that the page is not found.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D45-Q21",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Error Detection and Correction",
+      "concept": "Ethernet action on bad FCS",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An Ethernet receiver finds that the frame check sequence of an incoming frame is wrong. What does it do?",
+      "options": {
+        "A": "Forwards the frame with a warning flag",
+        "B": "Sends a negative acknowledgement",
+        "C": "Corrects the wrong bits itself",
+        "D": "Discards the frame silently",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Ethernet only detects errors with its CRC and drops the bad frame. Recovery, if needed, is left to a higher layer such as TCP.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D45-Q22",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Linked Lists",
+      "concept": "In-place reversal cost",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Reversing a singly linked list of n nodes iteratively by changing its links needs",
+      "options": {
+        "A": "O(n^2) time and O(1) extra space",
+        "B": "O(n) time and O(n) extra space",
+        "C": "O(1) time and O(1) extra space",
+        "D": "O(n) time and O(1) extra space",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Each node is visited once and only a few pointer variables are used. The recursive method, not the iterative one, needs O(n) stack space.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D45-Q23",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "and gates from nand ic",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 7400 IC contains four two-input NAND gates. How many two-input AND gates can be built from one such IC?",
+      "options": {
+        "A": "4",
+        "B": "2",
+        "C": "1",
+        "D": "3",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Each AND gate needs two NAND gates, the second one working as an inverter, so four NAND gates give two AND gates.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D45-Q24",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Recursion",
+      "concept": "Stack frames for factorial",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "fact(n) returns 1 when n == 0 and otherwise returns n * fact(n - 1). What is the maximum number of activation records of fact on the stack at one time while computing fact(5)?",
+      "options": {
+        "A": "5",
+        "B": "120",
+        "C": "6",
+        "D": "4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The active calls are fact(5), fact(4), fact(3), fact(2), fact(1) and fact(0), so 6 frames exist together.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D45-Q25",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Decoders, Encoders and Comparators",
+      "concept": "decoder based full adder",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A full adder can be built using one 3-to-8 decoder with active-high outputs and",
+      "options": {
+        "A": "two AND gates",
+        "B": "one OR gate",
+        "C": "two OR gates",
+        "D": "two NOT gates",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A decoder generates all the minterms. One OR gate adds the minterms of the sum and another adds those of the carry.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Careless Error",
+        "D": "Conceptual"
+      }
+    }
+  ]
+}

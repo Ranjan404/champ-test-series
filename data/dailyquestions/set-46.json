@@ -1,0 +1,681 @@
+{
+  "setId": 46,
+  "title": "Daily Set 46",
+  "questions": [
+    {
+      "id": "D46-Q01",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Natural Language Processing and Robotics",
+      "concept": "Robot degrees of freedom",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many degrees of freedom does a robot arm need at minimum to place an object at any position and in any orientation in 3D space?",
+      "options": {
+        "A": "3",
+        "B": "9",
+        "C": "4",
+        "D": "6",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Three degrees of freedom are needed for position and three for orientation, giving six.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Calculation",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D46-Q02",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Relational Algebra",
+      "concept": "intersection by difference",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If R and S are union-compatible relations, which expression always gives R ∩ S?",
+      "options": {
+        "A": "(R ∪ S) - S",
+        "B": "R - (R - S)",
+        "C": "S - (R - S)",
+        "D": "(R - S) - R",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "R - S leaves the tuples only in R. Removing them from R leaves exactly the common tuples.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D46-Q03",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Process Synchronisation",
+      "concept": "Interchanged wait and signal",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A programmer by mistake writes signal(mutex); critical section; wait(mutex); with mutex initially 1. What is the likely result?",
+      "options": {
+        "A": "Every process is blocked before the critical section",
+        "B": "No process can ever enter the critical section",
+        "C": "Several processes may enter the critical section together",
+        "D": "The critical section is executed only once",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "signal() before entry increases the semaphore and never blocks anyone, so mutual exclusion is lost. Blocking of everyone would result from using wait() in both places.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D46-Q04",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queues, Deques & Priority Queues",
+      "concept": "Element count in circular queue",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a circular queue of array size 8, front holds the index of the first element and rear holds the index of the last element. If front = 6 and rear = 2, how many elements are in the queue?",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "3",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The elements are at indices 6, 7, 0, 1 and 2, so the count is (rear - front + size) % size + 1 = 5.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "C": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D46-Q05",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Keys & Constraints",
+      "concept": "super keys with composite key",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a relation R(A, B, C, D, E), the only candidate key is AB. The number of super keys of R is:",
+      "options": {
+        "A": "4",
+        "B": "32",
+        "C": "8",
+        "D": "16",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A super key must contain A and B, and each of the other 3 attributes may or may not be present: 2^3 = 8.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Conceptual",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D46-Q06",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary Search Trees",
+      "concept": "Right child of root from postorder",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The postorder traversal of a binary search tree is 10, 25, 20, 40, 60, 50, 30. The right child of the root is",
+      "options": {
+        "A": "60",
+        "B": "50",
+        "C": "40",
+        "D": "20",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The last key 30 is the root. Keys greater than 30 are 40, 60, 50, and the last of these, 50, is the root of the right subtree.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D46-Q07",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Flow Control and Sliding Window",
+      "concept": "Piggybacking",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Sending an acknowledgement inside a data frame that is going in the opposite direction is called",
+      "options": {
+        "A": "pipelining",
+        "B": "handshaking",
+        "C": "bit stuffing",
+        "D": "piggybacking",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Piggybacking saves bandwidth because no separate ACK frame is needed. Pipelining means sending several frames before getting an acknowledgement.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D46-Q08",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Audio & Video",
+      "concept": "uncompressed video size",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An uncompressed video clip has frames of 320 x 240 pixels, 24-bit colour and 25 frames per second, without sound. The size of a 10 second clip is (1 MB = 10^6 bytes):",
+      "options": {
+        "A": "5.76 MB",
+        "B": "57.6 MB",
+        "C": "19.2 MB",
+        "D": "460.8 MB",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "320 x 240 x 3 = 230,400 bytes per frame. For 250 frames this is 57,600,000 bytes = 57.6 MB; 460.8 is the size in megabits.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D46-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Application Layer",
+      "concept": "TFTP over UDP",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which file transfer protocol runs over UDP port 69 and has no user login?",
+      "options": {
+        "A": "SFTP",
+        "B": "FTP",
+        "C": "FTPS",
+        "D": "TFTP",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Trivial FTP is a simple protocol without authentication that uses UDP. FTP and FTPS use TCP, and SFTP runs over SSH.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D46-Q10",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "ER Model",
+      "concept": "one table for 1:1 total",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Two entity sets are linked by a one-to-one relationship with total participation on both sides. The minimum number of tables needed, without creating NULL values, is:",
+      "options": {
+        "A": "4",
+        "B": "3",
+        "C": "2",
+        "D": "1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Every entity on each side has exactly one partner, so the two entities and the relationship can be merged into a single table without NULLs.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D46-Q11",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Codes",
+      "concept": "hamming error position",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 7-bit even parity Hamming word is received as 0110111, with position 1 at the left and parity bits at positions 1, 2 and 4. Which bit position is in error?",
+      "options": {
+        "A": "7",
+        "B": "3",
+        "C": "5",
+        "D": "6",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The checks at 1 and 4 fail and the check at 2 passes, so the error position is 1 + 4 = 5. The corrected word is 0110011.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D46-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Threads",
+      "concept": "Thread creation cost",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): Creating a thread is generally cheaper than creating a process.\nReason (R): Threads of a process share its address space and open files.\nChoose the correct answer.",
+      "options": {
+        "A": "A is true but R is false",
+        "B": "A and R are true, but R is not the correct explanation of A",
+        "C": "A is false but R is true",
+        "D": "A and R are true, and R is the correct explanation of A",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Since the resources of the process are reused, a new thread needs only its own stack, registers and ID, which makes creation cheap.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D46-Q13",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Overloading",
+      "concept": "overload by return type only",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which pair of functions CANNOT exist together in the same C++ class?",
+      "options": {
+        "A": "int get(int); and int get(int, int);",
+        "B": "int get(); and int get(int);",
+        "C": "int get(int); and double get(int);",
+        "D": "int get(int); and int get(double);",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Overloaded functions must differ in the number, type or order of parameters. A different return type alone gives a compile-time error.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D46-Q14",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Decoders, Encoders and Comparators",
+      "concept": "circuit without memory",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of these circuits works without any memory element?",
+      "options": {
+        "A": "Ring counter",
+        "B": "Magnitude comparator",
+        "C": "Shift register",
+        "D": "Frequency divider",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A comparator is combinational, so its output depends only on the present inputs. The others are built from flip-flops.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D46-Q15",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Constructors and destructors",
+      "concept": "member initializer list necessity",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which data members of a C++ class cannot be given their value by assignment inside the constructor body and need a member initializer list (or in-class initializer)?",
+      "options": {
+        "A": "pointer and array members",
+        "B": "const and reference members",
+        "C": "private and char members",
+        "D": "static and int members",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "const members and references must be initialised when they come into existence. Assignment in the constructor body is too late for them.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D46-Q16",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Python Programming",
+      "subtopic": "File handling",
+      "concept": "seek then read",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The text file t.txt contains exactly BIHARSTET. What does this Python code print?\nf = open('t.txt')\nf.seek(5)\nprint(f.read(3))",
+      "options": {
+        "A": "STE",
+        "B": "TET",
+        "C": "BIH",
+        "D": "RST",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "seek(5) skips the first 5 characters (offsets 0 to 4, BIHAR), and read(3) then returns the next three.",
+      "distractorMistakeType": {
+        "B": "Careless Error",
+        "C": "Conceptual",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D46-Q17",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Classical Ciphers",
+      "concept": "Substitution versus transposition",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a transposition cipher, the letters of the plaintext are",
+      "options": {
+        "A": "rearranged in a different order",
+        "B": "converted into fixed-length hashes",
+        "C": "hidden inside a picture",
+        "D": "replaced by other letters",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Transposition changes only the positions of the letters. Replacing letters by others is substitution, as in the Caesar cipher.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D46-Q18",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "IPv4 Addressing",
+      "concept": "Invalid subnet mask",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following cannot be used as a subnet mask?",
+      "options": {
+        "A": "255.255.255.248",
+        "B": "255.255.253.0",
+        "C": "255.255.254.0",
+        "D": "255.192.0.0",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A mask must be a run of 1s followed only by 0s. 253 is 11111101, which has a 0 between 1s, so it is not valid.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D46-Q19",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "DFD and UML",
+      "concept": "Illegal DFD data flow",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which data flow is NOT allowed in a correct Data Flow Diagram?",
+      "options": {
+        "A": "Data store to data store directly",
+        "B": "Process to data store",
+        "C": "Process to process",
+        "D": "External entity to process",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Data cannot move by itself; every flow must begin or end at a process. So two data stores can only be linked through a process.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D46-Q20",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "Meaning of a stable sort",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A list of students sorted by name is now sorted by marks using a stable algorithm. Students with equal marks will appear",
+      "options": {
+        "A": "in order of their names",
+        "B": "in reverse order of their names",
+        "C": "in random order",
+        "D": "before all other students",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A stable sort keeps the relative order of records with equal keys, so the earlier arrangement by name is preserved among equal marks.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D46-Q21",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory and Storage",
+      "concept": "Rotational latency 6000 rpm",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A hard disk rotates at 6000 rpm. What is its average rotational latency?",
+      "options": {
+        "A": "2.5 ms",
+        "B": "50 ms",
+        "C": "5 ms",
+        "D": "10 ms",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "6000 rpm is 100 rotations per second, or 10 ms per rotation. Average latency is half a rotation, that is 5 ms.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D46-Q22",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Algorithm Design Paradigms",
+      "concept": "0/1 knapsack optimum",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 0/1 knapsack has capacity 10. The items have (value, weight) = (10, 5), (40, 4), (30, 6) and (50, 3). What is the maximum total value?",
+      "options": {
+        "A": "90",
+        "B": "70",
+        "C": "80",
+        "D": "100",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Taking the items of weight 4 and 3 gives 40 + 50 = 90. Adding any other item would exceed the capacity of 10.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Careless Error",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D46-Q23",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Instruction Formats and Addressing Modes",
+      "concept": "Indexed load value",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Memory contents are M[400] = 700, M[500] = 800, M[600] = 900. The index register holds 100 and the instruction is LOAD 500 with indexed addressing. What value is loaded into the accumulator?",
+      "options": {
+        "A": "700",
+        "B": "800",
+        "C": "600",
+        "D": "900",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Effective address = 500 + 100 = 600, and M[600] = 900. Loading 800 would be direct addressing.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D46-Q24",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Processes",
+      "concept": "wait system call use",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In UNIX, a parent process calls wait() in order to:",
+      "options": {
+        "A": "pause until one of its child processes ends",
+        "B": "lock a semaphore shared with its child",
+        "C": "stop its child from using the CPU",
+        "D": "give up the CPU for a fixed number of seconds",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "wait() blocks the parent until a child terminates and returns the exit status of the child. A timed pause is done by sleep().",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D46-Q25",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Registers and Counters",
+      "concept": "mod ten frequency",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 50 kHz clock is applied to a MOD-10 counter. The frequency at its most significant output is",
+      "options": {
+        "A": "25 kHz",
+        "B": "3.125 kHz",
+        "C": "5 kHz",
+        "D": "500 kHz",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A MOD-N counter repeats after N clock pulses, so the frequency is 50/10 = 5 kHz. The value 3.125 kHz is for division by 16.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Careless Error"
+      }
+    }
+  ]
+}

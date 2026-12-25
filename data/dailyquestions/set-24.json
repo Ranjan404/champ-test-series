@@ -5,108 +5,108 @@
     {
       "id": "D24-Q01",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversals",
-      "concept": "Post-order to pre-order",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java basics",
+      "concept": "local variable initialization",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q131",
-      "question": "The post-order traversal of a binary tree is DEBFCA, where A has left child B (with children D and E) and right child C (with left child F). What is its pre-order traversal?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about Java:\n1. An instance variable of type int gets the default value 0.\n2. A local variable of type int also gets the default value 0.\nWhich is/are correct?",
       "options": {
-        "A": "ABDCEF",
-        "B": "ABDECF",
-        "C": "ABDEFC",
-        "D": "ABFCDE",
+        "A": "2 only",
+        "B": "Both 1 and 2",
+        "C": "1 only",
+        "D": "Neither 1 nor 2",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "Pre-order visits root, left, right: A, then B's subtree (B, D, E), then C's subtree (C, F), giving ABDECF.",
+      "explanation": "Only instance and static variables get default values. Using a local variable before assigning it a value is a compile-time error.",
       "distractorMistakeType": {
-        "A": "Careless Error",
-        "C": "Confusion Between Concepts",
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
         "D": "Conceptual"
       }
     },
     {
       "id": "D24-Q02",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "ER Model",
-      "concept": "One to many example",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Boolean Algebra",
+      "concept": "xor with one and self complement",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p23",
-      "question": "One scientist can invent many inventions, but each invention belongs to one scientist. This is a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A ⊕ 1 and A ⊕ A' are equal, in order, to",
       "options": {
-        "A": "One-to-many relationship",
-        "B": "Recursive relationship",
-        "C": "One-to-one relationship",
-        "D": "Many-to-many relationship",
+        "A": "A and 0",
+        "B": "1 and A",
+        "C": "A' and 1",
+        "D": "A' and 0",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "One scientist relates to many inventions, so it is a 1:M relationship.",
+      "explanation": "XOR with 1 inverts the bit, and a bit always differs from its complement, so the second result is 1.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "D": "Calculation"
       }
     },
     {
       "id": "D24-Q03",
       "type": "single",
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "topic": "Computer Networks",
-      "subtopic": "Subnetting",
-      "concept": "Hosts with /30 mask",
+      "subtopic": "OSI and TCP/IP Models",
+      "concept": "Lowest end-to-end layer",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q258",
-      "question": "How many usable hosts can be configured using the subnet mask 255.255.255.252?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the OSI model, which is the lowest layer whose protocol runs only between the two end systems and not between neighbouring nodes on the path?",
       "options": {
-        "A": "2",
-        "B": "30",
-        "C": "6",
-        "D": "14",
+        "A": "Data link layer",
+        "B": "Network layer",
+        "C": "Transport layer",
+        "D": "Session layer",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "255.255.255.252 leaves 2 host bits, giving 2^2 = 4 addresses; minus network and broadcast addresses gives 2 usable hosts.",
+      "explanation": "Physical, data link and network layers work hop by hop (they are chained through routers). The transport layer is the first true end-to-end layer.",
       "distractorMistakeType": {
-        "B": "Calculation",
-        "C": "Calculation",
-        "D": "Calculation"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D24-Q04",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Searching",
-      "concept": "Binary search requirement",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Instruction Formats and Addressing Modes",
+      "concept": "Autoincrement result",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p35",
-      "question": "Binary search can be applied only when the data is:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "R1 = 200, M[200] = 35, M[201] = 45. An instruction LOAD (R1)+ uses autoincrement mode (the register is incremented by 1 after use). What are AC and R1 after execution?",
       "options": {
-        "A": "Stored in a linked list only",
-        "B": "Stored in a hash table",
-        "C": "Unsorted",
-        "D": "Already sorted",
+        "A": "AC = 200, R1 = 201",
+        "B": "AC = 35, R1 = 200",
+        "C": "AC = 45, R1 = 201",
+        "D": "AC = 35, R1 = 201",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Binary search repeatedly halves the search range, which works only on already sorted data.",
+      "explanation": "The operand is read from address 200, giving 35, and only then is R1 increased to 201.",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "B": "Confusion Between Concepts",
+        "B": "Careless Error",
         "C": "Confusion Between Concepts"
       }
     },
@@ -114,80 +114,80 @@
       "id": "D24-Q05",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gates",
-      "concept": "NOR output 1",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java exceptions",
+      "concept": "finally with return",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p5",
-      "question": "A 2-input NOR gate gives output 1 only when:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following Java code? (The code is inside main().)\ntry {\n  System.out.print(\"A \");\n  int x = 10 / 0;\n  System.out.print(\"B \");\n} catch (ArithmeticException e) {\n} finally { System.out.print(\"C \"); }\nSystem.out.print(\"D\");",
       "options": {
-        "A": "Both inputs are 1",
-        "B": "At least one input is 1",
-        "C": "Both inputs are 0",
-        "D": "Exactly one input is 1",
+        "A": "A C",
+        "B": "A C D",
+        "C": "A B C D",
+        "D": "A D",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "NOR = (A+B)'; it is 1 only when A + B = 0, i.e., both inputs are 0.",
+      "explanation": "10 / 0 raises ArithmeticException, so \"B \" is skipped and the catch block does not print. finally always runs (C), and the program then continues normally (D).",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "A": "Careless Error",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D24-Q06",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Networking Types",
-      "concept": "Intranet",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Registers, Buses and Instruction Cycle",
+      "concept": "Fetch micro-operations order",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p15",
-      "question": "A private network accessible only to the employees of an organization is called a(n):",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Arrange the micro-operations of the instruction fetch in the correct order:\n1. IR <- MBR\n2. MAR <- PC\n3. MBR <- M[MAR], PC <- PC + 1",
       "options": {
-        "A": "Internet",
-        "B": "Extranet",
-        "C": "Intranet",
-        "D": "Ethernet",
+        "A": "2, 3, 1",
+        "B": "3, 2, 1",
+        "C": "2, 1, 3",
+        "D": "1, 2, 3",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "An intranet is a private network for an organization's employees; the Internet is open to all.",
+      "explanation": "The address first goes from PC to MAR, then the word is read into MBR, and finally it is copied into IR.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D24-Q07",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Sorting",
-      "concept": "Bubble sort average complexity",
+      "topic": "DBMS & SQL",
+      "subtopic": "Relational Algebra",
+      "concept": "procedural vs non-procedural",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q27",
-      "question": "What is the average-case time complexity of bubble sort?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which statement about formal relational query languages is correct?",
       "options": {
-        "A": "O(n^2)",
-        "B": "O(n log n)",
-        "C": "O(n)",
-        "D": "O(log n)",
+        "A": "Relational algebra and relational calculus are non-procedural languages",
+        "B": "Relational algebra is non-procedural, relational calculus is procedural",
+        "C": "Relational algebra is procedural, relational calculus is non-procedural",
+        "D": "Relational algebra and relational calculus are procedural languages",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "Bubble sort uses nested passes comparing adjacent elements, requiring about n(n-1)/2 comparisons on average, i.e. O(n^2). O(n) is only its best case with an early-exit check.",
+      "explanation": "Algebra gives a sequence of operations to obtain the result, while calculus only describes the result that is wanted.",
       "distractorMistakeType": {
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
         "D": "Conceptual"
       }
     },
@@ -195,27 +195,27 @@
       "id": "D24-Q08",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory",
-      "concept": "Virtual memory",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "Fewest levels for given nodes",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q67",
-      "question": "A computer can address more memory than the amount physically installed on the system. This extra memory is called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "100 items are to be arranged as a binary tree having as few levels as possible. How many levels will it have (the root is level 1)?",
       "options": {
-        "A": "Virtual memory",
-        "B": "Physical memory",
-        "C": "Logical memory",
-        "D": "Secondary memory",
+        "A": "10",
+        "B": "7",
+        "C": "8",
+        "D": "6",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Virtual memory uses part of the disk as an extension of RAM, giving programs the illusion of a larger main memory than is physically installed.",
+      "explanation": "6 levels can hold only 2^6 - 1 = 63 nodes, while 7 levels can hold up to 127, so 7 levels are needed.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "C": "Careless Error",
+        "D": "Conceptual"
       }
     },
     {
@@ -223,134 +223,134 @@
       "type": "single",
       "difficulty": "Easy",
       "topic": "Python Programming",
-      "subtopic": "Python Basics",
-      "concept": "Input function",
+      "subtopic": "Data types",
+      "concept": "input returns string",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p38",
-      "question": "Which built-in function is used to take input from the user in Python?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If the user types 5, what is printed by this Python code?\nn = input()\nprint(n * 3)",
       "options": {
-        "A": "input()",
-        "B": "scanf()",
-        "C": "read()",
-        "D": "cin()",
+        "A": "15",
+        "B": "Error",
+        "C": "555",
+        "D": "5",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "Python uses input() to read a line of input from the user; scanf and cin belong to C and C++.",
+      "explanation": "input() always returns a string, so '5' * 3 repeats it to give '555'. int(input()) would be needed to get 15.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D24-Q10",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Networks",
-      "concept": "LPWAN full form",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Symmetric Ciphers",
+      "concept": "Invalid AES key size",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p18",
-      "question": "LPWAN stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following is NOT a permitted key length in AES?",
       "options": {
-        "A": "Low-Power Wide-Area Network",
-        "B": "Local Personal Wireless Area Network",
-        "C": "Long-Power Wireless Access Network",
-        "D": "Low-Priority Wide Access Network",
+        "A": "256 bits",
+        "B": "192 bits",
+        "C": "128 bits",
+        "D": "64 bits",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "LPWAN means Low-Power Wide-Area Network, used for long-range, low-energy IoT communication.",
+      "explanation": "AES supports keys of 128, 192 and 256 bits only.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Memory/Fact",
+        "B": "Question Misread",
+        "C": "Question Misread"
       }
     },
     {
       "id": "D24-Q11",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Java Data Types",
-      "concept": "Not a whole-number type",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Deadlock",
+      "concept": "Unsafe state recognition",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p46",
-      "question": "Which of the following Java data types does NOT store whole numbers?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A system has 12 units of one resource. Allocation / Maximum are P1: 5 / 10, P2: 2 / 4, P3: 3 / 9. Which statement is correct?",
       "options": {
-        "A": "long",
-        "B": "boolean",
-        "C": "short",
-        "D": "byte",
+        "A": "The state is unsafe, as only P2 is sure to finish",
+        "B": "The state is safe, with the sequence P2, P1, P3",
+        "C": "The state is unsafe, as no process can finish",
+        "D": "The state is safe, with the sequence P2, P3, P1",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "byte, short, int and long store whole numbers; boolean stores only true or false.",
+      "explanation": "Available = 2. P2 can finish, making 4 available, but P1 needs 5 more and P3 needs 6 more, so no safe sequence exists.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
+        "B": "Calculation",
+        "C": "Conceptual",
+        "D": "Calculation"
       }
     },
     {
       "id": "D24-Q12",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Commands",
-      "concept": "Basic DML commands",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Quality and Maintenance",
+      "concept": "Baseline in configuration management",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q168",
-      "question": "Which of the following represents the three basic SQL DML commands?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In software configuration management, a formally reviewed and agreed version of a product that can be changed only through formal change control is called a:",
       "options": {
-        "A": "INSERT, ALTER, DELETE",
-        "B": "INSERT, UPDATE, CREATE",
-        "C": "INSERT, UPDATE, DELETE",
-        "D": "DROP, UPDATE, DELETE",
+        "A": "patch",
+        "B": "baseline",
+        "C": "milestone",
+        "D": "prototype",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "DML (Data Manipulation Language) commands change table data: INSERT, UPDATE and DELETE. DROP, ALTER and CREATE are DDL commands.",
+      "explanation": "A baseline is the fixed reference for further work. A milestone only marks a point in the schedule.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D24-Q13",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "CSS",
-      "concept": "External link",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks & Expressions",
+      "concept": "Maximum operand stack depth",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p43",
-      "question": "External CSS is stored in a separate .css file and attached to an HTML page using which tag?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "While evaluating the postfix expression 6 2 3 + - 3 8 2 / + * with a stack, what is the maximum number of operands on the stack at any time?",
       "options": {
-        "A": "<script>",
-        "B": "<meta>",
-        "C": "<style>",
-        "D": "<link>",
+        "A": "7",
+        "B": "5",
+        "C": "3",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "An external stylesheet is connected with <link rel=\"stylesheet\" href=\"file.css\">.",
+      "explanation": "After 6 2 3 + - the stack holds one value, and then 3, 8 and 2 are pushed, making 4 elements before / is applied.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Calculation",
+        "C": "Careless Error"
       }
     },
     {
@@ -358,130 +358,130 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "Digital Logic & Number Systems",
-      "subtopic": "Truth Tables",
-      "concept": "Truth table rows",
+      "subtopic": "Decoders, Encoders and Comparators",
+      "concept": "match combinational circuits",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q46",
-      "question": "How many entries (rows) will be in the truth table of a 4-input NAND gate?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the circuits with their functions:\nP. Encoder           1. Finds the relation between two numbers\nQ. Decoder           2. Sends one input to one of many outputs\nR. Comparator        3. Produces the code of the active input\nS. Demultiplexer     4. Activates one output for each input code",
       "options": {
-        "A": "8",
-        "B": "6",
-        "C": "32",
-        "D": "16",
+        "A": "P-3, Q-2, R-1, S-4",
+        "B": "P-4, Q-3, R-1, S-2",
+        "C": "P-3, Q-4, R-2, S-1",
+        "D": "P-3, Q-4, R-1, S-2",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "A truth table for n inputs has 2^n rows, so a 4-input gate has 2^4 = 16 entries.",
+      "explanation": "An encoder produces a code and a decoder does the reverse. A comparator compares magnitudes and a demultiplexer distributes one input.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Calculation",
-        "C": "Calculation"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D24-Q15",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Computer History",
-      "concept": "Von Neumann architecture",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graphs",
+      "concept": "Negative cycle detection",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p1",
-      "question": "The basic stored-program architecture of computers (1947-49) is credited to:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "After relaxing all edges V - 1 times, the Bellman-Ford algorithm makes one more pass over the edges in order to",
       "options": {
-        "A": "Lady Ada Lovelace",
-        "B": "John Von Neumann",
-        "C": "Alan Turing",
-        "D": "Charles Babbage",
+        "A": "remove all the unreachable vertices",
+        "B": "find the minimum spanning tree",
+        "C": "sort the edges by weight",
+        "D": "detect a negative weight cycle",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "John Von Neumann proposed the stored-program architecture in which program and data share the same memory; it is the basic architecture of most computers.",
+      "explanation": "If any distance can still be reduced in the V-th pass, a negative weight cycle is reachable from the source.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D24-Q16",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Process States",
-      "concept": "New to ready",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Signals and Encoding",
+      "concept": "PCM bit rate for voice",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p49",
-      "question": "The transition of a newly created process from New to Ready is called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A voice signal with a highest frequency of 4 kHz is digitised by sampling at the Nyquist rate with 8 bits per sample. The resulting bit rate is",
       "options": {
-        "A": "Dispatch",
-        "B": "Admitted",
-        "C": "Exit",
-        "D": "Interrupt",
+        "A": "64 kbps",
+        "B": "32 kbps",
+        "C": "8 kbps",
+        "D": "128 kbps",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "The OS admits a new process into the ready queue: New -> Ready is labelled 'admitted'.",
+      "explanation": "Nyquist sampling rate = 2 x 4000 = 8000 samples/s, and 8000 x 8 = 64,000 bps. Using 4000 samples/s gives the wrong 32 kbps.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D24-Q17",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Digital Payment Terms",
-      "concept": "SWIFT",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Recursion",
+      "concept": "Recursion compared with iteration",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "SWIFT, the network used for international bank messaging, stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements.\n1. A recursive solution generally uses more memory than an equivalent iterative one.\n2. Every recursive function must contain a loop.\nWhich is/are correct?",
       "options": {
-        "A": "Society for Worldwide International Fund Transfer",
-        "B": "Secure Worldwide Interbank Fund Telecommunication",
-        "C": "Society for Worldwide Interbank Financial Telecommunication",
-        "D": "System for Worldwide Interbank Financial Transactions",
+        "A": "Both 1 and 2",
+        "B": "Neither 1 nor 2",
+        "C": "2 only",
+        "D": "1 only",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "SWIFT is the Society for Worldwide Interbank Financial Telecommunication.",
+      "explanation": "Each recursive call needs its own stack frame, so memory use is higher. A recursive function repeats by calling itself and needs no loop.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Conceptual",
-        "D": "Memory/Fact"
+        "C": "Conceptual"
       }
     },
     {
       "id": "D24-Q18",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Constraints",
-      "concept": "Primary key = unique + not null",
+      "difficulty": "Medium",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Natural Language Processing and Robotics",
+      "concept": "NLP phases order",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p24",
-      "question": "Which statement about SQL constraints is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the usual order of these phases in natural language understanding?\n1. Semantic analysis\n2. Lexical analysis\n3. Pragmatic analysis\n4. Syntactic analysis",
       "options": {
-        "A": "A UNIQUE constraint can be defined only once per table",
-        "B": "A PRIMARY KEY uniquely identifies each row and cannot contain NULL values",
-        "C": "A FOREIGN KEY must always reference a column in the same table",
-        "D": "NOT NULL prevents duplicate values in a column",
+        "A": "2, 4, 3, 1",
+        "B": "2, 4, 1, 3",
+        "C": "2, 1, 4, 3",
+        "D": "4, 2, 1, 3",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "PRIMARY KEY combines uniqueness with NOT NULL; a table may have many UNIQUE constraints.",
+      "explanation": "Words are analysed first, then sentence structure, then literal meaning and finally the intended meaning in context.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -491,26 +491,26 @@
     {
       "id": "D24-Q19",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "Chomsky Hierarchy",
-      "concept": "Nested hierarchy containment",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "CPU Scheduling",
+      "concept": "Non-preemptive release of CPU",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p46",
-      "question": "In the nested-circle diagram of the Chomsky hierarchy, which class is the innermost (smallest) set of languages?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Under non-preemptive scheduling, a running process gives up the CPU only when it:",
       "options": {
-        "A": "Recursively enumerable",
-        "B": "Context-free",
-        "C": "Context-sensitive",
-        "D": "Regular",
+        "A": "finds a shorter job has arrived",
+        "B": "finds a higher priority job is ready",
+        "C": "uses up its time quantum",
+        "D": "terminates or starts waiting",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Every regular language is context-free, every CFL is context-sensitive, and every CSL is recursively enumerable, so regular languages form the innermost set.",
+      "explanation": "The scheduler never takes the CPU away by force. Quantum expiry or arrival of a better process causes a switch only in preemptive scheduling.",
       "distractorMistakeType": {
-        "A": "Question Misread",
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts"
       }
@@ -518,28 +518,28 @@
     {
       "id": "D24-Q20",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Stack",
-      "concept": "Stack operation sequence",
+      "difficulty": "Easy",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "CSS",
+      "concept": "em calculation",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q157",
-      "question": "What sequence of values is popped when these stack operations are performed: PUSH(5), PUSH(7), POP(), PUSH(8), PUSH(6), POP(), POP(), POP()?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A div has font-size 20px. A paragraph inside it has font-size: 1.5em. The font size of the paragraph is:",
       "options": {
-        "A": "5,8,6,7",
-        "B": "7,6,5,8",
-        "C": "7,6,8,5",
-        "D": "6,7,8,5",
+        "A": "21.5px",
+        "B": "30px",
+        "C": "15px",
+        "D": "24px",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "POP removes 7; then stack is 5,8,6 and the three POPs return 6, 8, 5, giving 7,6,8,5.",
+      "explanation": "For font-size, em is relative to the parent's font size: 1.5 x 20 = 30px. The value 24px would come from the 16px default.",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "B": "Careless Error",
-        "D": "Careless Error"
+        "C": "Calculation",
+        "D": "Confusion Between Concepts"
       }
     },
     {
@@ -547,76 +547,103 @@
       "type": "single",
       "difficulty": "Medium",
       "topic": "Computer Networks",
-      "subtopic": "Data Link Layer",
-      "concept": "Data link responsibilities",
+      "subtopic": "Medium Access Control",
+      "concept": "Jam signal",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p10",
-      "question": "Error-free transfer of data frames, flow control and error control are responsibilities of which OSI layer?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In CSMA/CD, why does a station send a short jam signal after it detects a collision?",
       "options": {
-        "A": "Data Link layer",
-        "B": "Presentation layer",
-        "C": "Session layer",
-        "D": "Application layer",
+        "A": "To make sure all stations know about the collision",
+        "B": "To reserve the channel for its next frame",
+        "C": "To measure the length of the cable",
+        "D": "To restore the damaged frame at the receiver",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "The Data Link layer ensures error-free node-to-node transfer of frames with flow control and error control.",
+      "explanation": "The jam signal ensures that every transmitting station notices the collision, stops and backs off.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D24-Q22",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Implementations",
-      "concept": "Not an implementation",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "Relational Model",
+      "concept": "meaning of NULL",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p38",
-      "question": "Which of the following is NOT a Python interpreter/implementation?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a relational database, a NULL in a field means that the value is:",
       "options": {
-        "A": "Stackless Python",
-        "B": "CPython",
-        "C": "PyPy",
-        "D": "JRuby",
+        "A": "Equal to zero",
+        "B": "A blank space",
+        "C": "Unknown or not applicable",
+        "D": "An empty string of length zero",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "CPython, PyPy, Stackless Python, Jython and IronPython are Python implementations; JRuby is an implementation of the Ruby language.",
+      "explanation": "NULL marks a missing or inapplicable value. Zero, a space and an empty string are actual values.",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact"
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D24-Q23",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Strings",
-      "concept": "String definition",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "distinct values in sign magnitude",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q68",
-      "question": "What is a string?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many different integer values can be represented by 8 bits in sign-magnitude form?",
       "options": {
-        "A": "A numeric data type",
-        "B": "A series of characters",
-        "C": "A single character",
-        "D": "A special type of character",
+        "A": "255",
+        "B": "127",
+        "C": "256",
+        "D": "128",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The 256 patterns include both +0 and -0, so there are only 255 different values, from -127 to +127.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D24-Q24",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Functional Dependencies",
+      "concept": "pseudotransitivity",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If X → Y and WY → Z hold in a relation, which functional dependency must also hold?",
+      "options": {
+        "A": "W → Z",
+        "B": "WX → Z",
+        "C": "X → Z",
+        "D": "Z → WY",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "A string is a sequence (series) of characters, such as \"hello\"; in C it is a character array terminated by '\\0'.",
+      "explanation": "This is the pseudotransitivity rule: X can replace Y on the left side. X → Z alone does not follow because W is also needed.",
       "distractorMistakeType": {
         "A": "Conceptual",
         "C": "Conceptual",
@@ -624,56 +651,29 @@
       }
     },
     {
-      "id": "D24-Q24",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AI Languages",
-      "concept": "Python for AI",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q326",
-      "question": "Which programming language is the most widely used choice for AI development?",
-      "options": {
-        "A": "MATLAB",
-        "B": ".NET",
-        "C": "Java",
-        "D": "Python",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Python dominates AI development thanks to libraries such as TensorFlow, PyTorch and scikit-learn and its simple syntax.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
       "id": "D24-Q25",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Canonical Forms",
-      "concept": "Maxterm for an input combination",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "OS Types and Functions",
+      "concept": "Soft real-time example",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q180",
-      "question": "What is the maxterm corresponding to the input combination A = 0, B = 0?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A video player occasionally misses the deadline for showing a frame. The quality drops slightly but the system does not fail. This is an example of a:",
       "options": {
-        "A": "A + B'",
-        "B": "A' + B",
-        "C": "A + B",
-        "D": "A' + B'",
+        "A": "soft real-time system",
+        "B": "batch processing system",
+        "C": "hard real-time system",
+        "D": "network operating system",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "In a maxterm, a variable that is 0 appears uncomplemented and a variable that is 1 appears complemented, so A = 0, B = 0 gives M0 = A + B.",
+      "explanation": "In a soft real-time system a missed deadline only degrades quality. In a hard real-time system, such as an airbag controller, it counts as failure.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
         "D": "Conceptual"
       }
     }

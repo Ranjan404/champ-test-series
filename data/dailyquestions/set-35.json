@@ -6,106 +6,106 @@
       "id": "D35-Q01",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Joins",
-      "concept": "Join types",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arrays",
+      "concept": "1-D address with negative lower bound",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q230",
-      "question": "Which of the following is NOT a type of SQL join?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A one-dimensional array A[-5..10] has base address 1200 and each element takes 4 bytes. The address of A[3] is",
       "options": {
-        "A": "Inner join",
-        "B": "Full outer join",
-        "C": "Partial join",
-        "D": "Left outer join",
+        "A": "1212",
+        "B": "1228",
+        "C": "1232",
+        "D": "1236",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "SQL supports inner, left/right/full outer, cross and self joins; there is no \"partial join\".",
+      "explanation": "Address = base + w x (i - LB) = 1200 + 4 x (3 - (-5)) = 1232. Ignoring the lower bound gives 1212.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Calculation",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D35-Q02",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Microprocessors",
-      "concept": "Fourth-generation microprocessors",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Unix/Linux",
+      "concept": "Listing hidden files",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q155",
-      "question": "According to the usual generation-wise classification, fourth-generation microprocessors are ______ microprocessors.",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which command also shows the hidden files of a directory in Linux?",
       "options": {
-        "A": "8-bit",
-        "B": "16-bit",
-        "C": "32-bit",
-        "D": "4-bit",
+        "A": "ls -t",
+        "B": "ls -r",
+        "C": "ls -a",
+        "D": "ls -l",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Generations: 1st 4-bit, 2nd 8-bit, 3rd 16-bit, 4th 32-bit (e.g. Intel 80386), 5th 64-bit.",
+      "explanation": "Hidden files have names starting with a dot and are left out by default. The option -a (all) shows them, while -l gives the long format.",
       "distractorMistakeType": {
         "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D35-Q03",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Time Complexity",
-      "concept": "Sorting cases",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "DDL, DML & Constraints",
+      "concept": "alias in where clause",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p35",
-      "question": "Which of the following is NOT one of the three cases used to analyse sorting algorithms?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Why does this query fail in standard SQL?\nSELECT Name, Sal * 12 AS Annual FROM EMP WHERE Annual > 100000;",
       "options": {
-        "A": "Best case",
-        "B": "Random case",
-        "C": "Worst case",
-        "D": "Average case",
+        "A": "WHERE is evaluated before the alias in SELECT is defined",
+        "B": "WHERE can be used only with columns of text type",
+        "C": "An arithmetic expression is not allowed in SELECT",
+        "D": "AS can be used only to rename a table",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Algorithms are analysed for the best case, average case and worst case.",
+      "explanation": "WHERE is logically processed before SELECT, so Annual is not yet known. The condition should be written as Sal * 12 > 100000.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D35-Q04",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Canonical Forms",
-      "concept": "Canonical form identification",
+      "topic": "Operating Systems",
+      "subtopic": "Deadlock",
+      "concept": "Deadlock handling methods match",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p7",
-      "question": "Which of the following Boolean functions of A, B, C is in canonical form?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the approach with its key idea:\n(P) Prevention   (Q) Avoidance   (R) Detection   (S) Ignorance\n(i) Search for a cycle in the wait-for graph   (ii) Make one necessary condition impossible   (iii) Ostrich algorithm   (iv) Stay in a safe state",
       "options": {
-        "A": "F = ABC + A'BC + AB'C'",
-        "B": "F = AB + C",
-        "C": "F = AB + BC + AC",
-        "D": "F = A + BC",
+        "A": "P-ii, Q-iv, R-i, S-iii",
+        "B": "P-i, Q-iv, R-ii, S-iii",
+        "C": "P-iv, Q-ii, R-i, S-iii",
+        "D": "P-ii, Q-i, R-iv, S-iii",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "In canonical form each term contains every variable (A, B and C) in true or complemented form; only ABC + A'BC + AB'C' satisfies this.",
+      "explanation": "Prevention breaks a condition by design, while avoidance checks each request at run time so that the state remains safe.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
+        "B": "Conceptual",
         "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
@@ -114,401 +114,401 @@
       "id": "D35-Q05",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Subnetting",
-      "concept": "Hosts per subnet",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java interfaces",
+      "concept": "extends and implements together",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q217",
-      "question": "How many usable hosts can be configured in a subnet with mask 255.255.255.240?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "B and D are interfaces and A is a class. Which Java class header is valid?",
       "options": {
-        "A": "14",
-        "B": "2",
-        "C": "30",
-        "D": "6",
+        "A": "class C implements B, D extends A",
+        "B": "class C implements A extends B, D",
+        "C": "class C extends A, B implements D",
+        "D": "class C extends A implements B, D",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "255.255.255.240 is /28, leaving 4 host bits: 2^4 - 2 = 14 usable hosts.",
+      "explanation": "A class extends one class and can implement many interfaces, and extends must come before implements.",
       "distractorMistakeType": {
-        "B": "Calculation",
-        "C": "Calculation",
-        "D": "Calculation"
+        "A": "Careless Error",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D35-Q06",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Web Development",
-      "concept": "Back-end tasks",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queues, Deques & Priority Queues",
+      "concept": "Deleting only node of linked queue",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p42",
-      "question": "Database interactions, user authentication and server configuration are responsibilities of:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A queue is implemented as a linked list with front and rear pointers. When the only element present is deleted, which action is correct?",
       "options": {
-        "A": "Front-end development",
-        "B": "Back-end development",
-        "C": "Graphic design",
-        "D": "SEO only",
+        "A": "Only rear is set to NULL",
+        "B": "front is set equal to rear",
+        "C": "Both front and rear are set to NULL",
+        "D": "Only front is set to NULL",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "These server-side tasks belong to back-end development.",
+      "explanation": "If only front is changed, rear keeps pointing to a node that has been freed, and the next insertion would use an invalid address.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Memory/Fact",
+        "A": "Conceptual",
+        "B": "Conceptual",
         "D": "Conceptual"
       }
     },
     {
       "id": "D35-Q07",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Software Types",
-      "concept": "OS is system software",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Polymorphism",
+      "concept": "object slicing output",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p47",
-      "question": "An operating system is an example of:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C++ code?\nclass Base { public: virtual int id() { return 1; } };\nclass Derived : public Base { public: int id() { return 2; } };\nint byVal(Base b) { return b.id(); }\nint byRef(Base &b) { return b.id(); }\nint main() { Derived d; cout << byVal(d) << \" \" << byRef(d); }",
       "options": {
-        "A": "System software",
-        "B": "Multimedia software",
-        "C": "Application software",
-        "D": "Utility hardware",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The operating system is the core system software that manages hardware and provides services to applications.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D35-Q08",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Port Numbers",
-      "concept": "HTTP port",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "What is the default port number of HTTP?",
-      "options": {
-        "A": "21",
-        "B": "80",
-        "C": "25",
-        "D": "443",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "HTTP uses port 80; HTTPS uses 443, SMTP 25 and FTP control 21.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D35-Q09",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gates",
-      "concept": "XOR other name",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p6",
-      "question": "The XOR gate is also called:",
-      "options": {
-        "A": "Inverted OR gate",
-        "B": "Extended OR gate",
-        "C": "Exclusive OR (Ex-OR) gate",
-        "D": "Inclusive OR gate",
+        "A": "2 1",
+        "B": "2 2",
+        "C": "1 2",
+        "D": "1 1",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "XOR stands for Exclusive OR and is also written Ex-OR.",
+      "explanation": "byVal() receives a copy of only the Base part (object slicing), so Base::id runs. byRef() refers to the original Derived object, so the virtual call reaches Derived::id.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D35-Q08",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Karnaugh Map",
+      "concept": "cell adjacency",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a 4-variable K-map, which cell is NOT adjacent to the cell m0?",
+      "options": {
+        "A": "m8",
+        "B": "m5",
+        "C": "m4",
+        "D": "m2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Adjacent cells differ in one bit. 0000 differs from 0010, 0100 and 1000 in one bit but from 0101 in two bits.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Question Misread"
+      }
+    },
+    {
+      "id": "D35-Q09",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Routing",
+      "concept": "What link state routers share",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In link state routing, each router sends information about ____ to ____.",
+      "options": {
+        "A": "its full routing table; its neighbours only",
+        "B": "its own links; all routers in the area",
+        "C": "its full routing table; all routers in the area",
+        "D": "its own links; its neighbours only",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Link state packets describe only the router's own links but are flooded to every router. A distance vector router sends its whole table, but only to neighbours.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D35-Q10",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Image Effects",
-      "concept": "Warping definition",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Boolean Algebra",
+      "concept": "dual of absorption identity",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p28",
-      "question": "In multimedia, the distortion of one static image to produce another static image is called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The dual of the identity A + A'B = A + B is",
       "options": {
-        "A": "Warping",
-        "B": "Dithering",
-        "C": "Rendering",
-        "D": "Morphing",
+        "A": "A(A + B) = A",
+        "B": "A(A' + B) = AB",
+        "C": "A' + AB' = A' + B'",
+        "D": "A'(A + B') = A'B'",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Warping digitally manipulates (distorts or stretches) a single static image to produce another static image.",
+      "explanation": "A dual is formed by interchanging + and . (and 0 and 1) while the variables stay unchanged.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D35-Q11",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Computing",
-      "concept": "Hybrid cloud",
+      "difficulty": "Easy",
+      "topic": "Theory of Computation",
+      "subtopic": "Grammars",
+      "concept": "language of simple cfg",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p41",
-      "question": "A hybrid cloud is best described as:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The grammar S → aSb | ε generates the language",
       "options": {
-        "A": "A combination of public and private clouds",
-        "B": "A cloud that offers only software services",
-        "C": "A cloud with no internet connectivity",
-        "D": "A cloud used only by the government",
+        "A": "{(ab)^n : n ≥ 0}",
+        "B": "{a^n b^n : n ≥ 0}",
+        "C": "{a^n b^m : n, m ≥ 0}",
+        "D": "{a^n b^n : n ≥ 1}",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "A hybrid cloud combines public and private cloud environments.",
+      "explanation": "Every use of the first rule adds one a and one b on opposite sides, and S → ε allows n = 0.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
+        "A": "Confusion Between Concepts",
         "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "D": "Careless Error"
       }
     },
     {
       "id": "D35-Q12",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Queue",
-      "concept": "Types of queue",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Joins",
+      "concept": "left join row count",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q108",
-      "question": "How many different types of queue are commonly identified (simple, circular, priority and double-ended)?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "CUSTOMER has 5 rows. Two customers have 3 orders each, one customer has 1 order and two have none. How many rows does CUSTOMER LEFT JOIN ORDERS (on customer id) return?",
       "options": {
-        "A": "5",
-        "B": "3",
-        "C": "2",
-        "D": "4",
+        "A": "7",
+        "B": "9",
+        "C": "6",
+        "D": "5",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "The four common types are simple (linear) queue, circular queue, priority queue and deque (double-ended queue).",
+      "explanation": "Matched rows are 3 + 3 + 1 = 7, and the two customers without orders appear once each with NULLs, giving 9.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Careless Error",
-        "C": "Calculation"
+        "A": "Confusion Between Concepts",
+        "C": "Calculation",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D35-Q13",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "CPU Scheduling",
-      "concept": "Round robin time quantum",
+      "topic": "Python Programming",
+      "subtopic": "Functions",
+      "concept": "positional after keyword argument",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p50",
-      "question": "Which CPU scheduling algorithm gives each process a fixed time quantum in cyclic order?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "For def fee(name, amount=100, late=0):, which call is INVALID in Python?",
       "options": {
-        "A": "FCFS",
-        "B": "Round Robin",
-        "C": "SJF",
-        "D": "Priority",
+        "A": "fee(amount=50, name='Ravi')",
+        "B": "fee('Ravi', late=20)",
+        "C": "fee(name='Ravi', 200)",
+        "D": "fee('Ravi', 200)",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "Round Robin allocates a fixed time slice to each ready process in turn, making it suitable for time-sharing systems.",
+      "explanation": "A positional argument cannot come after a keyword argument, so it is a syntax error. Keyword arguments may themselves be given in any order.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Question Misread",
+        "D": "Question Misread"
       }
     },
     {
       "id": "D35-Q14",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "ER Model",
-      "concept": "Double ellipse multivalued",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Recursion",
+      "concept": "Digits printed by halving recursion",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p23",
-      "question": "In an ER diagram, a double ellipse represents a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What does f(13) print?\nvoid f(int n) {\n  if (n > 1) f(n / 2);\n  printf(\"%d\", n % 2);\n}",
       "options": {
-        "A": "Derived relationship",
-        "B": "Key attribute",
-        "C": "Multivalued attribute",
-        "D": "Weak entity",
+        "A": "1101",
+        "B": "1011",
+        "C": "0011",
+        "D": "1100",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "A double ellipse shows a multivalued attribute, such as a person having several phone numbers.",
+      "explanation": "The remainder is printed after the recursive call, so the last remainder is printed first, giving the binary form of 13.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Careless Error",
+        "C": "Conceptual",
+        "D": "Calculation"
       }
     },
     {
       "id": "D35-Q15",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Boolean Laws",
-      "concept": "Distributive OR over AND",
+      "topic": "Operating Systems",
+      "subtopic": "Virtual Memory",
+      "concept": "Order of page fault handling",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p6",
-      "question": "Which form of the distributive law is correct in Boolean algebra?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Arrange the steps of handling a page fault:\n(1) Restart the interrupted instruction\n(2) Trap to the operating system\n(3) Read the page from disk into a free frame\n(4) Update the page table",
       "options": {
-        "A": "A + (B.C) = A.B + A.C",
-        "B": "A + (B.C) = (A + B) + C",
-        "C": "A.(B + C) = (A.B).(A.C)",
-        "D": "A + (B.C) = (A + B).(A + C)",
+        "A": "3, 2, 4, 1",
+        "B": "2, 4, 3, 1",
+        "C": "2, 3, 4, 1",
+        "D": "2, 3, 1, 4",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "Boolean algebra has two distributive laws: A.(B + C) = AB + AC and A + BC = (A + B)(A + C).",
+      "explanation": "The trap comes first, then the page is read in, and the entry is marked valid only after the page is present. The same instruction is then restarted.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D35-Q16",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "Data Types",
-      "concept": "Not sequence",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Heaps",
+      "concept": "Deletion from max heap trace",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p40",
-      "question": "Which of the following is NOT a sequence type in Python?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The array 90, 70, 80, 30, 60, 50, 20 represents a max heap. After deleting the maximum element once, the array becomes",
       "options": {
-        "A": "Tuple",
-        "B": "Set",
-        "C": "String",
-        "D": "List",
+        "A": "70, 60, 80, 30, 20, 50",
+        "B": "80, 70, 20, 30, 60, 50",
+        "C": "80, 70, 60, 50, 30, 20",
+        "D": "80, 70, 50, 30, 60, 20",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "A set is unordered and does not support indexing, so it is not a sequence type.",
+      "explanation": "The last element 20 replaces the root and moves down: it is exchanged with 80 and then with 50.",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "B": "Careless Error",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D35-Q17",
       "type": "single",
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "topic": "DBMS & SQL",
-      "subtopic": "Keys",
-      "concept": "Primary key rules",
+      "subtopic": "Indexing",
+      "concept": "dense and sparse entries",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q162",
-      "question": "Which statement about the primary key of a table is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A sorted file has 10,000 records stored in 1,000 blocks, with a unique search key. The number of index entries in a dense index and in a sparse index (one entry per block) is respectively:",
       "options": {
-        "A": "A table can have only one primary key, which may consist of one or more fields, and it cannot contain NULL values",
-        "B": "Primary key columns can contain NULL values",
-        "C": "A table can have several primary keys",
-        "D": "Primary key values may be duplicated",
+        "A": "1,000 and 10,000",
+        "B": "10,000 and 10",
+        "C": "1,000 and 1,000",
+        "D": "10,000 and 1,000",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "A primary key must be unique and NOT NULL, and each table has only one primary key (possibly composite).",
+      "explanation": "A dense index has an entry for every search key value, while a sparse index has one entry for each block here.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Confusion Between Concepts",
+        "B": "Calculation",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D35-Q18",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AI Languages",
-      "concept": "Popular AI language",
+      "topic": "Computer Networks",
+      "subtopic": "Switching Techniques",
+      "concept": "ATM cell size",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p31",
-      "question": "Which language is currently the most widely used for AI and machine learning work?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In Asynchronous Transfer Mode (ATM), data is carried in fixed-size cells of",
       "options": {
-        "A": "SQL",
-        "B": "HTML",
-        "C": "Assembly",
-        "D": "Python",
+        "A": "48 bytes",
+        "B": "64 bytes",
+        "C": "128 bytes",
+        "D": "53 bytes",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Python, with libraries like TensorFlow and scikit-learn, is the most popular language for AI.",
+      "explanation": "An ATM cell has a 5-byte header and a 48-byte payload, 53 bytes in all. The value 48 is only the payload.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Conceptual"
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact"
       }
     },
     {
       "id": "D35-Q19",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Network Devices",
-      "concept": "Gateway",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Cloud and Grid Computing",
+      "concept": "Community cloud scenario",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q100",
-      "question": "Which device is used to connect two systems, especially when they use different protocols?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Several hospitals with the same privacy rules jointly use one cloud that is not open to the general public. Which deployment model is this?",
       "options": {
-        "A": "Hub",
-        "B": "Repeater",
-        "C": "Gateway",
-        "D": "Bridge",
+        "A": "Private cloud",
+        "B": "Hybrid cloud",
+        "C": "Community cloud",
+        "D": "Public cloud",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "A gateway performs protocol conversion so networks using different protocols can communicate.",
+      "explanation": "A community cloud is shared by organisations with common needs. A private cloud serves a single organisation.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -518,132 +518,132 @@
     {
       "id": "D35-Q20",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Software Engineering",
-      "subtopic": "SDLC Models",
-      "concept": "COCOMO is estimation",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Application Layer",
+      "concept": "Match HTTP status codes",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "COCOMO is mainly used for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the HTTP status code with its meaning.\nP. 200\nQ. 301\nR. 404\nS. 500\n1. Not Found  2. OK  3. Internal Server Error  4. Moved Permanently",
       "options": {
-        "A": "Database normalisation",
-        "B": "Network routing",
-        "C": "GUI design",
-        "D": "Software cost and effort estimation",
+        "A": "P-2, Q-4, R-3, S-1",
+        "B": "P-4, Q-2, R-1, S-3",
+        "C": "P-2, Q-1, R-4, S-3",
+        "D": "P-2, Q-4, R-1, S-3",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "COCOMO (Constructive Cost Model, Barry Boehm) estimates software effort, cost and schedule from project size (KLOC).",
+      "explanation": "Codes starting with 2 mean success, 3 redirection, 4 client error (404 Not Found) and 5 server error.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Careless Error",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
       }
     },
     {
       "id": "D35-Q21",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Java Data Types",
-      "concept": "int range",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p46",
-      "question": "What is the correct range of the Java int data type?",
-      "options": {
-        "A": "-32,768 to 32,767",
-        "B": "-2,147,483,647 to 2,147,483,648",
-        "C": "0 to 4,294,967,295",
-        "D": "-2,147,483,648 to 2,147,483,647",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "int is a 32-bit signed integer, so its range is -2^31 to 2^31 - 1 = -2,147,483,648 to 2,147,483,647.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Careless Error",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D35-Q22",
-      "type": "single",
-      "difficulty": "Medium",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "CPU",
-      "concept": "Control unit function",
+      "subtopic": "Cache Memory",
+      "concept": "Set associative tag bits",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q129",
-      "question": "What is the function of the Control Unit in the CPU?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 32 KB, 4-way set associative cache has 32-byte blocks. If the address has 32 bits, how many bits form the tag?",
       "options": {
-        "A": "To decode program instructions",
-        "B": "To perform arithmetic and logical operations",
-        "C": "To transfer data to primary storage",
-        "D": "To store program instructions",
+        "A": "19",
+        "B": "27",
+        "C": "8",
+        "D": "17",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "The control unit fetches and decodes instructions and generates control signals; the ALU performs arithmetic and logic.",
+      "explanation": "Sets = 32 KB / (4 x 32) = 256, giving 8 set bits. With 5 offset bits the tag is 32 - 8 - 5 = 19. A tag of 17 is for direct mapping.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D35-Q22",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Compression",
+      "concept": "compression ratio and saving",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A file of 8 MB becomes 2 MB after compression. The compression ratio (original : compressed) and the space saved are:",
+      "options": {
+        "A": "4 : 1 and 75%",
+        "B": "1 : 4 and 75%",
+        "C": "4 : 1 and 25%",
+        "D": "2 : 1 and 50%",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "8 : 2 = 4 : 1, and 6 MB out of 8 MB is saved, which is 75%. The 25% is the part that remains.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D35-Q23",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Web Development",
-      "concept": "Front-end focus",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Codes",
+      "concept": "excess three of two digits",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p42",
-      "question": "Front-end web development mainly deals with:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The Excess-3 code of the decimal number 47 is",
       "options": {
-        "A": "Server and hosting configuration",
-        "B": "User authentication logic on the server",
-        "C": "Database interactions",
-        "D": "The look and feel of a website that users interact with",
+        "A": "0111 1010",
+        "B": "0111 1001",
+        "C": "0100 0111",
+        "D": "0101 0000",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "Front-end development builds the visible part of a site: layout, design, responsiveness.",
+      "explanation": "Add 3 to each digit separately: 4 becomes 7 (0111) and 7 becomes 10 (1010). Adding 3 to the whole number is wrong.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
+        "B": "Calculation",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D35-Q24",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "OS Types",
-      "concept": "RTOS example",
+      "topic": "Software Engineering",
+      "subtopic": "Requirements Engineering",
+      "concept": "Operational feasibility",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p48",
-      "question": "Which device typically uses a Real-Time Operating System (embedded OS)?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Whether the staff will accept and actually use a proposed system is examined under:",
       "options": {
-        "A": "Web server farm",
-        "B": "Network router",
-        "C": "Office desktop PC",
-        "D": "Spreadsheet workstation",
+        "A": "economic feasibility",
+        "B": "operational feasibility",
+        "C": "schedule feasibility",
+        "D": "technical feasibility",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Routers, fax machines, printers, scanners and robots use real-time/embedded operating systems.",
+      "explanation": "Operational feasibility studies how well the system will work in the organisation, including acceptance by its users.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -654,27 +654,27 @@
       "id": "D35-Q25",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Data Structure Types",
-      "concept": "Primitive data structures",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Software and Translators",
+      "concept": "Interpreter and compiler statements",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q144",
-      "question": "Integer, float, character and boolean come under which category of data structures?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements:\n1. An interpreter normally produces a separate object file for later use.\n2. A compiled program generally runs faster than the same program interpreted.\nWhich is/are correct?",
       "options": {
-        "A": "Non-primitive",
-        "B": "Non-linear",
-        "C": "Primitive",
-        "D": "Linear",
+        "A": "Both 1 and 2",
+        "B": "Neither 1 nor 2",
+        "C": "1 only",
+        "D": "2 only",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Primitive data structures are the basic built-in types directly operated on by machine instructions.",
+      "explanation": "An interpreter translates and executes statement by statement without saving an object file, so the repeated translation makes execution slower.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts"
       }
     }
   ]

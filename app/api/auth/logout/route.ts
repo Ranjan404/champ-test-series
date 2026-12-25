@@ -12,6 +12,7 @@ export async function POST(req: Request) {
   if (session.userId) {
     await updateProgress(session.userId, (p) => {
       if (p.fullLength) pauseAllPractice(p.fullLength);
+      if (p.tre4) pauseAllPractice(p.tre4);
     }).catch(() => null);
   }
   session.destroy();

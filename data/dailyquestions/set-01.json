@@ -5,267 +5,267 @@
     {
       "id": "D01-Q01",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Number Systems",
-      "concept": "Binary base",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Pushdown Automata",
+      "concept": "pda extra components",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p3",
-      "question": "The base (radix) of the binary number system is:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which two components are present in the definition of a PDA but absent in that of a DFA?",
       "options": {
-        "A": "2",
-        "B": "10",
-        "C": "16",
-        "D": "8",
+        "A": "Stack alphabet and initial stack symbol",
+        "B": "Input alphabet and start state",
+        "C": "Tape alphabet and blank symbol",
+        "D": "Transition function and final states",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "The binary system uses only two digits, 0 and 1, so its base is 2.",
+      "explanation": "A PDA adds a stack to a finite automaton. The tape alphabet and the blank symbol belong to a Turing machine.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
+        "B": "Conceptual",
         "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     },
     {
       "id": "D01-Q02",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Hard",
       "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Communication",
-      "concept": "Bluetooth for short range",
+      "subtopic": "Neural Networks",
+      "concept": "Trainable parameter count",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q146",
-      "question": "Which wireless technology is commonly used in IoT devices for short-range personal area communication?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A fully connected neural network has 4 inputs, one hidden layer of 3 neurons and 2 output neurons. Counting weights and biases, how many trainable parameters does it have?",
       "options": {
-        "A": "Satellite link",
-        "B": "Bluetooth",
-        "C": "LoRaWAN",
-        "D": "4G LTE",
+        "A": "24",
+        "B": "20",
+        "C": "23",
+        "D": "18",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "Bluetooth (including BLE) is a short-range PAN technology widely used in IoT wearables and sensors; LTE, satellite and LoRaWAN are long-range.",
+      "explanation": "The hidden layer has 4 x 3 + 3 = 15 and the output layer has 3 x 2 + 2 = 8, so the total is 23. The value 18 omits the biases.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D01-Q03",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Linked Lists",
-      "concept": "Doubly linked list alternate name",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Constructors and destructors",
+      "concept": "virtual base constructed first",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q1",
-      "question": "A doubly linked list is also known as a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Classes A and B are independent and D is declared as: class D : public A, virtual public B { ... };\nIn which order do the constructors run when an object of D is created?",
       "options": {
-        "A": "One-way chain",
-        "B": "Right link",
-        "C": "Two-way chain",
-        "D": "Circular array",
+        "A": "A, B, D",
+        "B": "B, A, D",
+        "C": "D, A, B",
+        "D": "D, B, A",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Each node of a doubly linked list has both a next and a previous pointer, so it can be traversed in two directions; hence it is called a two-way chain.",
+      "explanation": "Virtual base classes are always constructed before non-virtual bases, so B comes first even though A is listed first. The derived class constructor body runs last.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D01-Q04",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Normalization",
-      "concept": "BCNF 3.5NF",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary Search Trees",
+      "concept": "Height for sorted insertion",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p23",
-      "question": "Which normal form is also called 3.5NF and is an advanced (stricter) version of 3NF?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The keys 1, 2, 3, 4, 5, 6, 7 are inserted in this order into an empty BST (no balancing). What is its height, counted in edges?",
       "options": {
-        "A": "5NF",
-        "B": "4NF",
-        "C": "BCNF",
-        "D": "2NF",
+        "A": "6",
+        "B": "7",
+        "C": "3",
+        "D": "2",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "Boyce-Codd Normal Form (BCNF) is a stronger version of 3NF, often called 3.5NF.",
+      "explanation": "Each key becomes the right child of the previous one, giving a right-skewed chain with 6 edges. A height of 2 is possible only for a balanced arrangement.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Calculation",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D01-Q05",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "IP Addressing",
-      "concept": "Class D multicast",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C functions",
+      "concept": "array passed to function",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q31",
-      "question": "Which class of IPv4 addressing is used for multicasting?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C code?\nvoid f(int x[], int n) { x[0] += n; n = 15; }\nint main() { int a[2] = {10, 20}, n = 5; f(a, n); printf(\"%d %d\", a[0], n); return 0; }",
       "options": {
-        "A": "Class C",
-        "B": "Class D",
-        "C": "Class B",
-        "D": "Class A",
+        "A": "10 5",
+        "B": "10 15",
+        "C": "15 15",
+        "D": "15 5",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "Class D (224.0.0.0 to 239.255.255.255) is reserved for multicast; Classes A, B and C are for unicast host addressing.",
+      "explanation": "An array argument is passed as the address of its first element, so a[0] really changes to 15. The int n is passed by value and stays 5.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D01-Q06",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "CPU Registers",
-      "concept": "Registers as fast storage",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Codes",
+      "concept": "next gray code word",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q40",
-      "question": "Which high-speed component in the CPU is used to store data temporarily during processing?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the 3-bit reflected Gray code sequence starting from 000, which word comes just after 010?",
       "options": {
-        "A": "Registers",
-        "B": "ALU",
-        "C": "Auxiliary memory",
-        "D": "Control unit",
+        "A": "111",
+        "B": "100",
+        "C": "011",
+        "D": "110",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Registers are the fastest storage locations inside the CPU and hold data, addresses and instructions temporarily during processing.",
+      "explanation": "The sequence is 000, 001, 011, 010, 110, 111, 101, 100. The word 011 comes before 010.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Calculation",
+        "C": "Question Misread"
       }
     },
     {
       "id": "D01-Q07",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Connectors",
-      "concept": "RJ-11 use",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "Purpose of leaf counting function",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p15",
-      "question": "The RJ-11 connector is commonly used to connect a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What does the function f return for a binary tree with root t?\nint f(struct node *t) {\n  if (t == NULL) return 0;\n  if (!t->left && !t->right) return 1;\n  return f(t->left) + f(t->right);\n}",
       "options": {
-        "A": "Telephone",
-        "B": "Television coaxial cable",
-        "C": "Fibre optic cable",
-        "D": "Ethernet LAN cable",
+        "A": "Number of leaf nodes",
+        "B": "Height of the tree",
+        "C": "Total number of nodes",
+        "D": "Number of internal nodes",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "RJ-11 (Registered Jack-11) connects a telephone handset or line to the wall socket.",
+      "explanation": "It returns 1 only for a node with no children and adds the results from both subtrees. Counting all nodes would need + 1 in the last statement.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D01-Q08",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "Process States",
-      "concept": "Number of process states",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Joins",
+      "concept": "left join is null",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p49",
-      "question": "In the classic process state model, how many states does a process pass through during execution?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What does this query list?\nSELECT C.Name FROM CUSTOMER C LEFT JOIN ORDERS O ON C.CID = O.CID WHERE O.CID IS NULL;",
       "options": {
-        "A": "4",
-        "B": "3",
-        "C": "5",
-        "D": "7",
+        "A": "All customers with or without orders",
+        "B": "Customers who have placed an order",
+        "C": "Customers who have placed no order",
+        "D": "Orders which have no customer name",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "The five-state model has New, Ready, Running, Waiting and Terminated.",
+      "explanation": "The left join fills O.CID with NULL for customers without a match, and the WHERE clause keeps only those rows.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Question Misread",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D01-Q09",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Microprocessors",
-      "concept": "8085 generation",
+      "difficulty": "Easy",
+      "topic": "Software Engineering",
+      "subtopic": "Quality and Maintenance",
+      "concept": "Portability quality factor",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q292",
-      "question": "Intel 8085, an 8-bit NMOS microprocessor introduced in 1976, belongs to which generation of microprocessors?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The ease with which software can be moved from one hardware or operating system platform to another is called:",
       "options": {
-        "A": "First",
-        "B": "Second",
-        "C": "Third",
-        "D": "Fourth",
+        "A": "reliability",
+        "B": "portability",
+        "C": "reusability",
+        "D": "integrity",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "First-generation microprocessors were 4-bit PMOS chips (4004). The second generation was 8-bit NMOS chips (8080, 8085, Z80); 16-bit chips like the 8086 formed the third.",
+      "explanation": "Portability concerns moving to another environment. Reusability is about using parts of a program in other programs.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D01-Q10",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Boolean Laws",
-      "concept": "Associative law",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Pipelining and Speedup",
+      "concept": "WAR dependence",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p6",
-      "question": "Which expression represents the associative law for addition?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which dependence exists from I1 to I2?\nI1: R1 <- R2 + R3\nI2: R2 <- R4 * R5",
       "options": {
-        "A": "A + (B + C) = (A + B) + C",
-        "B": "A.(B + C) = A.B + A.C",
-        "C": "A + A' = 1",
-        "D": "A + A = A",
+        "A": "Write after read (WAR)",
+        "B": "Read after write (RAW)",
+        "C": "Read after read (RAR)",
+        "D": "Write after write (WAW)",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "The associative law says the grouping of variables does not change the result: A + (B + C) = (A + B) + C.",
+      "explanation": "I1 reads R2 and the later I2 writes R2, so the write must not take place before the read. This is an anti-dependence, or WAR.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -276,80 +276,80 @@
       "id": "D01-Q11",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Digital Payment Terms",
-      "concept": "OTP",
+      "topic": "Computer Networks",
+      "subtopic": "Network Devices",
+      "concept": "Limiting broadcasts",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "The OTP sent to a mobile phone during online payment stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which device does not pass broadcast traffic from one of its ports to another by default, and so separates broadcast domains?",
       "options": {
-        "A": "Online Transaction Password",
-        "B": "One-Time PIN Protocol",
-        "C": "Online Temporary Passcode",
-        "D": "One-Time Password",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "OTP is One-Time Password, a code valid for a single login or transaction.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "D01-Q12",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Linked Lists",
-      "concept": "Doubly linked list use case",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q54",
-      "question": "In which scenario is a doubly linked list most useful?",
-      "options": {
-        "A": "When we need to frequently perform a binary search",
-        "B": "When we need to frequently delete elements at the head",
-        "C": "When we need to frequently traverse the list in both directions",
-        "D": "When we need to frequently add new elements",
+        "A": "Repeater",
+        "B": "Bridge",
+        "C": "Router",
+        "D": "Hub",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Each node of a doubly linked list has previous and next pointers, which is what allows efficient forward and backward traversal.",
+      "explanation": "A router blocks layer-3 and layer-2 broadcasts between its interfaces. Hubs, repeaters and bridges all forward broadcasts.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D01-Q12",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Karnaugh Map",
+      "concept": "literals after pairing",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a 4-variable K-map, a pair of adjacent 1s gives a product term with how many literals?",
+      "options": {
+        "A": "4",
+        "B": "2",
+        "C": "3",
+        "D": "1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A pair removes one variable, leaving 4 - 1 = 3 literals. A quad leaves 2 literals.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
         "D": "Conceptual"
       }
     },
     {
       "id": "D01-Q13",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Queries",
-      "concept": "ORDER BY",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "HTML",
+      "concept": "radio button grouping",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p21",
-      "question": "Which SQL clause is used to sort the result set by one or more fields?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In an HTML form, only one of the radio buttons Male, Female and Other should be selectable at a time. For this, all three must have the same:",
       "options": {
-        "A": "GROUP BY",
-        "B": "SORT BY",
-        "C": "HAVING",
-        "D": "ORDER BY",
+        "A": "id attribute",
+        "B": "type attribute only",
+        "C": "value attribute",
+        "D": "name attribute",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "ORDER BY sorts the result; GROUP BY groups rows.",
+      "explanation": "Radio buttons with the same name form one group. Their values should differ so that the server knows which was chosen.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
+        "B": "Conceptual",
         "C": "Confusion Between Concepts"
       }
     },
@@ -357,269 +357,269 @@
       "id": "D01-Q14",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Networks",
-      "concept": "NFC full form",
+      "topic": "Python Programming",
+      "subtopic": "Stack and queue",
+      "concept": "stack operations with list",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p17",
-      "question": "NFC, a short-range IoT network used in contactless payments, stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A Python list is used as a stack. What is printed?\nS = []\nS.append(4); S.append(7)\nS.pop()\nS.append(6)\nS.pop()\nS.append(9)\nprint(S)",
       "options": {
-        "A": "Network Frequency Control",
-        "B": "Near Frequency Connection",
-        "C": "Near Field Communication",
-        "D": "Network Field Channel",
+        "A": "[9, 4]",
+        "B": "[4, 6]",
+        "C": "[4, 9]",
+        "D": "[7, 9]",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "NFC is Near Field Communication, which works over a few centimetres.",
+      "explanation": "4 and 7 are pushed and 7 is popped, then 6 is pushed and popped, and finally 9 is pushed. The stack holds 4 and 9, with 9 at the top.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Calculation",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D01-Q15",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory",
-      "concept": "RAM volatility",
+      "topic": "DBMS & SQL",
+      "subtopic": "WHERE, LIKE & Operators",
+      "concept": "like second letter",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q135",
-      "question": "RAM is volatile in nature because:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The Name column of a table has the values Amit, Ravi, Suman and Priya. Which name is returned by the condition Name LIKE '_a%'?",
       "options": {
-        "A": "It can be accessed from any location",
-        "B": "It can be used for both reading and writing",
-        "C": "It does not need a continuous power supply",
-        "D": "It needs a continuous power supply to retain data",
+        "A": "Amit",
+        "B": "Ravi",
+        "C": "Priya",
+        "D": "Suman",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "Volatile memory loses its contents when power is removed; RAM needs continuous power to retain data.",
+      "explanation": "The underscore stands for exactly one character, so 'a' must be the second letter. '%a%' would have matched the others too.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
+        "A": "Question Misread",
+        "C": "Careless Error",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D01-Q16",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Boolean Algebra",
-      "concept": "Complement of an expression",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "AVL Trees",
+      "concept": "Why AVL search is logarithmic",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q215",
-      "question": "What is the complement of the expression A'B + CD'?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): Searching an AVL tree takes O(log n) time even in the worst case.\nReason (R): In an AVL tree, all leaf nodes are at the same level.",
       "options": {
-        "A": "(A' + B)(C' + D)",
-        "B": "(A + B')(C + D')",
-        "C": "(A' + B')(C' + D)",
-        "D": "(A + B')(C' + D)",
+        "A": "A is true but R is false",
+        "B": "Both are true and R explains A",
+        "C": "Both are true but R does not explain A",
+        "D": "A is false but R is true",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "By De Morgan's theorem, (A'B + CD')' = (A'B)'(CD')' = (A + B')(C' + D).",
+      "explanation": "The balance condition keeps the height O(log n), so A is true. R is false because leaves of an AVL tree may be at different levels; it describes a B-tree.",
       "distractorMistakeType": {
-        "A": "Careless Error",
         "B": "Conceptual",
-        "C": "Careless Error"
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D01-Q17",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing",
-      "concept": "Browser compatibility",
+      "topic": "Computer Networks",
+      "subtopic": "IPv4 Addressing",
+      "concept": "Outside private range",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "Checking that a web application works correctly on Chrome, Firefox, Edge and Safari is:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of these addresses is NOT in a private IPv4 address range?",
       "options": {
-        "A": "Backward compatibility testing",
-        "B": "Browser compatibility testing",
-        "C": "Unit testing",
-        "D": "Gorilla testing",
+        "A": "10.200.3.4",
+        "B": "192.168.99.1",
+        "C": "172.32.1.1",
+        "D": "172.31.1.1",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "Browser compatibility testing verifies a web app across different browsers.",
+      "explanation": "The private Class B range is 172.16.0.0 to 172.31.255.255, so 172.32.1.1 is just outside it.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Calculation"
       }
     },
     {
       "id": "D01-Q18",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Binary Search Trees",
-      "concept": "BST subtree node count",
+      "topic": "Operating Systems",
+      "subtopic": "Threads",
+      "concept": "Many-to-one thread model drawback",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q15",
-      "question": "A binary search tree is built by inserting, in order, the integers 50, 15, 62, 5, 20, 58, 91, 3, 8, 37, 60, 24. How many nodes are in the left subtree and the right subtree of the root, respectively?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the many-to-one threading model, if one thread makes a blocking system call:",
       "options": {
-        "A": "(8, 3)",
-        "B": "(4, 7)",
-        "C": "(3, 8)",
-        "D": "(7, 4)",
+        "A": "only that thread is blocked",
+        "B": "the entire process is blocked",
+        "C": "the kernel runs another thread of the process",
+        "D": "the thread moves to another process",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "The root is 50. Values less than 50 (15, 5, 20, 3, 8, 37, 24) form the left subtree: 7 nodes. Values greater than 50 (62, 58, 91, 60) form the right subtree: 4 nodes.",
+      "explanation": "The kernel sees just one kernel thread for the whole process, so when it blocks, no other user thread of that process can run.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Question Misread",
-        "C": "Calculation"
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D01-Q19",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "finally",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Conversion",
+      "concept": "decimal fraction to binary",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "In a try statement, which block always executes whether or not an exception occurs?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The binary equivalent of the decimal fraction 0.6875 is",
       "options": {
-        "A": "finally",
-        "B": "raise",
-        "C": "else",
-        "D": "except",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The finally block runs in all cases and is typically used for clean-up.",
-      "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D01-Q20",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Protocols",
-      "concept": "MQTT publish-subscribe",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q45",
-      "question": "Which lightweight protocol, widely used for IoT device communication, follows a publish-subscribe model through a broker and runs over TCP?",
-      "options": {
-        "A": "MQTT",
-        "B": "CoAP",
-        "C": "FTP",
-        "D": "HTTP",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "MQTT is a lightweight publish/subscribe messaging protocol running over TCP with a central broker. CoAP is also an IoT protocol but uses a request-response (REST) model over UDP.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D01-Q21",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Arrays in C",
-      "concept": "Zero-based indexing",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q115",
-      "question": "How do we access the 5th element of an array arr in C?",
-      "options": {
-        "A": "arr(5);",
-        "B": "arr{4};",
-        "C": "arr[5];",
-        "D": "arr[4];",
+        "A": "0.1001",
+        "B": "0.1101",
+        "C": "0.0111",
+        "D": "0.1011",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "C arrays are zero-indexed, so the 5th element is at index 4: arr[4].",
+      "explanation": "Multiplying by 2 repeatedly gives integer parts 1, 0, 1, 1, read from top to bottom: 0.5 + 0.125 + 0.0625 = 0.6875.",
       "distractorMistakeType": {
         "A": "Careless Error",
-        "B": "Careless Error",
-        "C": "Conceptual"
+        "B": "Calculation",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "D01-Q20",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Memory Management",
+      "concept": "Effect of larger page size",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If the page size is increased while everything else stays the same, then normally:",
+      "options": {
+        "A": "the page table becomes larger and internal fragmentation falls",
+        "B": "the page table becomes smaller and internal fragmentation rises",
+        "C": "the page table becomes larger and external fragmentation falls",
+        "D": "the page table becomes smaller and external fragmentation rises",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Fewer pages mean fewer entries, but on average half of the last page is wasted, and that is bigger. Paging has no external fragmentation at any page size.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D01-Q21",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks & Expressions",
+      "concept": "Maximum operator stack size",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The infix expression A + B * (C - D) is converted to postfix using the standard stack algorithm in which ( is also pushed. What is the maximum number of symbols on the stack at any time?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "5",
+        "D": "4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "When - is pushed the stack holds +, *, ( and -, that is 4 symbols. Leaving out the parenthesis gives the wrong count 3.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "C": "Calculation"
       }
     },
     {
       "id": "D01-Q22",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Raster and Vector Graphics",
-      "concept": "Raster examples",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Flow Control and Sliding Window",
+      "concept": "Window for full utilisation",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "Which of the following is NOT a raster (bitmap) image format?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Frame transmission time is 1 ms and one-way propagation delay is 12 ms. Ignoring ACK transmission time, the minimum window size that keeps the sender always busy is",
       "options": {
-        "A": "TIFF",
-        "B": "SVG",
-        "C": "BMP",
-        "D": "GIF",
+        "A": "25",
+        "B": "24",
+        "C": "12",
+        "D": "13",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "SVG (Scalable Vector Graphics) is a vector format. BMP, GIF, TIFF, PNG and JPEG are raster formats.",
+      "explanation": "The sender must keep sending for Tt + 2Tp = 25 ms, so it needs a window of 1 + 2a = 1 + 2 x 12 = 25 frames.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D01-Q23",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Process States",
-      "concept": "Ready to running transition",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Recovery",
+      "concept": "checkpoint redo undo",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p49",
-      "question": "A process moves from the Ready state to the Running state through:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A DBMS uses immediate update with a log. T1 committed before the last checkpoint, T2 committed after it, and T3 was still active when the system crashed. During recovery:",
       "options": {
-        "A": "Admission",
-        "B": "Scheduler dispatch",
-        "C": "Exit",
-        "D": "I/O completion",
+        "A": "T1 and T2 are redone and T3 is undone",
+        "B": "T2 is redone and T3 is undone",
+        "C": "T1 is redone and T2 and T3 are undone",
+        "D": "T2 is undone and T3 is redone",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "The scheduler dispatches a ready process to the CPU, moving it from Ready to Running.",
+      "explanation": "T1's changes were already on disk at the checkpoint. T2 committed, so it is redone, and T3 did not commit, so it is undone.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "A": "Conceptual",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
@@ -627,54 +627,54 @@
       "id": "D01-Q24",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "IP Addressing",
-      "concept": "IPv4 octets",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Interrupts, DMA and I/O",
+      "concept": "Cycle stealing",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p12",
-      "question": "In the IPv4 address 192.168.2.33, each of the four numbers separated by dots is called a(n):",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A DMA controller takes the bus for one word at a time and then returns it to the CPU. This technique is known as",
       "options": {
-        "A": "Octet",
-        "B": "Hextet",
-        "C": "Word",
-        "D": "Nibble",
+        "A": "polling",
+        "B": "spooling",
+        "C": "burst transfer",
+        "D": "cycle stealing",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Each part of an IPv4 address is 8 bits, called an octet; 4 octets x 8 bits = 32 bits.",
+      "explanation": "In cycle stealing the DMA unit uses single memory cycles in between. In burst mode it keeps the bus until a whole block is transferred.",
       "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D01-Q25",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Triggers",
-      "concept": "Trigger events",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "CPU Scheduling",
+      "concept": "Response time meaning",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q176",
-      "question": "On which operations can a database trigger be fired?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In an interactive system, response time is the time from submission of a request to the:",
       "options": {
-        "A": "DROP, COMMENT",
-        "B": "GRANT, REVOKE",
-        "C": "INSERT, UPDATE, DELETE",
-        "D": "DEFINE, CREATE",
+        "A": "production of the first response",
+        "B": "removal of the process from memory",
+        "C": "end of the first I/O operation",
+        "D": "completion of the whole request",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "DML triggers fire automatically before or after INSERT, UPDATE or DELETE operations on a table.",
+      "explanation": "Response time ends when output first begins to appear. The time until full completion is turnaround time.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     }
   ]

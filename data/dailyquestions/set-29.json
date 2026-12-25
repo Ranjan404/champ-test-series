@@ -6,25 +6,25 @@
       "id": "D29-Q01",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Binary to Octal",
-      "concept": "Grouping direction",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks & Expressions",
+      "concept": "Operator order in postfix output",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p4",
-      "question": "To convert a binary integer into octal, bits are grouped in sets of three starting from the:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "When P / Q + R * S - T is changed to postfix, in which order do the operators appear from left to right?",
       "options": {
-        "A": "Bit with the largest weight only",
-        "B": "Middle of the number",
-        "C": "Leftmost (most significant) bit",
-        "D": "Rightmost (least significant) bit",
+        "A": "* / + -",
+        "B": "- + * /",
+        "C": "/ + * -",
+        "D": "/ * + -",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Grouping starts at the right (LSB) for the integer part; extra zeros are added on the left if needed.",
+      "explanation": "The postfix string is P Q / R S * + T -. The + waits for R * S to finish, so it comes after *, and - comes last.",
       "distractorMistakeType": {
-        "A": "Conceptual",
+        "A": "Confusion Between Concepts",
         "B": "Conceptual",
         "C": "Conceptual"
       }
@@ -32,267 +32,267 @@
     {
       "id": "D29-Q02",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversal",
-      "concept": "Preorder numeric tree",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Processes",
+      "concept": "I/O-bound process behaviour",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p34",
-      "question": "A tree has root 1 with left child 2 and right child 3. Node 2 has children 4 and 5; node 3 has only a right child 6. What is the preorder traversal?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An I/O-bound process is best described as one that has:",
       "options": {
-        "A": "1 2 3 4 5 6",
-        "B": "4 5 2 6 3 1",
-        "C": "4 2 5 1 3 6",
-        "D": "1 2 4 5 3 6",
+        "A": "a few long CPU bursts",
+        "B": "CPU bursts of equal length",
+        "C": "many short CPU bursts",
+        "D": "no CPU bursts at all",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "Root, Left, Right: 1, then left subtree 2 4 5, then right subtree 3 6.",
+      "explanation": "It computes briefly and then waits for I/O again and again. A CPU-bound process has a few long CPU bursts.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D29-Q03",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Network Devices",
-      "concept": "Router essential for WAN",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Heaps",
+      "concept": "Parent index with zero-based array",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q273",
-      "question": "Which of the following devices is essential for WAN connectivity?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A binary heap is stored in an array with the root at index 0. The parent of the element at index 12 is at index",
       "options": {
-        "A": "Bridge",
-        "B": "Switch",
-        "C": "Router",
-        "D": "Firewall",
+        "A": "6",
+        "B": "24",
+        "C": "5",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "A WAN joins separate networks, and routers forward packets between networks using IP addresses. Bridges and switches work within a LAN.",
+      "explanation": "The parent is at floor((i - 1) / 2) = floor(11 / 2) = 5. The formula i / 2 is valid only when the root is at index 1.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Calculation"
       }
     },
     {
       "id": "D29-Q04",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Functions",
-      "concept": "Aggregate vs scalar identification",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p22",
-      "question": "Which of the following is an aggregate function in SQL?",
-      "options": {
-        "A": "UCASE()",
-        "B": "NOW()",
-        "C": "LEN()",
-        "D": "AVG()",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "AVG() is an aggregate function; UCASE, LEN and NOW are scalar functions.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D29-Q05",
-      "type": "single",
-      "difficulty": "Medium",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Computer Generations",
-      "concept": "Fourth generation microprocessor",
+      "subtopic": "8085 and 8086 Microprocessors",
+      "concept": "8086 default segment pair",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p1",
-      "question": "The microprocessor, based on VLSI (Very Large Scale Integration), is the defining hardware of which generation?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which segment and offset register pair is used by default in the 8086 to access the top of the stack?",
       "options": {
-        "A": "Fourth",
-        "B": "Third",
-        "C": "Fifth",
-        "D": "Second",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Fourth-generation computers (around 1978-89) used VLSI-based microprocessors.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D29-Q06",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gates",
-      "concept": "Universal gates",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q301",
-      "question": "Which of the following are known as universal gates?",
-      "options": {
-        "A": "AND and OR",
-        "B": "XOR and OR",
-        "C": "NAND and NOR",
-        "D": "NOT and XOR",
+        "A": "DS and SI",
+        "B": "ES and DI",
+        "C": "SS and SP",
+        "D": "CS and IP",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "NAND and NOR are universal because any Boolean function (and every other gate) can be built using only NAND gates or only NOR gates.",
+      "explanation": "The stack lies in the stack segment (SS) with SP as offset. CS:IP points to the next instruction.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D29-Q05",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "DDL, DML & Constraints",
+      "concept": "describe command",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which MySQL command displays the structure of a table, that is, its column names, data types and keys?",
+      "options": {
+        "A": "DESCRIBE STUDENT;",
+        "B": "USE STUDENT;",
+        "C": "SELECT * FROM STUDENT;",
+        "D": "SHOW TABLES;",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "DESCRIBE (or DESC) shows the structure. SELECT * shows the data and SHOW TABLES lists only the table names.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D29-Q06",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Virtual Memory",
+      "concept": "LRU faults on twelve references",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Reference string 2, 3, 2, 1, 5, 2, 4, 5, 3, 2, 5, 2 is run with 3 initially empty frames. The number of page faults under LRU is:",
+      "options": {
+        "A": "9",
+        "B": "7",
+        "C": "6",
+        "D": "8",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Faults occur at 2, 3, 1, 5, 4, 3 and 2 (after 3), giving 7. FIFO gives 9 and the optimal algorithm gives 6 on the same string.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Calculation"
       }
     },
     {
       "id": "D29-Q07",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Time Complexity",
-      "concept": "Omega lower bound",
+      "topic": "DBMS & SQL",
+      "subtopic": "Indexing",
+      "concept": "index effect statements",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p35",
-      "question": "Which asymptotic notation represents the lower bound?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements:\n1. An index on a column can speed up searching on that column.\n2. Adding more indexes to a table makes INSERT operations faster.\nWhich is/are correct?",
       "options": {
-        "A": "Little-o (o)",
-        "B": "Omega (Ω)",
-        "C": "Big-O (O)",
-        "D": "Theta (Θ)",
+        "A": "Both 1 and 2",
+        "B": "1 only",
+        "C": "2 only",
+        "D": "Neither 1 nor 2",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Omega notation describes the lower bound on the growth of a function.",
+      "explanation": "Each inserted row must also be entered in every index of the table, so more indexes make INSERT slower.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D29-Q08",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "ER Model",
-      "concept": "Weak entity symbol",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Grammars",
+      "concept": "right linear production",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p23",
-      "question": "How is a weak entity shown in an ER diagram?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which production is NOT allowed in a right-linear (regular) grammar?",
       "options": {
-        "A": "Single diamond",
-        "B": "Double rectangle",
-        "C": "Dashed ellipse",
-        "D": "Double ellipse",
+        "A": "S → aS",
+        "B": "S → ab",
+        "C": "S → bA",
+        "D": "S → aSb",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "A weak entity is drawn as a double rectangle; its identifying relationship is a double diamond.",
+      "explanation": "In a right-linear grammar a variable may appear only at the right end. In S → aSb a terminal follows the variable.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Question Misread",
+        "B": "Question Misread",
+        "C": "Question Misread"
       }
     },
     {
       "id": "D29-Q09",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Adders",
-      "concept": "Half adder gates",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Deadlock",
+      "concept": "Relation of unsafe state and deadlock",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p9",
-      "question": "A half adder is built using which gates?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about deadlock:\n1. Every deadlocked state is an unsafe state.\n2. Every unsafe state is a deadlocked state.\nWhich is/are correct?",
       "options": {
-        "A": "OR and NOT",
-        "B": "Two XOR gates and an OR gate",
-        "C": "XOR and AND",
-        "D": "NAND and NOR",
+        "A": "Neither 1 nor 2",
+        "B": "Both 1 and 2",
+        "C": "2 only",
+        "D": "1 only",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "A half adder uses an XOR gate for the sum and an AND gate for the carry.",
+      "explanation": "Unsafe only means that the system cannot guarantee avoiding deadlock. Processes may release resources early, so an unsafe state need not end in deadlock.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Conceptual"
       }
     },
     {
       "id": "D29-Q10",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Web Development",
-      "concept": "Not back-end language",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "B-Trees & B+ Trees",
+      "concept": "Overflow handling in B-tree",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p42",
-      "question": "Which of the following is NOT a back-end (server-side) language?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "When a new key is to be added to a B-tree node that is already full, the node is",
       "options": {
-        "A": "CSS",
-        "B": "Golang",
-        "C": "Ruby",
-        "D": "PHP",
+        "A": "split and its median key is moved up to the parent",
+        "B": "merged with its sibling and the parent is deleted",
+        "C": "split and its smallest key is moved up to the parent",
+        "D": "rotated left and its keys are placed in the root",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "CSS is a style sheet language for presentation; PHP, Ruby and Golang are server-side languages.",
+      "explanation": "The median key goes to the parent and the remaining keys form two nodes. Merging is used for underflow during deletion.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D29-Q11",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Machine Learning",
-      "concept": "Recommendation systems use ML",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Application Layer",
+      "concept": "Mail push and pull",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q264",
-      "question": "Google's personalized recommendations (such as YouTube video suggestions) are mainly generated using which technique?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about e-mail protocols.\n1. SMTP is used to push mail towards the receiver's mail server.\n2. POP3 and IMAP are used to pull mail from the mail server to the user.\nWhich is/are correct?",
       "options": {
-        "A": "Machine learning",
-        "B": "Compiler optimization",
-        "C": "Disk defragmentation",
-        "D": "Data warehousing",
+        "A": "Both 1 and 2",
+        "B": "2 only",
+        "C": "1 only",
+        "D": "Neither 1 nor 2",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Recommendation systems use machine learning models trained on user behaviour to predict what a user is likely to want next.",
+      "explanation": "SMTP carries mail from the sender's side up to the receiver's mail server. The receiver then fetches it with an access protocol such as POP3 or IMAP.",
       "distractorMistakeType": {
         "B": "Conceptual",
         "C": "Conceptual",
@@ -302,24 +302,159 @@
     {
       "id": "D29-Q12",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory",
-      "concept": "RAM characteristics",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Inheritance",
+      "concept": "diamond copies of base",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q160",
-      "question": "RAM is ______ and ______.",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "B and C are each derived (non-virtually) from A, and D is derived from both B and C. How many sub-objects of A does an object of D contain?",
       "options": {
-        "A": "Volatile, permanent",
-        "B": "Volatile, temporary",
-        "C": "Non-volatile, temporary",
-        "D": "Non-volatile, permanent",
+        "A": "1",
+        "B": "3",
+        "C": "4",
+        "D": "2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "One A comes through B and another through C, which makes a direct reference to a member of A ambiguous. Virtual inheritance would reduce it to 1.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Careless Error"
+      }
+    },
+    {
+      "id": "D29-Q13",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Compression",
+      "concept": "run length encoding",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Using run-length encoding in the form count followed by character, the string AAAABBBCCD is written as:",
+      "options": {
+        "A": "4A3B2CD1",
+        "B": "ABCD4321",
+        "C": "A4B3C2D1",
+        "D": "4A3B2C1D",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Each run is replaced by its length and then its character: 4 A's, 3 B's, 2 C's and 1 D.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "C": "Question Misread"
+      }
+    },
+    {
+      "id": "D29-Q14",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Software Engineering",
+      "subtopic": "DFD and UML",
+      "concept": "Include relationship",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The use cases 'Withdraw Cash' and 'Check Balance' must both always perform 'Verify PIN'. The link from each of them to 'Verify PIN' is:",
+      "options": {
+        "A": "generalisation",
+        "B": "extend",
+        "C": "include",
+        "D": "aggregation",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "include is used for behaviour that is always needed and shared. extend is for optional behaviour that is added only under some condition.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D29-Q15",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graphs",
+      "concept": "Edge sequence in Prim's algorithm",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An undirected graph has weighted edges AB = 4, AC = 2, BC = 1, BD = 5, CD = 8, CE = 10, DE = 2, DF = 6, EF = 3. If Prim's algorithm starts at A, which is the third edge selected?",
+      "options": {
+        "A": "BD",
+        "B": "EF",
+        "C": "AB",
+        "D": "DE",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "AC and BC are selected first, connecting A, B and C. The cheapest edge leaving this set is BD = 5. Kruskal's algorithm would have taken DE = 2 earlier.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Careless Error",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D29-Q16",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Families",
+      "concept": "noise margin calculation",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A gate family has VOH = 2.4 V, VIH = 2.0 V, VIL = 0.8 V and VOL = 0.4 V. Its high-level noise margin is",
+      "options": {
+        "A": "1.2 V",
+        "B": "1.6 V",
+        "C": "0.4 V",
+        "D": "2.0 V",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "High-level noise margin = VOH - VIH = 2.4 - 2.0 = 0.4 V. VIH - VIL = 1.2 V is the undefined region.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Calculation",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D29-Q17",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Functional Dependencies",
+      "concept": "non-prime attribute count",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "R(A, B, C, D) has the functional dependencies A → B, B → A and A → C. Which attribute of R is non-prime?",
+      "options": {
+        "A": "D",
+        "B": "C",
+        "C": "B",
+        "D": "A",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "RAM loses its data without power (volatile) and holds data only temporarily while programs run.",
+      "explanation": "D is not determined by anything, so the candidate keys are AD and BD. Only C is in no candidate key.",
       "distractorMistakeType": {
         "A": "Conceptual",
         "C": "Conceptual",
@@ -327,190 +462,55 @@
       }
     },
     {
-      "id": "D29-Q13",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "OSI Model",
-      "concept": "Layers whose PDU is data",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p10",
-      "question": "In the OSI model, the PDU is simply called 'Data' at which group of layers?",
-      "options": {
-        "A": "Application, Presentation and Session",
-        "B": "Transport, Network and Data Link",
-        "C": "Physical, Data Link and Network",
-        "D": "Session, Transport and Network",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The three upper layers (Application, Presentation, Session) work with data; segments, packets, frames and bits belong to the lower four layers.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D29-Q14",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Raster and Vector Graphics",
-      "concept": "Raster vs vector statement",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "Which statement is correct?",
-      "options": {
-        "A": "Raster images are defined by mathematical equations",
-        "B": "Raster and vector images lose quality equally on enlargement",
-        "C": "Enlarging a vector image makes it look blocky, while a raster image stays smooth",
-        "D": "Enlarging a raster image too much makes it look blocky, while a vector image stays smooth",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Raster images have a fixed number of pixels, so enlarging them shows individual squares; vector images are recomputed from equations and stay smooth.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D29-Q15",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Java Comments",
-      "concept": "Number of comment types",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p46",
-      "question": "How many types of comments does Java support?",
-      "options": {
-        "A": "Three",
-        "B": "Two",
-        "C": "One",
-        "D": "Four",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Java supports three types: single-line (//), multi-line (/* */) and documentation (/** */) comments.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D29-Q16",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Queues",
-      "concept": "Deque definition",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q56",
-      "question": "A data structure in which elements can be inserted or deleted at both ends but not in the middle is a:",
-      "options": {
-        "A": "Priority queue",
-        "B": "Queue",
-        "C": "Circular queue",
-        "D": "Deque (double-ended queue)",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "A deque (double-ended queue) allows insertion and deletion at both the front and the rear, but not in the middle.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D29-Q17",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Banker's Algorithm",
-      "concept": "Banker's purpose",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p50",
-      "question": "The Banker's algorithm is primarily used for deadlock:",
-      "options": {
-        "A": "Avoidance",
-        "B": "Detection by killing processes",
-        "C": "Ignorance",
-        "D": "Recovery",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The Banker's algorithm grants a request only if the system stays in a safe state, so it is a deadlock avoidance algorithm (its safety check is also used in detection).",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
       "id": "D29-Q18",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "Data Types",
-      "concept": "Mutability statement",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Flip-Flops",
+      "concept": "d from jk",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p40",
-      "question": "Which statement about Python data types is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A JK flip-flop can be converted into a D flip-flop by connecting",
       "options": {
-        "A": "dict is immutable because its keys are fixed",
-        "B": "str is mutable but tuple is immutable",
-        "C": "set is immutable because it has no duplicates",
-        "D": "bool, int, float, complex, str and tuple are all immutable",
+        "A": "D to J and 1 to K",
+        "B": "D' to J and D to K",
+        "C": "D to both J and K",
+        "D": "D to J and D' to K",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "The immutable built-in types include bool, int, float, complex, str and tuple; list, dict and set are mutable.",
+      "explanation": "With J = D and K = D', Q(next) = DQ' + DQ = D. Joining J and K together gives a T flip-flop.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D29-Q19",
       "type": "single",
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Units",
-      "concept": "Geopbyte",
+      "subtopic": "Cache Memory",
+      "concept": "Comparators in set associative cache",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p2",
-      "question": "Which unit is equal to 1024 Brontobytes?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many tag comparisons are made in parallel for each access to a 4-way set associative cache with 256 sets?",
       "options": {
-        "A": "Zettabyte",
-        "B": "Geopbyte",
-        "C": "Exabyte",
-        "D": "Yottabyte",
+        "A": "4",
+        "B": "1024",
+        "C": "1",
+        "D": "256",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "1 Geopbyte = 1024 Brontobytes = 2^100 bytes; it is the unit that comes after Brontobyte.",
+      "explanation": "The set number selects one set, and only the tags of the 4 blocks in it are compared. One comparison would be direct mapping.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "B": "Calculation",
         "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
@@ -519,53 +519,53 @@
       "id": "D29-Q20",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Transmission Media",
-      "concept": "UTP use",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Codes",
+      "concept": "unicode statements",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p15",
-      "question": "Which cable is most commonly used for LAN connections?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements:\n1. UTF-8 uses exactly one byte for every Unicode character.\n2. The first 128 Unicode code points are the same as ASCII.\nWhich is/are correct?",
       "options": {
-        "A": "Unshielded Twisted Pair (UTP)",
-        "B": "Coaxial cable",
-        "C": "Undersea fibre cable",
-        "D": "Shielded Twisted Pair (STP)",
+        "A": "2 only",
+        "B": "1 only",
+        "C": "Neither 1 nor 2",
+        "D": "Both 1 and 2",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "UTP is cheap and flexible and is the standard cable for LAN connections.",
+      "explanation": "UTF-8 uses 1 to 4 bytes, and only ASCII characters take a single byte. Statement 2 is why ASCII text is also valid UTF-8.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D29-Q21",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Networks",
-      "concept": "Sigfox",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Medium Access Control",
+      "concept": "Controlled access method",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q196",
-      "question": "Which global IoT network provider offers low-power wireless networks to connect objects that emit small amounts of data continuously?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following is a controlled access method, in which stations never collide because each sends only when allowed?",
       "options": {
-        "A": "Wi-Fi",
-        "B": "NFC",
-        "C": "Sigfox",
-        "D": "Bluetooth",
+        "A": "Polling",
+        "B": "CSMA/CD",
+        "C": "Slotted ALOHA",
+        "D": "Pure ALOHA",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "Sigfox is a global LPWAN (low-power wide-area network) operator designed for low-power IoT devices sending small messages.",
+      "explanation": "In polling, a primary station asks each secondary in turn whether it has data. ALOHA and CSMA are random access methods.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
@@ -573,108 +573,108 @@
       "id": "D29-Q22",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Canonical Forms",
-      "concept": "SOP to POS conversion",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Polymorphism",
+      "concept": "need for virtual destructor",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q220",
-      "question": "Convert the SOP expression Y = A'B'C' + A'BC' + A'BC + AB'C + ABC into POS form.",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): A base class meant for polymorphic use should have a virtual destructor.\nReason (R): If a derived object is deleted through a base class pointer, a virtual destructor makes the derived destructor run as well.",
       "options": {
-        "A": "(A' + B + C')(A' + B' + C)(A + B' + C')",
-        "B": "(A' + B' + C')(A' + B + C')(A + B + C)",
-        "C": "(A + B + C')(A' + B + C)(A' + B' + C)",
-        "D": "(A + B + C)(A + B' + C')(A + B' + C)",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "The minterms are 0, 2, 3, 5, 7, so the missing ones are 1, 4, 6. Their maxterms are M1 = A + B + C', M4 = A' + B + C and M6 = A' + B' + C.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Calculation",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "D29-Q23",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Functions",
-      "concept": "Aggregate returns single value",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p22",
-      "question": "SQL aggregate functions:",
-      "options": {
-        "A": "Create new tables from existing ones",
-        "B": "Return a single value calculated from the values in a column",
-        "C": "Convert text fields to upper case",
-        "D": "Return one value for each row of the table",
+        "A": "A is false, but R is true",
+        "B": "A and R are both true, and R explains A",
+        "C": "A and R are both true, but R does not explain A",
+        "D": "A is true, but R is false",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Aggregate functions compute one value from many values in a column, e.g. SUM, AVG.",
+      "explanation": "With a virtual destructor, delete first calls the derived destructor and then the base destructor. This is exactly why such a base class should declare it virtual.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D29-Q23",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "IPv6",
+      "concept": "Double colon used twice",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following is NOT a valid IPv6 address?",
+      "options": {
+        "A": "FE80::1",
+        "B": "::1",
+        "C": "2001::25DE::CADE",
+        "D": "2001:DB8:1:2:3:4:5:6",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The symbol :: may appear only once in an address, otherwise the number of zero groups in each place would be unknown. ::1 is the valid loopback address.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Memory/Fact",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D29-Q24",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing",
-      "concept": "Accessibility testing",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Cloud and Grid Computing",
+      "concept": "Rapid elasticity",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "Testing that software can be used by persons with disabilities is called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An exam result website automatically gets more servers on result day and releases them later. Which cloud characteristic is shown?",
       "options": {
-        "A": "Sanity testing",
-        "B": "Usability load testing",
-        "C": "Accessibility testing",
-        "D": "Back-end testing",
+        "A": "Broad network access",
+        "B": "Rapid elasticity",
+        "C": "Resource pooling",
+        "D": "Measured service",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Accessibility testing checks that people with disabilities (e.g. visual impairment) can use the software.",
+      "explanation": "Rapid elasticity means that resources grow or shrink quickly with demand. Measured service is about metering usage for billing.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D29-Q25",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Chomsky Hierarchy",
-      "concept": "Machine-type mapping",
+      "difficulty": "Easy",
+      "topic": "Python Programming",
+      "subtopic": "Pandas",
+      "concept": "DataFrame shape attribute",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p45",
-      "question": "Which pairing of machine and Chomsky type is INCORRECT?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A Pandas DataFrame df has 50 rows and 4 columns. What does df.shape give?",
       "options": {
-        "A": "Linear bounded automaton: Type 1",
-        "B": "Pushdown automaton: Type 3",
-        "C": "Finite automaton: Type 3",
-        "D": "Turing machine: Type 0",
+        "A": "(4, 50)",
+        "B": "(50, 4)",
+        "C": "200",
+        "D": "54",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "A pushdown automaton corresponds to Type 2 (context-free), not Type 3; Type 3 (regular) corresponds to finite automata.",
+      "explanation": "shape is a tuple in the order (rows, columns). df.size would give the total number of values, 200.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
+        "A": "Careless Error",
+        "C": "Confusion Between Concepts",
+        "D": "Calculation"
       }
     }
   ]

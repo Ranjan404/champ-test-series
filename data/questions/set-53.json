@@ -1,0 +1,681 @@
+{
+  "setId": 53,
+  "title": "Set 53",
+  "questions": [
+    {
+      "id": "S53-Q01",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Duality Principle",
+      "concept": "Dual of Boolean identity",
+      "source": "Generated",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "Using the duality principle of Boolean algebra, what is the dual of A · 1 = A?",
+      "options": {
+        "A": "A + 1 = A",
+        "B": "A + 0 = A",
+        "C": "A · 0 = 0",
+        "D": "A' + 1 = 1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Duality swaps AND with OR and 0 with 1. So A · 1 = A becomes A + 0 = A.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S53-Q02",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Infix to Postfix Conversion",
+      "concept": "Postfix of A + B * C - D / E",
+      "source": "Generated",
+      "sourceRef": "03_PDF_11_TO_15.md",
+      "question": "Using the stack based infix to postfix algorithm with standard precedence, what is the postfix form of A + B * C - D / E ?",
+      "options": {
+        "A": "A B C * D E / - +",
+        "B": "A B + C * D E / -",
+        "C": "A B C * + D E / -",
+        "D": "A B C + * D - E /",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "B*C binds first and is added to A (A B C * +); D/E is formed next (D E /) and + and - have equal precedence, left to right, so '-' is applied last.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "S53-Q03",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Attribute Types",
+      "concept": "Composite attribute",
+      "source": "Generated",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "An attribute 'Address' that is made up of pin code, state and country is an example of which attribute type?",
+      "options": {
+        "A": "Key attribute",
+        "B": "Derived attribute",
+        "C": "Composite attribute",
+        "D": "Multivalued attribute",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A composite attribute is a combination of other attributes, such as an address composed of pin code, state and country.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S53-Q04",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queue Operations",
+      "concept": "PEEK result after enqueue and dequeue sequence",
+      "source": "Generated",
+      "sourceRef": "03_PDF_11_TO_15.md",
+      "question": "Starting with an empty queue: ENQUEUE(z), ENQUEUE(x), ENQUEUE(c), DEQUEUE(), ENQUEUE(v), DEQUEUE(). What does PEEK return now?",
+      "options": {
+        "A": "c",
+        "B": "x",
+        "C": "v",
+        "D": "z",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Queue becomes z x c; DEQUEUE removes z; adding v gives x c v; DEQUEUE removes x, leaving c v, so PEEK returns c without deleting it.",
+      "distractorMistakeType": {
+        "B": "Careless Error",
+        "C": "Confusion Between Concepts",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S53-Q05",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "OOPS Basics",
+      "concept": "C++ as semi-object-oriented language",
+      "source": "Generated",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "How is C++ classified in terms of object orientation?",
+      "options": {
+        "A": "Purely functional language",
+        "B": "Pure object-oriented language",
+        "C": "Purely procedural language",
+        "D": "Semi-object-oriented language",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "C++ is a semi-object-oriented programming language. Smalltalk is the 100% (pure) object-oriented language.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S53-Q06",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graph",
+      "concept": "connected graph",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Graph",
+      "question": "An undirected graph is connected if there is:",
+      "options": {
+        "A": "A path between every pair of vertices",
+        "B": "A weight on every edge",
+        "C": "An edge between every pair of vertices",
+        "D": "A cycle through every vertex",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A path is enough for connectivity. An edge between every pair makes it a complete graph.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S53-Q07",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Semaphores",
+      "concept": "Classical problems solved by semaphores",
+      "source": "Generated",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "Which of the following is NOT a classical synchronization problem solved using semaphores?",
+      "options": {
+        "A": "The Readers-Writers Problem",
+        "B": "The Bounded-Buffer Problem",
+        "C": "The Dining Philosophers Problem",
+        "D": "The Halting Problem",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Semaphores are used for the bounded-buffer, readers-writers and dining philosophers problems. The halting problem is an undecidability result in theory of computation.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "B": "Question Misread",
+        "C": "Question Misread"
+      }
+    },
+    {
+      "id": "S53-Q08",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Linked Lists",
+      "concept": "not advantage linked list",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Linked Lists",
+      "question": "Which of the following is NOT an advantage of a linked list over an array?",
+      "options": {
+        "A": "Easy insertion",
+        "B": "Direct access by index",
+        "C": "Easy deletion",
+        "D": "Dynamic size",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A linked list must be traversed from the head, so it does not support direct access.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S53-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "HTML Editors",
+      "concept": "Textual HTML editor example",
+      "source": "Generated",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "Which of the following is a textual HTML editor that requires knowledge of HTML code?",
+      "options": {
+        "A": "BlueGriffon",
+        "B": "Sublime Text",
+        "C": "Adobe Dreamweaver",
+        "D": "Amaya",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Notepad++, VSCode and Sublime Text are textual editors; Dreamweaver, Amaya and BlueGriffon are WYSIWYG editors.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S53-Q10",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "DBMS History",
+      "concept": "Father of relational database",
+      "source": "Generated",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "Who is known as the father of the relational database?",
+      "options": {
+        "A": "Donald D. Chamberlin",
+        "B": "Charles Bachman",
+        "C": "Raymond F. Boyce",
+        "D": "E. F. Codd",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "E. F. Codd is the father of the relational database; Charles Bachman created the first DBMS (IDS).",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S53-Q11",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Paging",
+      "concept": "page and frame size",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Paging",
+      "question": "In paging, how is the size of a page related to the size of a frame?",
+      "options": {
+        "A": "Both are equal",
+        "B": "Page is double the frame",
+        "C": "Page is half the frame",
+        "D": "Page is always larger",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Pages and frames have the same fixed size, so any page can fit into any frame.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S53-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Cache Memory",
+      "concept": "write through",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Cache Memory",
+      "question": "In which cache write policy is main memory updated at the same time as the cache?",
+      "options": {
+        "A": "Write-through",
+        "B": "Write-around",
+        "C": "Write-once",
+        "D": "Write-back",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Write-through updates both together. Write-back updates main memory only when the block is replaced.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S53-Q13",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "LPWAN Technologies",
+      "concept": "Full form of LTE",
+      "source": "Generated",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "In 4G LTE IoT, what does LTE stand for?",
+      "options": {
+        "A": "Long-Term Evolution",
+        "B": "Low-Energy Telemetry",
+        "C": "Long-Range Transmission",
+        "D": "Low-Throughput Exchange",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "LTE stands for Long-Term Evolution, the successor of 3G and 2G smartphone technology.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S53-Q14",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Error Detection",
+      "concept": "Parity bit for detection not correction",
+      "source": "Generated",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "Parity bit coding is used for:",
+      "options": {
+        "A": "Data compression",
+        "B": "Data encryption",
+        "C": "Error correction of multi-bit errors",
+        "D": "Error detection only, not correction",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A parity bit can detect (usually single-bit) errors but cannot correct them.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S53-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Python Programming",
+      "subtopic": "Tuple is Immutable",
+      "concept": "Assigning to a tuple element raises TypeError",
+      "source": "Generated",
+      "sourceRef": "02_PDF_06_TO_10.md",
+      "question": "What happens when the following code runs?\nt = (1, 2, 3)\nt[0] = 5",
+      "options": {
+        "A": "t becomes (5, 1, 2, 3)",
+        "B": "t becomes (5, 2, 3)",
+        "C": "TypeError is raised",
+        "D": "IndexError is raised",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A tuple is immutable, so assigning to one of its elements raises TypeError.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S53-Q16",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Software Testing Types",
+      "concept": "System testing from the user's perspective",
+      "source": "Generated",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "Which testing level validates the functionality of the complete, integrated software from the user's perspective?",
+      "options": {
+        "A": "Integration testing",
+        "B": "Smoke testing",
+        "C": "System testing",
+        "D": "Unit testing",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "System testing validates the whole system's functionality from the user's perspective; unit and integration testing target components and their interactions.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S53-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Topologies",
+      "concept": "Star cable count",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Topologies",
+      "question": "How many cables are needed to connect 10 computers to a central hub in star topology?",
+      "options": {
+        "A": "10",
+        "B": "45",
+        "C": "9",
+        "D": "20",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Each computer needs one cable to the hub, so 10 cables. The value 45 is for a full mesh.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S53-Q18",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Recursion",
+      "concept": "Recursive factorial output",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "What is printed by this C++ code?\nint f(int n) {\n  if (n <= 1) return 1;\n  return n * f(n - 1);\n}\n// in main:\ncout << f(4);",
+      "options": {
+        "A": "10",
+        "B": "120",
+        "C": "24",
+        "D": "6",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "f calls itself until the base condition n <= 1 is reached, so f(4) = 4 * 3 * 2 * 1 = 24.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Calculation",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S53-Q19",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Networking Devices",
+      "concept": "Hub as a dumb broadcasting device",
+      "source": "Generated",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "Which networking device is described as a dumb device that broadcasts messages?",
+      "options": {
+        "A": "Bridge",
+        "B": "Router",
+        "C": "Switch",
+        "D": "Hub",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A hub simply broadcasts to all ports; switches and bridges forward using MAC addresses.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S53-Q20",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Theory of Computation",
+      "subtopic": "Turing Machine Architecture",
+      "concept": "Blank symbol represents empty cells",
+      "source": "Generated",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "In a Turing machine, what is the blank symbol used for?",
+      "options": {
+        "A": "Separating input words",
+        "B": "Marking the initial state",
+        "C": "Indicating the halting state",
+        "D": "Representing empty tape cells",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The blank symbol represents empty cells on the tape.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S53-Q21",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Hashing",
+      "concept": "good table size",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Hashing",
+      "question": "In the division method of hashing, the table size is preferably a:",
+      "options": {
+        "A": "Prime number",
+        "B": "Perfect square",
+        "C": "Power of 2",
+        "D": "Multiple of 10",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A prime size, not close to a power of 2, spreads the keys more evenly.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S53-Q22",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Programmable Logic Devices",
+      "concept": "PROM structure",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Programmable Logic Devices",
+      "question": "In a PROM, which part of the logic is programmable?",
+      "options": {
+        "A": "Only the input buffers",
+        "B": "Only the OR array",
+        "C": "Only the AND array",
+        "D": "Both AND and OR arrays",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A PROM has a fixed AND array (decoder) and a programmable OR array. PAL is the opposite.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S53-Q23",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory Units",
+      "concept": "Kibibyte vs decimal kilobyte",
+      "source": "Generated",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "Which statement about binary (IEC) and decimal units is correct?",
+      "options": {
+        "A": "1 KiB = 1024 bits, while a decimal KB = 1000 bits",
+        "B": "1 KiB and a decimal KB both equal 1024 bytes",
+        "C": "1 KiB = 1024 bytes, while a decimal KB = 1000 bytes",
+        "D": "1 KiB = 1000 bytes, while a decimal KB = 1024 bytes",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The kibibyte (KiB) is the binary unit of 1024 bytes; the decimal kilobyte is 10^3 = 1000 bytes.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S53-Q24",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Flip-Flops",
+      "concept": "Flip-flop basic memory element",
+      "source": "Generated",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "What is the basic memory element in a digital circuit?",
+      "options": {
+        "A": "Decoder",
+        "B": "Flip-flop",
+        "C": "Multiplexer",
+        "D": "Logic gate",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A flip-flop is a bistable sequential circuit that stores one bit and is the basic memory element.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S53-Q25",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Deadlock",
+      "concept": "not a deadlock condition",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Deadlock",
+      "question": "Which of the following is NOT a necessary condition for deadlock?",
+      "options": {
+        "A": "Hold and wait",
+        "B": "Preemption of resources",
+        "C": "Mutual exclusion",
+        "D": "Circular wait",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The required condition is no preemption. If resources can be preempted, a deadlock can be broken.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "C": "Question Misread",
+        "D": "Memory/Fact"
+      }
+    }
+  ]
+}

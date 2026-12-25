@@ -11,7 +11,7 @@ import { FREE_PREVIEW, safeNextPath } from "@/lib/access-rules";
 export const metadata: Metadata = { title: "Log in" };
 
 const PERKS = [
-  ["📚", "50 full sets, 1,250 exam-level questions. Syllabus ka cheat code (legal wala)"],
+  ["📚", "60 full sets, 1,500 exam-level questions. Syllabus ka cheat code (legal wala)"],
   ["📅", "After the first 50, a fresh set every day. Daily dose, no skip"],
   ["🎯", "Real exam marking: +1 right, -1/3 wrong. Teer-tukka not allowed"],
   ["⚡", "Instant answers with clear feedback. Zero result-wali anxiety"],

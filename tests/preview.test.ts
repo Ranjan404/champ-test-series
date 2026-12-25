@@ -34,6 +34,7 @@ describe("free preview rules", () => {
       "/practice/1",
       "/practice/1/result",
       "/full-length/1",
+      "/tre4/1",
       "/daily/test",
       "/daily/result",
       "/some-new-page",

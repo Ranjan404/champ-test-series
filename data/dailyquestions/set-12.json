@@ -5,215 +5,215 @@
     {
       "id": "D12-Q01",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Machine Learning",
-      "concept": "AI ML DL hierarchy",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Java basics",
+      "concept": "feature absent in Java",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p31",
-      "question": "Which relationship among AI, ML and DL is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which C++ feature was left out of Java?",
       "options": {
-        "A": "ML is a subset of DL, and DL is a subset of AI",
-        "B": "DL is a subset of ML, and ML is a subset of AI",
-        "C": "AI is a subset of ML, and ML is a subset of DL",
-        "D": "AI, ML and DL are completely independent fields",
+        "A": "Constructors",
+        "B": "Exception handling",
+        "C": "Explicit pointers",
+        "D": "Inheritance",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "AI is the broadest field; machine learning is a subset of AI, and deep learning is a subset of machine learning.",
+      "explanation": "Java programs use references but cannot access memory addresses or do pointer arithmetic, which makes them safer. The other three features exist in both languages.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "A": "Conceptual",
+        "B": "Conceptual",
         "D": "Conceptual"
       }
     },
     {
       "id": "D12-Q02",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "topic": "Digital Logic & Number Systems",
-      "subtopic": "Boolean Laws",
-      "concept": "Absorption law",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "sign extension",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q21",
-      "question": "Which expression represents the absorption law?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The 4-bit 2's complement number 1010 is stored in an 8-bit register without changing its value. The register holds",
       "options": {
-        "A": "A + A'B = A",
-        "B": "A + AB = B",
-        "C": "A + AB = A",
-        "D": "AB + AA' = A",
+        "A": "10101010",
+        "B": "00001010",
+        "C": "10000010",
+        "D": "11111010",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Absorption: A + AB = A(1 + B) = A. Note that A + A'B simplifies to A + B, not A.",
+      "explanation": "Sign extension copies the sign bit 1 into the new positions, so 11111010 is still -6.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Careless Error",
-        "D": "Calculation"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D12-Q03",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Joins",
-      "concept": "Join definition",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Heaps",
+      "concept": "Bottom-up max heap construction",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q205",
-      "question": "A ____ is a query that retrieves rows by combining two or more tables or views.",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The array 4, 10, 3, 5, 1, 8, 7 is converted into a max heap by the bottom-up (heapify) method. The result is",
       "options": {
-        "A": "Trigger",
-        "B": "Join",
-        "C": "Sequence",
-        "D": "Index",
+        "A": "10, 8, 7, 5, 4, 3, 1",
+        "B": "10, 4, 8, 5, 1, 3, 7",
+        "C": "10, 5, 8, 4, 1, 3, 7",
+        "D": "10, 5, 7, 4, 1, 3, 8",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "A join combines rows from two or more tables or views based on a related column.",
+      "explanation": "First 3 is exchanged with 8. Then the root 4 is exchanged with 10 and next with 5, giving 10, 5, 8, 4, 1, 3, 7.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Careless Error",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D12-Q04",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Application Protocols",
-      "concept": "HTTP",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "HTML",
+      "concept": "colspan effect",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q198",
-      "question": "Which protocol is designed for distributing, searching and retrieving documents (hypertext) over the Internet?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In an HTML table with 3 columns, <td colspan=\"3\">Total</td> makes the cell:",
       "options": {
-        "A": "TCP/IP",
-        "B": "HTTP",
-        "C": "Telnet",
-        "D": "DHCP",
+        "A": "Stretch across all 3 columns of its row",
+        "B": "Repeat its text in 3 different cells",
+        "C": "Stretch down over 3 rows of its column",
+        "D": "Take a width of exactly 3 pixels",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "HTTP (Hypertext Transfer Protocol) is used to request and deliver web documents. Telnet is remote login and DHCP assigns IP addresses.",
+      "explanation": "colspan joins cells horizontally over the given number of columns. Joining cells vertically is done by rowspan.",
       "distractorMistakeType": {
-        "A": "Conceptual",
+        "B": "Conceptual",
         "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     },
     {
       "id": "D12-Q05",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Sorting Algorithms",
-      "concept": "Non-comparison sorting",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Error Detection and Correction",
+      "concept": "Parity positions in Hamming code",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p35",
-      "question": "Which of the following sorting algorithms is NOT comparison-based?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a 12-bit Hamming code with positions numbered from 1, which of these positions does NOT hold a parity bit?",
       "options": {
-        "A": "Heap sort",
-        "B": "Merge sort",
-        "C": "Counting sort",
-        "D": "Quick sort",
+        "A": "2",
+        "B": "6",
+        "C": "4",
+        "D": "8",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Counting sort places elements by counting occurrences of each key value instead of comparing elements, so it is a non-comparison sort (like radix and bucket sort). Heap, merge and quick sort all work by comparing elements.",
+      "explanation": "Parity bits occupy positions that are powers of 2 (1, 2, 4, 8). Position 6 holds a data bit.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Question Misread"
       }
     },
     {
       "id": "D12-Q06",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "E-commerce Models",
-      "concept": "C2G tax payment",
+      "topic": "DBMS & SQL",
+      "subtopic": "Functional Dependencies",
+      "concept": "find the candidate key",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "A salaried person files Income Tax and pays TDS dues online on a government portal. Which e-commerce model does this represent?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "R(A, B, C, D) has the functional dependencies AB → C and C → D. The candidate key of R is:",
       "options": {
-        "A": "B2G (Business-to-Government)",
-        "B": "G2G (Government-to-Government)",
-        "C": "C2G (Consumer-to-Government)",
-        "D": "C2C (Consumer-to-Consumer)",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Payments from an individual citizen to a government body such as Income Tax, TDS or GST are Consumer-to-Administration/Consumer-to-Government transactions.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D12-Q07",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Boolean Laws",
-      "concept": "Absorption A+AB",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p6",
-      "question": "Simplify the Boolean expression A + AB.",
-      "options": {
-        "A": "A + B",
-        "B": "AB",
-        "C": "B",
-        "D": "A",
+        "A": "A",
+        "B": "ABC",
+        "C": "C",
+        "D": "AB",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "A + AB = A(1 + B) = A.1 = A, by the absorption law.",
+      "explanation": "The closure of AB is {A, B, C, D} and neither A nor B alone determines the rest. ABC is a super key but not minimal.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Conceptual",
         "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D12-Q07",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "ALU and Control Unit",
+      "concept": "Selective complement operation",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An 8-bit register holds 1010 1100. Which operation complements only its lower four bits and leaves the upper four unchanged?",
+      "options": {
+        "A": "AND with 0000 1111",
+        "B": "XOR with 0000 1111",
+        "C": "OR with 0000 1111",
+        "D": "XOR with 1111 0000",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "XOR with 1 inverts a bit and XOR with 0 keeps it. AND would clear the upper bits and OR would set the lower bits.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D12-Q08",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Expression Notation",
-      "concept": "Infix to postfix simple",
+      "topic": "Python Programming",
+      "subtopic": "Operators",
+      "concept": "floor division with float",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p32",
-      "question": "What is the postfix form of the infix expression A + B * C?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the value of the Python expression 15 // 4 * 2.0 ?",
       "options": {
-        "A": "+ A * B C",
-        "B": "A B C + *",
-        "C": "A B C * +",
-        "D": "A B + C *",
+        "A": "6",
+        "B": "1.0",
+        "C": "6.0",
+        "D": "7.5",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "* has higher precedence than +, so B*C is evaluated first giving BC*, and then A is added: A B C * +.",
+      "explanation": "// and * have equal precedence and go left to right: 15 // 4 = 3, then 3 * 2.0 = 6.0. The float operand makes the result a float.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Calculation",
         "D": "Calculation"
       }
@@ -221,134 +221,134 @@
     {
       "id": "D12-Q09",
       "type": "single",
-      "difficulty": "Hard",
+      "difficulty": "Easy",
       "topic": "Computer Networks",
-      "subtopic": "Data Link Layer",
-      "concept": "SLIP full form",
+      "subtopic": "Network Topologies",
+      "concept": "Tree topology",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p10",
-      "question": "SLIP, a Data Link layer protocol, stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Several star networks are connected through a hierarchy of hubs that starts from a root hub. Which topology is this?",
       "options": {
-        "A": "Serial Line Internet Protocol",
-        "B": "Switched Link Internet Process",
-        "C": "Simple Line Integration Protocol",
-        "D": "Secure Link Interface Protocol",
+        "A": "Tree",
+        "B": "Bus",
+        "C": "Ring",
+        "D": "Mesh",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "SLIP is the Serial Line Internet Protocol, an older predecessor of PPP used to carry IP over serial links.",
+      "explanation": "In a tree topology, secondary hubs branch out from a central (root) hub, forming a hierarchy of stars.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D12-Q10",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Machine Learning",
-      "concept": "ML as subset of AI",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Streams and files",
+      "concept": "setw and setfill output",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q61",
-      "question": "Machine learning is a subset of:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following C++ code?\ncout << setfill('*') << setw(4) << 42 << 7;",
       "options": {
-        "A": "Robotics",
-        "B": "Artificial intelligence",
-        "C": "Data learning",
-        "D": "Deep learning",
+        "A": "42***7",
+        "B": "**42**7",
+        "C": "***427",
+        "D": "**427",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "Machine learning is a branch of artificial intelligence, and deep learning is in turn a subset of machine learning.",
+      "explanation": "setw(4) applies only to the next item, so 42 is printed as **42 (right aligned, padded with *). Then 7 is printed with its normal width.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Calculation"
       }
     },
     {
       "id": "D12-Q11",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "ER Model",
-      "concept": "Specialization (top-down)",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "AVL Trees",
+      "concept": "AVL root for keys 1 to 7",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q165",
-      "question": "Which ER-model process is a top-down approach in which a higher-level entity is divided into two or more lower-level sub-entities?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The keys 1, 2, 3, 4, 5, 6, 7 are inserted in this order into an empty AVL tree. The final root is",
       "options": {
-        "A": "Specialization",
-        "B": "Normalization",
-        "C": "Aggregation",
-        "D": "Generalization",
+        "A": "4",
+        "B": "2",
+        "C": "1",
+        "D": "7",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Specialization is top-down: a higher-level entity set is split into lower-level sub-entity sets based on distinguishing features. Generalization is the reverse, bottom-up process.",
+      "explanation": "2 is the root up to key 5. Inserting 6 unbalances the root and a left rotation makes 4 the root, and after 7 the tree is perfectly balanced.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "B": "Careless Error",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D12-Q12",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Computer History",
-      "concept": "Father of the computer",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Congestion Control",
+      "concept": "Effective TCP window",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p1",
-      "question": "Who is known as the 'Father of the Computer'?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A TCP sender has a congestion window of 12 KB and the receiver advertises a window of 8 KB. How much unacknowledged data may the sender have in the network?",
       "options": {
-        "A": "John Von Neumann",
-        "B": "Blaise Pascal",
-        "C": "Alan Turing",
-        "D": "Charles Babbage",
+        "A": "12 KB",
+        "B": "4 KB",
+        "C": "8 KB",
+        "D": "20 KB",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "Charles Babbage designed the Difference Engine and the Analytical Engine, so he is called the Father of the Computer.",
+      "explanation": "The sender uses the smaller of the congestion window and the receiver window, so the limit is 8 KB.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts"
+        "B": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D12-Q13",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "Boolean keywords",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Codes",
+      "concept": "minimum distance and correction",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Which pair of Python keywords represents Boolean values?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A code has a minimum Hamming distance of 5. The maximum number of bit errors it can always correct is",
       "options": {
-        "A": "1 and 0",
-        "B": "True and False",
-        "C": "Yes and No",
-        "D": "On and Off",
+        "A": "3",
+        "B": "2",
+        "C": "4",
+        "D": "5",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "True and False are the Boolean keywords in Python.",
+      "explanation": "Correcting t errors needs a distance of 2t + 1, so t = 2. The value 4 is the number of errors it can detect.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
+        "A": "Calculation",
         "C": "Confusion Between Concepts",
         "D": "Conceptual"
       }
@@ -356,270 +356,270 @@
     {
       "id": "D12-Q14",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Java Program Execution",
-      "concept": "Order of Java execution",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "NULL Behaviour",
+      "concept": "three-valued logic",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p46",
-      "question": "Which sequence correctly shows how a Java program runs?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In SQL's three-valued logic, which expression evaluates to UNKNOWN?",
       "options": {
-        "A": "Bytecode -> Compiler -> Source code -> JVM",
-        "B": "Source code -> JVM -> Bytecode -> Compiler",
-        "C": "Source code -> Interpreter -> Machine code -> javac",
-        "D": "Source code -> Compiler (javac) -> Bytecode -> JVM",
+        "A": "FALSE AND UNKNOWN",
+        "B": "TRUE AND UNKNOWN",
+        "C": "TRUE OR UNKNOWN",
+        "D": "NOT (FALSE AND UNKNOWN)",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "A .java file is compiled by javac into bytecode (.class), which the JVM then executes on the target platform.",
+      "explanation": "TRUE AND UNKNOWN depends on the unknown part. FALSE AND anything is FALSE, and TRUE OR anything is TRUE.",
       "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Careless Error",
-        "C": "Conceptual"
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D12-Q15",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Data Types",
-      "concept": "Complex literal",
+      "difficulty": "Hard",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Machine Learning",
+      "concept": "Bayes spam probability",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p40",
-      "question": "What is the data type of the value 3+4j in Python?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "40% of the mails are spam. The word 'offer' occurs in 50% of spam mails and in 10% of other mails. If a mail contains 'offer', what is the approximate probability that it is spam?",
       "options": {
-        "A": "int",
-        "B": "float",
-        "C": "str",
-        "D": "complex",
+        "A": "0.20",
+        "B": "0.83",
+        "C": "0.50",
+        "D": "0.77",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "A number with a j suffix for the imaginary part is a complex number.",
+      "explanation": "P = (0.4 x 0.5) / (0.4 x 0.5 + 0.6 x 0.1) = 0.20 / 0.26 = 0.77. The value 0.20 is only the joint probability.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "C": "Careless Error"
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D12-Q16",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory",
-      "concept": "EEPROM most advanced ROM",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary, Octal and Hex Arithmetic",
+      "concept": "binary multiplication",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q47",
-      "question": "Among the following, which is the most advanced form of ROM, allowing data to be erased and rewritten electrically?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The product of the binary numbers 1101 and 101 is",
       "options": {
-        "A": "EEPROM",
-        "B": "EPROM",
-        "C": "Mask ROM",
-        "D": "PROM",
+        "A": "111001",
+        "B": "1000101",
+        "C": "1010001",
+        "D": "1000001",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "EEPROM (Electrically Erasable PROM) can be erased and reprogrammed electrically, byte by byte, without removing the chip. EPROM needs UV light, PROM is one-time programmable and Mask ROM is fixed at manufacture.",
+      "explanation": "1101 + 110100 = 1000001, which is 13 x 5 = 65.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Careless Error"
       }
     },
     {
       "id": "D12-Q17",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "De Morgan's Theorem",
-      "concept": "NAND as bubbled OR",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "CPU Scheduling",
+      "concept": "Exponential averaging burst prediction",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q182",
-      "question": "According to De Morgan's theorem, a NAND gate is equivalent to a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The predicted length of the last CPU burst was 10 ms, but the actual burst was 6 ms. Using exponential averaging with alpha = 0.5, the next predicted burst is:",
       "options": {
-        "A": "Bubbled OR",
-        "B": "Bubbled AND",
-        "C": "Bubbled XOR",
-        "D": "Bubbled NOR",
+        "A": "6 ms",
+        "B": "8 ms",
+        "C": "16 ms",
+        "D": "10 ms",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "(AB)' = A' + B', so a NAND gate is equivalent to an OR gate with inverted (bubbled) inputs.",
+      "explanation": "Next prediction = alpha x actual + (1 - alpha) x previous prediction = 0.5 x 6 + 0.5 x 10 = 8 ms.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Calculation",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D12-Q18",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AI Basics",
-      "concept": "Definition of AI",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "8085 and 8086 Microprocessors",
+      "concept": "8085 logical trace",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q246",
-      "question": "Which emerging branch of computer science deals with the means and methods of making computers think like human beings?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is in the accumulator after these 8085 instructions?\nMVI A, 3FH\nANI 6CH\nXRI 0FH",
       "options": {
-        "A": "Virtual reality",
-        "B": "Blockchain",
-        "C": "Cloud computing",
-        "D": "Artificial intelligence",
+        "A": "2FH",
+        "B": "63H",
+        "C": "2CH",
+        "D": "23H",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Artificial intelligence studies how to make machines perform tasks that need human-like thinking such as learning, reasoning and problem solving.",
+      "explanation": "3FH AND 6CH = 2CH, and 2CH XOR 0FH = 23H.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Calculation"
       }
     },
     {
       "id": "D12-Q19",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "HTML",
-      "concept": "Largest heading",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "OS Types and Functions",
+      "concept": "Multiprocessing and multiprogramming hardware",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p42",
-      "question": "Which HTML heading tag displays the largest text by default?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements:\n1. Multiprocessing needs more than one CPU or core.\n2. Multiprogramming is possible on a computer with a single CPU.\nWhich is/are correct?",
       "options": {
-        "A": "<head>",
-        "B": "<header>",
-        "C": "<h6>",
-        "D": "<h1>",
+        "A": "1 only",
+        "B": "Neither 1 nor 2",
+        "C": "Both 1 and 2",
+        "D": "2 only",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "<h1> is the largest heading and <h6> the smallest.",
+      "explanation": "Multiprocessing is true parallel execution on several processors, while multiprogramming only keeps several programs in memory and switches one CPU among them.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "C": "Conceptual"
+        "D": "Conceptual"
       }
     },
     {
       "id": "D12-Q20",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Searching",
-      "concept": "Linear search average",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p35",
-      "question": "On average, approximately how many comparisons does a successful linear search make in a list of n elements?",
-      "options": {
-        "A": "1",
-        "B": "n^2",
-        "C": "n/2",
-        "D": "log2 n",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "On average the key is found halfway through the list, so about n/2 comparisons are made (still O(n)).",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Calculation",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D12-Q21",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "Transactions",
-      "concept": "ACID full form",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p20",
-      "question": "In DBMS transactions, the letters of ACID stand for:",
-      "options": {
-        "A": "Accuracy, Consistency, Integrity, Durability",
-        "B": "Atomicity, Concurrency, Isolation, Dependency",
-        "C": "Atomicity, Consistency, Isolation, Durability",
-        "D": "Availability, Consistency, Integrity, Distribution",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "The four transaction properties are Atomicity, Consistency, Isolation and Durability.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D12-Q22",
-      "type": "single",
-      "difficulty": "Hard",
       "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Web Security Protocols",
-      "concept": "SSL channel security",
+      "subtopic": "Hashing and Digital Signatures",
+      "concept": "What a signature does not give",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q22",
-      "question": "Which protocol secures the entire communication channel (session) between a web client and server, rather than individual messages or payment transactions?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about a digital signature attached to an unencrypted message.\n1. It lets the receiver detect whether the message was altered.\n2. It keeps the contents of the message secret from others.\nWhich is/are correct?",
       "options": {
-        "A": "S-HTTP",
-        "B": "SSL",
-        "C": "SET",
-        "D": "SMTP",
+        "A": "Neither 1 nor 2",
+        "B": "1 only",
+        "C": "2 only",
+        "D": "Both 1 and 2",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "SSL works between the transport and application layers and encrypts everything sent over the connection. S-HTTP secures individual HTTP messages, and SET secures credit-card transactions.",
+      "explanation": "A signature gives integrity, authentication and non-repudiation. Secrecy needs encryption of the message as well.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "C": "Confusion Between Concepts",
         "D": "Conceptual"
       }
     },
     {
-      "id": "D12-Q23",
+      "id": "D12-Q21",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Network Layer",
-      "concept": "IGMP full form",
+      "topic": "Software Engineering",
+      "subtopic": "DFD and UML",
+      "concept": "UML composition",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p11",
-      "question": "In networking, IGMP stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A House object is made up of Room objects, and the rooms cannot exist without the house. In a UML class diagram this is shown as:",
       "options": {
-        "A": "Internet Group Management Protocol",
-        "B": "Interior Gateway Mail Protocol",
-        "C": "Internet Gateway Message Protocol",
-        "D": "Internal Group Mapping Protocol",
+        "A": "composition with a filled diamond",
+        "B": "aggregation with a hollow diamond",
+        "C": "generalisation with a hollow triangle",
+        "D": "dependency with a dashed arrow",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "IGMP is the Internet Group Management Protocol, a Network layer protocol used to manage multicast group membership.",
+      "explanation": "Composition is strong ownership: parts live and die with the whole. In aggregation, such as team and player, the parts can exist independently.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D12-Q22",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks & Expressions",
+      "concept": "Push count in postfix evaluation",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A postfix expression has 5 operands and 4 binary operators. How many push operations are performed in all while evaluating it with a stack, if each result is also pushed?",
+      "options": {
+        "A": "5",
+        "B": "8",
+        "C": "4",
+        "D": "9",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Each of the 5 operands is pushed once and the result of each of the 4 operators is pushed, giving 9 pushes.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Calculation",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D12-Q23",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "Database Architecture",
+      "concept": "child with many parents",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In which data model can a child record have more than one parent record?",
+      "options": {
+        "A": "Hierarchical model",
+        "B": "Relational model",
+        "C": "Network model",
+        "D": "Flat file model",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The network model is a graph, so a record may have several owners. In the hierarchical (tree) model each child has only one parent.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
         "D": "Memory/Fact"
       }
     },
@@ -627,54 +627,54 @@
       "id": "D12-Q24",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing",
-      "concept": "Ad-hoc testing",
+      "topic": "Operating Systems",
+      "subtopic": "Unix/Linux",
+      "concept": "kill with signal 9",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "Informal testing without planning or documentation, which can be done by anyone in the project, is called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In Linux, what is special about the signal sent by kill -9?",
       "options": {
-        "A": "Ad-hoc testing",
-        "B": "Regression testing",
-        "C": "Boundary value testing",
-        "D": "Integration testing",
+        "A": "The process cannot catch or ignore it",
+        "B": "The process is given nine seconds to close",
+        "C": "The process is restarted automatically",
+        "D": "The process is paused and can continue later",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Ad-hoc testing is unplanned, unscripted testing that anyone on the project can perform.",
+      "explanation": "Signal 9 is SIGKILL, which ends the process without giving it a chance to clean up. Plain kill sends SIGTERM, which a program may handle.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D12-Q25",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "File Systems",
-      "concept": "FAT32 usage",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Linked Lists",
+      "concept": "Unlinking a node in doubly list",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p48",
-      "question": "Gaming consoles, USB drives and flash memory cards have traditionally used which file system for maximum compatibility?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "P points to an interior node of a doubly linked list. Which pair of statements removes P from the list?",
       "options": {
-        "A": "FAT32",
-        "B": "HFS+",
-        "C": "EXT2",
-        "D": "NTFS",
+        "A": "P->prev->next = P->next; P->next->prev = P->prev;",
+        "B": "P->prev->next = P->prev; P->next->prev = P->next;",
+        "C": "P->next->next = P->prev; P->prev->prev = P->next;",
+        "D": "P->next = P->prev; P->prev = P->next;",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "FAT32 is widely supported by consoles, USB drives, memory cards and external disks, making it the compatibility choice.",
+      "explanation": "The left neighbour must point forward to the right neighbour, and the right neighbour must point back to the left one, so both links bypass P.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
+        "B": "Careless Error",
         "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     }
   ]

@@ -6,50 +6,239 @@
       "id": "D19-Q01",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Connectors",
-      "concept": "ST connector",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Images & Graphics",
+      "concept": "scan resolution pixels",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p16",
-      "question": "Among fibre optic connectors, 'ST' stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 4 inch x 6 inch photograph is scanned at 300 dpi. The size of the image in pixels is:",
       "options": {
-        "A": "Single Thread",
-        "B": "Shielded Terminal",
-        "C": "Straight Tip",
-        "D": "Standard Twist",
+        "A": "1200 x 1800",
+        "B": "300 x 300",
+        "C": "1200 x 600",
+        "D": "75 x 50",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "ST is the Straight Tip connector, a bayonet-style fibre connector.",
+      "explanation": "Pixels = inches x dots per inch, so 4 x 300 = 1200 and 6 x 300 = 1800.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "B": "Calculation",
+        "C": "Conceptual",
+        "D": "Calculation"
       }
     },
     {
       "id": "D19-Q02",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Canonical Forms",
-      "concept": "SOP to minterm/maxterm",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Algorithm Design Paradigms",
+      "concept": "Length of longest common subsequence",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q143",
-      "question": "Convert Y = A'B'C' + A'BC' + A'BC + AB'C + ABC into minterm and maxterm lists.",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the length of the longest common subsequence of ABCBDAB and BDCABA?",
       "options": {
-        "A": "Minterms 1,2,4,6,7; Maxterms 0,3,5",
-        "B": "Minterms 0,1,3,6,7; Maxterms 2,4,5",
-        "C": "Minterms 0,2,3,5,7; Maxterms 1,4,6",
-        "D": "Minterms 1,3,5,6,7; Maxterms 0,2,4",
+        "A": "3",
+        "B": "4",
+        "C": "6",
+        "D": "5",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "BCBA is a common subsequence of length 4, and no longer one exists. The characters need not be next to each other in the strings.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Careless Error",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D19-Q03",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Theory of Computation",
+      "subtopic": "Regular Expressions and Languages",
+      "concept": "counting restricted strings",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many binary strings of length 4 do NOT contain two consecutive 0s?",
+      "options": {
+        "A": "8",
+        "B": "7",
+        "C": "9",
+        "D": "12",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The count follows the Fibonacci pattern 2, 3, 5, 8 for lengths 1, 2, 3, 4.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D19-Q04",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "series switches",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Two switches in series control a lamp. The lamp glows only when both are closed. This represents the",
+      "options": {
+        "A": "OR operation",
+        "B": "XOR operation",
+        "C": "NOR operation",
+        "D": "AND operation",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Current flows in a series circuit only when every switch is closed. Switches in parallel represent OR.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D19-Q05",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "System Calls and Modes",
+      "concept": "Privileged instruction example",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of these operations should be a privileged instruction?",
+      "options": {
+        "A": "Reading the system clock",
+        "B": "Adding two CPU registers",
+        "C": "Executing a trap for a system call",
+        "D": "Setting the value of the timer",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "If user programs could change the timer, they could keep the CPU forever. A trap must be available in user mode, because it is how a program asks for a service.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D19-Q06",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Hashing",
+      "concept": "Deletion in open addressing",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a hash table with linear probing, a deleted slot is marked as DELETED instead of being made EMPTY because otherwise",
+      "options": {
+        "A": "a later search may stop too early and miss a stored key",
+        "B": "the hash function would give a different value",
+        "C": "the table size would have to be increased",
+        "D": "two keys would be stored in the same slot",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "A search stops at an empty slot. If a slot in the middle of a probe sequence became empty, keys placed beyond it would appear to be absent.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D19-Q07",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "CPU Scheduling",
+      "concept": "Round Robin maximum wait bound",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Five processes are in the ready queue of a Round Robin system with a 20 ms quantum. Ignoring switching time, the longest a process waits before its next turn is:",
+      "options": {
+        "A": "100 ms",
+        "B": "20 ms",
+        "C": "40 ms",
+        "D": "80 ms",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "At most the other 4 processes run before it, so the limit is (n - 1) x q = 4 x 20 = 80 ms.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "D19-Q08",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "IoT Architecture, Protocols and Devices",
+      "concept": "LDR street light",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which component is commonly used to sense darkness in an automatic street light?",
+      "options": {
+        "A": "Servo motor",
+        "B": "Relay",
+        "C": "LDR",
+        "D": "Thermistor",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "The terms are 000=0, 010=2, 011=3, 101=5, 111=7, so minterms are 0,2,3,5,7 and the remaining 1,4,6 are maxterms.",
+      "explanation": "The resistance of an LDR (light dependent resistor) changes with light. A thermistor senses temperature, while a relay only switches the lamp.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D19-Q09",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graphs",
+      "concept": "Shortest distance by Dijkstra",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A directed graph has weighted edges A->B = 10, A->C = 3, C->B = 4, C->D = 8, C->E = 2, B->D = 2, E->D = 9. The shortest distance from A to D is",
+      "options": {
+        "A": "12",
+        "B": "14",
+        "C": "9",
+        "D": "11",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The path A, C, B, D costs 3 + 4 + 2 = 9. The paths A, C, D and A, B, D cost 11 and 12.",
       "distractorMistakeType": {
         "A": "Calculation",
         "B": "Calculation",
@@ -57,217 +246,28 @@
       }
     },
     {
-      "id": "D19-Q03",
+      "id": "D19-Q10",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "NoSQL",
-      "concept": "NoSQL database identification",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Pipelining and Speedup",
+      "concept": "Amdahl numerical",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p21",
-      "question": "Which of the following is a NoSQL database?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "80% of a program can be run in parallel on 4 processors and the rest is serial. According to Amdahl's law, the overall speedup is",
       "options": {
-        "A": "MariaDB",
-        "B": "SQLite",
-        "C": "PostgreSQL",
-        "D": "MongoDB",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "MongoDB is a document-oriented NoSQL database; the others are relational.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D19-Q04",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversal",
-      "concept": "Postorder rule",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p34",
-      "question": "Postorder traversal visits nodes in which order?",
-      "options": {
-        "A": "Right, Left, Root",
-        "B": "Left, Right, Root",
-        "C": "Left, Root, Right",
-        "D": "Root, Left, Right",
+        "A": "3.2",
+        "B": "2.5",
+        "C": "4.0",
+        "D": "5.0",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Post means the root comes last: Left, Right, Root.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D19-Q05",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Binary to Decimal",
-      "concept": "111111 to decimal",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p3",
-      "question": "What is the decimal value of (111111)2?",
-      "options": {
-        "A": "64",
-        "B": "31",
-        "C": "63",
-        "D": "127",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Six 1s give 2^6 - 1 = 63.",
+      "explanation": "Speedup = 1 / (0.2 + 0.8 / 4) = 1 / 0.4 = 2.5. The value 5 is the limit with unlimited processors.",
       "distractorMistakeType": {
         "A": "Calculation",
-        "B": "Calculation",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "D19-Q06",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Units",
-      "concept": "Nibble",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p2",
-      "question": "A nibble is equal to:",
-      "options": {
-        "A": "16 bits",
-        "B": "8 bits",
-        "C": "4 bits",
-        "D": "2 bits",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "1 nibble = 4 bits, which is half of a byte (8 bits).",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D19-Q07",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Access Specifiers",
-      "concept": "Data hiding",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p26",
-      "question": "Access specifiers in C++ are primarily used to achieve:",
-      "options": {
-        "A": "Operator overloading",
-        "B": "Dynamic memory allocation",
-        "C": "Data hiding",
-        "D": "File handling",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Public, private and protected control visibility, which provides data hiding.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D19-Q08",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Expression Conversion",
-      "concept": "Infix to postfix",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q211",
-      "question": "What is the postfix form of the infix expression a + b*c + (d*e)?",
-      "options": {
-        "A": "abc*+de*+",
-        "B": "ab+c*de*+",
-        "C": "abc+*de*+",
-        "D": "a+bc*de+*",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "b*c becomes bc*, added to a gives abc*+, then d*e gives de* and the final addition yields abc*+de*+.",
-      "distractorMistakeType": {
-        "B": "Calculation",
-        "C": "Calculation",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D19-Q09",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "IP Addressing",
-      "concept": "IPv6 interface ID",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p12",
-      "question": "In the common IPv6 global unicast address structure (48-bit global routing prefix, 16-bit subnet ID), how many bits form the interface ID?",
-      "options": {
-        "A": "64 bits",
-        "B": "32 bits",
-        "C": "80 bits",
-        "D": "48 bits",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "128 - 48 - 16 = 64 bits for the interface (client) ID.",
-      "distractorMistakeType": {
-        "B": "Calculation",
-        "C": "Calculation",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "D19-Q10",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Functions",
-      "concept": "ROUND with negative precision",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q303",
-      "question": "What does the SQL statement SELECT ROUND(65.726, -1) FROM DUAL; return?",
-      "options": {
-        "A": "70",
-        "B": "60",
-        "C": "66",
-        "D": "65.73",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "A negative precision rounds to the left of the decimal point: -1 rounds to the nearest ten, so 65.726 becomes 70.",
-      "distractorMistakeType": {
-        "B": "Calculation",
         "C": "Calculation",
         "D": "Confusion Between Concepts"
       }
@@ -275,406 +275,406 @@
     {
       "id": "D19-Q11",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Python Basics",
-      "concept": "Interpreted meaning",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Karnaugh Map",
+      "concept": "minimal pos from zeros",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p38",
-      "question": "Python is called an interpreted language. What does 'interpreted' mean here?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The minimal POS form of F(A, B, C) = ΠM(0, 1, 5) is",
       "options": {
-        "A": "The code is executed line by line",
-        "B": "The whole program is converted to machine code before running",
-        "C": "The code must be linked with libraries before execution",
-        "D": "The code runs only on a virtual operating system",
+        "A": "A'B' + B'C",
+        "B": "(A + B)(B + C')",
+        "C": "(A' + B')(B' + C)",
+        "D": "(A + B)(B + C)",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Interpreted means the code is run line by line by the interpreter rather than compiled entirely into a native executable first.",
+      "explanation": "The zeros at 000 and 001 pair to give A + B, and those at 001 and 101 pair to give B + C'.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Calculation"
       }
     },
     {
       "id": "D19-Q12",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Computing",
-      "concept": "SaaS full form",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Transactions & Schedules",
+      "concept": "match concurrency problems",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p19",
-      "question": "In cloud computing, SaaS stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the concurrency problems with their descriptions:\nP. Dirty read  Q. Lost update  R. Non-repeatable read  S. Phantom read\n1. The same row shows a different value when read again\n2. A repeated query returns additional rows\n3. Data of an uncommitted transaction is read\n4. One write is overwritten by another transaction",
       "options": {
-        "A": "System as a Service",
-        "B": "Security as a Service",
-        "C": "Software as a Service",
-        "D": "Storage as a Service",
+        "A": "P-3, Q-4, R-1, S-2",
+        "B": "P-4, Q-3, R-1, S-2",
+        "C": "P-1, Q-4, R-3, S-2",
+        "D": "P-3, Q-4, R-2, S-1",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "SaaS is Software as a Service, which delivers ready-to-use applications such as email or games over the internet.",
+      "explanation": "A non-repeatable read is a change in the value of an existing row, while a phantom is a new row that appears in the result of the same query.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D19-Q13",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "HTML",
-      "concept": "Heading size pairs",
+      "topic": "Python Programming",
+      "subtopic": "Lists",
+      "concept": "shallow copy of nested list",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p42",
-      "question": "Which heading-size pair is correct by default (16px base font)?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of the following Python code?\na = [[1], 2]\nb = list(a)\nb[0].append(9)\nb[1] = 5\nprint(a)",
       "options": {
-        "A": "<h4>: 18.72px",
-        "B": "<h1>: 24px",
-        "C": "<h2>: 32px",
-        "D": "<h5>: 13.28px",
+        "A": "[[1], 5]",
+        "B": "[[1, 9], 5]",
+        "C": "[[1], 2]",
+        "D": "[[1, 9], 2]",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Defaults are h1 32px, h2 24px, h3 18.72px, h4 16px and h5 13.28px.",
+      "explanation": "list(a) copies only the outer list. The inner list [1] is shared, so append(9) shows in a, but b[1] = 5 changes only b.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "C": "Conceptual"
       }
     },
     {
       "id": "D19-Q14",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Port Numbers",
-      "concept": "HTTPS port",
+      "topic": "DBMS & SQL",
+      "subtopic": "DDL, DML & Constraints",
+      "concept": "update without where",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "HTTPS (secure HTTP) uses which default port?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What happens when UPDATE EMP SET Sal = 1000; is executed on a table with 50 rows?",
       "options": {
-        "A": "80",
-        "B": "443",
-        "C": "110",
-        "D": "143",
+        "A": "A syntax error occurs, as WHERE is missing",
+        "B": "A new row is added with Sal = 1000",
+        "C": "Sal becomes 1000 in all 50 rows",
+        "D": "Sal becomes 1000 in the first row only",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "HTTPS runs on port 443; plain HTTP uses 80.",
+      "explanation": "WHERE is optional in UPDATE. Without it the change applies to every row of the table.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D19-Q15",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Theory of Computation",
-      "subtopic": "TOC Basics",
-      "concept": "Automata theory scope",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "ARP, DHCP, ICMP and NAT",
+      "concept": "ARP for a remote host",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p45",
-      "question": "The study of abstract machines and the problems they can solve is called:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A PC wants to send a packet to a server on a different network. For which IP address does the PC need the MAC address through ARP?",
       "options": {
-        "A": "Information theory",
-        "B": "Queueing theory",
-        "C": "Complexity theory",
-        "D": "Automata theory",
+        "A": "Its default gateway",
+        "B": "The remote server",
+        "C": "The DHCP server",
+        "D": "The DNS server",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "Automata theory is the study of abstract machines (automata) and the computational problems they can solve.",
+      "explanation": "A MAC address is useful only on the local link. The frame goes to the default gateway (router), while the IP packet inside is addressed to the remote server.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D19-Q16",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Software Types",
-      "concept": "Compiler classification",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Canonical Forms (SOP and POS)",
+      "concept": "minterm maxterm relations",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p47",
-      "question": "A compiler that converts a high-level language program into machine code belongs to which category of system software?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements for functions of n variables:\n1. The product of any two different minterms is 0.\n2. The sum of all 2^n minterms is 1.\nWhich is/are correct?",
       "options": {
-        "A": "Firmware",
-        "B": "Device driver",
-        "C": "Utility",
-        "D": "Language translator",
+        "A": "2 only",
+        "B": "Both 1 and 2",
+        "C": "1 only",
+        "D": "Neither 1 nor 2",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "Compilers, interpreters and assemblers are language translators, a type of system software.",
+      "explanation": "Two minterms are never 1 for the same input, and for every input exactly one minterm is 1.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D19-Q17",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Data Types",
-      "concept": "Sequence types",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Operator overloading",
+      "concept": "postfix increment dummy int",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p40",
-      "question": "String, List and Tuple belong to which category of Python data types?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How does C++ distinguish an overloaded postfix ++ from an overloaded prefix ++ ?",
       "options": {
-        "A": "Set type",
-        "B": "Sequence type",
-        "C": "Boolean type",
-        "D": "Numeric type",
+        "A": "Prefix version must return void",
+        "B": "Postfix version must be a friend function",
+        "C": "Prefix version has a dummy int parameter",
+        "D": "Postfix version has a dummy int parameter",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "str, list and tuple are ordered sequence types that support indexing and slicing.",
+      "explanation": "operator++() is prefix and operator++(int) is postfix. The int is never used; it only makes the two signatures different.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D19-Q18",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Firewall",
-      "concept": "Firewall purpose",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Process Synchronisation",
+      "concept": "TestAndSet result",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p13",
-      "question": "What is the primary role of a firewall placed between the Internet and a home network?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A shared variable lock is FALSE. A process executes the atomic instruction TestAndSet(&lock). What are the returned value and the new value of lock?",
       "options": {
-        "A": "Assigning IP addresses to devices",
-        "B": "Blocking unauthorized or bad traffic according to rules",
-        "C": "Converting digital signals to analog",
-        "D": "Translating domain names into IP addresses",
+        "A": "Returns FALSE, lock stays FALSE",
+        "B": "Returns TRUE, lock becomes FALSE",
+        "C": "Returns FALSE, lock becomes TRUE",
+        "D": "Returns TRUE, lock becomes TRUE",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "A firewall monitors incoming and outgoing traffic and blocks traffic that violates security rules.",
+      "explanation": "TestAndSet returns the old value and always sets the variable to TRUE. The returned FALSE tells the process that the lock was free and is now its own.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D19-Q19",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "Deadlock",
-      "concept": "Mutual exclusion meaning",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queues, Deques & Priority Queues",
+      "concept": "Queue from stacks",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p50",
-      "question": "Which deadlock condition states that at least one resource must be non-shareable, usable by only one process at a time?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the minimum number of stacks needed to implement a queue, if no other data structure is used?",
       "options": {
-        "A": "Circular wait",
-        "B": "Mutual exclusion",
-        "C": "No preemption",
-        "D": "Hold and wait",
+        "A": "2",
+        "B": "3",
+        "C": "1",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Mutual exclusion requires that a resource be held in non-shareable mode by only one process at a time.",
+      "explanation": "Elements pushed on one stack are transferred to a second stack, which reverses their order and so gives FIFO removal.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D19-Q20",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Digital Payment Terms",
-      "concept": "CVV",
+      "topic": "DBMS & SQL",
+      "subtopic": "Relational Algebra",
+      "concept": "algebra to SQL",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "The three-digit CVV on the back of a debit or credit card stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which SQL query is equivalent to the relational algebra expression π_Name(σ_Marks>80(STUDENT))?",
       "options": {
-        "A": "Card Verification Value",
-        "B": "Customer Verification Value",
-        "C": "Card Validation Version",
-        "D": "Credit Verification Code",
+        "A": "SELECT DISTINCT Name FROM STUDENT;",
+        "B": "SELECT DISTINCT Name FROM STUDENT WHERE Marks > 80;",
+        "C": "SELECT DISTINCT Marks FROM STUDENT WHERE Marks > 80;",
+        "D": "SELECT * FROM STUDENT WHERE Marks > 80;",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "CVV stands for Card Verification Value, a security code used in card-not-present transactions.",
+      "explanation": "Selection becomes the WHERE clause and projection becomes the column list. DISTINCT is used because algebra removes duplicates.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Question Misread",
+        "C": "Careless Error",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D19-Q21",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Data Types",
-      "concept": "Type modifiers",
+      "topic": "Software Engineering",
+      "subtopic": "Software Design",
+      "concept": "Coupling order",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p26",
-      "question": "Which of the following is a type modifier in C++ rather than a basic data type?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which sequence lists types of coupling from the most desirable to the least desirable?",
       "options": {
-        "A": "unsigned",
-        "B": "char",
-        "C": "double",
-        "D": "float",
+        "A": "Content, common, control, stamp, data",
+        "B": "Data, control, stamp, content, common",
+        "C": "Data, stamp, control, common, content",
+        "D": "Stamp, data, common, control, content",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "short, long, signed and unsigned modify the range of basic types.",
+      "explanation": "Data coupling is the loosest and content coupling, where one module changes the inside of another, is the tightest and worst.",
       "distractorMistakeType": {
+        "A": "Question Misread",
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Careless Error"
       }
     },
     {
       "id": "D19-Q22",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Hexadecimal Codes",
-      "concept": "Hex D decimal",
+      "topic": "Computer Networks",
+      "subtopic": "Network Devices",
+      "concept": "Role of wireless access point",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p4",
-      "question": "The hexadecimal digit D represents which decimal value?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The main job of a wireless access point (AP) in an office network is to",
       "options": {
-        "A": "13",
-        "B": "12",
-        "C": "11",
-        "D": "14",
+        "A": "assign MAC addresses to laptops",
+        "B": "translate domain names to IP addresses",
+        "C": "link wireless devices to the wired LAN",
+        "D": "filter viruses from incoming mail",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "A=10, B=11, C=12, D=13, E=14, F=15.",
+      "explanation": "An AP acts as a bridge between Wi-Fi stations and the wired network. MAC addresses come from the manufacturer and names are resolved by DNS.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D19-Q23",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Hashing",
-      "concept": "Hash collision",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Polymorphism",
+      "concept": "pointer to abstract class",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q159",
-      "question": "When several elements compete for the same bucket in a hash table, it is called a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about an abstract class Shape in C++:\n1. A pointer of type Shape* can be declared.\n2. Shape can contain ordinary functions with a body and data members.\nWhich is/are correct?",
       "options": {
-        "A": "Duplication",
-        "B": "Collision",
-        "C": "Replication",
-        "D": "Diffusion",
+        "A": "Neither 1 nor 2",
+        "B": "2 only",
+        "C": "1 only",
+        "D": "Both 1 and 2",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "A collision occurs when two keys hash to the same bucket; it is resolved by chaining or open addressing.",
+      "explanation": "Only objects of an abstract class are disallowed. Pointers and references to it are the basis of run-time polymorphism, and it may also hold normal members.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D19-Q24",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Data Hierarchy",
-      "concept": "Order of data hierarchy",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "IPv4 Addressing",
+      "concept": "Supernetting four networks",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p19",
-      "question": "Which option arranges the data hierarchy correctly from smallest to largest?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The four networks 200.10.4.0/24, 200.10.5.0/24, 200.10.6.0/24 and 200.10.7.0/24 can be combined into the single CIDR block",
       "options": {
-        "A": "Byte, Bit, Field, Record, Database, File",
-        "B": "Bit, Field, Byte, Record, File, Database",
-        "C": "Bit, Byte, Record, Field, File, Database",
-        "D": "Bit, Byte, Field, Record, File, Database",
+        "A": "200.10.4.0/23",
+        "B": "200.10.4.0/26",
+        "C": "200.10.4.0/22",
+        "D": "200.10.0.0/22",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "Bits form bytes, bytes form fields, fields form records, records form files (tables) and files form a database.",
+      "explanation": "4 to 7 in binary are 000001xx, so the networks share the first 22 bits. A prefix of /23 would cover only two of them.",
       "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Calculation",
+        "B": "Conceptual",
+        "D": "Calculation"
       }
     },
     {
       "id": "D19-Q25",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Communication",
-      "concept": "NFC",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory and Storage",
+      "concept": "Unit conversion powers",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q145",
-      "question": "Which IoT technology lets users make secure transactions, exchange digital content and connect devices with a simple touch?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "2^15 MB is equal to",
       "options": {
-        "A": "Wi-Fi",
-        "B": "Z-Wave",
-        "C": "Bluetooth",
-        "D": "NFC",
+        "A": "512 GB",
+        "B": "32 GB",
+        "C": "32 TB",
+        "D": "15 GB",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "Near Field Communication works over a few centimetres, enabling tap-to-pay and touch-based pairing.",
+      "explanation": "2^15 MB = 2^5 x 2^10 MB = 32 GB, because 2^10 MB make 1 GB.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     }
   ]

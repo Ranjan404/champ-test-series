@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import crypto from "node:crypto";
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
-import type { Progress, User } from "./types";
+import { GK_VERSION, PRACTICE_VERSION, type Progress, type User } from "./types";
 
 /** Root of the JSON files (questions always; users and progress when Supabase is off). Overridable so tests can use a temp folder. */
 export function dataDir() {
@@ -61,7 +61,32 @@ async function withLock<T>(key: string, fn: () => Promise<T>): Promise<T> {
   }
 }
 
-export const emptyProgress = (): Progress => ({ unlockedUpTo: 1, sets: {}, history: [] });
+export const emptyProgress = (): Progress => ({ practiceVersion: PRACTICE_VERSION, gkVersion: GK_VERSION, unlockedUpTo: 1, sets: {}, history: [] });
+
+/**
+ * Moves practice and GK/GS results made on older questions (see PRACTICE_VERSION and GK_VERSION) to their archives.
+ * Unlocked sets stay unlocked, and the other sections are untouched. Mutates and returns `p`; it is saved with the
+ * user's next change.
+ */
+export function upgradeProgress(p: Progress): Progress {
+  const practice = p.practiceVersion ?? 1;
+  if (practice < PRACTICE_VERSION) {
+    if (Object.keys(p.sets).length || p.history.length) (p.practiceArchive ??= []).push({ version: practice, sets: p.sets, history: p.history });
+    p.sets = {};
+    p.history = [];
+    p.practiceVersion = PRACTICE_VERSION;
+  }
+  const gk = p.gkVersion ?? 1;
+  if (gk < GK_VERSION) {
+    if (p.gk) {
+      const { sets, history, unlockedUpTo } = p.gk;
+      if (Object.keys(sets).length || history.length) (p.gkArchive ??= []).push({ version: gk, sets, history });
+      p.gk = { unlockedUpTo, sets: {}, history: [] };
+    }
+    p.gkVersion = GK_VERSION;
+  }
+  return p;
+}
 
 interface UserRow {
   id: string;
@@ -109,10 +134,10 @@ export async function updateUsers(fn: (users: User[]) => User[] | Promise<User[]
 }
 
 export async function getProgress(userId: string): Promise<Progress> {
-  if (!useSupabase()) return readJson<Progress>(progressFile(userId), emptyProgress());
+  if (!useSupabase()) return upgradeProgress(await readJson<Progress>(progressFile(userId), emptyProgress()));
   const { data, error } = await sb().from("progress").select("data").eq("user_id", userId).maybeSingle();
   if (error) throw error;
-  return (data?.data as Progress | undefined) ?? emptyProgress();
+  return upgradeProgress((data?.data as Progress | undefined) ?? emptyProgress());
 }
 
 /**
@@ -123,7 +148,7 @@ export async function updateProgress<T>(userId: string, fn: (p: Progress) => T |
   const file = progressFile(userId);
   return withLock(file, async () => {
     if (!useSupabase()) {
-      const progress = await readJson<Progress>(file, emptyProgress());
+      const progress = upgradeProgress(await readJson<Progress>(file, emptyProgress()));
       const result = await fn(progress);
       await writeJsonAtomic(file, progress);
       return result;
@@ -137,7 +162,7 @@ export async function updateProgress<T>(userId: string, fn: (p: Progress) => T |
         .eq("user_id", userId)
         .maybeSingle();
       if (error) throw error;
-      const progress = (row?.data as Progress | undefined) ?? emptyProgress();
+      const progress = upgradeProgress((row?.data as Progress | undefined) ?? emptyProgress());
       const result = await fn(progress);
       const updatedAt = new Date().toISOString();
       if (row) {

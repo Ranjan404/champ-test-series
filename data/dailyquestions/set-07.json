@@ -5,162 +5,162 @@
     {
       "id": "D07-Q01",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Hard",
       "topic": "DBMS & SQL",
-      "subtopic": "SQL Functions",
-      "concept": "COUNT function",
+      "subtopic": "Normalization",
+      "concept": "two attribute relation in BCNF",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p22",
-      "question": "Which SQL function returns the number of rows that match a condition?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Assertion (A): Every relation with exactly two attributes is in BCNF.\nReason (R): In a two-attribute relation, the left side of any non-trivial functional dependency is a super key.",
       "options": {
-        "A": "COUNT()",
-        "B": "LEN()",
-        "C": "MAX()",
-        "D": "SUM()",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "COUNT() returns the number of rows.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D07-Q02",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Arrays",
-      "concept": "Multi-dimensional arrays",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q49",
-      "question": "An array declared in C as int a[3][4][5] is a:",
-      "options": {
-        "A": "Linked list",
-        "B": "Two-dimensional array",
-        "C": "One-dimensional array",
-        "D": "Multi-dimensional (three-dimensional) array",
+        "A": "A is true, but R is false",
+        "B": "A is false, but R is true",
+        "C": "A and R are true, but R does not explain A",
+        "D": "A and R are true, and R explains A",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Each pair of brackets adds a dimension, so a[3][4][5] has three dimensions; arrays can be one-, two- or multi-dimensional.",
+      "explanation": "For R(A, B), if A → B holds then A determines everything and is a key; the same is true for B → A. So no dependency can break BCNF.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Careless Error",
-        "C": "Careless Error"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "D07-Q02",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graphs",
+      "concept": "Impossible degree sequence",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following CANNOT be the degrees of the vertices of an undirected graph?",
+      "options": {
+        "A": "3, 3, 2, 1",
+        "B": "2, 2, 2, 2",
+        "C": "3, 2, 2, 1",
+        "D": "3, 3, 2, 2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The sum of degrees must be twice the number of edges and so must be even. 3 + 3 + 2 + 1 = 9 is odd.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D07-Q03",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Network Devices",
-      "concept": "Physical layer devices",
+      "topic": "Operating Systems",
+      "subtopic": "Unix/Linux",
+      "concept": "Pipeline with sort uniq wc",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p10",
-      "question": "Which of the following devices operates at the Physical layer of the OSI model?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A file names.txt has four lines: ram, sita, ram, gita. What number is printed by:\nsort names.txt | uniq | wc -l",
       "options": {
-        "A": "Repeater",
-        "B": "Bridge",
-        "C": "Router",
-        "D": "Switch",
+        "A": "3",
+        "B": "2",
+        "C": "1",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Hubs, repeaters, modems and cables work at the Physical layer; bridges and switches work at the Data Link layer, routers at the Network layer.",
+      "explanation": "sort brings the two ram lines together, uniq keeps one of them and wc -l counts the 3 lines that remain.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Calculation",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D07-Q04",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Networks",
-      "concept": "LPWAN full form",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Algorithm Design Paradigms",
+      "concept": "Tabulation versus memoization",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q118",
-      "question": "What is the full form of LPWAN?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In dynamic programming, solving the smallest subproblems first and filling a table iteratively is called",
       "options": {
-        "A": "Low Power Wide Area Network",
-        "B": "Low Protocol Wide Area of Network",
-        "C": "Lower Power Wide Area of Network",
-        "D": "Long Protocol Wider Area Network",
+        "A": "tabulation (bottom-up)",
+        "B": "partitioning (divide and conquer)",
+        "C": "memoization (top-down)",
+        "D": "backtracking (depth-first)",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "LPWAN stands for Low Power Wide Area Network, used for long-range, low-power IoT communication (e.g. LoRaWAN).",
+      "explanation": "Tabulation builds up from small subproblems without recursion, whereas memoization starts from the main problem and stores the results of recursive calls.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Careless Error",
-        "D": "Memory/Fact"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D07-Q05",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Minterm and Maxterm",
-      "concept": "Maxterm number",
+      "topic": "Operating Systems",
+      "subtopic": "Processes",
+      "concept": "Blocked process swapped out",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p8",
-      "question": "The maxterm (A' + B + C') corresponds to which maxterm number?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A process waiting for I/O is swapped out to disk. Its I/O completes while it is still on the disk. Its state now becomes:",
       "options": {
-        "A": "M7",
-        "B": "M5",
-        "C": "M3",
-        "D": "M2",
+        "A": "Running",
+        "B": "Suspended blocked",
+        "C": "Ready",
+        "D": "Suspended ready",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "In maxterms, an uncomplemented variable is 0 and a complemented variable is 1: A'=1, B=0, C'=1 gives 101 = 5, so M5.",
+      "explanation": "It no longer waits for an event, so it is not blocked, but it is still outside main memory, so it is ready but suspended.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "C": "Calculation",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D07-Q06",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Basics",
-      "concept": "IoT and cloud",
+      "topic": "Computer Networks",
+      "subtopic": "IPv4 Addressing",
+      "concept": "Usable range of /26",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q218",
-      "question": "Where is the data collected by IoT devices typically stored and processed?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the range of addresses that can be given to hosts in the subnet containing 10.1.1.130/26?",
       "options": {
-        "A": "Cloud",
-        "B": "Actuator",
-        "C": "Network switch",
-        "D": "Automata",
+        "A": "10.1.1.129 to 10.1.1.254",
+        "B": "10.1.1.129 to 10.1.1.190",
+        "C": "10.1.1.128 to 10.1.1.191",
+        "D": "10.1.1.1 to 10.1.1.254",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "IoT devices push their sensed data to cloud platforms, where it is stored, processed and analysed.",
+      "explanation": "The block runs from .128 to .191. The first is the network address and the last is the broadcast address, so hosts use .129 to .190.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "A": "Calculation",
+        "C": "Careless Error",
         "D": "Conceptual"
       }
     },
@@ -168,131 +168,266 @@
       "id": "D07-Q07",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gates",
-      "concept": "OR gate behaviour",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Interrupts, DMA and I/O",
+      "concept": "When interrupt is serviced",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q35",
-      "question": "Which gate gives a HIGH output if at least one of its inputs is HIGH (and LOW only when all inputs are LOW)?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "When an I/O interrupt arrives during the execution of an instruction, the CPU normally",
       "options": {
-        "A": "NOR gate",
-        "B": "XNOR gate",
-        "C": "OR gate",
-        "D": "AND gate",
+        "A": "stops the current instruction midway and services it",
+        "B": "completes the entire program, then services it",
+        "C": "discards the program counter value and restarts",
+        "D": "completes the current instruction, then services it",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "An OR gate outputs 1 whenever any input is 1. An XOR gate differs because it outputs 0 when both inputs are 1.",
+      "explanation": "The CPU checks for interrupts at the end of each instruction cycle, saves the return address and then branches to the service routine.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D07-Q08",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "E-commerce Models",
-      "concept": "B2G defence supply",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "IPv6",
+      "concept": "Tunneling",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p37",
-      "question": "A private company supplies surveillance aircraft and missile defence systems to the government after winning a tender. This is an example of:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Two IPv6 networks are connected only through an IPv4 network. Carrying the IPv6 packets inside IPv4 packets across that region is called",
       "options": {
-        "A": "C2G",
-        "B": "B2G",
-        "C": "B2C",
-        "D": "G2G",
+        "A": "header translation",
+        "B": "dual stack",
+        "C": "tunneling",
+        "D": "supernetting",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "Tenders and the sale of machinery or defence equipment by a business to the government fall under Business-to-Government (B2G), also called B2A.",
+      "explanation": "In tunneling the IPv6 packet becomes the payload of an IPv4 packet. In dual stack, a host runs both protocols side by side.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Memory/Fact",
+        "B": "Confusion Between Concepts",
         "D": "Conceptual"
       }
     },
     {
       "id": "D07-Q09",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Microprocessor",
-      "concept": "Microprocessor components",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "Decision tree leaves for sorting",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q237",
-      "question": "Which of the following is true about microprocessors?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The decision tree of any comparison-based algorithm that sorts 4 distinct elements must have at least how many leaves?",
       "options": {
-        "A": "It has large built-in RAM and ROM on the chip",
-        "B": "It always uses the Harvard architecture",
-        "C": "It contains an ALU, a control unit and registers",
-        "D": "It has built-in I/O ports and timers for standalone control",
+        "A": "4",
+        "B": "16",
+        "C": "8",
+        "D": "24",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "A microprocessor is a CPU on a chip: ALU, control unit and registers. On-chip memory, I/O ports and timers (and usually Harvard architecture) characterise microcontrollers.",
+      "explanation": "Each of the 4! = 24 possible orderings must lead to a separate leaf. This argument gives the lower bound of n log n comparisons.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D07-Q10",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Hashing",
-      "concept": "Hash function",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Constructors and destructors",
+      "concept": "copy ctor parameter by reference",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q236",
-      "question": "What is used in a hash table to determine the index of an input record?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Why must the copy constructor of a C++ class receive its parameter by reference and not by value?",
       "options": {
-        "A": "Hash linked list",
-        "B": "Hash function",
-        "C": "Hash tree",
-        "D": "Hash chaining",
+        "A": "A value parameter cannot be given the const qualifier",
+        "B": "Passing by value would itself need the copy constructor",
+        "C": "Constructors are permitted to take only pointers",
+        "D": "Objects can never be passed by value to any function",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "A hash function maps a key to an index (bucket) in the table. Chaining is a collision-resolution technique.",
+      "explanation": "Copying the argument to pass it by value would call the copy constructor again, without end. So the language requires a reference parameter, usually const T&.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Memory/Fact",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D07-Q11",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Port Numbers",
-      "concept": "Port sum",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arrays",
+      "concept": "Same address in both storage orders",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "What is the sum of the default port numbers of Telnet and DNS?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A 6 x 6 array A[0..5][0..5] may be stored in row-major or column-major order with the same base address. Which element has the same address in both cases?",
       "options": {
-        "A": "74",
-        "B": "76",
-        "C": "78",
-        "D": "75",
+        "A": "A[0][5]",
+        "B": "A[4][4]",
+        "C": "A[2][4]",
+        "D": "A[5][0]",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Telnet = 23 and DNS = 53, so 23 + 53 = 76.",
+      "explanation": "For a square array the offsets 6i + j and 6j + i are equal only when i = j, that is, on the main diagonal.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D07-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Process Synchronisation",
+      "concept": "Bounded buffer initial semaphores",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the semaphore solution of the bounded buffer problem with 10 slots, all initially free, the initial values of empty, full and mutex are:",
+      "options": {
+        "A": "0, 10, 1",
+        "B": "10, 10, 1",
+        "C": "10, 0, 1",
+        "D": "10, 0, 0",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "empty counts the free slots (10), full counts the filled slots (0) and mutex must be 1 so that one process can enter the buffer code.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Careless Error",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D07-Q13",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Decoders, Encoders and Comparators",
+      "concept": "octal encoder output",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In an octal-to-binary encoder with inputs D0 to D7, only D6 is HIGH. The output with the MSB first is",
+      "options": {
+        "A": "011",
+        "B": "110",
+        "C": "101",
+        "D": "111",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "The output is the binary value of the active input number, and 6 is 110.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D07-Q14",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "WHERE, LIKE & Operators",
+      "concept": "in equals or",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The condition City IN ('Patna', 'Gaya') is equivalent to:",
+      "options": {
+        "A": "City = 'Patna' OR City = 'Gaya'",
+        "B": "City = 'Patna' AND City = 'Gaya'",
+        "C": "City BETWEEN 'Gaya' AND 'Patna'",
+        "D": "City LIKE 'Patna' AND 'Gaya'",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "IN is true when the value equals any one member of the list, which is an OR of equalities. With AND no row could qualify.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "D07-Q15",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "AI Search and Heuristics",
+      "concept": "Misplaced tiles heuristic",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "For the 8-puzzle below (0 is the blank), what is the value of the 'number of misplaced tiles' heuristic, not counting the blank?\nCurrent: 1 2 3 / 4 0 6 / 7 5 8\nGoal: 1 2 3 / 4 5 6 / 7 8 0",
+      "options": {
+        "A": "6",
+        "B": "1",
+        "C": "2",
+        "D": "3",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Only tiles 5 and 8 are out of place. The value 3 results from wrongly counting the blank, and 6 is the number of tiles already in place.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Calculation",
+        "D": "Question Misread"
+      }
+    },
+    {
+      "id": "D07-Q16",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Images & Graphics",
+      "concept": "image size true colour",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the size of an uncompressed 1024 x 768 image with 24-bit colour? (1 MB = 1024 x 1024 bytes)",
+      "options": {
+        "A": "0.75 MB",
+        "B": "2.25 MB",
+        "C": "18 MB",
+        "D": "2.36 MB",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "1024 x 768 x 3 bytes = 2,359,296 bytes = 2.25 MB. The value 18 is in megabits, not megabytes.",
       "distractorMistakeType": {
         "A": "Calculation",
         "C": "Calculation",
@@ -300,164 +435,29 @@
       }
     },
     {
-      "id": "D07-Q12",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Commands",
-      "concept": "TCL commands",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q42",
-      "question": "Which of the following are TCL (Transaction Control Language) commands?",
-      "options": {
-        "A": "GRANT and REVOKE",
-        "B": "SELECT and INSERT",
-        "C": "COMMIT and ROLLBACK",
-        "D": "UPDATE and TRUNCATE",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "COMMIT and ROLLBACK (along with SAVEPOINT) control transactions. GRANT/REVOKE are DCL; SELECT/INSERT/UPDATE are DML; TRUNCATE is DDL.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D07-Q13",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "32-bit vs 64-bit OS",
-      "concept": "Both 32 and 64-bit XP",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p49",
-      "question": "Which of the following Windows versions was released in both 32-bit and 64-bit editions?",
-      "options": {
-        "A": "MS-DOS",
-        "B": "Windows 95",
-        "C": "Windows 98",
-        "D": "Windows XP",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Windows XP was released as a 32-bit OS and also had a 64-bit edition (XP Professional x64).",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D07-Q14",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Network Attacks",
-      "concept": "Spoofing",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q201",
-      "question": "An attempt to fake or take over an IP address or DNS identity is called:",
-      "options": {
-        "A": "Spoofing",
-        "B": "Phishing",
-        "C": "Sniffing",
-        "D": "Spooling",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Spoofing means forging an identity such as an IP address or DNS response. Sniffing captures traffic; spooling is buffering jobs for devices.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Careless Error"
-      }
-    },
-    {
-      "id": "D07-Q15",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Minterms",
-      "concept": "Number of minterms",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q8",
-      "question": "How many minterms are there for 3 variables (a, b, c)?",
-      "options": {
-        "A": "1",
-        "B": "2",
-        "C": "0",
-        "D": "8",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "n variables give 2^n minterms, so 3 variables give 2^3 = 8 minterms.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Calculation",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "D07-Q16",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing",
-      "concept": "Unit testing",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "Testing an individual module or function in isolation is called:",
-      "options": {
-        "A": "Integration testing",
-        "B": "Acceptance testing",
-        "C": "Unit testing",
-        "D": "System testing",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Unit testing tests a single module/component independently, usually by developers.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
       "id": "D07-Q17",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Machine Learning",
-      "concept": "Input attributes",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Software and Translators",
+      "concept": "Shareware and freeware",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q193",
-      "question": "Which type of attribute is required by both supervised learning and unsupervised clustering?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Software that is distributed free for a limited trial period, after which the user must pay to continue, is called",
       "options": {
-        "A": "Hidden attribute",
-        "B": "Categorical attribute",
-        "C": "Output attribute",
-        "D": "Input attribute",
+        "A": "firmware",
+        "B": "freeware",
+        "C": "open source software",
+        "D": "shareware",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Both need input attributes (features) to learn from; only supervised learning additionally requires an output (target) attribute.",
+      "explanation": "Shareware is free only for trial. Freeware stays free of cost, although its source code is usually not provided.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts"
       }
     },
@@ -465,216 +465,216 @@
       "id": "D07-Q18",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "SQL Joins",
-      "concept": "Cross join row count",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Adders and Subtractors",
+      "concept": "nand count half adder",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p24",
-      "question": "Table A has 5 rows and table B has 4 rows. How many rows does A CROSS JOIN B produce?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The minimum number of two-input NAND gates needed to build a half adder is",
       "options": {
         "A": "9",
-        "B": "20",
-        "C": "4",
-        "D": "5",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "A cross join produces m x n rows: 5 x 4 = 20.",
-      "distractorMistakeType": {
-        "A": "Calculation",
-        "C": "Question Misread",
-        "D": "Question Misread"
-      }
-    },
-    {
-      "id": "D07-Q19",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Raster and Vector Graphics",
-      "concept": "Raster other name",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p29",
-      "question": "Raster graphics are also called:",
-      "options": {
-        "A": "Path images",
-        "B": "Outline images",
-        "C": "Vector images",
-        "D": "Bitmap images",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Raster graphics are also called bitmap images because they store the image as a map of individual pixels.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D07-Q20",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Network Devices",
-      "concept": "Modem full form",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p12",
-      "question": "MODEM stands for:",
-      "options": {
-        "A": "Modulator-Demodulator",
-        "B": "Modular Data Exchange Module",
-        "C": "Multiplexer-Demultiplexer",
-        "D": "Mode Emulator",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "A modem is a Modulator-Demodulator that converts signals between digital and analog form.",
-      "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D07-Q21",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "CPU Scheduling",
-      "concept": "FCFS waiting time calc",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p50",
-      "question": "Three processes arrive at time 0 in the order P1, P2, P3 with burst times 24, 3 and 3 ms. What is the average waiting time under FCFS?",
-      "options": {
-        "A": "27 ms",
-        "B": "3 ms",
-        "C": "17 ms",
-        "D": "10 ms",
+        "B": "6",
+        "C": "5",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Waiting times are 0, 24 and 27 ms; average = (0 + 24 + 27) / 3 = 17 ms.",
+      "explanation": "Four NAND gates make the XOR for the sum. One of them already gives (AB)', so one more inverts it for the carry.",
       "distractorMistakeType": {
-        "A": "Calculation",
+        "A": "Confusion Between Concepts",
+        "B": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D07-Q19",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Network Devices",
+      "concept": "Domains on an 8-port switch",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Eight computers are connected to the eight ports of a layer-2 switch with no VLANs configured. How many collision domains and broadcast domains are there?",
+      "options": {
+        "A": "8 and 8",
+        "B": "1 and 1",
+        "C": "1 and 8",
+        "D": "8 and 1",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Every switch port is a separate collision domain, but a layer-2 switch forwards broadcasts to all ports, so there is only one broadcast domain.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "D": "Calculation"
+        "C": "Question Misread"
+      }
+    },
+    {
+      "id": "D07-Q20",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Metrics and Estimation",
+      "concept": "COCOMO embedded mode",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Software must be developed under tight hardware, software and operational constraints, such as an air traffic control system. In COCOMO this project is of type:",
+      "options": {
+        "A": "embedded",
+        "B": "organic",
+        "C": "semi-detached",
+        "D": "evolutionary",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Embedded mode has strict constraints and the highest effort exponent. Organic projects are small and familiar, with flexible requirements.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D07-Q21",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Python Programming",
+      "subtopic": "Exceptions",
+      "concept": "order of try clauses",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the correct order of the clauses when all of them are used in a Python exception handling block?",
+      "options": {
+        "A": "try, except, finally, else",
+        "B": "try, else, except, finally",
+        "C": "try, except, else, finally",
+        "D": "try, finally, except, else",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "else (run when no exception occurs) must follow the except clauses, and finally always comes last. Any other order is a syntax error.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D07-Q22",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Ports and Buses",
-      "concept": "USB full form",
+      "difficulty": "Hard",
+      "topic": "Theory of Computation",
+      "subtopic": "Finite Automata",
+      "concept": "dfa third symbol from end",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q150",
-      "question": "What does USB stand for?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The minimum number of states in a DFA that accepts binary strings whose third symbol from the right end is 1 is",
       "options": {
-        "A": "Unique Sequential Bus",
-        "B": "Universal Serial Bus",
-        "C": "Universal Sequential Bus",
-        "D": "Unique Serial Bus",
+        "A": "4",
+        "B": "8",
+        "C": "16",
+        "D": "3",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "USB stands for Universal Serial Bus.",
+      "explanation": "The DFA must remember the last three symbols, which needs 2^3 = 8 states. An NFA can do it with only 4 states.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "C": "Calculation",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D07-Q23",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "lambda",
+      "topic": "DBMS & SQL",
+      "subtopic": "Distributed & NoSQL",
+      "concept": "fragment reconstruction",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Which keyword is used to create an anonymous function in Python?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a distributed database, a table is split into fragments. The original table is rebuilt from its horizontal fragments and from its vertical fragments, respectively, by:",
       "options": {
-        "A": "lambda",
-        "B": "def",
-        "C": "anon",
-        "D": "func",
+        "A": "Join and projection",
+        "B": "Join and union",
+        "C": "Union and join",
+        "D": "Union and intersection",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "C"
       ],
-      "explanation": "lambda creates small anonymous functions, e.g. lambda x: x * 2.",
+      "explanation": "Horizontal fragments hold different rows, so they are combined by union. Vertical fragments hold different columns with the key repeated, so they are joined.",
       "distractorMistakeType": {
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
         "D": "Conceptual"
       }
     },
     {
       "id": "D07-Q24",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Data Types",
-      "concept": "Floating-point types",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Karnaugh Map",
+      "concept": "wrap around group",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q209",
-      "question": "Which of the following C data types CANNOT store numbers with a fractional (decimal) part?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The minimal SOP form of F(A, B, C) = Σm(0, 1, 4, 5, 6) is",
       "options": {
-        "A": "float",
-        "B": "long double",
-        "C": "long",
-        "D": "double",
+        "A": "B' + AC",
+        "B": "B + A'C'",
+        "C": "B' + AC'",
+        "D": "A' + BC'",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "float, double and long double are floating-point types; long is an integer type and stores whole numbers only.",
+      "explanation": "Cells 0, 1, 4, 5 form a quad giving B', and cell 6 pairs with cell 4 to give AC'.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Careless Error",
+        "B": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D07-Q25",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Graph Algorithms",
-      "concept": "Spanning tree edge count",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Templates",
+      "concept": "template instantiation count",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q307",
-      "question": "How many edges does a spanning tree of a connected graph with N vertices have?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A program declares objects Stack<int> a; Stack<float> b; Stack<int> c; from one class template Stack. How many different classes does the compiler generate from the template?",
       "options": {
-        "A": "N + 1",
-        "B": "N(N - 1)/2",
-        "C": "N",
-        "D": "N - 1",
+        "A": "2",
+        "B": "3",
+        "C": "1",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "A tree on N vertices always has exactly N - 1 edges; a spanning tree connects all N vertices with no cycle.",
+      "explanation": "One class is generated for each different type argument, here int and float. a and c share the same class Stack<int>.",
       "distractorMistakeType": {
-        "A": "Calculation",
-        "B": "Confusion Between Concepts",
-        "C": "Careless Error"
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Calculation"
       }
     }
   ]

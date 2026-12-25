@@ -1,0 +1,681 @@
+{
+  "setId": 55,
+  "title": "Set 55",
+  "questions": [
+    {
+      "id": "S55-Q01",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "File Systems",
+      "concept": "FAT32 maximum file size",
+      "source": "Generated",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "What is the maximum size of a single file in the FAT32 file system?",
+      "options": {
+        "A": "16 exabytes",
+        "B": "4 GB",
+        "C": "2 GB",
+        "D": "16 GB",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "FAT32 limits a single file to 4 GB; exFAT raises the limit to 16 exabytes.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S55-Q02",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "ACID Properties",
+      "concept": "Durability keeps committed changes permanent",
+      "source": "Generated",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "A bank transaction is committed, and then the server suffers a power failure. After restart, the committed changes are still present. Which ACID property does this show?",
+      "options": {
+        "A": "Durability",
+        "B": "Isolation",
+        "C": "Consistency",
+        "D": "Atomicity",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Durability means changes become permanent once a transaction is committed. Atomicity is all or nothing, isolation keeps transactions from affecting each other and consistency maintains a valid state.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S55-Q03",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queues",
+      "concept": "circular queue advantage",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Queues",
+      "question": "What is the main advantage of a circular queue over a linear queue?",
+      "options": {
+        "A": "It reuses the freed spaces at the front",
+        "B": "It allows deletion from the middle",
+        "C": "It needs no front and rear pointers",
+        "D": "It stores elements in sorted order",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "In a linear array queue the space of deleted elements is wasted. A circular queue uses it again.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S55-Q04",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Networking Commands",
+      "concept": "nslookup resolves a DNS domain name to an IP address",
+      "source": "Generated",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "Which networking command is used to find the IP address corresponding to a DNS domain name?",
+      "options": {
+        "A": "ping",
+        "B": "netstat",
+        "C": "getmac",
+        "D": "nslookup",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "nslookup (name server lookup) finds the IP address of a DNS domain name. ping tests reachability, netstat shows network statistics and getmac shows the MAC address.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S55-Q05",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Registers and Counters",
+      "concept": "shift register types",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Registers and Counters",
+      "question": "Which of the following is NOT a type of shift register?",
+      "options": {
+        "A": "PISO",
+        "B": "SIPO",
+        "C": "SISO",
+        "D": "FIFO",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "FIFO describes the order of a queue. Shift registers are named by serial or parallel input and output.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "B": "Question Misread",
+        "C": "Question Misread"
+      }
+    },
+    {
+      "id": "S55-Q06",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Linux Commands",
+      "concept": "root directory symbol",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Linux Commands",
+      "question": "Which symbol represents the root directory in Linux?",
+      "options": {
+        "A": "\\",
+        "B": "*",
+        "C": "/",
+        "D": "#",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The Linux directory tree begins at / (forward slash). The backslash is used in Windows paths.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S55-Q07",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Process Models",
+      "concept": "RAD as high-speed adaptation of the linear sequential model",
+      "source": "Generated",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "Which software process model is described as a high-speed adaptation of the linear sequential model?",
+      "options": {
+        "A": "RAD model",
+        "B": "Spiral model",
+        "C": "Prototyping model",
+        "D": "Build & Fix model",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "RAD (Rapid Application Development) is the high-speed adaptation of the linear sequential model and has 5 phases.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S55-Q08",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Chomsky Hierarchy",
+      "concept": "Language class accepted by LBA",
+      "source": "Generated",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "According to the Chomsky hierarchy, Linear Bounded Automata accept which class of languages?",
+      "options": {
+        "A": "Context-sensitive",
+        "B": "Recursively enumerable",
+        "C": "Context-free",
+        "D": "Regular",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Linear Bounded Automata accept Type 1 (context-sensitive) languages. Finite automata accept regular, PDA accept context-free and Turing machines accept recursively enumerable languages.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S55-Q09",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Shortest Path",
+      "concept": "dijkstra purpose",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Shortest Path",
+      "question": "Dijkstra's algorithm is used to find:",
+      "options": {
+        "A": "All-pairs shortest paths",
+        "B": "Topological order",
+        "C": "Minimum spanning tree",
+        "D": "Single source shortest paths",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "It finds the shortest paths from one source to the other vertices. Floyd-Warshall handles all pairs.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S55-Q10",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Loop Control Statements",
+      "concept": "break and continue output",
+      "source": "Generated",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "What is printed by this C++ code?\nfor (int i = 1; i <= 5; i++) {\n  if (i == 3) continue;\n  if (i == 5) break;\n  cout << i;\n}",
+      "options": {
+        "A": "1234",
+        "B": "12",
+        "C": "1245",
+        "D": "124",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "continue skips only the iteration where i is 3, and break exits the loop when i is 5. So 1, 2 and 4 are printed as 124.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S55-Q11",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Network Devices",
+      "concept": "Modem operation at the sender side",
+      "source": "Generated",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "In communication through a modem, what operation is performed at the sender's end?",
+      "options": {
+        "A": "Analog signals are demodulated into digital data",
+        "B": "Digital data is modulated into analog signals",
+        "C": "Weak signals are regenerated to full strength",
+        "D": "Domain names are mapped to IP addresses",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Modem stands for Modulator Demodulator: the sender side modulates digital data into analog signals and the receiver side demodulates them back.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S55-Q12",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Streams",
+      "concept": "ofstream class",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Streams",
+      "question": "Which C++ class is used to write data to a file?",
+      "options": {
+        "A": "istream",
+        "B": "ofstream",
+        "C": "iostringstream",
+        "D": "ifstream",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "An ofstream object is an output file stream. An ifstream object is used to read from a file.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S55-Q13",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Tree Traversal",
+      "concept": "Inorder traversal sequence",
+      "source": "Generated",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "A binary tree has root A with left child B and right child C. Node B has left child D and right child E. What is the inorder traversal?",
+      "options": {
+        "A": "D E B C A",
+        "B": "D B E A C",
+        "C": "A B D E C",
+        "D": "A B C D E",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Inorder visits Left, Root, Right: D, B, E, then A, then C. A B D E C is preorder and D E B C A is postorder.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S55-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "MySQL Data Types",
+      "concept": "DATE data type value range",
+      "source": "Generated",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "What is the range of values supported by the MySQL DATE data type?",
+      "options": {
+        "A": "1900-01-01 to 2099-12-31",
+        "B": "0001-01-01 to 9999-12-31",
+        "C": "1970-01-01 to 2038-01-19",
+        "D": "1000-01-01 to 9999-12-31",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The MySQL DATE type stores dates in YYYY-MM-DD format with a range from 1000-01-01 to 9999-12-31.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S55-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "universal gate pair",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Logic Gates",
+      "question": "Which pair of gates is known as universal gates?",
+      "options": {
+        "A": "AND and OR",
+        "B": "OR and NOT",
+        "C": "NAND and NOR",
+        "D": "XOR and XNOR",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Any Boolean function can be built with NAND gates alone or with NOR gates alone.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S55-Q16",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Microprocessors",
+      "concept": "8085 data and address bus widths",
+      "source": "Generated",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "The Intel 8085 microprocessor has a data bus and an address bus of which widths?",
+      "options": {
+        "A": "16-bit data, 8-bit address",
+        "B": "8-bit data, 20-bit address",
+        "C": "8-bit data, 16-bit address",
+        "D": "16-bit data, 20-bit address",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The 8085 is an 8-bit second-generation CPU (1976) with an 8-bit data bus and a 16-bit address bus. A 20-bit address size belongs to the 8086.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S55-Q17",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Memory Management",
+      "concept": "first fit",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Memory Management",
+      "question": "Which allocation method selects the first free hole that is large enough?",
+      "options": {
+        "A": "Worst fit",
+        "B": "Next fit",
+        "C": "Best fit",
+        "D": "First fit",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "First fit scans from the beginning and stops at the first sufficient hole. Next fit begins from the last allocated position.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S55-Q18",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "Bubble sort first pass result",
+      "source": "Generated",
+      "sourceRef": "03_PDF_11_TO_15.md",
+      "question": "Bubble sort (ascending) is applied to [8, 7, 13, 1, -9, 4]. After the first complete pass, which element is guaranteed to be in its final position?",
+      "options": {
+        "A": "8 at the fifth position",
+        "B": "13 at the last position",
+        "C": "1 at the third position",
+        "D": "-9 at the first position",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "In ascending bubble sort, each pass moves the largest remaining element to its correct place at the end. After pass 1 the list is [7, 8, 1, -9, 4, 13], so 13 is fixed at the last position.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Careless Error",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S55-Q19",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Cache Memory",
+      "concept": "number of cache lines",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Cache Memory",
+      "question": "A 16 KB cache has a block size of 64 bytes. How many cache lines does it have?",
+      "options": {
+        "A": "128",
+        "B": "256",
+        "C": "64",
+        "D": "1024",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "16 KB / 64 B = 2^14 / 2^6 = 2^8 = 256 lines.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S55-Q20",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Shortest Path Algorithms",
+      "concept": "Dijkstra's algorithm time complexity",
+      "source": "Generated",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "What is the time complexity of Dijkstra's shortest path algorithm, where V is the number of vertices and E the number of edges?",
+      "options": {
+        "A": "O(V log E)",
+        "B": "O(V^3)",
+        "C": "O(E log V)",
+        "D": "O(V x E)",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Dijkstra's algorithm runs in O(E log V). Floyd-Warshall takes O(V^3) and Bellman-Ford takes O(V x E).",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S55-Q21",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Laws of Boolean Algebra",
+      "concept": "Absorption law A + A'B",
+      "source": "Generated",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "Using the laws of Boolean algebra, the expression A + A'·B simplifies to:",
+      "options": {
+        "A": "A + B",
+        "B": "A",
+        "C": "A + 1",
+        "D": "B",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "By the absorption law, A + A'·B = A + B. The related form A + A·B simplifies to A.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S55-Q22",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "IoT Basics",
+      "concept": "Full form of R in RFID",
+      "source": "Generated",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "In RFID, used for identifying devices in IoT, what does the letter R stand for?",
+      "options": {
+        "A": "Reserved",
+        "B": "Real",
+        "C": "Radio",
+        "D": "Remote",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "RFID stands for Radio Frequency Identification.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S55-Q23",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "3D Animation",
+      "concept": "Activities in a 3D animation process",
+      "source": "Generated",
+      "sourceRef": "07_PDF_31_TO_35.md",
+      "question": "Which set of activities makes up a typical 3D animation process?",
+      "options": {
+        "A": "Scanning, cropping, printing and archiving",
+        "B": "Planning, sampling, quantization and encoding",
+        "C": "Modeling, rendering, animation and special effects",
+        "D": "Rasterization, vectorization, zipping and streaming",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A 3D animation process includes modeling, rendering, animation and special effects; the other lists mix project stages or image-processing terms.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S55-Q24",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "decode 1101 signed",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Complements and Signed Numbers",
+      "question": "The 4-bit 2's complement number 1101 represents which decimal value?",
+      "options": {
+        "A": "-3",
+        "B": "-2",
+        "C": "13",
+        "D": "-5",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "-8 + 4 + 1 = -3. It would be 13 only if it were unsigned.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S55-Q25",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Python Programming",
+      "subtopic": "Working with Python",
+      "concept": "Python shell prompt symbol",
+      "source": "Generated",
+      "sourceRef": "01_PDF_01_TO_05.md",
+      "question": "Which symbol is displayed as the Python prompt in the Python shell (interactive mode)?",
+      "options": {
+        "A": "#",
+        "B": "C:\\>",
+        "C": ">>>",
+        "D": "$",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The Python shell shows >>> as its prompt, where statements can be typed and executed instantly. The # symbol starts a comment.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Memory/Fact"
+      }
+    }
+  ]
+}

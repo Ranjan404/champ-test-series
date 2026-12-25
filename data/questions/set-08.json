@@ -6,53 +6,53 @@
       "id": "S08-Q01",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Rasterization and Vectorization",
-      "concept": "Rasterization definition",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queue",
+      "concept": "Queue removal order for A, B, C, D",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Transforming a vector (curve-based) image into a pixel-based image is called:",
+      "sourceRef": "07_PDF_31_TO_35.md",
+      "question": "The elements A, B, C and D are inserted into a queue in that order and then deleted one at a time. In what order are they removed?",
       "options": {
-        "A": "Vectorization",
-        "B": "Rasterization",
-        "C": "Morphing",
-        "D": "Warping",
+        "A": "ABCD",
+        "B": "DCBA",
+        "C": "BADC",
+        "D": "ADCB",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Rasterization converts a vector image into a raster (pixel-based) image. Vectorization is the reverse process.",
+      "explanation": "A queue is FIFO, so elements leave in the order they entered: ABCD. DCBA would be the stack (LIFO) order.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Conceptual"
+        "B": "Confusion Between Concepts",
+        "C": "Careless Error",
+        "D": "Careless Error"
       }
     },
     {
       "id": "S08-Q02",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Semaphores",
-      "concept": "Wait and Signal operations",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL Views",
+      "concept": "View as virtual table",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Which statement about semaphore operations is correct?",
+      "sourceRef": "TRE 3.0 level: SQL Views",
+      "question": "A virtual table based on the result of an SQL query is called a:",
       "options": {
-        "A": "Wait (P) increments the semaphore value",
-        "B": "Wait (P) decrements the semaphore value",
-        "C": "Signal (V) decrements the semaphore value",
-        "D": "Signal (V) is the block system call",
+        "A": "View",
+        "B": "Trigger",
+        "C": "Cursor",
+        "D": "Index",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "Wait (P) decrements the semaphore and acts as a block call. Signal (V) increments it and acts as a wakeup call.",
+      "explanation": "A view stores a query and not the data itself, so it is called a virtual table.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact",
         "D": "Confusion Between Concepts"
       }
     },
@@ -60,158 +60,158 @@
       "id": "S08-Q03",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Flip-Flops",
-      "concept": "Race-around problem eliminated by master-slave J-K flip-flop",
+      "topic": "Operating Systems",
+      "subtopic": "Types of Operating Systems",
+      "concept": "Single-user single-tasking OS",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Which flip-flop configuration is used to eliminate the race-around problem?",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "Which of the following is an example of a single-user, single-tasking operating system?",
       "options": {
-        "A": "D flip-flop",
-        "B": "T flip-flop",
-        "C": "Basic S-R flip-flop",
-        "D": "Master-slave J-K flip-flop",
+        "A": "macOS",
+        "B": "Windows 2000",
+        "C": "MS-DOS",
+        "D": "Windows Server",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "The race-around problem of the J-K flip-flop is eliminated by using the master-slave J-K flip-flop. D flip-flops act as delay switches and T flip-flops as toggle switches.",
+      "explanation": "MS-DOS is single-user, single-tasking. Windows and macOS are single-user multi-tasking, Windows Server is multi-user multi-tasking, and Windows 2000 is a client/server OS.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
+        "B": "Memory/Fact",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S08-Q04",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing",
-      "concept": "Alpha testing location",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Pipelining",
+      "concept": "data hazard",
       "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Which type of testing is performed at the developer's end before release to customers?",
+      "sourceRef": "TRE 3.0 level: Pipelining",
+      "question": "When an instruction needs the result of a previous instruction that is not yet ready, it is a:",
       "options": {
-        "A": "Beta testing",
-        "B": "Alpha testing",
-        "C": "Acceptance testing",
-        "D": "Smoke testing",
+        "A": "Structural hazard",
+        "B": "Data hazard",
+        "C": "Cache miss",
+        "D": "Control hazard",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Alpha testing is done at the developer's end, while beta testing is done at the client end or by a group of customers.",
+      "explanation": "Dependence on an unfinished result is a data hazard. A structural hazard is a conflict over hardware.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Conceptual",
-        "D": "Memory/Fact"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S08-Q05",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "Capitalized Python keywords",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Email Protocols",
+      "concept": "IMAP for server-side mail management",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which Python keywords are written with an uppercase first letter?",
+      "sourceRef": "06_PDF_26_TO_30.md",
+      "question": "A user wants to view and organise e-mails on the server without downloading them, synchronised across several devices. Which protocol suits this?",
       "options": {
-        "A": "True, False, Null",
-        "B": "If, Else, Elif",
-        "C": "True, False, None",
-        "D": "Def, Class, Lambda",
+        "A": "SMTP",
+        "B": "POP3",
+        "C": "IMAP",
+        "D": "MIME",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "True, False and None are capitalized, while all other Python keywords are lowercase.",
+      "explanation": "IMAP manipulates mail on the server with synchronization; POP3 downloads mail and SMTP sends outgoing mail.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Conceptual",
-        "D": "Conceptual"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S08-Q06",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "IEEE Standards",
-      "concept": "IEEE 802.5 Token Ring",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "TCL Commands",
+      "concept": "Effect of rollback to savepoint before commit",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "IEEE 802.5 is the standard for:",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "A transaction runs: INSERT row R1; SAVEPOINT s1; INSERT row R2; ROLLBACK TO s1; COMMIT;. Which rows are permanently saved?",
       "options": {
-        "A": "Token Bus",
-        "B": "Token Ring",
-        "C": "Ethernet",
-        "D": "Wireless LAN",
+        "A": "Only R1",
+        "B": "No rows at all",
+        "C": "Both R1 and R2",
+        "D": "Only R2",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "IEEE 802.5 is Token Ring. Token Bus is 802.4, Ethernet is 802.3 and WLAN (Wi-Fi) is 802.11.",
+      "explanation": "Rolling back to savepoint s1 undoes only the work after s1 (R2); COMMIT then makes R1 permanent.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Calculation"
       }
     },
     {
       "id": "S08-Q07",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Theory of Computation",
-      "subtopic": "Turing Machine",
-      "concept": "Universal Turing machine",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Adders and Subtractors",
+      "concept": "half adder carry",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "A Turing machine that is reprogrammable and can simulate other Turing machines is called a:",
+      "sourceRef": "TRE 3.0 level: Adders and Subtractors",
+      "question": "The carry output of a half adder is given by which gate?",
       "options": {
-        "A": "Multi-tape Turing machine",
-        "B": "Universal Turing machine",
-        "C": "Linear bounded automaton",
-        "D": "Pushdown automaton",
+        "A": "OR",
+        "B": "XOR",
+        "C": "NOR",
+        "D": "AND",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "Universal Turing machines are reprogrammable and can simulate other Turing machines.",
+      "explanation": "Carry is 1 only when both input bits are 1, which is the AND operation.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Conceptual"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S08-Q08",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Database Schema",
-      "concept": "Schema design process is called Data Modeling",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Sensors",
+      "concept": "Gyroscope tracks rotation of the hand",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "The process of designing a database schema is also known as:",
+      "sourceRef": "01_PDF_01_TO_05.md",
+      "question": "In a smartphone game, the player twists their hand to steer. Which sensor tracks this rotation or twist?",
       "options": {
-        "A": "Data Modeling",
-        "B": "Data Mining",
-        "C": "Normalization",
-        "D": "Indexing",
+        "A": "Gyroscope",
+        "B": "Accelerometer",
+        "C": "Hygrometer",
+        "D": "Proximity sensor",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Database schema design, which defines tables, fields, data types and relationships, is also known as Data Modeling. DDL is used to create the schema.",
+      "explanation": "A gyroscope tracks the rotation or twist of the hand, while the accelerometer detects orientation of the phone.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -221,375 +221,24 @@
     {
       "id": "S08-Q09",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Storage Specifiers",
-      "concept": "Static storage specifier",
-      "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "Which C++ storage specifier is initialized only once, exists till the end of the program and has a default value of 0?",
-      "options": {
-        "A": "register",
-        "B": "mutable",
-        "C": "automatic",
-        "D": "static",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "A static variable is initialized only once and lives until the program ends, with default value 0. Automatic is the default for local variables.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "S08-Q10",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Service Models",
-      "concept": "PaaS example identification",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which of the following is an example of PaaS (Platform as a Service)?",
-      "options": {
-        "A": "Zoom",
-        "B": "DigitalOcean",
-        "C": "Shopify",
-        "D": "Google App Engine",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Google App Engine is a PaaS example that provides app and website hosting space. DigitalOcean is IaaS, while Zoom and Shopify are SaaS.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S08-Q11",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Computer Virus",
-      "concept": "First computer virus Creeper",
-      "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Which program is known as the first computer virus?",
-      "options": {
-        "A": "WannaCry",
-        "B": "CryptoLocker",
-        "C": "Locky",
-        "D": "Creeper",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Creeper is recorded as the first computer virus. WannaCry, CryptoLocker and Locky are examples of ransomware.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S08-Q12",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Expression Types",
-      "concept": "Postfix notation form",
-      "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "An expression is written in the form 'operand operand operator', for example A B +. Which notation is this?",
-      "options": {
-        "A": "Prefix notation",
-        "B": "Infix notation",
-        "C": "Postfix notation",
-        "D": "Bracketed notation",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Postfix notation places the operator after its operands (A B +). Prefix places it before (+ A B), and infix places it between (A + B).",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S08-Q13",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Checksum and CRC",
-      "concept": "Internet checksum uses one's complement arithmetic",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "The traditional 16-bit Internet checksum is computed using which type of arithmetic?",
-      "options": {
-        "A": "One's complement arithmetic",
-        "B": "Two's complement arithmetic",
-        "C": "BCD arithmetic",
-        "D": "Floating-point arithmetic",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "The Internet checksum is traditionally 16 bits and uses one's complement arithmetic. It is an error-detection technique, not an error-correction one.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S08-Q14",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "Turing Machine Variants",
-      "concept": "Models equivalent to Turing machine",
-      "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "Which of the following is described as an equivalent model to the Turing machine?",
-      "options": {
-        "A": "Finite automaton",
-        "B": "Pushdown automaton",
-        "C": "Moore machine",
-        "D": "Register machine",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Multi-tape, multi-track Turing machines and register machines are considered equivalent to Turing machines. Finite and pushdown automata are less powerful.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S08-Q15",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "Paging",
-      "concept": "Number of pages calculation",
-      "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "A system has a 27-bit logical address, a 21-bit physical address and a page size of 1K. How many pages does the logical address space have?",
-      "options": {
-        "A": "2^11 = 2048",
-        "B": "2^16 = 65536",
-        "C": "2^27 = 134217728",
-        "D": "2^17 = 131072",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "1K = 2^10, so the offset needs 10 bits. Page number bits = 27 - 10 = 17, giving 2^17 = 131072 pages. 2^11 would be the frame count from the physical address.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Calculation",
-        "C": "Conceptual"
-      }
-    },
-    {
-      "id": "S08-Q16",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Multimedia Protocols",
-      "concept": "RTSP purpose",
-      "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "Which protocol controls media sessions between client and server, enabling play, pause and fast forward as in Netflix?",
-      "options": {
-        "A": "RTSP",
-        "B": "RTP",
-        "C": "SMTP",
-        "D": "FTP",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "RTSP (Real-Time Streaming Protocol) controls media sessions such as play and pause. RTP is used for video conferencing and live streaming.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S08-Q17",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Interpreters",
-      "concept": "Python interpreter implementations",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which of the following is listed as a Python interpreter?",
-      "options": {
-        "A": "PyCharm",
-        "B": "Javac",
-        "C": "IronPython",
-        "D": "PyInstaller",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Python interpreters include CPython, PyPy, Stackless Python, Jython and IronPython.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S08-Q18",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AWS Well-Architected Framework",
-      "concept": "Five AWS well-architected cloud pillars",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which of the following is NOT one of the five AWS well-architected cloud pillars?",
-      "options": {
-        "A": "Reliability",
-        "B": "Scalability",
-        "C": "Cost Optimization",
-        "D": "Operational Excellence",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "The five AWS well-architected pillars are Operational Excellence, Security, Reliability, Performance Efficiency and Cost Optimization. Scalability is not listed as a pillar.",
-      "distractorMistakeType": {
-        "A": "Question Misread",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S08-Q19",
-      "type": "single",
       "difficulty": "Easy",
-      "topic": "DBMS & SQL",
-      "subtopic": "ER Model Symbols",
-      "concept": "Double ellipses represent multivalued attribute",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Multiplexers and Demultiplexers",
+      "concept": "demultiplexer function",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "In an ER diagram, a multivalued attribute such as phone numbers is represented by:",
+      "sourceRef": "TRE 3.0 level: Multiplexers and Demultiplexers",
+      "question": "Which circuit sends one input to any one of many outputs?",
       "options": {
-        "A": "A dashed oval",
-        "B": "A double rectangle",
-        "C": "A diamond",
-        "D": "Double ellipses",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Double ellipses represent a multivalued attribute in an ER diagram. A dashed oval is a derived attribute, a double rectangle is a weak entity and a diamond is a relationship.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S08-Q20",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Network Security Threats",
-      "concept": "Eavesdropping vs snooping",
-      "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "Unauthorized real-time interception or monitoring of private communication, such as line tapping, is called:",
-      "options": {
-        "A": "Eavesdropping",
-        "B": "Snooping",
-        "C": "Network intrusion",
-        "D": "Denial of Service",
+        "A": "Demultiplexer",
+        "B": "Comparator",
+        "C": "Encoder",
+        "D": "Multiplexer",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Eavesdropping is real-time interception of private communication. Snooping is the secret capture and analysis of network traffic, which may be done later.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S08-Q21",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Duality Principle",
-      "concept": "Dual of Boolean identity",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Using the duality principle of Boolean algebra, what is the dual of A · 1 = A?",
-      "options": {
-        "A": "A + 1 = A",
-        "B": "A · 0 = 0",
-        "C": "A + 0 = A",
-        "D": "A' + 1 = 1",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Duality swaps AND with OR and 0 with 1. So A · 1 = A becomes A + 0 = A.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S08-Q22",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "Design Quality",
-      "concept": "Cohesion and coupling goal",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Which combination is recommended for good software module design?",
-      "options": {
-        "A": "High cohesion, low coupling",
-        "B": "Low cohesion, high coupling",
-        "C": "High cohesion, high coupling",
-        "D": "Low cohesion, low coupling",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Cohesion measures a module's functional strength and should be strong. Coupling measures interdependence between modules and should be low.",
+      "explanation": "A demultiplexer is one-to-many, while a multiplexer is many-to-one.",
       "distractorMistakeType": {
         "B": "Conceptual",
         "C": "Confusion Between Concepts",
@@ -597,84 +246,435 @@
       }
     },
     {
-      "id": "S08-Q23",
+      "id": "S08-Q10",
       "type": "single",
       "difficulty": "Easy",
       "topic": "Data Structures & Algorithms",
-      "subtopic": "Stack",
-      "concept": "Stack underflow",
+      "subtopic": "Basics",
+      "concept": "network representation",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Basics",
+      "question": "Which data structure is best suited to represent cities connected by roads?",
+      "options": {
+        "A": "Stack",
+        "B": "Heap",
+        "C": "Queue",
+        "D": "Graph",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Cities become vertices and roads become edges of a graph.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S08-Q11",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Software Engineering",
+      "subtopic": "Software Maintenance",
+      "concept": "Adaptive maintenance definition",
+      "source": "Generated",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "Updating existing software so that it works in a new environment is called:",
+      "options": {
+        "A": "Reverse engineering",
+        "B": "Adaptive maintenance",
+        "C": "Perfective maintenance",
+        "D": "Re-engineering",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Adaptive maintenance updates software to fit new environments. Perfective maintenance adds new features, and reverse engineering is about understanding and documenting existing software.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S08-Q12",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "IP Address Classes",
+      "concept": "Class and default mask from an address",
+      "source": "Generated",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "The IPv4 address 150.10.20.30 belongs to which class, and what is its default subnet mask?",
+      "options": {
+        "A": "Class C, 255.255.255.0",
+        "B": "Class B, 255.255.0.0",
+        "C": "Class A, 255.0.0.0",
+        "D": "Class B, 255.255.255.0",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "First octet 150 lies in 128-191, so it is Class B with default mask 255.255.0.0.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S08-Q13",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Canonical Forms",
+      "concept": "Identifying POS expression",
+      "source": "Generated",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "Which of the following expressions is in POS (product of sums) form?",
+      "options": {
+        "A": "Y = AB + BC + CA",
+        "B": "Y = (A + B)(B + C)(C + A)",
+        "C": "Y = A'B + AB'",
+        "D": "Y = ABC + A'B'C'",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "POS is a product of OR terms, such as (A + B)(B + C)(C + A); the others are sums of products (SOP).",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S08-Q14",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary Search Tree",
+      "concept": "bst two child deletion",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Binary Search Tree",
+      "question": "When a node with two children is deleted from a BST, it is usually replaced by its:",
+      "options": {
+        "A": "Parent node",
+        "B": "Sibling node",
+        "C": "Inorder successor",
+        "D": "Preorder successor",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The inorder successor (or predecessor) keeps the BST order correct.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S08-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Malware Types",
+      "concept": "Worm does not need a host program",
+      "source": "Generated",
+      "sourceRef": "05_PDF_21_TO_25.md",
+      "question": "Which type of malware is a standalone program that does not need a host program to spread?",
+      "options": {
+        "A": "Virus",
+        "B": "Adware",
+        "C": "Trojan",
+        "D": "Worm",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A worm is standalone malware that replicates on its own and spreads through the network; a virus needs to insert its code into other programs or executable files.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S08-Q16",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Linear Search",
+      "concept": "Return value of linearSearch function",
+      "source": "Generated",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "The function linearSearch(list, key) returns index + 1 when list[index] == key, and None otherwise. What does it return for list = [8, -4, 7, 17, 0, 2, 19] and key = 0?",
+      "options": {
+        "A": "0",
+        "B": "4",
+        "C": "None",
+        "D": "5",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "0 is at index 4, and the function returns index + 1 = 5 (its position).",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "B": "Careless Error",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S08-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "HTML Tables",
+      "concept": "Cell padding vs cell spacing",
+      "source": "Generated",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "In an HTML table, what does cell padding specify?",
+      "options": {
+        "A": "Thickness of the outer table border",
+        "B": "Space between a cell's content and border",
+        "C": "Gap between one table cell and the next one",
+        "D": "Height of each table row and header",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Cell padding is the space between a table cell's content and its borders, whereas cell spacing is the space between adjacent table cells.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S08-Q18",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Cache Memory",
+      "concept": "hit ratio calculation",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Cache Memory",
+      "question": "Out of 50 memory references, 45 are found in the cache. What is the hit ratio?",
+      "options": {
+        "A": "0.45",
+        "B": "0.90",
+        "C": "0.50",
+        "D": "0.10",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Hit ratio = hits / total references = 45 / 50 = 0.90. The miss ratio is 0.10.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S08-Q19",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Turing Machine Formal Definition",
+      "concept": "Meaning of B in the TM 7-tuple",
       "source": "Generated",
       "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "Trying to remove an element from an empty stack results in:",
+      "question": "In the formal 7-tuple definition of a Turing machine, what does B denote?",
       "options": {
-        "A": "Underflow",
-        "B": "Overflow",
-        "C": "Push",
-        "D": "Deadlock",
+        "A": "Blank symbol",
+        "B": "Set of final states",
+        "C": "Initial state",
+        "D": "Transition function",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Underflow happens when you try to pop from an empty stack. Overflow happens when you try to push onto a full stack.",
+      "explanation": "In the 7-tuple, B is the blank symbol, q0 the initial state, F the set of final states and delta the transition function.",
       "distractorMistakeType": {
+        "B": "Careless Error",
+        "C": "Careless Error",
+        "D": "Careless Error"
+      }
+    },
+    {
+      "id": "S08-Q20",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Constructors",
+      "concept": "Default constructor",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Constructors",
+      "question": "A constructor that takes no arguments is called a:",
+      "options": {
+        "A": "Parameterised constructor",
+        "B": "Copy constructor",
+        "C": "Default constructor",
+        "D": "Dynamic constructor",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "A default constructor can be called without arguments.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Conceptual"
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S08-Q21",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Binary Search",
+      "concept": "Sequence of mid indices for an unsuccessful binary search",
+      "source": "Generated",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "Program 6-2 (binary search) runs on [2, 3, 5, 7, 10, 11, 12, 17, 19, 23, 29, 31, 37, 41, 43] with key 20. Which sequence of mid index values is computed before it returns -1?",
+      "options": {
+        "A": "7, 11, 10, 9",
+        "B": "7, 11, 9",
+        "C": "7, 11, 9, 8",
+        "D": "7, 3, 1, 0",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "mid 7 (17 < 20, first = 8); mid 11 (31 > 20, last = 10); mid 9 (23 > 20, last = 8); mid 8 (19 < 20, first = 9). Now first > last, so -1 is returned.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Careless Error",
+        "D": "Question Misread"
+      }
+    },
+    {
+      "id": "S08-Q22",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Complements and Signed Numbers",
+      "concept": "sign magnitude minus nine",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Complements and Signed Numbers",
+      "question": "How is -9 represented in 8-bit sign-magnitude form?",
+      "options": {
+        "A": "00001001",
+        "B": "11110110",
+        "C": "11110111",
+        "D": "10001001",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The sign bit is 1 and the remaining 7 bits hold 9. The form 11110111 is the 2's complement.",
+      "distractorMistakeType": {
+        "A": "Question Misread",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S08-Q23",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "Synchronisation",
+      "concept": "Peterson processes",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Synchronisation",
+      "question": "Peterson's solution to the critical section problem works for how many processes?",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "3",
+        "D": "2",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The classic Peterson's algorithm uses a flag array and a turn variable for two processes.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "C": "Memory/Fact"
       }
     },
     {
       "id": "S08-Q24",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Session Layer",
-      "concept": "Session layer protocols",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Access Specifiers",
+      "concept": "protected members accessible in derived classes",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "Which of the following protocols is listed under the OSI Session layer?",
+      "sourceRef": "12_PDF_63_TO_72.md",
+      "question": "Which C++ access specifier makes a member inaccessible from outside the class but accessible in derived classes?",
       "options": {
-        "A": "MIME",
-        "B": "SLIP",
-        "C": "PPTP",
-        "D": "IGMP",
+        "A": "public",
+        "B": "private",
+        "C": "friend",
+        "D": "protected",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Session layer protocols include PPTP, PAP, NetBIOS and ASP. MIME is Presentation, SLIP is Data Link and IGMP is Network layer.",
+      "explanation": "protected members can be accessed in derived classes. private members are not directly accessible outside the class, and public members are accessible everywhere.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Conceptual"
       }
     },
     {
       "id": "S08-Q25",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Recursion",
-      "concept": "Recursive factorial output",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "OS Types",
+      "concept": "batch OS",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "What is printed by this C++ code?\nint f(int n) {\n  if (n <= 1) return 1;\n  return n * f(n - 1);\n}\n// in main:\ncout << f(4);",
+      "sourceRef": "TRE 3.0 level: OS Types",
+      "question": "In which operating system are similar jobs grouped and executed without user interaction?",
       "options": {
-        "A": "10",
-        "B": "6",
-        "C": "24",
-        "D": "120",
+        "A": "Time-sharing operating system",
+        "B": "Network operating system",
+        "C": "Batch operating system",
+        "D": "Real-time operating system",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "f calls itself until the base condition n <= 1 is reached, so f(4) = 4 * 3 * 2 * 1 = 24.",
+      "explanation": "A batch OS collects similar jobs and runs them one after another. Time-sharing systems are interactive.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Careless Error",
-        "D": "Calculation"
+        "A": "Confusion Between Concepts",
+        "B": "Memory/Fact",
+        "D": "Confusion Between Concepts"
       }
     }
   ]

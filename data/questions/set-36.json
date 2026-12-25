@@ -6,187 +6,187 @@
       "id": "S36-Q01",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Spam",
-      "concept": "Most common form of spam",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Exception Handling",
+      "concept": "throw keyword",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "Which is the most common form of spam?",
+      "sourceRef": "TRE 3.0 level: Exception Handling",
+      "question": "Which keyword is used to raise an exception in C++?",
       "options": {
-        "A": "Blog comment spam",
-        "B": "SMS spam",
-        "C": "Email spam",
-        "D": "Social media invitations",
+        "A": "raise",
+        "B": "throw",
+        "C": "catch",
+        "D": "try",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Spam is any unwanted digital content, and email spam is its most common form.",
+      "explanation": "An exception is raised by throw and handled in a catch block.",
       "distractorMistakeType": {
         "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Memory/Fact"
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S36-Q02",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Units",
-      "concept": "Kibibyte vs decimal kilobyte",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graph Traversal",
+      "concept": "bfs shortest unweighted",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which statement about binary (IEC) and decimal units is correct?",
+      "sourceRef": "TRE 3.0 level: Graph Traversal",
+      "question": "Which algorithm finds the shortest path in an unweighted graph in linear time?",
       "options": {
-        "A": "1 KiB and a decimal KB both equal 1024 bytes",
-        "B": "1 KiB = 1000 bytes, while a decimal KB = 1024 bytes",
-        "C": "1 KiB = 1024 bits, while a decimal KB = 1000 bits",
-        "D": "1 KiB = 1024 bytes, while a decimal KB = 1000 bytes",
+        "A": "Prim's algorithm",
+        "B": "Breadth First Search",
+        "C": "Kruskal's algorithm",
+        "D": "Depth First Search",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "The kibibyte (KiB) is the binary unit of 1024 bytes; the decimal kilobyte is 10^3 = 1000 bytes.",
+      "explanation": "BFS reaches vertices in increasing number of edges from the source.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Confusion Between Concepts",
-        "C": "Careless Error"
+        "A": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "S36-Q03",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "Linear Bounded Automata",
-      "concept": "LBA components absent from Moore machine definition",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Routing",
+      "concept": "RIP metric",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which components appear in the 8-tuple of a Linear Bounded Automaton but have no counterpart in the 6-tuple of a Moore machine?",
+      "sourceRef": "TRE 3.0 level: Routing",
+      "question": "Which metric does the RIP routing protocol use to choose a path?",
       "options": {
-        "A": "Left and right end markers",
-        "B": "Transition function",
-        "C": "Initial state",
-        "D": "Input alphabet",
+        "A": "Hop count",
+        "B": "Link cost",
+        "C": "Delay",
+        "D": "Bandwidth",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Both definitions contain Q, input alphabet, delta and q0; the end markers ML and MR (along with tape alphabet and final states) are LBA-specific.",
+      "explanation": "RIP selects the route with the smallest number of hops. OSPF uses link cost.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S36-Q04",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Cryptography Basics",
-      "concept": "Meaning of the word cryptography",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "I/O Organisation",
+      "concept": "cycle stealing",
       "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "The word cryptography, derived from Greek roots, means:",
+      "sourceRef": "TRE 3.0 level: I/O Organisation",
+      "question": "In which DMA technique does the controller take the bus for one word at a time?",
       "options": {
-        "A": "hidden picture",
-        "B": "number theory",
-        "C": "secret writing",
-        "D": "secure network",
+        "A": "Burst transfer",
+        "B": "Cycle stealing",
+        "C": "Handshaking",
+        "D": "Polling",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Cryptography derives from Greek roots meaning secret writing.",
+      "explanation": "In cycle stealing, the DMA controller uses the bus briefly between CPU cycles. In burst transfer it holds the bus for a whole block.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Conceptual"
+        "C": "Memory/Fact",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S36-Q05",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Functions in C++",
-      "concept": "Two types of C++ functions",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Systems",
+      "concept": "largest 8-bit unsigned",
       "source": "Generated",
-      "sourceRef": "14_PDF_83_TO_92.md",
-      "question": "C++ functions are broadly classified into which two types?",
+      "sourceRef": "TRE 3.0 level: Number Systems",
+      "question": "What is the largest unsigned decimal number that can be stored in 8 bits?",
       "options": {
-        "A": "Standard library functions and user-defined functions",
-        "B": "Virtual functions and friend functions",
-        "C": "Inline functions and recursive functions",
-        "D": "Static functions and dynamic functions",
+        "A": "255",
+        "B": "127",
+        "C": "256",
+        "D": "128",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "C++ has standard library functions, which are predefined, and user-defined functions created by the programmer.",
+      "explanation": "The maximum is 2^8 - 1 = 255. There are 256 values, but they start from 0.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "B": "Confusion Between Concepts",
+        "C": "Careless Error",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S36-Q06",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Infix to Prefix Conversion",
-      "concept": "Prefix of A + B * C",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Registers",
+      "concept": "MAR function",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "What is the prefix form of the infix expression A + B * C ?",
+      "sourceRef": "TRE 3.0 level: Registers",
+      "question": "Which register holds the address of the memory location to be accessed?",
       "options": {
-        "A": "A B C * +",
-        "B": "+ * A B C",
-        "C": "* + A B C",
-        "D": "+ A * B C",
+        "A": "MBR",
+        "B": "IR",
+        "C": "Accumulator",
+        "D": "MAR",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "B * C has higher precedence, becoming * B C, and the + is placed before both operands: + A * B C. A B C * + is the postfix form.",
+      "explanation": "The Memory Address Register holds the address. The data itself passes through the MBR.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Careless Error",
-        "C": "Conceptual"
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact"
       }
     },
     {
       "id": "S36-Q07",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Operators and Expressions",
-      "concept": "True division always returns a float",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks",
+      "concept": "not stack application",
       "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "What is the output of print(36 / 6)?",
+      "sourceRef": "TRE 3.0 level: Stacks",
+      "question": "Which of the following is NOT an application of a stack?",
       "options": {
-        "A": "6",
-        "B": "6.0",
-        "C": "6.00",
-        "D": "0",
+        "A": "Undo operation in an editor",
+        "B": "CPU job scheduling in arrival order",
+        "C": "Checking balanced parentheses",
+        "D": "Evaluation of postfix expressions",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "The / operator performs true division and returns a float, so 36 / 6 gives 6.0. Floor division (//) would give 6.",
+      "explanation": "Serving jobs in arrival order is FIFO, so it needs a queue.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Memory/Fact",
         "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
@@ -194,213 +194,186 @@
     {
       "id": "S36-Q08",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Payment Systems",
-      "concept": "MICR full form",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "SQL Basics",
+      "concept": "SQL keywords are case insensitive",
       "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "MICR, used for processing cheques, stands for:",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "A student types select * from STUDENT; instead of SELECT * FROM STUDENT;. How does SQL treat these keywords?",
       "options": {
-        "A": "Magnetic Ink Character Recognition",
-        "B": "Machine Integrated Cheque Reader",
-        "C": "Magnetic Information Card Register",
-        "D": "Mechanical Ink Card Reader",
+        "A": "Only lowercase keywords are accepted",
+        "B": "Only uppercase keywords are accepted",
+        "C": "Mixed case gives a syntax error",
+        "D": "SQL is case insensitive, so both forms work",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "MICR stands for Magnetic Ink Character Recognition.",
+      "explanation": "SQL is case insensitive for its keywords, so select and SELECT are treated the same.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
       "id": "S36-Q09",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "HTTP",
-      "concept": "HTTP development year",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Payments",
+      "concept": "Chargeback definition",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "HTTP was developed by Tim Berners-Lee at CERN in which year?",
+      "sourceRef": "07_PDF_31_TO_35.md",
+      "question": "In online shopping, a payment dispute initiated by the buyer with their bank is called a:",
       "options": {
-        "A": "1971",
-        "B": "1990",
-        "C": "1989",
-        "D": "1983",
+        "A": "Payment gateway",
+        "B": "Affiliate program",
+        "C": "Shopping cart",
+        "D": "Chargeback",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "HTTP dates from 1989; 1990 is the WWW/HTML year, 1983 DNS and 1971 e-mail.",
+      "explanation": "A chargeback is a dispute initiated by the buyer with their bank that reverses funds. A payment gateway is the software that processes payments.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S36-Q10",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "Page Replacement",
-      "concept": "FIFO page fault count",
+      "difficulty": "Easy",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Cyber Security Tools",
+      "concept": "VPN as a cyber security tool",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "Using FIFO page replacement with 3 frames (initially empty), how many page faults occur for the reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3?",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "Which of the following is a cyber security tool rather than a threat?",
       "options": {
-        "A": "9",
-        "B": "8",
-        "C": "6",
-        "D": "10",
+        "A": "Virtual Private Network (VPN)",
+        "B": "Rootkit",
+        "C": "Keylogger",
+        "D": "Botnet",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "FIFO faults on 7, 0, 1, 2, 3, 0, 4, 2, 3 (hit only on the first repeated 0), giving 9 faults. LRU would give 8 and Optimal 6.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Calculation"
-      }
-    },
-    {
-      "id": "S36-Q11",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "Tuple Assignment",
-      "concept": "Simultaneous tuple assignment evaluates right side first",
-      "source": "Generated",
-      "sourceRef": "02_PDF_06_TO_10.md",
-      "question": "What is the output of the following code?\na, b = 5, 9\na, b = b, a + b\nprint(a, b)",
-      "options": {
-        "A": "14 9",
-        "B": "5 14",
-        "C": "9 18",
-        "D": "9 14",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "The right side is evaluated first using the old values, giving (9, 5 + 9) = (9, 14), and only then assigned to a and b.",
-      "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Careless Error",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S36-Q12",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "TCL Commands",
-      "concept": "Effect of rollback to savepoint before commit",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "A transaction runs: INSERT row R1; SAVEPOINT s1; INSERT row R2; ROLLBACK TO s1; COMMIT;. Which rows are permanently saved?",
-      "options": {
-        "A": "Only R1",
-        "B": "Both R1 and R2",
-        "C": "Only R2",
-        "D": "No rows at all",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Rolling back to savepoint s1 undoes only the work after s1 (R2); COMMIT then makes R1 permanent.",
+      "explanation": "Cyber security tools include antivirus, antimalware, encryption tools, VPN and strong passwords; keyloggers, botnets and rootkits are threats.",
       "distractorMistakeType": {
         "B": "Conceptual",
-        "C": "Calculation",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S36-Q13",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Operating Systems",
-      "subtopic": "Process Concept",
-      "concept": "Program in execution is a process",
-      "source": "Generated",
-      "sourceRef": "08_PDF_36_TO_40.md",
-      "question": "In operating system terminology, what is a program in execution called?",
-      "options": {
-        "A": "A process",
-        "B": "A dispatcher",
-        "C": "A thread pool",
-        "D": "A semaphore",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "A program becomes a process when it is loaded and executing; it then moves through states such as new, ready, running and waiting.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S36-Q14",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Digital Marketing",
-      "concept": "Affiliate marketing as a three-party process",
-      "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "Affiliate marketing is best described as a marketing process involving:",
-      "options": {
-        "A": "Four parties: bank, buyer, seller and government",
-        "B": "Three parties: publisher, advertiser and consumer",
-        "C": "Two parties: buyer and seller only",
-        "D": "One party: the advertiser promoting itself",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Affiliate marketing is a three-party process where the publisher earns by referring consumers to the advertiser.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
         "C": "Conceptual",
         "D": "Conceptual"
       }
     },
     {
-      "id": "S36-Q15",
+      "id": "S36-Q11",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Physical Layer",
-      "concept": "Physical layer protocol identification",
+      "difficulty": "Easy",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "AI Programming Languages",
+      "concept": "Full form of Prolog",
       "source": "Generated",
       "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Which of the following is listed as a Physical layer protocol?",
+      "question": "Prolog, a language used in AI, stands for:",
       "options": {
-        "A": "PPP",
-        "B": "ARP",
-        "C": "ISDN",
-        "D": "MIME",
+        "A": "Professional Logic",
+        "B": "Procedural Logic",
+        "C": "Programming in Logic",
+        "D": "Program Language",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Physical layer protocols include DSL, ISDN, USB, Bluetooth and Ethernet; PPP is Data Link, ARP Network and MIME Presentation.",
+      "explanation": "Prolog stands for Programming in Logic; Lisp stands for list processing.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S36-Q12",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Arithmetic",
+      "concept": "binary multiplication",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Binary Arithmetic",
+      "question": "What is the product of the binary numbers 101 and 11?",
+      "options": {
+        "A": "10111",
+        "B": "1101",
+        "C": "1011",
+        "D": "1111",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "5 x 3 = 15, which is 1111.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "S36-Q13",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Software Testing Types",
+      "concept": "Browser compatibility testing",
+      "source": "Generated",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "A web application is checked to ensure it runs correctly on Chrome, Firefox and Edge across Windows and Linux. This is:",
+      "options": {
+        "A": "Gorilla testing",
+        "B": "Backward compatibility testing",
+        "C": "Back-end testing",
+        "D": "Browser compatibility testing",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Browser compatibility testing ensures a web application runs on different browser and operating system combinations. Backward compatibility concerns older versions' files and environments.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S36-Q14",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Queue Types",
+      "concept": "Input-restricted deque",
+      "source": "Generated",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "In an input-restricted double ended queue (deque), which operations are allowed?",
+      "options": {
+        "A": "Insertion and deletion at the same single end",
+        "B": "Deletion at one end only, insertion at both ends",
+        "C": "Insertion at one end only, deletion at both ends",
+        "D": "Insertion and deletion only by element priority",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "An input-restricted deque allows insertion at only one end but deletion from both ends. An output-restricted deque allows deletion at one end and insertion at both.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
@@ -408,88 +381,7 @@
       }
     },
     {
-      "id": "S36-Q16",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Software Engineering",
-      "subtopic": "Design Concepts",
-      "concept": "Reasoning about module design from cohesion and coupling",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Module X performs one well-defined function and exchanges data with only one other module. Module Y performs several unrelated jobs and depends on six other modules. Which statement is correct?",
-      "options": {
-        "A": "X has low cohesion and high coupling",
-        "B": "X has high cohesion and low coupling",
-        "C": "Y has low coupling but low cohesion",
-        "D": "Y has high cohesion and low coupling",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Cohesion measures functional strength (X is focused, so high) and coupling measures interdependence (X has few dependencies, so low). Y is the opposite: low cohesion and high coupling.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Careless Error",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S36-Q17",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Theory of Computation",
-      "subtopic": "Moore Machine",
-      "concept": "Moore output fixed by present state",
-      "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "A Moore machine is in state q1, whose associated output is 1. It reads input 0 and stays in q1, then reads input 1 and stays in q1. What output is associated with q1 after each of these inputs?",
-      "options": {
-        "A": "0 then 1",
-        "B": "No output, since q1 is not final",
-        "C": "1 then 0",
-        "D": "1 both times",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "In a Moore machine the output depends solely on the present state, so staying in q1 always gives output 1 regardless of the input read.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S36-Q18",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "C++, Java & OOP",
-      "subtopic": "C++ History",
-      "concept": "Designer and lab of C++",
-      "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "C++ was designed by ____ at ____.",
-      "options": {
-        "A": "James Gosling, Sun Microsystems",
-        "B": "Bjarne Stroustrup, Bell Laboratories",
-        "C": "Bjarne Stroustrup, IBM",
-        "D": "Dennis Ritchie, Bell Laboratories",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Bjarne Stroustrup created C++ at Bell Laboratories. Dennis Ritchie created C and James Gosling created Java.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S36-Q19",
+      "id": "S36-Q15",
       "type": "single",
       "difficulty": "Medium",
       "topic": "Computer Networks",
@@ -500,9 +392,9 @@
       "question": "How is an IPv6 address written?",
       "options": {
         "A": "Six pairs of hexadecimal digits separated by hyphens",
-        "B": "Four decimal numbers separated by periods",
+        "B": "Eight groups of decimal numbers separated by periods",
         "C": "Eight groups of hexadecimal numbers separated by colons",
-        "D": "Eight groups of decimal numbers separated by periods",
+        "D": "Four decimal numbers separated by periods",
         "E": "Not Attempted"
       },
       "correct": [
@@ -511,170 +403,278 @@
       "explanation": "IPv6 is 128 bits written as eight hexadecimal groups separated by colons; four dotted decimals is IPv4.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Careless Error"
+        "B": "Careless Error",
+        "D": "Confusion Between Concepts"
       }
     },
     {
-      "id": "S36-Q20",
+      "id": "S36-Q16",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Software Engineering",
-      "subtopic": "Project Based Learning",
-      "concept": "Match the Sum game termination condition",
+      "topic": "DBMS & SQL",
+      "subtopic": "Keys and Constraints",
+      "concept": "Foreign key needs matching data type and size",
       "source": "Generated",
-      "sourceRef": "05_PDF_21_TO_25.md",
-      "question": "In the 'Match the Sum' game with 15 cells, new digits keep entering at the rightmost end while existing digits shift left. When does the game end?",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "GUARDIAN.GUID is declared CHAR(12). To run ALTER TABLE STUDENT ADD FOREIGN KEY(GUID) REFERENCES GUARDIAN(GUID); successfully, how must STUDENT.GUID be declared?",
       "options": {
-        "A": "When the student removes 15 digits",
-        "B": "When there is no empty cell left to insert a digit",
-        "C": "When the student types a wrong sum",
-        "D": "When the digit 9 appears in every cell",
+        "A": "CHAR(10), since a smaller size is allowed",
+        "B": "INT, since GUID holds only digits",
+        "C": "VARCHAR(20), since any string type is accepted",
+        "D": "CHAR(12), matching the referenced type and size",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A foreign key must have the same data type and size as the primary key it references, so STUDENT.GUID must also be CHAR(12).",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Question Misread",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S36-Q17",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "File Systems",
+      "concept": "FAT full form",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: File Systems",
+      "question": "In file systems, FAT stands for:",
+      "options": {
+        "A": "Fast Allocation Table",
+        "B": "File Allocation Table",
+        "C": "File Access Table",
+        "D": "File Attribute Table",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "The game continues until there is no empty cell to insert a new digit.",
+      "explanation": "FAT is a table that records which disk clusters belong to each file.",
       "distractorMistakeType": {
-        "A": "Conceptual",
+        "A": "Memory/Fact",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
+      }
+    },
+    {
+      "id": "S36-Q18",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graph",
+      "concept": "directed graph",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Graph",
+      "question": "A graph in which every edge has a direction is called a:",
+      "options": {
+        "A": "Connected graph",
+        "B": "Directed graph",
+        "C": "Complete graph",
+        "D": "Weighted graph",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "A directed graph (digraph) has edges from one vertex to another. A weighted graph has values on edges.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
         "C": "Conceptual",
-        "D": "Conceptual"
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S36-Q19",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Round Robin Scheduling",
+      "concept": "Round robin completion order with quantum 2",
+      "source": "Generated",
+      "sourceRef": "08_PDF_36_TO_40.md",
+      "question": "P1, P2 and P3 arrive at time 0 in that order with CPU bursts of 5, 3 and 1 ms. With Round Robin and a time quantum of 2 ms, in what order do the processes complete?",
+      "options": {
+        "A": "P3, P2, P1",
+        "B": "P2, P3, P1",
+        "C": "P3, P1, P2",
+        "D": "P1, P2, P3",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Timeline: P1 0-2, P2 2-4, P3 4-5 (done), P1 5-7, P2 7-8 (done), P1 8-9 (done). So P3 finishes at 5, P2 at 8 and P1 at 9.",
+      "distractorMistakeType": {
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S36-Q20",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Theory of Computation",
+      "subtopic": "Key Figures",
+      "concept": "Alonzo Church contribution",
+      "source": "Generated",
+      "sourceRef": "11_PDF_53_TO_62.md",
+      "question": "Which contribution to the Theory of Computation is credited to Alonzo Church?",
+      "options": {
+        "A": "Lambda calculus",
+        "B": "Turing machine model",
+        "C": "Pumping lemma",
+        "D": "Chomsky hierarchy",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Alonzo Church developed lambda calculus and contributed to the Church-Turing thesis. The Turing machine was invented by Alan Turing.",
+      "distractorMistakeType": {
+        "B": "Confusion Between Concepts",
+        "C": "Memory/Fact",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S36-Q21",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Web of Things",
-      "concept": "Purpose of Web of Things",
+      "topic": "Operating Systems",
+      "subtopic": "Contiguous Memory Allocation",
+      "concept": "Worst fit chooses largest partition",
       "source": "Generated",
-      "sourceRef": "01_PDF_01_TO_05.md",
-      "question": "What is the main aim of the Web of Things (WoT)?",
+      "sourceRef": "16_PDF_103_TO_114.md",
+      "question": "Which contiguous memory allocation algorithm searches for the largest free partition for a process?",
       "options": {
-        "A": "To limit IoT devices to wired LANs only",
-        "B": "To replace sensors with web browsers",
-        "C": "To provide one interface to connect many devices",
-        "D": "To give every device its own separate app",
+        "A": "First Fit",
+        "B": "Next Fit",
+        "C": "Worst Fit",
+        "D": "Best Fit",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "WoT uses web services to connect physical-world things and aims to provide one interface for many devices rather than a separate app for each.",
+      "explanation": "Worst Fit picks the largest hole. Best Fit picks the smallest hole that fits, and First Fit picks the first hole large enough.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "B": "Conceptual",
-        "D": "Conceptual"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S36-Q22",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "DBMS Architecture",
-      "concept": "ODBC full form",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Adders and Subtractors",
+      "concept": "half adder sum",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "In two-tier DBMS architecture, clients connect using ODBC. What does ODBC stand for?",
+      "sourceRef": "TRE 3.0 level: Adders and Subtractors",
+      "question": "Which gate produces the sum output of a half adder?",
       "options": {
-        "A": "Open Data Block Controller",
-        "B": "Online Data Base Control",
-        "C": "Object Database Connection",
-        "D": "Open Database Connectivity",
+        "A": "AND",
+        "B": "NAND",
+        "C": "XOR",
+        "D": "OR",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "ODBC stands for Open Database Connectivity; JDBC is Java Database Connectivity.",
+      "explanation": "Sum = A XOR B. The AND gate produces the carry.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S36-Q23",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Actuators",
-      "concept": "Arduino is not an actuator",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Trees",
+      "concept": "max nodes at level",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "Which of the following is NOT an actuator in IoT?",
+      "sourceRef": "TRE 3.0 level: Trees",
+      "question": "What is the maximum number of nodes at level 4 of a binary tree if the root is at level 0?",
       "options": {
-        "A": "Stepper motor",
-        "B": "Arduino board",
-        "C": "Fan",
-        "D": "LED",
+        "A": "15",
+        "B": "32",
+        "C": "16",
+        "D": "8",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "Stepper motors, fans and LEDs produce physical output and act as actuators; Arduino is a microcontroller platform, not an actuator.",
+      "explanation": "The maximum at level L is 2^L, so 2^4 = 16.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "C": "Question Misread",
-        "D": "Confusion Between Concepts"
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "D": "Calculation"
       }
     },
     {
       "id": "S36-Q24",
-      "type": "multiple",
+      "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Types",
-      "concept": "DRAM refresh modes",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Gates",
+      "concept": "three input XOR",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "Which of the following are basic refresh modes for dynamic RAM? Select all that apply.",
+      "sourceRef": "TRE 3.0 level: Logic Gates",
+      "question": "What is the output of a three-input XOR gate when all inputs are 1?",
       "options": {
-        "A": "Burst refresh",
-        "B": "Cyclic redundancy refresh",
-        "C": "Distributed refresh",
-        "D": "Open refresh",
+        "A": "Undefined",
+        "B": "3",
+        "C": "0",
+        "D": "1",
         "E": "Not Attempted"
       },
       "correct": [
-        "A",
-        "C"
+        "D"
       ],
-      "explanation": "The two basic DRAM refresh modes are burst refresh and distributed refresh.",
+      "explanation": "1 XOR 1 = 0 and 0 XOR 1 = 1. XOR gives 1 for an odd number of 1s.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
       "id": "S36-Q25",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Deque Operations",
-      "concept": "Deque used as a stack",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Pointers",
+      "concept": "Roles of * and & in pointer declaration",
       "source": "Generated",
-      "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "A deque can behave like a stack when:",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "In the C++ statement int *p = &x; the symbols * and & respectively:",
       "options": {
-        "A": "insertion is done at the rear and deletion at the front",
-        "B": "insertion is done at both ends and deletion at none",
-        "C": "deletion is done alternately from front and rear",
-        "D": "insertion and deletion are both done at the same end",
+        "A": "Declare p as a pointer, and return the address of x",
+        "B": "Dereference x, and allocate memory dynamically",
+        "C": "Multiply p by x, and perform bitwise AND",
+        "D": "Return the address of x, and declare p as a pointer",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "A"
       ],
-      "explanation": "Inserting and deleting at the same end gives LIFO (stack) behaviour; rear insertion with front deletion gives queue (FIFO) behaviour.",
+      "explanation": "In a declaration * marks p as a pointer, and & is the address-of operator returning the memory address of x.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Conceptual"
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     }
   ]

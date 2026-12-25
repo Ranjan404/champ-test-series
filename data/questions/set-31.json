@@ -5,270 +5,270 @@
     {
       "id": "S31-Q01",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Queue Operations",
-      "concept": "PEEK result after enqueue and dequeue sequence",
+      "difficulty": "Easy",
+      "topic": "Python Programming",
+      "subtopic": "Opening a File using with",
+      "concept": "with clause closes file automatically",
       "source": "Generated",
       "sourceRef": "03_PDF_11_TO_15.md",
-      "question": "Starting with an empty queue: ENQUEUE(z), ENQUEUE(x), ENQUEUE(c), DEQUEUE(), ENQUEUE(v), DEQUEUE(). What does PEEK return now?",
+      "question": "What is the main advantage of opening a file using with open('f.txt', 'r') as f:?",
       "options": {
-        "A": "v",
-        "B": "c",
-        "C": "z",
-        "D": "x",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Queue becomes z x c; DEQUEUE removes z; adding v gives x c v; DEQUEUE removes x, leaving c v, so PEEK returns c without deleting it.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Careless Error",
-        "D": "Careless Error"
-      }
-    },
-    {
-      "id": "S31-Q02",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Cyber Laws",
-      "concept": "CFAA full form",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "CFAA stands for:",
-      "options": {
-        "A": "Computer Fraud and Abuse Act",
-        "B": "Cyber Fraud Awareness Agreement",
-        "C": "Cyber Forensics and Analysis Act",
-        "D": "Computer Firewall and Antivirus Act",
+        "A": "The file is closed automatically when the block ends",
+        "B": "The file contents are pickled automatically",
+        "C": "The file is opened in binary mode automatically",
+        "D": "The file cannot be read inside the block",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "CFAA stands for the Computer Fraud and Abuse Act.",
+      "explanation": "With the with clause, the file is closed automatically when control leaves the block, so close() does not have to be called.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S31-Q02",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Adders and Subtractors",
+      "concept": "half adders in NAND",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Adders and Subtractors",
+      "question": "How many two-input NAND gates are needed at minimum to build a half adder?",
+      "options": {
+        "A": "9",
+        "B": "4",
+        "C": "5",
+        "D": "3",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "XOR takes 4 NAND gates and one more NAND inverts the shared (AB)' term to give the carry. Nine are needed for a full adder.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "D": "Calculation"
       }
     },
     {
       "id": "S31-Q03",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "String Methods",
-      "concept": "count() counts non-overlapping substring occurrences",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Types of IoT",
+      "concept": "Military IoT examples",
       "source": "Generated",
-      "sourceRef": "02_PDF_06_TO_10.md",
-      "question": "What is the output of print('banana'.count('an'))?",
+      "sourceRef": "10_PDF_43_TO_52.md",
+      "question": "Surveillance robots and human-wearable biometrics belong to which type of IoT?",
       "options": {
-        "A": "4",
-        "B": "1",
-        "C": "3",
-        "D": "2",
+        "A": "Consumer IoT",
+        "B": "Military Things (IoMT)",
+        "C": "Infrastructure IoT",
+        "D": "Commercial IoT",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "'an' appears at index 1 and index 3 of 'banana', so count() returns 2.",
+      "explanation": "Internet of Military Things covers surveillance robots and human-wearable biometrics.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Careless Error",
-        "C": "Confusion Between Concepts"
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S31-Q04",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Spoofing, Sniffing and Spooling",
-      "concept": "VPN as protection against sniffing",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "SOP, POS and K-Map",
+      "concept": "K-map cell order",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "On a public network, an attacker uses a sniffer to capture all packets being exchanged. Which measure is suggested as protection against this sniffing?",
+      "sourceRef": "TRE 3.0 level: SOP, POS and K-Map",
+      "question": "The rows and columns of a K-map are labelled in the order of:",
       "options": {
-        "A": "Updating the virus definition file",
-        "B": "Using a VPN",
-        "C": "Enabling printer spooling",
-        "D": "Clearing browser cookies",
+        "A": "Excess-3 code",
+        "B": "BCD code",
+        "C": "Natural binary code",
+        "D": "Gray code",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "Sniffing captures all packets on a network, and a VPN is listed as the protection because it secures the traffic being captured.",
+      "explanation": "Gray code order makes neighbouring cells differ in only one variable.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S31-Q05",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Software Engineering",
-      "subtopic": "Software Testing Types",
-      "concept": "Boundary value testing input selection",
+      "difficulty": "Easy",
+      "topic": "DBMS & SQL",
+      "subtopic": "NoSQL Databases",
+      "concept": "Identifying a non-NoSQL database",
       "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "A field accepts ages from 18 to 60. A tester chooses the inputs 17, 18, 60 and 61. Which testing technique is being applied?",
+      "sourceRef": "14_PDF_83_TO_92.md",
+      "question": "Which of the following is NOT an example of a NoSQL database?",
       "options": {
-        "A": "Accessibility testing",
-        "B": "Boundary value testing",
-        "C": "Gorilla testing",
-        "D": "Smoke testing",
+        "A": "HBase",
+        "B": "MongoDB",
+        "C": "PostgreSQL",
+        "D": "Neo4J",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "Boundary value testing checks behaviour at and around the boundary values of a range, here just below, at, and just above 18 and 60.",
+      "explanation": "PostgreSQL is an open-source object-relational (SQL) database. MongoDB, Neo4J and HBase are NoSQL databases.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
+        "D": "Memory/Fact"
       }
     },
     {
       "id": "S31-Q06",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "topic": "Operating Systems",
-      "subtopic": "Paging",
-      "concept": "Physical memory divided into frames",
+      "subtopic": "Scheduling",
+      "concept": "RR with small quantum",
       "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "In paging, main (physical) memory is divided into fixed-size blocks called:",
+      "sourceRef": "TRE 3.0 level: Scheduling",
+      "question": "What is the effect of a very small time quantum in Round Robin scheduling?",
       "options": {
-        "A": "Frames",
-        "B": "Pages",
-        "C": "Segments",
-        "D": "Partitions",
+        "A": "More context switches",
+        "B": "Starvation of long jobs",
+        "C": "Execution in FCFS order",
+        "D": "Fewer context switches",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Logical memory is divided into pages and physical memory into frames of the same size.",
+      "explanation": "A tiny quantum forces the CPU to switch very often, which increases overhead.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
+        "B": "Conceptual",
         "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     },
     {
       "id": "S31-Q07",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Theory of Computation",
-      "subtopic": "Chomsky Hierarchy",
-      "concept": "Noam Chomsky described as a linguist",
+      "topic": "DBMS & SQL",
+      "subtopic": "ALTER TABLE",
+      "concept": "ALTER TABLE DROP removes an attribute",
       "source": "Generated",
-      "sourceRef": "12_PDF_63_TO_72.md",
-      "question": "The hierarchy that organizes grammars and languages into four classes is credited to a person described as a linguist and computer scientist. Who is it?",
+      "sourceRef": "04_PDF_16_TO_20.md",
+      "question": "An attribute named income was added to the GUARDIAN table and must now be removed while keeping the rest of the table. Which statement does this?",
       "options": {
-        "A": "Alonzo Church",
-        "B": "John Myhill",
-        "C": "Noam Chomsky",
-        "D": "Alan Turing",
+        "A": "ALTER TABLE GUARDIAN DROP income;",
+        "B": "DELETE income FROM GUARDIAN;",
+        "C": "DROP TABLE GUARDIAN income;",
+        "D": "ALTER TABLE GUARDIAN DELETE income;",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "Noam Chomsky, a linguist and computer scientist, organized languages into the four-level Chomsky hierarchy.",
+      "explanation": "ALTER TABLE ... DROP attribute removes a column; DROP TABLE removes the whole table and DELETE removes rows, not columns.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Careless Error"
       }
     },
     {
       "id": "S31-Q08",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Basics",
-      "concept": "Concept not similar to IoT",
+      "difficulty": "Hard",
+      "topic": "Software Engineering",
+      "subtopic": "Process Model Selection",
+      "concept": "Spiral model chosen when team has less experience; includes risk analysis",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "Which of the following is NOT a concept similar to the Internet of Things?",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "Which software process model is selected when the team has less experience on similar projects, and also includes risk analysis?",
       "options": {
-        "A": "Web of Things",
-        "B": "Cloud of Things",
-        "C": "Virtual things",
-        "D": "Ubiquitous sensor networks",
+        "A": "Waterfall model",
+        "B": "Spiral model",
+        "C": "Prototyping model",
+        "D": "Build & Fix model",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Web of Things, Cloud of Things and ubiquitous sensor networks are IoT-like concepts; 'virtual things' is not.",
+      "explanation": "The spiral model is selected when the team has less experience on similar projects and it includes risk analysis. Prototyping is chosen when users are involved in all phases of SDLC.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S31-Q09",
       "type": "single",
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Types",
-      "concept": "Primary storage fast and expensive",
+      "subtopic": "Computer Arithmetic",
+      "concept": "Booth pair 10",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "Compared with secondary storage, primary storage is:",
+      "sourceRef": "TRE 3.0 level: Computer Arithmetic",
+      "question": "In Booth's algorithm, which operation is done when the bit pair (Q0, Q-1) is 10?",
       "options": {
-        "A": "Fast and expensive",
-        "B": "Slow and expensive",
-        "C": "Fast and inexpensive",
-        "D": "Slow and inexpensive",
+        "A": "Only shift right",
+        "B": "Add the multiplicand",
+        "C": "Subtract the multiplier",
+        "D": "Subtract the multiplicand",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "Primary storage is faster but costs more per unit of storage than secondary storage.",
+      "explanation": "The pair 10 means A = A - M followed by an arithmetic right shift. The pair 01 means addition.",
       "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Conceptual",
-        "D": "Conceptual"
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "S31-Q10",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "TCP/IP Model",
-      "concept": "OSI layers merged in TCP/IP",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "OS Types",
+      "concept": "multiprocessing meaning",
       "source": "Generated",
-      "sourceRef": "13_PDF_73_TO_82.md",
-      "question": "Which two OSI layers have no separate counterpart in the TCP/IP model, their functions being merged into the Application layer?",
+      "sourceRef": "TRE 3.0 level: OS Types",
+      "question": "The use of two or more CPUs within a single computer system is called:",
       "options": {
-        "A": "Data Link and Physical",
-        "B": "Presentation and Network",
-        "C": "Session and Presentation",
-        "D": "Session and Transport",
+        "A": "Multiprogramming",
+        "B": "Multiprocessing",
+        "C": "Multithreading",
+        "D": "Multitasking",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "TCP/IP lacks Session and Presentation layers; their functions are part of its Application layer.",
+      "explanation": "Multiprocessing uses several CPUs. Multiprogramming keeps many programs in memory and can work with one CPU.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
@@ -276,382 +276,85 @@
       "id": "S31-Q11",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Advantages of DBMS",
-      "concept": "Backup and recovery as DBMS advantage",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks",
+      "concept": "queue using stacks",
       "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Which of the following is an advantage of using a DBMS?",
+      "sourceRef": "TRE 3.0 level: Stacks",
+      "question": "What is the minimum number of stacks needed to implement a queue?",
       "options": {
-        "A": "Program and data dependence",
-        "B": "Data backup and recovery",
-        "C": "Data isolation across files",
-        "D": "Increased data redundancy",
+        "A": "4",
+        "B": "1",
+        "C": "2",
+        "D": "3",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "DBMS advantages include backup and recovery, data sharing, security and reduced redundancy; isolation and dependence are file-system limitations.",
+      "explanation": "One stack receives the elements and the second reverses their order to give FIFO.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Memory/Fact",
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S31-Q12",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Network Devices",
-      "concept": "Ethernet card data transfer range",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Pointers",
+      "concept": "Null pointer",
       "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "An Ethernet card (NIC) typically supports data transfer in which range?",
+      "sourceRef": "TRE 3.0 level: Pointers",
+      "question": "A pointer that is assigned the value 0 and points to no object is called a:",
       "options": {
-        "A": "1 Kbps to 56 Kbps",
-        "B": "1 Mbps to 2 Mbps",
-        "C": "10 Gbps to 100 Gbps",
-        "D": "10 Mbps to 1 Gbps",
+        "A": "Void pointer",
+        "B": "Dangling pointer",
+        "C": "Null pointer",
+        "D": "Wild pointer",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "Ethernet cards support data transfer between 10 Mbps and 1 Gbps; 1-2 Mbps is the Bluetooth speed.",
+      "explanation": "A null pointer is deliberately set to point to nothing. A void pointer is a pointer with no data type.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Memory/Fact"
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "S31-Q13",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Terminology",
-      "concept": "Degree of a tree from a given structure",
-      "source": "Generated",
-      "sourceRef": "15_PDF_93_TO_102.md",
-      "question": "In a tree, root A has children B, C and D; B has children E and F; C has child G. What is the degree of the tree?",
-      "options": {
-        "A": "2",
-        "B": "6",
-        "C": "7",
-        "D": "3",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "Degree of a node is its number of children and degree of the tree is the maximum among all nodes. A has 3 children, which is the maximum.",
-      "distractorMistakeType": {
-        "A": "Careless Error",
-        "B": "Question Misread",
-        "C": "Question Misread"
-      }
-    },
-    {
-      "id": "S31-Q14",
-      "type": "single",
       "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Short-Range IoT Networks",
-      "concept": "Invalid statement about Zigbee batteries",
+      "topic": "Computer Networks",
+      "subtopic": "IEEE Standards",
+      "concept": "Correct IEEE standard pairing",
       "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "Which of the following statements about Zigbee is INVALID?",
+      "sourceRef": "13_PDF_73_TO_82.md",
+      "question": "Which IEEE standard and technology pair is correctly matched?",
       "options": {
-        "A": "Zigbee frequency range is mostly 2.4 GHz",
-        "B": "Zigbee is a suitable communication standard for IoT",
-        "C": "Zigbee batteries are rechargeable",
-        "D": "Zigbee follows IEEE 802.15.4",
+        "A": "IEEE 802.11 - Ethernet",
+        "B": "IEEE 802.3 - WLAN",
+        "C": "IEEE 802.15.1 - Bluetooth",
+        "D": "IEEE 802.6 - PAN",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Zigbee follows IEEE 802.15.4, mostly uses 2.4 GHz and suits IoT; the claim that its batteries are rechargeable is the invalid statement.",
-      "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Question Misread",
-        "D": "Question Misread"
-      }
-    },
-    {
-      "id": "S31-Q15",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "E-governance",
-      "concept": "Models not part of e-governance",
-      "source": "Generated",
-      "sourceRef": "07_PDF_31_TO_35.md",
-      "question": "Which of the following is NOT an e-governance model?",
-      "options": {
-        "A": "C2G",
-        "B": "B2G",
-        "C": "G2B",
-        "D": "C2C",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "E-governance covers models involving government (G2B, G2C, B2G, C2G); C2C is consumer-to-consumer trade with no government party.",
-      "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Question Misread",
-        "C": "Question Misread"
-      }
-    },
-    {
-      "id": "S31-Q16",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "The range() Function",
-      "concept": "Sum of range with start stop step",
-      "source": "Generated",
-      "sourceRef": "02_PDF_06_TO_10.md",
-      "question": "What is the output of the following code?\ntotal = 0\nfor i in range(2, 11, 3):\n    total = total + i\nprint(total)",
-      "options": {
-        "A": "15",
-        "B": "26",
-        "C": "25",
-        "D": "10",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "range(2, 11, 3) produces 2, 5, 8 (11 is excluded), so the total is 15. Including 11 would wrongly give 26.",
-      "distractorMistakeType": {
-        "B": "Calculation",
-        "C": "Calculation",
-        "D": "Careless Error"
-      }
-    },
-    {
-      "id": "S31-Q17",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Pillars of OOPS",
-      "concept": "Six pillars of OOPS count",
-      "source": "Generated",
-      "sourceRef": "16_PDF_103_TO_114.md",
-      "question": "As per the OOPS in C++ notes, how many pillars or concepts of OOPS are listed when classes and objects are included?",
-      "options": {
-        "A": "8",
-        "B": "5",
-        "C": "6",
-        "D": "4",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "The six listed concepts are classes, objects, abstraction, polymorphism, inheritance and encapsulation. Four is the count of core pillars without classes and objects.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "D": "Question Misread"
-      }
-    },
-    {
-      "id": "S31-Q18",
-      "type": "single",
-      "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Web Development Basics",
-      "concept": "CMS examples",
-      "source": "Generated",
-      "sourceRef": "11_PDF_53_TO_62.md",
-      "question": "WordPress, Joomla and Drupal are examples of:",
-      "options": {
-        "A": "Database servers",
-        "B": "Content Management Systems",
-        "C": "Programming languages",
-        "D": "Web browsers",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "WordPress, Joomla and Drupal are Content Management Systems used in web development.",
+      "explanation": "802.15.1 is Bluetooth; 802.11 is WLAN, 802.3 Ethernet, 802.6 MAN and 802.15 PAN.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "B": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
-      "id": "S31-Q19",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Operating Systems",
-      "subtopic": "Types of OS",
-      "concept": "Windows 2000 as a client/server OS",
-      "source": "Generated",
-      "sourceRef": "10_PDF_43_TO_52.md",
-      "question": "Which operating system is cited as an example of a client/server operating system?",
-      "options": {
-        "A": "Windows ME",
-        "B": "MS-DOS",
-        "C": "Windows 2000",
-        "D": "Windows 3.1",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "Windows 2000 is the client/server OS example. MS-DOS is a single-user single-tasking OS.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Confusion Between Concepts",
-        "D": "Memory/Fact"
-      }
-    },
-    {
-      "id": "S31-Q20",
-      "type": "multiple",
-      "difficulty": "Hard",
-      "topic": "Software Engineering",
-      "subtopic": "Process Models",
-      "concept": "Prototyping and RAD suit full user involvement",
-      "source": "Generated",
-      "sourceRef": "09_PDF_41_TO_42.md",
-      "question": "Users of a proposed system are willing to stay involved in every phase of the SDLC. Which process models are suitable choices in this situation? (Select all that apply)",
-      "options": {
-        "A": "RAD model",
-        "B": "Prototyping model",
-        "C": "Waterfall model",
-        "D": "Build and Fix model",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A",
-        "B"
-      ],
-      "explanation": "When users are involved in all phases of the SDLC, prototyping and RAD are the suitable choices. Waterfall limits user involvement after requirements, and Build and Fix is meant only for tiny programs.",
-      "distractorMistakeType": {
-        "C": "Conceptual",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S31-Q21",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "CPU Registers",
-      "concept": "MBR holds accessed memory word",
-      "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "Which register holds the content of the memory word that has just been accessed?",
-      "options": {
-        "A": "Program Counter (PC)",
-        "B": "Memory Address Register (MAR)",
-        "C": "Instruction Register (IR)",
-        "D": "Memory Buffer Register (MBR)",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "The MBR holds the data/content of the accessed memory word, while the MAR holds the address being accessed.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "S31-Q22",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "C++, Java & OOP",
-      "subtopic": "Exception Handling",
-      "concept": "Exceptions handled at run time but errors not",
-      "source": "Generated",
-      "sourceRef": "06_PDF_26_TO_30.md",
-      "question": "Which statement correctly describes the difference between an error and an exception?",
-      "options": {
-        "A": "Exceptions can be handled at run time, but errors cannot",
-        "B": "Errors can be handled at run time, but exceptions cannot",
-        "C": "Neither can be handled once the program starts",
-        "D": "Both are identical and handled the same way",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Exceptions are run-time problems that a program can catch and handle (for example with try-catch), whereas errors cannot be handled at run time.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S31-Q23",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Python Programming",
-      "subtopic": "List Methods",
-      "concept": "append() adds a list as a single element",
-      "source": "Generated",
-      "sourceRef": "02_PDF_06_TO_10.md",
-      "question": "What is the output of the following code?\nlst = [1, 2]\nlst.append([3, 4])\nprint(len(lst))",
-      "options": {
-        "A": "4",
-        "B": "3",
-        "C": "6",
-        "D": "2",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "append() adds its argument as one element, so the nested list [3, 4] becomes the third element. extend() would add each element separately.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Calculation",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S31-Q24",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "File System Limitations",
-      "concept": "Data inconsistency from unsynchronised updates",
-      "source": "Generated",
-      "sourceRef": "04_PDF_16_TO_20.md",
-      "question": "A guardian's phone number is changed in the STUDENT file but the old number remains in the ATTENDANCE file. Which limitation of a file system does this illustrate?",
-      "options": {
-        "A": "Data inconsistency",
-        "B": "Data isolation",
-        "C": "Data dependence",
-        "D": "Data integrity",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "Data inconsistency occurs when the same data is maintained differently in different files, as happens when one copy is updated and another is not.",
-      "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "S31-Q25",
+      "id": "S31-Q14",
       "type": "single",
       "difficulty": "Easy",
       "topic": "Theory of Computation",
@@ -661,18 +364,315 @@
       "sourceRef": "12_PDF_63_TO_72.md",
       "question": "An abstract machine studied in Theory of Computation is called:",
       "options": {
-        "A": "Grammar",
+        "A": "Automata",
         "B": "Compiler",
-        "C": "Algorithm",
-        "D": "Automata",
+        "C": "Grammar",
+        "D": "Algorithm",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "Automata is the study of abstract machines, and an abstract machine itself is called an automaton.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S31-Q15",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Components of Data Communication",
+      "concept": "Five components of data communication",
+      "source": "Generated",
+      "sourceRef": "05_PDF_21_TO_25.md",
+      "question": "Which of the following is NOT one of the five components of data communication?",
+      "options": {
+        "A": "Compiler",
+        "B": "Communication medium",
+        "C": "Message",
+        "D": "Protocol",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The five components are sender, receiver, message, communication medium and protocol.",
+      "distractorMistakeType": {
+        "B": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S31-Q16",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Bubble Sort",
+      "concept": "Total comparisons in bubble sort algorithm for n = 6",
+      "source": "Generated",
+      "sourceRef": "03_PDF_11_TO_15.md",
+      "question": "In Algorithm 5.1 (Bubble Sort), the inner loop runs while j < n-i-1 for i = 0 to n-1. How many comparisons are made in total for a list of 6 elements?",
+      "options": {
+        "A": "30",
+        "B": "15",
+        "C": "21",
+        "D": "36",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Inner loop counts are 5 + 4 + 3 + 2 + 1 + 0 = 15 comparisons.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "S31-Q17",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Checksum and CRC",
+      "concept": "CRC advantages",
+      "source": "Generated",
+      "sourceRef": "09_PDF_41_TO_42.md",
+      "question": "Which statement best describes CRC compared with other error detection techniques?",
+      "options": {
+        "A": "It needs more overhead than a simple checksum and detects fewer errors",
+        "B": "It corrects all single and double bit errors",
+        "C": "It has lower detection capability than a single parity bit",
+        "D": "It offers higher detection capability with lower computational overhead",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Automata is the study of abstract machines, and an abstract machine itself is called an automaton.",
+      "explanation": "CRC gives higher error detection capability with lower computational overhead and is used for detection, not correction.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
+      }
+    },
+    {
+      "id": "S31-Q18",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "Page Replacement",
+      "concept": "LRU victim page",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Page Replacement",
+      "question": "With 3 frames and LRU, the reference string is 1, 2, 3, 1, 4. Which page is replaced by page 4?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Before page 4, page 1 was used recently, then 3, so page 2 is the least recently used. FIFO would replace page 1.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
+        "C": "Careless Error",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S31-Q19",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Translators",
+      "concept": "assembler output",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Translators",
+      "question": "An assembler converts assembly language into:",
+      "options": {
+        "A": "Query language",
+        "B": "Natural language",
+        "C": "Machine language",
+        "D": "High-level language",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "An assembler translates mnemonics into binary machine code.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "S31-Q20",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arrays",
+      "concept": "string terminator",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Arrays",
+      "question": "A string in C is stored as an array of characters ending with which character?",
+      "options": {
+        "A": "\\s",
+        "B": "\\n",
+        "C": "\\0",
+        "D": "\\t",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "The null character '\\0' marks the end of a C string.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Memory/Fact",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S31-Q21",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Systems",
+      "concept": "hex letter for 13",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Number Systems",
+      "question": "Which hexadecimal digit represents the decimal value 13?",
+      "options": {
+        "A": "B",
+        "B": "C",
+        "C": "E",
+        "D": "D",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "A = 10, B = 11, C = 12 and D = 13.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
+        "B": "Careless Error",
+        "C": "Careless Error"
+      }
+    },
+    {
+      "id": "S31-Q22",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Heap",
+      "concept": "valid max heap",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Heap",
+      "question": "Which of the following arrays represents a max heap?",
+      "options": {
+        "A": "40, 50, 30, 10, 20",
+        "B": "50, 30, 40, 35, 20",
+        "C": "10, 20, 30, 40, 50",
+        "D": "50, 30, 40, 10, 20",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Each parent must be greater than its children. In 50, 30, 40, 35, 20 the child 35 is greater than its parent 30.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S31-Q23",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Streams",
+      "concept": "Append mode ios app",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Streams",
+      "question": "Which file mode in C++ adds new data at the end of an existing file?",
+      "options": {
+        "A": "ios::app",
+        "B": "ios::binary",
+        "C": "ios::in",
+        "D": "ios::trunc",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "A"
+      ],
+      "explanation": "The ios::app mode appends output to the end of the file. The ios::trunc mode deletes the old contents.",
+      "distractorMistakeType": {
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S31-Q24",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Image Manipulation",
+      "concept": "Morphing",
+      "source": "Generated",
+      "sourceRef": "15_PDF_93_TO_102.md",
+      "question": "In multimedia, which effect is an animation that changes one image slowly into another?",
+      "options": {
+        "A": "Warping",
+        "B": "Morphing",
+        "C": "Vectorization",
+        "D": "Rasterization",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Morphing is animation that changes one image slowly into another, while warping is distortion of one static image to another.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "S31-Q25",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Sorting",
+      "concept": "in-place not",
+      "source": "Generated",
+      "sourceRef": "TRE 3.0 level: Sorting",
+      "question": "Which of the following sorting algorithms is NOT in-place in its usual array form?",
+      "options": {
+        "A": "Insertion sort",
+        "B": "Selection sort",
+        "C": "Heap sort",
+        "D": "Merge sort",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Merge sort normally needs an extra array of size O(n) for merging.",
+      "distractorMistakeType": {
+        "A": "Memory/Fact",
         "B": "Conceptual",
         "C": "Confusion Between Concepts"
       }

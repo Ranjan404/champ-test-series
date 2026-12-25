@@ -5,7 +5,7 @@ import type { PracticeTrack, Progress, QuestionSet } from "./types";
 import { dataDir } from "./store";
 
 // GK/GS sets live in data/gk_questions/set-01.json ... set-NN.json: Hindi General Studies questions for BPSC TRE 4.0,
-// 25 per set, written from Lucent's Samanya Gyan (2024) plus Bihar GK and elementary maths.
+// 25 per set, in the topic mix of the real TRE papers (no maths). See the README for the mix.
 // They work like practice sets (timer, sequential unlock, retake) but are tracked separately in `progress.gk`.
 
 const cache = new Map<number, QuestionSet>();

@@ -5,26 +5,26 @@
     {
       "id": "D14-Q01",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Hashing",
-      "concept": "Hash table definition",
+      "difficulty": "Medium",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "XML",
+      "concept": "XSD advantage over DTD",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q5",
-      "question": "What is a hash table?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which is an advantage of XML Schema (XSD) over DTD?",
       "options": {
-        "A": "A structure that maps values to keys",
-        "B": "A structure that maps keys to values",
-        "C": "A structure that stores elements only in sorted order",
-        "D": "A structure used to implement stacks and queues",
+        "A": "It converts an XML document into HTML",
+        "B": "It supports data types and is itself written in XML",
+        "C": "It can define elements, which a DTD cannot do",
+        "D": "It is shorter and needs no root element",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "A hash table stores key-value pairs and uses a hash function on the key to locate the associated value, i.e. it maps keys to values.",
+      "explanation": "XSD can specify types such as integer and date and uses XML syntax. Elements can be defined in a DTD also, and conversion to HTML is done with XSLT.",
       "distractorMistakeType": {
-        "A": "Careless Error",
+        "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
         "D": "Conceptual"
       }
@@ -32,240 +32,213 @@
     {
       "id": "D14-Q02",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Combinational Circuits",
-      "concept": "MUX select lines",
+      "difficulty": "Easy",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Searching",
+      "concept": "Unsuccessful end of binary search",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p9",
-      "question": "How many select lines are required for a 16-to-1 multiplexer?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In iterative binary search with variables low and high, the search is declared unsuccessful when",
       "options": {
-        "A": "16",
-        "B": "4",
-        "C": "2",
-        "D": "8",
+        "A": "low < high",
+        "B": "mid = 0",
+        "C": "low = high",
+        "D": "low > high",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "D"
       ],
-      "explanation": "A MUX with 2^n inputs needs n select lines; 16 = 2^4, so 4 select lines.",
+      "explanation": "When low exceeds high no elements remain to be examined. When low = high one element is still left to be compared.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Calculation",
-        "D": "Calculation"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Careless Error"
       }
     },
     {
       "id": "D14-Q03",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "Keys",
-      "concept": "Super key vs candidate key",
+      "difficulty": "Medium",
+      "topic": "Software Engineering",
+      "subtopic": "Requirements Engineering",
+      "concept": "Content that does not belong in SRS",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p23",
-      "question": "Which statement about database keys is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which item should normally NOT be part of a Software Requirements Specification?",
       "options": {
-        "A": "A foreign key must always be unique in its own table",
-        "B": "A candidate key is a minimal super key",
-        "C": "Every super key is a candidate key",
-        "D": "A table can have only one candidate key",
+        "A": "Algorithm chosen for each module",
+        "B": "Performance requirements",
+        "C": "Functions the system must perform",
+        "D": "External interface requirements",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "A super key is any set of attributes that uniquely identifies rows; a candidate key is a super key with no redundant attributes.",
+      "explanation": "An SRS states what the system must do, not how it is done. Choosing algorithms is a design decision.",
       "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "C": "Memory/Fact",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D14-Q04",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Edge Computing",
-      "concept": "Edge computing reduces latency",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Polymorphism",
+      "concept": "pure virtual syntax",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q304",
-      "question": "In IoT, what is the main advantage of using edge computing over cloud computing for data processing?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which is the correct declaration of a pure virtual function in C++?",
       "options": {
-        "A": "Lower costs",
-        "B": "More data storage options",
-        "C": "Reduced latency in data processing",
-        "D": "Higher security",
+        "A": "pure void draw() = 0;",
+        "B": "void virtual draw() = null;",
+        "C": "virtual void draw() = 0;",
+        "D": "virtual void draw() { }",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Edge computing processes data near the devices that produce it, avoiding round trips to a distant cloud and so reducing latency.",
+      "explanation": "The = 0 at the end marks the function as pure. A virtual function with an empty body { } is an ordinary virtual function.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "A": "Memory/Fact",
+        "B": "Memory/Fact",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D14-Q05",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Network Topology",
-      "concept": "Topology statements",
+      "difficulty": "Easy",
+      "topic": "Operating Systems",
+      "subtopic": "OS Types and Functions",
+      "concept": "Aim of multiprogramming",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p14",
-      "question": "Which statement is correct?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The main aim of multiprogramming is to:",
       "options": {
-        "A": "Bus topology has the best fault tolerance",
-        "B": "Ring topology requires a central hub",
-        "C": "Mesh topology is used in home automation and is bi-directional",
-        "D": "Star topology uses token passing",
+        "A": "run one program on several CPUs",
+        "B": "give the fastest response to each user",
+        "C": "keep the CPU busy as much as possible",
+        "D": "remove the need for secondary storage",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "Mesh topology uses bi-directional point-to-point links and is common in home automation (e.g. Zigbee and Z-Wave mesh networks). Bus has poor fault tolerance, star (not ring) uses a central hub, and ring (not star) uses token passing.",
+      "explanation": "When one job waits for I/O, the CPU is given to another job, so CPU utilisation rises. Quick response is the aim of time sharing.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     },
     {
       "id": "D14-Q06",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Web Development",
-      "concept": "Back-end DB tools",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Constructors and destructors",
+      "concept": "private constructor effect",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p42",
-      "question": "Which of the following are database tools commonly used in back-end development?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If every constructor of a C++ class is declared private, then:",
       "options": {
-        "A": "React and Angular",
-        "B": "HTML and CSS",
-        "C": "MySQL and Oracle",
-        "D": "Photoshop and Illustrator",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "MySQL and Oracle are database systems used on the server side.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D14-Q07",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "raise",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Which keyword is used to manually throw (raise) an exception in Python?",
-      "options": {
-        "A": "except",
-        "B": "throw",
-        "C": "assert",
-        "D": "raise",
+        "A": "all its data members become constant",
+        "B": "the class becomes an abstract class",
+        "C": "its static member functions cannot be called",
+        "D": "outside code cannot directly create its objects",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Python uses raise to trigger an exception; 'throw' is used in Java and C++.",
+      "explanation": "Creating an object needs an accessible constructor. The class is not abstract; its own static or friend functions can still create objects, as in the singleton pattern.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
         "C": "Conceptual"
       }
     },
     {
-      "id": "D14-Q08",
+      "id": "D14-Q07",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "Cloud Computing",
-      "concept": "IaaS",
+      "difficulty": "Hard",
+      "topic": "Python Programming",
+      "subtopic": "Pandas",
+      "concept": "loc versus iloc slicing",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p41",
-      "question": "What is the full form of IaaS?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A Pandas DataFrame df has the default row labels 0 to 9. How many rows are returned by df.loc[2:5] and df.iloc[2:5] respectively?",
       "options": {
-        "A": "Internet as a Service",
-        "B": "Information as a Service",
-        "C": "Integration as a Service",
-        "D": "Infrastructure as a Service",
+        "A": "3 and 4",
+        "B": "4 and 3",
+        "C": "3 and 3",
+        "D": "4 and 4",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "IaaS stands for Infrastructure as a Service.",
+      "explanation": "loc works on labels and includes the end label (2, 3, 4, 5), while iloc works on positions and leaves out the end (2, 3, 4).",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Memory/Fact",
-        "C": "Conceptual"
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D14-Q08",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Flip-Flops",
+      "concept": "setup time meaning",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The minimum time for which the data input must be stable BEFORE the active clock edge is called",
+      "options": {
+        "A": "propagation delay",
+        "B": "setup time",
+        "C": "clock period",
+        "D": "hold time",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "Hold time is the time for which data must stay stable after the clock edge.",
+      "distractorMistakeType": {
+        "A": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D14-Q09",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Minterm and Maxterm",
-      "concept": "Minterm definition",
+      "difficulty": "Easy",
+      "topic": "AI, IoT & Emerging Tech",
+      "subtopic": "Machine Learning",
+      "concept": "Regression task",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p8",
-      "question": "A minterm is:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which of the following is a regression problem?",
       "options": {
-        "A": "A product (AND) term containing all variables",
-        "B": "Any single variable",
-        "C": "A sum (OR) term containing all variables",
-        "D": "A term that always equals 1",
+        "A": "Predicting tomorrow's temperature in degrees",
+        "B": "Deciding whether an email is spam",
+        "C": "Labelling a tumour as harmful or harmless",
+        "D": "Recognising a handwritten digit",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "A minterm is an AND term of all variables, each true or complemented; it equals 1 for exactly one input combination. OR terms are maxterms.",
-      "distractorMistakeType": {
-        "B": "Conceptual",
-        "C": "Confusion Between Concepts",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D14-Q10",
-      "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Data Link Layer",
-      "concept": "Data link protocols",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p10",
-      "question": "Which of the following protocols belongs to the Data Link layer?",
-      "options": {
-        "A": "PPP",
-        "B": "HTTP",
-        "C": "UDP",
-        "D": "ICMP",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "A"
-      ],
-      "explanation": "PPP (Point-to-Point Protocol), SLIP and NCP (Network Control Protocol) are Data Link layer protocols; HTTP is Application, ICMP Network and UDP Transport.",
+      "explanation": "Regression predicts a continuous numerical value. The other tasks assign one of a fixed set of classes, so they are classification.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -273,29 +246,56 @@
       }
     },
     {
-      "id": "D14-Q11",
+      "id": "D14-Q10",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Normalization",
-      "concept": "Purpose of normalization",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "Unix/Linux",
+      "concept": "Dangling symbolic link",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q57",
-      "question": "Normalization is the process of organizing data in a database in order to:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "file1 has one hard link h1 and one symbolic link s1. After file1 is deleted with rm, which is correct?",
       "options": {
-        "A": "Increase redundancy for faster reads",
-        "B": "Create automatic backups",
-        "C": "Reduce data redundancy and improve data integrity",
-        "D": "Encrypt sensitive columns",
+        "A": "h1 still opens the data but s1 does not",
+        "B": "s1 still opens the data but h1 does not",
+        "C": "Neither h1 nor s1 opens the data",
+        "D": "Both h1 and s1 still open the data",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "Normalization decomposes tables according to normal forms to eliminate redundant data and update anomalies, improving integrity. Deliberately adding redundancy is denormalization.",
+      "explanation": "h1 refers to the same inode, so the data stays while one link exists. s1 stores only the path name file1, which no longer exists.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Conceptual"
+      }
+    },
+    {
+      "id": "D14-Q11",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Symmetric Ciphers",
+      "concept": "DES and AES sizes",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which pair gives the block sizes of DES and AES, respectively?",
+      "options": {
+        "A": "128 bits and 64 bits",
+        "B": "64 bits and 128 bits",
+        "C": "64 bits and 256 bits",
+        "D": "56 bits and 128 bits",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "DES works on 64-bit blocks with a 56-bit key. AES always uses 128-bit blocks, while its key can be 128, 192 or 256 bits.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
@@ -303,53 +303,53 @@
       "id": "D14-Q12",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Units",
-      "concept": "Exabyte relation",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Adders and Subtractors",
+      "concept": "full subtractor output",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p2",
-      "question": "1 Exabyte (EB) is equal to:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A full subtractor finds A - B - Bin. For A = 0, B = 1, Bin = 1, the difference and borrow outputs are",
       "options": {
-        "A": "1024 ZB",
-        "B": "1024 PB",
-        "C": "1024 TB",
-        "D": "1024 GB",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "The order is TB, PB, EB, ZB; so 1 EB = 1024 PB = 2^60 bytes.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D14-Q13",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Tree Traversal",
-      "concept": "DFS traversal types",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p33",
-      "question": "Which of the following is NOT a depth-first tree traversal?",
-      "options": {
-        "A": "Level order traversal",
-        "B": "Preorder traversal",
-        "C": "Inorder traversal",
-        "D": "Postorder traversal",
+        "A": "0 and 1",
+        "B": "1 and 0",
+        "C": "1 and 1",
+        "D": "0 and 0",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Preorder, inorder and postorder are depth-first traversals; level order is breadth-first.",
+      "explanation": "0 - 1 - 1 = -2, which is written as 0 with a borrow of 2, so difference = 0 and borrow = 1.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "B": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D14-Q13",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Arrays",
+      "concept": "Row-major address with bounds from 1",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An array A[1..10][1..15] is stored row-wise with base address 100 and 2 bytes per element. What is the address of A[5][7]?",
+      "options": {
+        "A": "234",
+        "B": "264",
+        "C": "232",
+        "D": "228",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "Address = 100 + 2 x [(5 - 1) x 15 + (7 - 1)] = 232. Column-wise storage would give 228.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
@@ -357,107 +357,107 @@
       "id": "D14-Q14",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Encryption",
-      "concept": "AES symmetric",
+      "topic": "Computer Networks",
+      "subtopic": "Network Devices",
+      "concept": "Unknown destination at a switch",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p44",
-      "question": "Which of the following is an example of a symmetric encryption algorithm?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A switch receives a frame whose destination MAC address is not present in its MAC address table. What does it do?",
       "options": {
-        "A": "AES",
-        "B": "RSA",
-        "C": "ECC",
-        "D": "Diffie-Hellman",
+        "A": "Sends the frame on all ports except the incoming one",
+        "B": "Sends the frame only to the default gateway",
+        "C": "Discards the frame and informs the sender",
+        "D": "Stores the frame until the address is learnt",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "AES uses a single shared key; RSA, Diffie-Hellman and ECC are public-key (asymmetric) techniques.",
+      "explanation": "The switch floods unknown unicast frames to all other ports. When the destination replies, the switch learns its port.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
         "C": "Conceptual",
-        "D": "Memory/Fact"
+        "D": "Conceptual"
       }
     },
     {
       "id": "D14-Q15",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Network Commands",
-      "concept": "ipconfig",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Linked Lists",
+      "concept": "Circular list with rear pointer",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q208",
-      "question": "The ipconfig command is mainly used to:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A circular singly linked list is maintained using only a pointer to its last node. Which operation still needs O(n) time?",
       "options": {
-        "A": "Display the IP address configuration",
-        "B": "Trace the route to a remote host",
-        "C": "Find the list of nearby networks",
-        "D": "Test name resolution with DNS",
+        "A": "Inserting a node at the beginning",
+        "B": "Deleting the first node",
+        "C": "Inserting a node at the end",
+        "D": "Deleting the last node",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "ipconfig shows the IP address, subnet mask and default gateway of network adapters in Windows. tracert traces routes and nslookup queries DNS.",
+      "explanation": "Deleting the last node needs the address of its predecessor, which is found by traversal. The other three use only last and last->next.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D14-Q16",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Computer Generations",
-      "concept": "Second generation hardware",
+      "topic": "DBMS & SQL",
+      "subtopic": "WHERE, LIKE & Operators",
+      "concept": "like three underscores",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p1",
-      "question": "Transistors were the main hardware component of which generation of computers?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A Name column has the values Ram, Ritu, Om, Anu, Raj and Karan. How many rows satisfy Name LIKE '___' (three underscores)?",
       "options": {
-        "A": "Fourth",
-        "B": "Second",
-        "C": "Third",
-        "D": "First",
+        "A": "6",
+        "B": "3",
+        "C": "2",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Second-generation computers (around 1955-64) replaced vacuum tubes with transistors.",
+      "explanation": "Each underscore matches exactly one character, so only three-letter names match: Ram, Anu and Raj.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "C": "Memory/Fact",
-        "D": "Memory/Fact"
+        "A": "Conceptual",
+        "C": "Careless Error",
+        "D": "Careless Error"
       }
     },
     {
       "id": "D14-Q17",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Boolean Algebra",
-      "concept": "Dot operator",
+      "topic": "Computer Networks",
+      "subtopic": "Routing",
+      "concept": "RIP hop count limit",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p5",
-      "question": "In Boolean algebra, the dot (.) operator represents which operation?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In RIP, a destination with a hop count of 16 is treated as",
       "options": {
-        "A": "AND",
-        "B": "XOR",
-        "C": "NOT",
-        "D": "OR",
+        "A": "unreachable",
+        "B": "a default route",
+        "C": "the preferred route",
+        "D": "directly connected",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "The dot (.) denotes AND (logical multiplication), while plus (+) denotes OR.",
+      "explanation": "RIP allows at most 15 hops. The value 16 represents infinity, which limits RIP to small networks.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
@@ -465,214 +465,214 @@
       "id": "D14-Q18",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "AI Languages",
-      "concept": "Languages used in AI",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory and Storage",
+      "concept": "CAM key register",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p31",
-      "question": "Which of the following languages is NOT commonly used for AI development?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In an associative memory, which register provides a mask so that only selected bits of the argument take part in the comparison?",
       "options": {
-        "A": "Scala",
-        "B": "Haskell",
-        "C": "Julia",
-        "D": "COBOL",
+        "A": "Instruction register",
+        "B": "Match register",
+        "C": "Key register",
+        "D": "Index register",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "Languages used in AI include Python, Lisp, Java, JavaScript, C++, Prolog, Julia, Haskell, Scala and R. COBOL is a business-oriented language.",
+      "explanation": "The key register masks the argument register. The match register only records which stored words have matched.",
       "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D14-Q19",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Time Complexity",
-      "concept": "Theta tight bound",
+      "topic": "Operating Systems",
+      "subtopic": "CPU Scheduling",
+      "concept": "CPU idle time under FCFS",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p35",
-      "question": "Theta (Θ) notation represents:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "P1, P2, P3 arrive at 0, 5 and 6 ms with bursts 2, 3 and 4 ms. Under FCFS, for how long is the CPU idle before all three finish?",
       "options": {
-        "A": "The tightest bound (upper and lower bound together)",
-        "B": "Only the upper bound",
-        "C": "The space complexity",
-        "D": "Only the lower bound",
+        "A": "5 ms",
+        "B": "3 ms",
+        "C": "2 ms",
+        "D": "0 ms",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "Theta bounds a function from both above and below, giving the tight bound.",
+      "explanation": "P1 ends at 2 and P2 arrives at 5, so the CPU is idle from 2 to 5. After that P2 (5-8) and P3 (8-12) run without a gap.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Calculation",
+        "C": "Careless Error",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D14-Q20",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "File Systems",
-      "concept": "Match file system to OS",
+      "difficulty": "Medium",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "ALU and Control Unit",
+      "concept": "Hardwired vs microprogrammed",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p49",
-      "question": "Which pairing of file system and operating system is INCORRECT?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about control units:\n1. A hardwired control unit is generally faster than a microprogrammed one.\n2. A microprogrammed control unit is easier to modify than a hardwired one.\nWhich is/are correct?",
       "options": {
-        "A": "APFS: iOS",
-        "B": "NTFS: Windows 10",
-        "C": "EXT4: Linux",
-        "D": "HFS+: Android",
+        "A": "Neither 1 nor 2",
+        "B": "1 only",
+        "C": "2 only",
+        "D": "Both 1 and 2",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "HFS+ is an Apple (Mac OS) file system; Android uses EXT3/EXT4 and FAT32.",
+      "explanation": "Hardwired control uses fixed logic, so it is fast but rigid. Microprogrammed control can be altered by changing the control memory contents.",
       "distractorMistakeType": {
-        "A": "Question Misread",
-        "B": "Question Misread",
-        "C": "Question Misread"
+        "A": "Conceptual",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D14-Q21",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Software Engineering",
-      "subtopic": "SDLC Models",
-      "concept": "Prototype model use",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p51",
-      "question": "When customer requirements are unclear, which SDLC model builds a working sample early to gather feedback?",
-      "options": {
-        "A": "Big Bang model",
-        "B": "COCOMO model",
-        "C": "Waterfall model",
-        "D": "Prototype model",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "The Prototype model builds a preliminary version for users to evaluate, helping clarify unclear requirements.",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D14-Q22",
-      "type": "single",
-      "difficulty": "Medium",
       "topic": "DBMS & SQL",
       "subtopic": "SQL Functions",
-      "concept": "NOW function",
+      "concept": "match MySQL functions",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p22",
-      "question": "Which SQL function returns the current system date and time?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the MySQL function calls with their results:\nP. LENGTH('PATNA')  Q. INSTR('PATNA', 'N')  R. MOD(5, 3)  S. ROUND(2.6)\n1. 2  2. 3  3. 4  4. 5",
       "options": {
-        "A": "FORMAT()",
-        "B": "NOW()",
-        "C": "MID()",
-        "D": "LAST()",
+        "A": "P-3, Q-4, R-1, S-2",
+        "B": "P-4, Q-3, R-1, S-2",
+        "C": "P-4, Q-3, R-2, S-1",
+        "D": "P-4, Q-2, R-1, S-3",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "NOW() returns the current date and time.",
+      "explanation": "PATNA has 5 letters and N is the 4th one. MOD gives the remainder 2, and 2.6 is rounded to 3.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Careless Error",
+        "C": "Calculation",
+        "D": "Careless Error"
       }
     },
     {
-      "id": "D14-Q23",
+      "id": "D14-Q22",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "class",
+      "difficulty": "Hard",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Binary Codes",
+      "concept": "weighted self complementing code",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Which keyword is used to define a class in Python?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which code is both weighted and self-complementing?",
       "options": {
-        "A": "struct",
-        "B": "def",
-        "C": "object",
-        "D": "class",
+        "A": "Gray",
+        "B": "Excess-3",
+        "C": "8421",
+        "D": "2421",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "The class keyword creates a new class.",
+      "explanation": "The weights of 2421 add up to 9, so inverting the bits gives the 9's complement. Excess-3 is self-complementing but not weighted.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Conceptual",
-        "C": "Memory/Fact"
+        "A": "Memory/Fact",
+        "B": "Confusion Between Concepts",
+        "C": "Confusion Between Concepts"
       }
     },
     {
-      "id": "D14-Q24",
+      "id": "D14-Q23",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "CSS",
-      "concept": "CSS full form",
+      "difficulty": "Hard",
+      "topic": "Computer Networks",
+      "subtopic": "Switching Techniques",
+      "concept": "Pipelining of packets",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p43",
-      "question": "What is the full form of CSS?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A message of 8000 bits is divided into 4 equal packets and sent over a path of 3 store-and-forward links, each of 8 kbps. Ignoring headers, propagation and processing delays, the total time taken is",
       "options": {
-        "A": "Colorful Style Syntax",
-        "B": "Computer Style Sheets",
-        "C": "Cascading Style Sheets",
-        "D": "Creative Style Sheets",
+        "A": "0.75 s",
+        "B": "3 s",
+        "C": "1.5 s",
+        "D": "1 s",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "CSS stands for Cascading Style Sheets.",
+      "explanation": "One packet takes 2000/8000 = 0.25 s per link. Total = (links + packets - 1) x 0.25 = 6 x 0.25 = 1.5 s. Sending it as one undivided message would need 3 s.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Confusion Between Concepts",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D14-Q24",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Database Architecture",
+      "concept": "external-conceptual mapping",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In the three-schema architecture, the mapping between the external level and the conceptual level mainly supports which feature?",
+      "options": {
+        "A": "Transaction atomicity",
+        "B": "Physical data independence",
+        "C": "Referential integrity",
+        "D": "Logical data independence",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "When the conceptual schema changes, only this mapping is adjusted and user views stay the same. The conceptual/internal mapping gives physical data independence.",
       "distractorMistakeType": {
         "A": "Conceptual",
-        "B": "Memory/Fact",
-        "D": "Confusion Between Concepts"
+        "B": "Confusion Between Concepts",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D14-Q25",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Pointers",
-      "concept": "Address-of operator",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graphs",
+      "concept": "Adjacency list node count",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q227",
-      "question": "The address of a variable, obtained using the unary operator &, is assigned to a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "An undirected graph with 6 vertices and 9 edges is stored using adjacency lists. How many edge nodes are there in all the lists together?",
       "options": {
-        "A": "Short",
-        "B": "Array",
-        "C": "Pointer",
-        "D": "Stack",
+        "A": "9",
+        "B": "36",
+        "C": "18",
+        "D": "15",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "A pointer variable stores the memory address of another variable, e.g. int *p = &x;.",
+      "explanation": "Each undirected edge appears in the lists of both its end vertices, so there are 2 x 9 = 18 nodes. An adjacency matrix would have 36 entries.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }

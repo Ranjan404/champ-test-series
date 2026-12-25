@@ -6,106 +6,106 @@
       "id": "D18-Q01",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Computer Networks",
-      "subtopic": "Transport Layer",
-      "concept": "Process-to-process delivery",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "Streams and files",
+      "concept": "ofstream default behaviour",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p11",
-      "question": "Process-to-process delivery of a message is the responsibility of which layer?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A file marks.txt already has data. What happens when a C++ program executes ofstream fout(\"marks.txt\"); ?",
       "options": {
-        "A": "Data Link layer",
-        "B": "Network layer",
-        "C": "Transport layer",
-        "D": "Physical layer",
+        "A": "Its old contents are erased",
+        "B": "The file opens for reading only",
+        "C": "An error occurs as the file exists",
+        "D": "New data is added at its end",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "A"
       ],
-      "explanation": "The Transport layer uses port numbers to deliver data between specific processes; node-to-node delivery is done by the Data Link layer.",
+      "explanation": "ofstream uses ios::out by default, which truncates an existing file. To keep the old data, ios::app must be given.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D18-Q02",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "DBMS & SQL",
-      "subtopic": "Normalization",
-      "concept": "Anomalies",
-      "source": "Generated",
-      "sourceRef": "MARATHON_328#Q232",
-      "question": "Normalization aims to eliminate three kinds of data anomalies. Which of the following is NOT one of them?",
-      "options": {
-        "A": "Deletion anomaly",
-        "B": "Selection anomaly",
-        "C": "Insertion anomaly",
-        "D": "Update anomaly",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "Normalization removes insertion, update (modification) and deletion anomalies. Reading data (selection) does not cause anomalies.",
-      "distractorMistakeType": {
-        "A": "Question Misread",
-        "C": "Question Misread",
-        "D": "Question Misread"
-      }
-    },
-    {
-      "id": "D18-Q03",
-      "type": "single",
       "difficulty": "Medium",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Security",
-      "concept": "MQTT security",
+      "topic": "Web, Multimedia & E-commerce",
+      "subtopic": "Audio & Video",
+      "concept": "midi vs wav statements",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q190",
-      "question": "How is security typically added to MQTT messages in IoT applications?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider these statements about MIDI and WAV files of the same tune:\n1. The MIDI file stores digital samples of the sound wave.\n2. The MIDI file is generally much smaller than the WAV file.\nWhich is/are correct?",
       "options": {
-        "A": "By using a longer topic name",
-        "B": "Through SSL/TLS encryption of the connection",
-        "C": "Through digital watermarks",
-        "D": "By using strong passwords only",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "B"
-      ],
-      "explanation": "MQTT itself has minimal security; it is normally run over TLS (MQTTS, port 8883) to encrypt and authenticate the connection.",
-      "distractorMistakeType": {
-        "A": "Conceptual",
-        "C": "Conceptual",
-        "D": "Conceptual"
-      }
-    },
-    {
-      "id": "D18-Q04",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Expression Notation",
-      "concept": "Infix to prefix",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p32",
-      "question": "What is the prefix form of the infix expression A + B * C?",
-      "options": {
-        "A": "+ A * B C",
-        "B": "A B C * +",
-        "C": "+ * A B C",
-        "D": "* + A B C",
+        "A": "2 only",
+        "B": "1 only",
+        "C": "Neither 1 nor 2",
+        "D": "Both 1 and 2",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "B*C becomes *BC (higher precedence), then A + (*BC) becomes + A * B C.",
+      "explanation": "MIDI stores only instructions such as which note to play, when and how loudly, so it is small. WAV stores the sampled sound wave.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
+        "C": "Conceptual",
+        "D": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D18-Q03",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "Operating Systems",
+      "subtopic": "OS Types and Functions",
+      "concept": "CPU utilisation from degree of multiprogramming",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Each process spends 50% of its time waiting for I/O, independently of the others. With 3 such processes in memory, the CPU utilisation is:",
+      "options": {
+        "A": "50%",
+        "B": "12.5%",
+        "C": "75%",
+        "D": "87.5%",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "The CPU is idle only when all three wait: 0.5 x 0.5 x 0.5 = 0.125. Utilisation = 1 - 0.125 = 87.5%.",
+      "distractorMistakeType": {
+        "A": "Conceptual",
+        "B": "Careless Error",
+        "C": "Calculation"
+      }
+    },
+    {
+      "id": "D18-Q04",
+      "type": "single",
+      "difficulty": "Easy",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "Memory and Storage",
+      "concept": "Photos on pen drive",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "How many photos of 4 MB each can be stored in 16 GB of free space? (1 GB = 1024 MB)",
+      "options": {
+        "A": "4000",
+        "B": "4096",
+        "C": "1024",
+        "D": "8192",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "B"
+      ],
+      "explanation": "16 x 1024 MB = 16384 MB, and 16384 / 4 = 4096 photos.",
+      "distractorMistakeType": {
+        "A": "Calculation",
         "C": "Calculation",
         "D": "Calculation"
       }
@@ -114,54 +114,54 @@
       "id": "D18-Q05",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Boolean Laws",
-      "concept": "Annulment law",
+      "topic": "Operating Systems",
+      "subtopic": "Processes",
+      "concept": "Process memory sections match",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p6",
-      "question": "Which pair of expressions represents the annulment law?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Match the item with the part of process memory where it is normally stored:\n(P) Local variable of a function   (Q) Memory from malloc()   (R) Initialised global variable\n(i) Heap   (ii) Data section   (iii) Stack",
       "options": {
-        "A": "A + A' = 1 and A.A' = 0",
-        "B": "A + A = A and A.A = A",
-        "C": "A + 0 = A and A.1 = A",
-        "D": "A.0 = 0 and A + 1 = 1",
+        "A": "P-iii, Q-ii, R-i",
+        "B": "P-iii, Q-i, R-ii",
+        "C": "P-ii, Q-i, R-iii",
+        "D": "P-i, Q-iii, R-ii",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "B"
       ],
-      "explanation": "Annulment law: A.0 = 0 and A + 1 = 1. The other options are the identity, idempotent and complement laws.",
+      "explanation": "Local variables live in the stack frame, dynamically allocated memory comes from the heap and global variables are in the data section.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Careless Error",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D18-Q06",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Computer Networks",
-      "subtopic": "Network Layer",
-      "concept": "Protocol NOT at network layer",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "AVL Trees",
+      "concept": "Order needing double rotation",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p11",
-      "question": "Which of the following is NOT a Network layer protocol?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which insertion order into an empty AVL tree requires a double rotation?",
       "options": {
-        "A": "IGMP",
-        "B": "ARP",
-        "C": "ICMP",
-        "D": "UDP",
+        "A": "20, 10, 30",
+        "B": "30, 20, 10",
+        "C": "10, 30, 20",
+        "D": "10, 20, 30",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "UDP is a Transport layer protocol; ICMP, IGMP and ARP are conventionally classified under the Network layer.",
+      "explanation": "With 10, 30, 20 the last key goes to the left of the right child (RL case). The orders 10, 20, 30 and 30, 20, 10 need one single rotation each, and 20, 10, 30 needs none.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Careless Error",
+        "B": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
@@ -169,130 +169,130 @@
       "type": "single",
       "difficulty": "Easy",
       "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Protocols",
-      "concept": "Zigbee for low-power sensor networks",
+      "subtopic": "Blockchain and Immersive Technology",
+      "concept": "AR furniture app",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q249",
-      "question": "Which technology is designed for low-power, low-data-rate applications such as wireless sensor networks and home automation?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A phone app shows a virtual sofa placed in the live camera view of your own room. This is an example of",
       "options": {
-        "A": "MQTT",
-        "B": "HTTP",
-        "C": "Zigbee",
-        "D": "Bluetooth",
+        "A": "virtual reality",
+        "B": "augmented reality",
+        "C": "computer aided design",
+        "D": "3D printing",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "B"
       ],
-      "explanation": "Zigbee (based on IEEE 802.15.4) is a low-power, low-data-rate mesh networking standard built for sensor networks and home automation.",
+      "explanation": "Augmented reality adds virtual objects to the real scene. Virtual reality would replace the real room with an artificial one.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Conceptual",
+        "C": "Confusion Between Concepts",
         "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D18-Q08",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Character Codes",
-      "concept": "ASCII case difference",
+      "difficulty": "Medium",
+      "topic": "Computer Networks",
+      "subtopic": "Flow Control and Sliding Window",
+      "concept": "Frames resent in Go-Back-N",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q239",
-      "question": "What is the difference between the ASCII values of a lowercase letter and the corresponding uppercase letter?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Using Go-Back-N with a window of 7, a sender transmits frames 0 to 6 and only frame 3 is lost. When the timer expires, how many frames does it send again?",
       "options": {
-        "A": "32",
-        "B": "97",
-        "C": "30",
-        "D": "65",
+        "A": "4",
+        "B": "1",
+        "C": "3",
+        "D": "7",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "'a' is 97 and 'A' is 65, so the difference is 32 for every letter.",
+      "explanation": "Frame 3 and all later frames (4, 5 and 6) are resent, which is 4 frames. Selective Repeat would resend only frame 3.",
       "distractorMistakeType": {
         "B": "Confusion Between Concepts",
         "C": "Calculation",
-        "D": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     },
     {
       "id": "D18-Q09",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "Web Development",
-      "concept": "Node.js",
+      "difficulty": "Hard",
+      "topic": "Python Programming",
+      "subtopic": "Operators",
+      "concept": "or returns operand",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p42",
-      "question": "Which technology allows JavaScript to be used for back-end development?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "What is the output of print(0 or '' or 'TRE' or 4) in Python?",
       "options": {
-        "A": "React",
-        "B": "CSS",
-        "C": "Node.js",
-        "D": "Angular",
+        "A": "True",
+        "B": "4",
+        "C": "0",
+        "D": "TRE",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "Node.js is a JavaScript runtime that runs JavaScript on the server.",
+      "explanation": "or returns the first operand that is true in itself, not the word True. 0 and the empty string count as false, so 'TRE' is returned.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "A": "Conceptual",
         "B": "Conceptual",
-        "D": "Memory/Fact"
+        "C": "Conceptual"
       }
     },
     {
       "id": "D18-Q10",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Python Programming",
-      "subtopic": "Python Keywords",
-      "concept": "break",
+      "difficulty": "Medium",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Registers and Counters",
+      "concept": "synchronous versus ripple statements",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p39",
-      "question": "Which keyword immediately terminates the nearest enclosing loop, with execution continuing at the statement after the loop?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider the statements about counters:\n1. In a synchronous counter all flip-flops receive the same clock pulse.\n2. A ripple counter is faster than a synchronous counter of the same size.\nWhich is/are correct?",
       "options": {
-        "A": "break",
-        "B": "pass",
-        "C": "return",
-        "D": "continue",
+        "A": "2 only",
+        "B": "Neither 1 nor 2",
+        "C": "Both 1 and 2",
+        "D": "1 only",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "D"
       ],
-      "explanation": "break terminates the nearest enclosing loop.",
+      "explanation": "In a ripple counter each flip-flop is clocked by the one before it, so delays add up and it is slower.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Conceptual",
-        "D": "Confusion Between Concepts"
+        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D18-Q11",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "Data Hierarchy",
-      "concept": "Record is group of fields",
+      "difficulty": "Easy",
+      "topic": "C, C++, Java & OOP",
+      "subtopic": "C pointers",
+      "concept": "dangling pointer",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p19",
-      "question": "In the data hierarchy, a group of related fields is called a:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "A pointer in C that still holds the address of memory already released by free() is called a:",
       "options": {
-        "A": "File",
-        "B": "Record",
-        "C": "Byte",
-        "D": "Database",
+        "A": "null pointer",
+        "B": "dangling pointer",
+        "C": "function pointer",
+        "D": "void pointer",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "A record is a collection of related fields; a group of records forms a file (table).",
+      "explanation": "The memory no longer belongs to the program, so using the pointer is unsafe. A null pointer, in contrast, deliberately points to nothing.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
         "C": "Confusion Between Concepts",
@@ -302,215 +302,215 @@
     {
       "id": "D18-Q12",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "CPU",
-      "concept": "CPU components",
+      "difficulty": "Medium",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Stacks & Expressions",
+      "concept": "Scan direction for prefix evaluation",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p2",
-      "question": "The CPU (brain of the computer) contains the Control Unit and which other processing unit?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "To evaluate a prefix expression using a single operand stack, the expression is usually scanned from",
       "options": {
-        "A": "Input Unit",
-        "B": "Output Unit",
-        "C": "Arithmetic/Logic Unit",
-        "D": "Power Supply Unit",
+        "A": "the middle outwards",
+        "B": "the highest precedence operator onwards",
+        "C": "left to right",
+        "D": "right to left",
         "E": "Not Attempted"
       },
       "correct": [
-        "C"
+        "D"
       ],
-      "explanation": "The CPU contains the Control Unit (CU) and the Arithmetic Logic Unit (ALU), working with the memory unit.",
+      "explanation": "Scanning from right to left ensures that both operands of an operator are already on the stack when the operator is read.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Conceptual"
+        "A": "Conceptual",
+        "B": "Conceptual",
+        "C": "Confusion Between Concepts"
       }
     },
     {
       "id": "D18-Q13",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Graph Algorithms",
-      "concept": "All-pairs shortest path",
+      "topic": "DBMS & SQL",
+      "subtopic": "Normalization",
+      "concept": "denormalization statements",
       "source": "Generated",
-      "sourceRef": "MARATHON_328#Q75",
-      "question": "Which algorithm finds the shortest paths between ALL pairs of vertices of a weighted graph in a single run?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Consider these statements about denormalization of tables:\n1. It increases redundancy in the stored data.\n2. It can make some queries faster by reducing joins.\nWhich is/are correct?",
       "options": {
-        "A": "Prim's algorithm",
-        "B": "Floyd-Warshall algorithm",
-        "C": "Kruskal's algorithm",
-        "D": "Dijkstra's algorithm",
+        "A": "Neither 1 nor 2",
+        "B": "Both 1 and 2",
+        "C": "1 only",
+        "D": "2 only",
         "E": "Not Attempted"
       },
       "correct": [
         "B"
       ],
-      "explanation": "Floyd-Warshall is a dynamic programming algorithm that computes all-pairs shortest paths in O(V^3). Dijkstra finds shortest paths from a single source, and Kruskal/Prim build minimum spanning trees.",
+      "explanation": "Denormalization combines tables on purpose: reading needs fewer joins, but the repeated data takes more space and is harder to update.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "A": "Conceptual",
+        "C": "Conceptual",
+        "D": "Conceptual"
       }
     },
     {
       "id": "D18-Q14",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Cybersecurity & Cryptography",
-      "subtopic": "Encryption",
-      "concept": "Symmetric",
+      "topic": "Computer Networks",
+      "subtopic": "Ethernet",
+      "concept": "Unicast MAC address",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p44",
-      "question": "In symmetric encryption:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The least significant bit of the first byte of a destination MAC address is 0 for unicast. Which of these is a unicast address?",
       "options": {
-        "A": "The same key is used for both encryption and decryption",
-        "B": "A public key encrypts and a private key decrypts",
-        "C": "No key is used at all",
-        "D": "Two public keys are used",
+        "A": "4A:30:10:21:10:1A",
+        "B": "47:20:1B:2E:08:EE",
+        "C": "01:00:5E:00:00:FB",
+        "D": "FF:FF:FF:FF:FF:FF",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Symmetric (private-key) encryption uses one shared secret key for both operations.",
+      "explanation": "4A in binary is 01001010, which ends in 0, so it is unicast. 47 and 01 end in 1 (multicast) and all 1s is the broadcast address.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Conceptual"
+        "B": "Calculation",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D18-Q15",
       "type": "single",
       "difficulty": "Easy",
-      "topic": "Digital Logic & Number Systems",
-      "subtopic": "Logic Gates",
-      "concept": "Total logic gates",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Graphs",
+      "concept": "BFS for shortest path",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p5",
-      "question": "According to the standard classification, how many logic gates are there in total?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Which algorithm finds the path with the fewest edges between two vertices of an unweighted graph in O(V + E) time?",
       "options": {
-        "A": "5",
-        "B": "8",
-        "C": "6",
-        "D": "7",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "D"
-      ],
-      "explanation": "There are 7 logic gates: AND, OR, NOT, NAND, NOR, XOR and XNOR.",
-      "distractorMistakeType": {
-        "A": "Memory/Fact",
-        "B": "Memory/Fact",
-        "C": "Memory/Fact"
-      }
-    },
-    {
-      "id": "D18-Q16",
-      "type": "single",
-      "difficulty": "Hard",
-      "topic": "Web, Multimedia & E-commerce",
-      "subtopic": "CSS",
-      "concept": "Priority",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p43",
-      "question": "If the same property is set for an element by external, internal and inline CSS, which one takes effect?",
-      "options": {
-        "A": "Inline CSS",
-        "B": "External CSS",
-        "C": "Internal CSS",
-        "D": "The first one written in the file",
+        "A": "Breadth-first search",
+        "B": "Floyd-Warshall algorithm",
+        "C": "Kruskal's algorithm",
+        "D": "Depth-first search",
         "E": "Not Attempted"
       },
       "correct": [
         "A"
       ],
-      "explanation": "Inline styles have the highest priority among the three types in the cascade.",
+      "explanation": "BFS visits vertices in increasing order of their distance (number of edges) from the source. DFS may reach a vertex by a longer path first.",
       "distractorMistakeType": {
-        "B": "Confusion Between Concepts",
-        "C": "Memory/Fact",
-        "D": "Conceptual"
+        "B": "Memory/Fact",
+        "C": "Confusion Between Concepts",
+        "D": "Confusion Between Concepts"
       }
     },
     {
-      "id": "D18-Q17",
+      "id": "D18-Q16",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "Python Programming",
-      "subtopic": "Identifiers",
-      "concept": "Identifier start",
+      "topic": "Cybersecurity & Cryptography",
+      "subtopic": "Attacks and Malware",
+      "concept": "SYN flood",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p40",
-      "question": "A Python identifier must begin with:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In a SYN flood attack, the attacker exhausts the server by",
       "options": {
-        "A": "An @ symbol",
-        "B": "A digit (0-9)",
-        "C": "A letter or a $ sign",
-        "D": "A letter (A-Z or a-z) or an underscore (_)",
+        "A": "sending mails with infected attachments",
+        "B": "guessing the administrator's password",
+        "C": "changing entries in the DNS cache",
+        "D": "leaving many TCP handshakes incomplete",
         "E": "Not Attempted"
       },
       "correct": [
         "D"
       ],
-      "explanation": "Identifiers start with a letter or underscore; digits can appear later but not first, and special symbols are not allowed.",
+      "explanation": "The server reserves resources for each half-open connection while it waits for the final ACK, which never comes.",
       "distractorMistakeType": {
-        "A": "Conceptual",
+        "A": "Confusion Between Concepts",
         "B": "Confusion Between Concepts",
-        "C": "Memory/Fact"
+        "C": "Confusion Between Concepts"
+      }
+    },
+    {
+      "id": "D18-Q17",
+      "type": "single",
+      "difficulty": "Hard",
+      "topic": "DBMS & SQL",
+      "subtopic": "Subqueries",
+      "concept": "above department average",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "EMP has these rows (Name, Dept, Sal):\nA, HR, 20\nB, HR, 40\nC, IT, 50\nD, IT, 90\nE, IT, 70\nWhich names are returned?\nSELECT Name FROM EMP E1 WHERE Sal > (SELECT AVG(Sal) FROM EMP E2 WHERE E2.Dept = E1.Dept);",
+      "options": {
+        "A": "B, D and E",
+        "B": "D only",
+        "C": "D and E",
+        "D": "B and D",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "D"
+      ],
+      "explanation": "Each salary is compared with the average of its own department: HR 30 and IT 70. B (40) and D (90) are above it; E (70) is only equal. Using the overall average 54 would give D and E.",
+      "distractorMistakeType": {
+        "A": "Careless Error",
+        "B": "Careless Error",
+        "C": "Conceptual"
       }
     },
     {
       "id": "D18-Q18",
       "type": "single",
       "difficulty": "Medium",
-      "topic": "C, C++, Java & OOP",
-      "subtopic": "Keywords",
-      "concept": "Keyword identification",
+      "topic": "Software Engineering",
+      "subtopic": "Metrics and Estimation",
+      "concept": "Halstead program length",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p27",
-      "question": "Which of the following is NOT a C++ keyword?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In Halstead's metrics, a program has 40 total occurrences of operators and 30 total occurrences of operands. The program length N is:",
       "options": {
-        "A": "main",
-        "B": "template",
-        "C": "friend",
-        "D": "throw",
+        "A": "1200",
+        "B": "70",
+        "C": "35",
+        "D": "10",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "main is the name of a function, not a reserved keyword; friend, template and throw are keywords.",
+      "explanation": "Program length N = N1 + N2 = 40 + 30 = 70. Vocabulary uses the numbers of distinct operators and operands instead.",
       "distractorMistakeType": {
-        "B": "Memory/Fact",
-        "C": "Confusion Between Concepts",
-        "D": "Memory/Fact"
+        "A": "Calculation",
+        "C": "Calculation",
+        "D": "Calculation"
       }
     },
     {
       "id": "D18-Q19",
       "type": "single",
       "difficulty": "Hard",
-      "topic": "Operating Systems",
-      "subtopic": "32-bit vs 64-bit OS",
-      "concept": "32-bit address limit numeric",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Number Conversion",
+      "concept": "base from square",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p49",
-      "question": "What is the maximum memory directly addressable with a 32-bit address?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "If the square of (13)r is (224)r, then the base r is",
       "options": {
-        "A": "4 GB",
-        "B": "64 GB",
-        "C": "16 GB",
-        "D": "2 GB",
+        "A": "6",
+        "B": "5",
+        "C": "7",
+        "D": "8",
         "E": "Not Attempted"
       },
       "correct": [
-        "A"
+        "B"
       ],
-      "explanation": "2^32 bytes = 4,294,967,296 bytes = 4 GB.",
+      "explanation": "(r + 3)^2 = 2r^2 + 2r + 4 gives r^2 - 4r - 5 = 0, so r = 5.",
       "distractorMistakeType": {
-        "B": "Calculation",
+        "A": "Calculation",
         "C": "Calculation",
         "D": "Calculation"
       }
@@ -518,78 +518,51 @@
     {
       "id": "D18-Q20",
       "type": "single",
-      "difficulty": "Hard",
-      "topic": "AI, IoT & Emerging Tech",
-      "subtopic": "IoT Protocols",
-      "concept": "AMQP full form",
+      "difficulty": "Medium",
+      "topic": "DBMS & SQL",
+      "subtopic": "Distributed & NoSQL",
+      "concept": "BASE properties",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p18",
-      "question": "AMQP, a messaging protocol used in IoT, stands for:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Many NoSQL systems follow BASE properties instead of ACID. In BASE, the letter E stands for:",
       "options": {
-        "A": "Automated Machine Query Protocol",
-        "B": "Advanced Message Queuing Protocol",
-        "C": "Advanced Mobile Queue Process",
-        "D": "Asynchronous Message Quality Protocol",
+        "A": "Entity integrity",
+        "B": "Exclusive locking",
+        "C": "Eventual consistency",
+        "D": "Extended durability",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "C"
       ],
-      "explanation": "AMQP is the Advanced Message Queuing Protocol, used for message-oriented middleware.",
+      "explanation": "BASE means Basically Available, Soft state, Eventual consistency: replicas may differ for a while but become the same over time.",
       "distractorMistakeType": {
         "A": "Memory/Fact",
-        "C": "Memory/Fact",
+        "B": "Conceptual",
         "D": "Memory/Fact"
       }
     },
     {
       "id": "D18-Q21",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "Computer Fundamentals & Architecture",
-      "subtopic": "Memory Units",
-      "concept": "Terabyte power",
-      "source": "Generated",
-      "sourceRef": "STET_NOTES#p2",
-      "question": "In binary units, 1 Terabyte (TB) equals:",
-      "options": {
-        "A": "2^50 bytes",
-        "B": "2^30 bytes",
-        "C": "2^40 bytes",
-        "D": "2^20 bytes",
-        "E": "Not Attempted"
-      },
-      "correct": [
-        "C"
-      ],
-      "explanation": "1 TB = 1024 GB = 2^40 bytes (decimal approximation 10^12 bytes).",
-      "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
-      }
-    },
-    {
-      "id": "D18-Q22",
-      "type": "single",
       "difficulty": "Easy",
-      "topic": "Data Structures & Algorithms",
-      "subtopic": "Binary Heap",
-      "concept": "Min heap root",
+      "topic": "Digital Logic & Number Systems",
+      "subtopic": "Logic Families",
+      "concept": "fan out meaning",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p35",
-      "question": "In a min heap, the root contains:",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The maximum number of similar gate inputs that one gate output can drive safely is called",
       "options": {
-        "A": "A random element",
-        "B": "The last inserted element",
-        "C": "The minimum element of the entire tree",
-        "D": "The maximum element",
+        "A": "figure of merit",
+        "B": "noise margin",
+        "C": "fan-out",
+        "D": "fan-in",
         "E": "Not Attempted"
       },
       "correct": [
         "C"
       ],
-      "explanation": "In a min heap each parent is smaller than or equal to its children, so the root holds the minimum.",
+      "explanation": "Fan-in is the number of inputs that a gate has, while fan-out is about the load on its output.",
       "distractorMistakeType": {
         "A": "Conceptual",
         "B": "Conceptual",
@@ -597,84 +570,111 @@
       }
     },
     {
-      "id": "D18-Q23",
+      "id": "D18-Q22",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Computer Networks",
-      "subtopic": "Transmission Modes",
-      "concept": "Half duplex example",
+      "difficulty": "Hard",
+      "topic": "Computer Fundamentals & Architecture",
+      "subtopic": "8085 and 8086 Microprocessors",
+      "concept": "8086 physical address",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p15",
-      "question": "A walkie-talkie is an example of which transmission mode?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "In an 8086, CS = 3456H and IP = 0789H. What is the 20-bit physical address of the instruction?",
       "options": {
-        "A": "Simplex",
-        "B": "Broadcast",
-        "C": "Full duplex",
-        "D": "Half duplex",
+        "A": "3BDFH",
+        "B": "3BD06H",
+        "C": "34CE9H",
+        "D": "0ACE6H",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "In half duplex, data flows in both directions but only one direction at a time, as with a walkie-talkie.",
+      "explanation": "Physical address = segment x 10H + offset = 34560H + 0789H = 34CE9H. Simply adding the two values gives 3BDFH.",
+      "distractorMistakeType": {
+        "A": "Calculation",
+        "B": "Calculation",
+        "D": "Calculation"
+      }
+    },
+    {
+      "id": "D18-Q23",
+      "type": "single",
+      "difficulty": "Medium",
+      "topic": "Operating Systems",
+      "subtopic": "File Systems",
+      "concept": "RAID 5 usable capacity",
+      "source": "Generated",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Four disks of 1 TB each are used in a RAID 5 array. The usable capacity is:",
+      "options": {
+        "A": "2 TB",
+        "B": "1 TB",
+        "C": "3 TB",
+        "D": "4 TB",
+        "E": "Not Attempted"
+      },
+      "correct": [
+        "C"
+      ],
+      "explanation": "RAID 5 spreads parity equal to one disk over all disks, so (4 - 1) x 1 TB = 3 TB is usable. RAID 0 would give 4 TB and mirroring 2 TB.",
       "distractorMistakeType": {
         "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "B": "Conceptual",
+        "D": "Confusion Between Concepts"
       }
     },
     {
       "id": "D18-Q24",
       "type": "single",
-      "difficulty": "Medium",
-      "topic": "DBMS & SQL",
-      "subtopic": "TCL",
-      "concept": "COMMIT permanent",
+      "difficulty": "Easy",
+      "topic": "Computer Networks",
+      "subtopic": "Transmission Media",
+      "concept": "Why pairs are twisted",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p21",
-      "question": "Which TCL command makes the changes of a transaction permanent?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "The two copper wires of a pair in a twisted pair cable are twisted around each other mainly to",
       "options": {
-        "A": "SAVEPOINT",
-        "B": "COMMIT",
-        "C": "GRANT",
-        "D": "ROLLBACK",
+        "A": "reduce crosstalk and external interference",
+        "B": "carry electric power along with data",
+        "C": "allow light signals to be reflected inside",
+        "D": "increase the mechanical length of the cable",
         "E": "Not Attempted"
       },
       "correct": [
-        "B"
+        "A"
       ],
-      "explanation": "COMMIT permanently saves the changes made by a transaction.",
+      "explanation": "With twisting, both wires pick up nearly equal noise, which cancels out at the receiver. Internal reflection of light applies to optical fibre.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
+        "B": "Conceptual",
         "C": "Confusion Between Concepts",
-        "D": "Confusion Between Concepts"
+        "D": "Conceptual"
       }
     },
     {
       "id": "D18-Q25",
       "type": "single",
-      "difficulty": "Easy",
-      "topic": "Theory of Computation",
-      "subtopic": "Automata Types",
-      "concept": "Turing machine as general model",
+      "difficulty": "Hard",
+      "topic": "Data Structures & Algorithms",
+      "subtopic": "Hashing",
+      "concept": "Quadratic probing position",
       "source": "Generated",
-      "sourceRef": "STET_NOTES#p45",
-      "question": "Which abstract machine is the theoretical model of a general-purpose computer, capable of solving any computable problem?",
+      "sourceRef": "TRE4 prediction (based on TRE 1-3 and STET patterns)",
+      "question": "Keys 22, 33, 44 and 55 are inserted in this order into an empty hash table of size 11, using quadratic probing with index (k + i^2) mod 11 for i = 0, 1, 2, ... At which index is 55 stored?",
       "options": {
-        "A": "Finite automaton",
-        "B": "Pushdown automaton",
-        "C": "Moore machine",
-        "D": "Turing machine",
+        "A": "5",
+        "B": "3",
+        "C": "9",
+        "D": "4",
         "E": "Not Attempted"
       },
       "correct": [
-        "D"
+        "C"
       ],
-      "explanation": "A Turing machine can simulate any algorithm, so it models a general-purpose computer and can solve any computable problem.",
+      "explanation": "All four keys hash to 0. Keys 22, 33 and 44 occupy 0, 1 and 4, and so 55 is placed at 0 + 3^2 = 9. Linear probing would give 3.",
       "distractorMistakeType": {
-        "A": "Confusion Between Concepts",
-        "B": "Confusion Between Concepts",
-        "C": "Confusion Between Concepts"
+        "A": "Careless Error",
+        "B": "Calculation",
+        "D": "Confusion Between Concepts"
       }
     }
   ]
